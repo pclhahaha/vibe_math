@@ -104,12 +104,27 @@ h2{font-size:1.5em;color:#58a6ff;margin-bottom:4px;font-weight:700;letter-spacin
 /* ===== Mobile tap (P: hardening) ===== */
 html,body{touch-action:manipulation}
 
-/* ===== Desktop: sidebar always visible (default closed on mobile) ===== */
+/* ===== Desktop: sidebar becomes an overlay so the canvas can breathe ===== */
 @media (min-width:769px){
-  .sidebar{transform:none;width:270px}
+  /* sidebar 默认收起，点 ☰ 浮出，不再常驻挤占 270px */
+  .sidebar{transform:translateX(-270px);width:270px;box-shadow:8px 0 26px rgba(0,0,0,.45)}
+  .sidebar.open{transform:translateX(0)}
   .sidebar-overlay{display:none!important}
-  .sidebar-toggle{display:none}
+  .sidebar-toggle{display:block}
+  .sidebar~.lesson-layout{margin-left:0}
+  .lesson-layout{padding-left:54px;padding-right:26px;gap:26px}
+  /* 画布拿大头：58% 宽，上限 720px；正文让出空间 */
+  .sketch-col{flex:0 0 auto;width:58%;max-width:720px}
+  .content-col,.content-col.deep{flex:1 1 0;min-width:0}
+  /* 公式不再撑破正文栏（之前右侧出现横向滚动条） */
+  .formula.display{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:2px 0}
+  .katex-display{max-width:100%}
 }
+
+/* 画布随容器宽度缩放——sketch 里 createCanvas 的像素尺寸是固定的，
+   用 CSS 让它在宽屏上铺满，避免右侧大片空白 */
+#p5canvas{width:100%}
+#p5canvas canvas{width:100%!important;height:auto!important;display:block}
 
 /* ===== Width fit on phones (P: hardening 2) ===== */
 html,body{overflow-x:hidden}
