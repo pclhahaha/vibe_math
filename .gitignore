@@ -24,3 +24,7 @@ __pycache__/
 /rust/target/
 /rust/pkg/
 /rust/pkg-node/
+
+# --- generated/backup artifacts ---
+/curriculum.json.bak
+/screenshots/
