@@ -1,0 +1,13 @@
+[source.crates-io]
+replace-with = 'rsproxy-sparse'
+
+[source.rsproxy-sparse]
+registry = "sparse+https://rsproxy.cn/index/"
+
+[net]
+git-fetch-with-cli = true
+
+# Enable WASM SIMD128 for the wasm32 target. Without this, the f64x2 intrinsics
+# used in lib.rs are replaced by scalar fallbacks.
+[target.wasm32-unknown-unknown]
+rustflags = ["-C", "target-feature=+simd128"]

@@ -47,6 +47,24 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       {
+        // Inject Microsoft Clarity into every HTML entry (index + all lessons).
+        // Set VITE_CLARITY_ID to enable; leave unset to disable (e.g. local dev).
+        name: 'inject-clarity',
+        transformIndexHtml: {
+          order: 'post',
+          handler(html) {
+            const id = process.env.VITE_CLARITY_ID;
+            if (!id) return html;
+            const snippet =
+              '<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};' +
+              't=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;' +
+              'y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})' +
+              `(window, document, "clarity", "script", "${id}");</script>`;
+            return html.replace('</head>', `  ${snippet}\n</head>`);
+          },
+        },
+      },
+      {
         name: 'content-watch-regen',
         configureServer(server) {
           const contentDir = resolve(__dirname, 'content');

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pclhahaha.github.io/vibe_math/sitemap.xml

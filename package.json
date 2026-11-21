@@ -23,7 +23,8 @@
     "gen:search": "python scripts/build_search.py",
     "gen:reading": "python scripts/add_reading.py",
     "gen:prereqs": "python scripts/add_prereqs.py",
-    "gen": "python scripts/gen_lessons.py && python scripts/gen_crossrefs.py && python scripts/add_prereqs.py && python scripts/build_graph.py && python scripts/build_search.py",
+    "gen": "python scripts/gen_lessons.py && python scripts/gen_crossrefs.py && python scripts/add_prereqs.py && python scripts/build_graph.py && python scripts/build_search.py && node scripts/gen_sitemap.mjs",
+    "gen:sitemap": "node scripts/gen_sitemap.mjs",
     "check": "node scripts/check_katex.mjs && python scripts/check_all.py"
   },
   "dependencies": {

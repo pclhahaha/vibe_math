@@ -12,3 +12,15 @@ __pycache__/
 *.mobi
 *.djvu
 *.zip
+
+# --- local environment / scratch (not part of the project) ---
+/env/
+/probe/
+/tools/
+/acl-recovery/
+/README-环境说明.md
+
+# --- rust wasm build artifacts ---
+/rust/target/
+/rust/pkg/
+/rust/pkg-node/

@@ -35,16 +35,22 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Rebuild all generated artifacts (pages, graph, search index)
+      # Rebuild all generated artifacts (pages, graph, search index, sitemap).
+      # VITE_BASE / SITE_ORIGIN can be overridden by repo variables; otherwise
+      # derive them from the repository so project pages work without setup.
       - name: Generate content
         run: npm run gen
         env:
-          VITE_BASE: ${{ vars.VITE_BASE || '/' }}
+          VITE_BASE: ${{ vars.VITE_BASE || format('/{0}/', github.event.repository.name) }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN || format('https://{0}.github.io', github.repository_owner) }}
 
       - name: Build
         run: npm run build
         env:
-          VITE_BASE: ${{ vars.VITE_BASE || '/' }}
+          VITE_BASE: ${{ vars.VITE_BASE || format('/{0}/', github.event.repository.name) }}
+          # Set repo variable VITE_CLARITY_ID to enable Microsoft Clarity.
+          # Leave unset to build without analytics.
+          VITE_CLARITY_ID: ${{ vars.VITE_CLARITY_ID }}
 
       - uses: actions/configure-pages@v4
       - uses: actions/upload-pages-artifact@v3
