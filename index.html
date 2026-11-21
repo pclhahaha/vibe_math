@@ -68,6 +68,26 @@
       .stats{gap:16px}
       .kbd{display:none}
     }
+    /* --- 今天 5 分钟 --- */
+    .today-wrap{max-width:1100px;margin:10px auto 0;padding:0 20px}
+    .today-card{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#161b22,#1b2233);border:1px solid #30363d;border-left:3px solid #58a6ff;border-radius:12px;padding:14px 16px;transition:border-color .2s,transform .2s}
+    .today-card:hover{border-color:#58a6ff;transform:translateY(-1px)}
+    .today-badge{flex:0 0 auto;font-size:.72em;font-weight:700;color:#58a6ff;background:rgba(88,166,255,.12);padding:5px 9px;border-radius:6px;letter-spacing:.5px;white-space:nowrap}
+    .today-body{flex:1;display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;min-width:0}
+    .today-emoji{font-size:1.9em;flex:0 0 auto}
+    .today-info{display:flex;flex-direction:column;gap:2px;min-width:0;text-align:left}
+    .today-title{font-size:1.02em;font-weight:700;color:#e6edf3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .today-desc{font-size:.82em;color:#8b949e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .today-meta{font-size:.72em;color:#6e7681;margin-top:1px}
+    .today-shuffle{flex:0 0 auto;width:34px;height:34px;border-radius:8px;border:1px solid #30363d;background:#0d1117;color:#8b949e;font-size:1.1em;cursor:pointer;transition:all .2s}
+    .today-shuffle:hover{border-color:#58a6ff;color:#58a6ff;transform:rotate(90deg)}
+    @media (max-width:640px){
+      .today-card{flex-wrap:wrap;gap:10px;padding:12px}
+      .today-badge{order:1}
+      .today-shuffle{order:2;margin-left:auto}
+      .today-body{order:3;flex-basis:100%}
+      .today-emoji{font-size:1.5em}
+    }
   </style>
 </head>
 <body>
@@ -80,6 +100,21 @@
   <div class="quick-links">
     <a href="/learn.html">🧭 学习路径</a>
     <a href="/quals.html">🏛 资格考试问题</a>
+  </div>
+</div>
+
+<div class="today-wrap">
+  <div class="today-card" id="today-card" data-id="">
+    <div class="today-badge">☕ 今天 5 分钟</div>
+    <a class="today-body" id="today-link" href="#">
+      <span class="today-emoji" id="today-emoji">📐</span>
+      <span class="today-info">
+        <span class="today-title" id="today-title">正在为你选一课…</span>
+        <span class="today-desc" id="today-desc"></span>
+        <span class="today-meta" id="today-meta"></span>
+      </span>
+    </a>
+    <button class="today-shuffle" id="today-shuffle" title="换一课" aria-label="换一课">↻</button>
   </div>
 </div>
 
@@ -178,7 +213,57 @@ Promise.all([
   document.getElementById('stat-phys').textContent = physLessons.length;
   buildCatChips(data);
   applyFilters();
+  initTodayCard();
 });
+
+// "今天 5 分钟"：从基础课里推一门，localStorage 记住当天已看过的。
+function initTodayCard() {
+  const card = document.getElementById('today-card');
+  if (!card) return;
+  const KEY = 'vibe_today_seen_v1';
+  const today = new Date().toISOString().slice(0, 10);
+  let store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  let seen = Array.isArray(store[today]) ? store[today] : [];
+
+  // 上班族入口：默认只在 ★ 基础课里推，池子太小时退回全部。
+  const basics = allLessons.filter(l => (l.tier || '★★') === '★');
+  const pool = basics.length >= 5 ? basics : allLessons;
+
+  let avail = pool.filter(l => !seen.includes(l.id));
+  if (avail.length === 0) { avail = pool.slice(); seen = []; }
+
+  const tierName = { '★': '基础', '★★': '核心', '★★★': '前沿' };
+  const linkEl = document.getElementById('today-link');
+
+  function render(l) {
+    card.dataset.id = l.id;
+    document.getElementById('today-emoji').textContent = l.emoji || '📐';
+    document.getElementById('today-title').textContent = l.title || '';
+    document.getElementById('today-desc').textContent = l.desc || '';
+    const cat = l.category || '';
+    const tier = tierName[l.tier || '★★'] || '核心';
+    // 分类和难度同名时（例如"基础"）只显示一次，避免"基础 · 基础"
+    const meta = (cat && cat !== tier ? [cat, tier] : [tier]).concat('约 5 分钟').join(' · ');
+    document.getElementById('today-meta').textContent = meta;
+    linkEl.href = import.meta.env.BASE_URL + 'pages/' + l.id + '.html';
+  }
+
+  render(avail[Math.floor(Math.random() * avail.length)]);
+
+  document.getElementById('today-shuffle').addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const cur = card.dataset.id;
+    const next = avail.find(l => l.id !== cur) || avail[0];
+    if (!next) return;
+    // 记下"今天已看过"，下次打开换新的
+    if (!seen.includes(next.id)) seen.push(next.id);
+    store[today] = seen;
+    try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (err) { /* private mode */ }
+    render(next);
+  });
+}
 
 function buildCatChips(data) {
   const cats = [...new Set(data.map(l => l.category))].sort();
