@@ -109,6 +109,31 @@ import './micro-viz-demos.js';
     });
   }
 
+  // 画布全屏：小屏和投影场景下把交互区放到最大
+  var sketchCol = document.querySelector('.sketch-col');
+  if (sketchCol) {
+    var fsBtn = document.createElement('button');
+    fsBtn.className = 'fs-btn';
+    fsBtn.type = 'button';
+    fsBtn.title = '全屏查看画布';
+    fsBtn.setAttribute('aria-label', '全屏查看画布');
+    fsBtn.textContent = '\u26F6';
+    fsBtn.addEventListener('click', function () {
+      if (!document.fullscreenElement) {
+        if (sketchCol.requestFullscreen) sketchCol.requestFullscreen().catch(function () {});
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    });
+    sketchCol.appendChild(fsBtn);
+
+    // 全屏时保留 canvas 比例，给足空间
+    document.addEventListener('fullscreenchange', function () {
+      fsBtn.textContent = document.fullscreenElement ? '\u2715' : '\u26F6';
+      fsBtn.title = document.fullscreenElement ? '退出全屏' : '全屏查看画布';
+    });
+  }
+
   document.addEventListener('keydown', function (e) {
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable) return;
 
