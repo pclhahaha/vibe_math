@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -10,11 +11,13 @@ const sketch = (p) => {
   let tangentX = 0;
   let tangentSet = false;
   let funcType = 'sin';
+  let info;
   const history = [];
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(520, 460).parent('p5canvas');
+    info = sketchInfo();
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:4px 0';
@@ -103,13 +106,9 @@ const sketch = (p) => {
     p.scale(1, -1);
     p.textSize(13); p.noStroke();
 
-    // Function label
-    p.fill('#58a6ff'); p.textAlign(p.LEFT, p.TOP);
-    p.text('f(x) = ' + fLabel(), 20, 20);
-
-    // Derivative info
-    p.fill('#f78166');
-    p.text("f'(" + x0.toFixed(2) + ') = ' + deriv.toFixed(3) + '  |  ' + (deriv > 0.05 ? 'rising  f\'>0' : deriv < -0.05 ? 'falling  f\'<0' : 'critical point  f\'≈0'), 20, 38);
+    // 函数与导数值移到画布上方的信息条
+    const trend = deriv > 0.05 ? '递增 f′>0' : deriv < -0.05 ? '递减 f′<0' : '临界点 f′≈0';
+    info.set(`f(x) = ${fLabel()}    f′(${x0.toFixed(2)}) = ${deriv.toFixed(3)}    ${trend}`);
 
     // History mini-plot
     if (history.length > 1) {

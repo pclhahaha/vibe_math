@@ -126,6 +126,13 @@ html,body{touch-action:manipulation}
 #p5canvas{width:100%}
 #p5canvas canvas{width:100%!important;height:auto!important;display:block}
 
+/* ===== 画布读数条（从 canvas 里挪出来的数字信息） ===== */
+.sketch-info{margin:0 0 7px;padding:7px 12px;background:#0d1117;border:1px solid #21262d;border-radius:7px;font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:.76em;color:#8b949e;line-height:1.7;overflow-x:auto;white-space:nowrap}
+.sketch-info:empty{display:none}
+.sketch-info b{color:#58a6ff;font-weight:600}
+.sketch-info .num{color:#7ee787}
+.sketch-info .dim{color:#484f58}
+
 /* ===== 画布全屏 ===== */
 .sketch-col{position:relative}
 .fs-btn{position:absolute;top:8px;right:8px;z-index:6;width:30px;height:30px;padding:0;border-radius:6px;border:1px solid #30363d;background:rgba(22,27,34,.85);color:#8b949e;cursor:pointer;font-size:.95em;line-height:1;display:flex;align-items:center;justify-content:center;transition:all .15s;backdrop-filter:blur(4px)}

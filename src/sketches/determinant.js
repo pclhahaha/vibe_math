@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -9,10 +10,12 @@ const sketch = (p) => {
 
   let a = 2, b = 0.5, c = 0.3, d = 1.5;
   let selected = -1; // -1=none, 0=TL, 1=TR, 2=BR, 3=BL
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(460, 460).parent('p5canvas');
+    info = sketchInfo();
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:4px 0';
     [['a', 2], ['b', 0.5], ['c', 0.3], ['d', 1.5]].forEach(([name, val]) => {
@@ -135,13 +138,14 @@ const sketch = (p) => {
       p.circle(tverts[i][0], tverts[i][1], selected === i ? 16 : 10);
     }
 
-    p.scale(1, -1);
+    // 数字读数移到画布上方的信息条
     const area = Math.abs(det);
-    p.fill('#8b949e'); p.noStroke(); p.textSize(15); p.textAlign(p.LEFT, p.TOP);
-    p.text('det=' + det.toFixed(2) + '  Area ratio=|det|=' + area.toFixed(2) + '  Rank=' + (area < 0.01 ? 1 : 2), -5 * sc + 8, -5 * sc + 8);
-    p.text(det === 0 ? 'SINGULAR — collapsed' : 'Invertible', -5 * sc + 8, -5 * sc + 26);
-    p.fill('#7ee787'); p.textSize(12);
-    p.text('Green = eigenvector directions  |  Drag orange corners', -5 * sc + 8, -5 * sc + 44);
+    const rank = area < 0.01 ? 1 : 2;
+    info.set(
+      `A = [[${a.toFixed(1)}, ${b.toFixed(1)}], [${c.toFixed(1)}, ${d.toFixed(1)}]]    ` +
+      `det = ${det.toFixed(2)}    |det| = ${area.toFixed(2)}    rank = ${rank}    ` +
+      `${det === 0 ? '奇异（面积塌缩）' : '可逆'}`
+    );
   };
 };
 new p5(sketch);

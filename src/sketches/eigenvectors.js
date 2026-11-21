@@ -1,5 +1,6 @@
 // Eigenvectors — native p5 sliders, see directions that stay on same line
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
@@ -10,10 +11,12 @@ const sketch = (p) => {
   p.touchEnded = () => { if (typeof p.mouseReleased === 'function') p.mouseReleased(); return false; };
 
   let a = 2.5, b = 0.8, c = 0.8, d = 1.5;
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(480, 480).parent('p5canvas');
+    info = sketchInfo();
 
     // Use p5's NATIVE createSlider — integrated with p5 event system
     const names = ['a', 'b', 'c', 'd'];
@@ -144,21 +147,13 @@ const sketch = (p) => {
       if (Math.abs(l1 - l2) > 0.01) p.line(0, 0, l2 * v2x * sc, l2 * v2y * sc);
     }
 
-    // Info
-    p.scale(1, -1);
-    const x0 = -5 * sc + 8, y0 = -5 * sc + 8;
-    p.fill('#c9d1d9'); p.textSize(15); p.noStroke(); p.textAlign(p.LEFT, p.TOP);
-    p.text(`Matrix A = [[${a.toFixed(1)}, ${b.toFixed(1)}], [${c.toFixed(1)}, ${d.toFixed(1)}]]`, x0, y0);
+    // 数字读数移到画布上方的信息条
+    const m = `A = [[${a.toFixed(1)}, ${b.toFixed(1)}], [${c.toFixed(1)}, ${d.toFixed(1)}]]`;
     if (disc >= 0) {
-      p.fill('#7ee787'); p.textSize(13);
-      p.text(`λ₁=${l1.toFixed(2)} λ₂=${l2.toFixed(2)}   det=${det.toFixed(2)}`, x0, y0 + 24);
-      p.fill('#8b949e'); p.textSize(11);
-      p.text('Green=eigenvectors  Yellow=λ·v', x0, y0 + 46);
+      info.set(`${m}    λ₁ = ${l1.toFixed(2)}   λ₂ = ${l2.toFixed(2)}   det = ${det.toFixed(2)}    · 绿=特征向量 黄=λ·v`);
     } else {
-      p.fill('#f78166'); p.textSize(13);
-      p.text(`λ=${(tr/2).toFixed(2)} ± ${(Math.sqrt(-disc)/2).toFixed(2)}i`, x0, y0 + 24);
-      p.fill('#8b949e'); p.textSize(11);
-      p.text('Complex — drag c ≈ b to see real eigenvectors', x0, y0 + 46);
+      const re = (tr / 2).toFixed(2), im = (Math.sqrt(-disc) / 2).toFixed(2);
+      info.set(`${m}    λ = ${re} ± ${im}i    · 复数特征值——拖动使 c ≈ b 找回实特征向量`);
     }
   };
 };

@@ -1,5 +1,6 @@
 // Linear Transform — drag sliders, see space deform in real time
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -12,6 +13,7 @@ const sketch = (p) => {
   let vecX = 1, vecY = 0;
   let draggingVec = false;
   let lastVal = '';
+  let info;
 
   const circle = [];
   for (let i = 0; i <= 120; i++) {
@@ -22,6 +24,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(440, 440).parent('p5canvas');
+    info = sketchInfo();
 
     const btnRow = document.createElement('div');
     btnRow.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;margin:6px 0';
@@ -134,16 +137,9 @@ const sketch = (p) => {
     p.line(0, 0, ox * sc, oy * sc);
     p.fill('#f778ba'); p.noStroke(); p.circle(ox * sc, oy * sc, 8);
 
-    // Flip back for text
-    p.scale(1, -1);
+    // 数字读数移到画布下方的 HTML 信息条（不再和坐标系叠在一起）
     const det = a * d - b * c;
-    p.fill('#f78166');
-    p.noStroke();
-    p.textSize(15);
-    p.textAlign(p.LEFT, p.TOP);
-    // Big, explicit readout of current matrix — if slider works, this changes
-    p.text(`A = [[ ${a.toFixed(1)}, ${b.toFixed(1)} ]`, -4 * sc + 10, -4 * sc + 10);
-    p.text(`      [ ${c.toFixed(1)}, ${d.toFixed(1)} ]]   det=${det.toFixed(1)}`, -4 * sc + 10, -4 * sc + 30);
+    info.set(`A = [[${a.toFixed(1)}, ${b.toFixed(1)}], [${c.toFixed(1)}, ${d.toFixed(1)}]]    det = ${det.toFixed(1)}`);
   };
 
   p.mousePressed = () => {

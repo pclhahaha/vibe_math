@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -11,10 +12,12 @@ const sketch = (p) => {
   let waveType = 'square'; // 'square' | 'sawtooth' | 'triangle'
   let playing = false;
   let playTimer = 0;
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(520, 420).parent('p5canvas');
+    info = sketchInfo();
     const wrap = document.querySelector('.sketch-col');
 
     // Wave type buttons
@@ -132,14 +135,13 @@ const sketch = (p) => {
       triangle: 'Triangle = 8/π² (sin x − 1/9 sin 3x + 1/25 sin 5x − ...)',
     };
     p.text(labels[waveType], 40, 20);
-    p.fill('#58a6ff');
-    p.text(`Harmonics: ${harmonics}`, 40, 42);
 
+    // 谐波数与 Gibbs 超调移到画布上方的信息条
     if (waveType === 'square') {
       const gibbsPct = harmonics >= 2 ? 17.9 - (17.9 - 8.0) / (1 + 0.3 * harmonics) : 0;
-      p.fill('#f78166');
-      p.textSize(10);
-      p.text(`Gibbs overshoot ≈ ${gibbsPct.toFixed(1)}% of jump (→ ~8.95% as N→∞)`, 40, 62);
+      info.set(`谐波数 N = ${harmonics}    Gibbs 超调 ≈ ${gibbsPct.toFixed(1)}%（N→∞ 时收敛到 ~8.95%）`);
+    } else {
+      info.set(`谐波数 N = ${harmonics}`);
     }
 
     // --- Individual harmonics (compact) ---
