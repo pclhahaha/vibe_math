@@ -1,5 +1,6 @@
 // Cryptography — tiny RSA lab: keygen, encrypt/decrypt, brute-force factoring demo
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
@@ -20,6 +21,7 @@ const sketch = (p) => {
   let dec = 0;
   let steps = 0; // trial divisions needed
   let out = [];
+let info;
 
   const isPrime = (x) => {
     if (x < 2) return false;
@@ -82,6 +84,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(600, p.windowWidth - 40), 480).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -139,21 +142,11 @@ const sketch = (p) => {
     p.textAlign(p.LEFT, p.TOP);
 
     // --- top-left: parameters & flow ---
-    p.fill('#c9d1d9');
-    p.textSize(15);
-    p.text(`RSA：n = p·q = ${pv}·${qv} = ${n}`, 24, 20);
-    p.fill('#8b949e');
-    p.textSize(13);
-    p.text(`φ(n) = (p−1)(q−1) = ${Math.max(0, (pv - 1) * (qv - 1))}`, 24, 46);
+    // 顶部参数区移到画布上方的信息条
     const okE = pv > 0 && qv > 0 && isPrime(pv) && isPrime(qv) && gcd(ev, phi) === 1;
-    p.fill(okE ? '#3fb950' : '#f85149');
-    p.text(
-      okE
-        ? `公钥 (e,n) = (${ev}, ${n})     私钥 d = ${d}      （ed ≡ 1 mod φ）`
-        : '参数无效：请选素数 p、q 且 gcd(e, φ)=1（用预设按钮最省事）',
-      24,
-      72
-    );
+    info.set(okE
+      ? `RSA：n = p·q = ${pv}·${qv} = ${n}    φ(n) = ${(pv - 1) * (qv - 1)}    公钥 (e,n) = (${ev}, ${n})    私钥 d = ${d}`
+      : `RSA：n = ${n}    φ(n) = ${(pv - 1) * (qv - 1)}    · 参数无效：p、q 需为素数且 gcd(e, φ)=1`);
 
     // --- flow boxes ---
     const bx = 24;

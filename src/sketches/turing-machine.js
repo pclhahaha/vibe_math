@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
@@ -12,6 +13,7 @@ const sketch = (p) => {
   let head = 7;
   let state = 0;
   let flashTimer = 0;
+  let info;
 
   // Simple state machine: 3-state busy beaver-like
   // state 0: if read 0 → write 1, move right, go to state 1
@@ -42,6 +44,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     const c = p.createCanvas(Math.min(600, p.windowWidth - 30), 400);
+    info = sketchInfo();
     c.parent('p5canvas');
 
     const hintRow = document.createElement('div');
@@ -129,11 +132,11 @@ const sketch = (p) => {
     p.textSize(15);
     p.textAlign(p.LEFT, p.TOP);
     const stateNames = ['q₀', 'q₁', 'q₂', 'HALT'];
-    p.text('State: ' + stateNames[state], px + 10, py + 10);
+    info.set(`状态：${stateNames[state]}    读写头在第 ${head} 格，读到 ${tape[head]}`);
 
     p.fill('#c9d1d9');
     p.textSize(13);
-    p.text('Head at cell ' + head + '  |  Reading: ' + tape[head], px + 10, py + 32);
+    // 状态与读写头读数已移到画布上方的信息条
 
     p.fill('#8b949e');
     p.textSize(11);

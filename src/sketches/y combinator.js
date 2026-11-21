@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s=(p)=>{
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -8,9 +9,11 @@ const s=(p)=>{
   p.touchEnded = () => { if (typeof p.mouseReleased === 'function') p.mouseReleased(); return false; };
 
 let step=0;
+let info;
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
 p.createCanvas(480,360).parent('p5canvas');
+info = sketchInfo();
 const btn=document.createElement('button');btn.textContent='单步';btn.style.cssText='background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:4px;cursor:pointer;margin:4px';btn.addEventListener('click',()=>{step=(step+1)%5;});document.querySelector('.sketch-col')?.appendChild(btn);
 const rst=document.createElement('button');rst.textContent='重置';rst.style.cssText='background:#161b22;color:#8b949e;border:1px solid #30363d;padding:4px 12px;border-radius:4px;cursor:pointer;margin:4px';rst.addEventListener('click',()=>{step=0;});document.querySelector('.sketch-col')?.appendChild(rst);
 };
@@ -29,7 +32,7 @@ p.fill('#8b949e');p.textSize(14);p.textAlign(p.LEFT,p.TOP);
 p.text('Y = lambda f.(lambda x.f(xx))(lambda x.f(xx))',20,280);
 const steps=['Y of the lambda calculus','YF = (lambda x.F(xx))(lambda x.F(xx))','YF = F((lambda x.F(xx))(lambda x.F(xx))) = F(YF)','YF = F(F(YF)) recursion begins','f applied to YF = Fixed point'];
 p.fill(step>=4?'#f778ba':'#58a6ff');
-p.text('Step '+step+': '+steps[step],20,305);
+info.set(`第 ${step} 步：${steps[step]}`);
 p.fill('#8b949e');p.textSize(12);
 p.text('Click canvas or Step button. Y enables recursion in pure lambda calculus.',20,330);
 };

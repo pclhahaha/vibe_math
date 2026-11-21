@@ -1,0 +1,935 @@
+level	track	id	title	line	kind	arg
+1	math	abstract-algebra	抽象代数	16	label	layers[i]
+1	math	abstract-algebra	抽象代数	16	readout	'• '+examples[i][j]
+1	math	abstract-algebra	抽象代数	16	readout	'+ more structure =>'
+1	math	abstract-algebra	抽象代数	17	label	'Algebra: Groups < Rings < Fields — click layers'
+1	math	category-theory-adjoint	伴随函子	48	label	'Category C (Set)'
+1	math	category-theory-adjoint	伴随函子	49	label	'Category D (Grp)'
+1	math	category-theory-adjoint	伴随函子	60	label	'F: Free Group ↓'
+1	math	category-theory-adjoint	伴随函子	61	label	'G: Forgetful (underlying set) ↑'
+1	math	category-theory-adjoint	伴随函子	87	label	'F'
+1	math	category-theory-adjoint	伴随函子	102	label	'F ⊣ G  ⇔  Hom_D(FX, Y) ≅ Hom_C(X, GY)'
+1	math	category-theory-adjoint	伴随函子	129	label	s.label
+1	math	category-theory-adjoint	伴随函子	134	readout	'|' + s.id + '|=' + s.size
+1	math	category-theory-adjoint	伴随函子	159	label	g.label
+1	math	category-theory-adjoint	伴随函子	193	readout	'Hom_D(F' + s.id + ', ' + g.id + ')'
+1	math	category-theory-adjoint	伴随函子	196	readout	'Hom_C(' + s.id + ', G' + g.id + ')'
+1	math	category-theory-adjoint	伴随函子	219	label	'≅'
+1	math	combinatorics	组合数学	14	readout	'V='+n+' E='+edges.length+' Max='+(n*(n-1)/2)+' Sum deg = '+2*edges.length
+1	math	combinatorics	组合数学	14	label	'Handshake Lemma: sum deg(v) = 2|E|. Drag vertices!'
+1	math	commutative-algebra	交换代数	133	readout	'Spec(' + ring.n + ')'
+1	math	commutative-algebra	交换代数	144	label	'Affine Scheme'
+1	math	commutative-algebra	交换代数	178	label	ring.spec[i]
+1	math	commutative-algebra	交换代数	192	label	'η (generic pt)'
+1	math	commutative-algebra	交换代数	215	readout	'dim=' + ring.dim + ' chain: P₀⊂P₁⊂…⊂Pₙ'
+1	math	commutative-algebra	交换代数	231	readout	'Prime ideal: ' + ring.spec[selectedPrime]
+1	math	commutative-algebra	交换代数	236	label	primeDesc
+1	math	commutative-algebra	交换代数	239	readout	'ht(P) = ' + Math.min(selectedPrime + 1, ring.dim) + '     dim(R/P) = ' + Math.max(0, ring.dim - 1)
+1	math	commutative-algebra	交换代数	241	readout	'Residue field: ' + ring.n.replace(/x.*/, selectedPrime > 0 ? 'Fp' : 'Q')
+1	math	commutative-algebra	交换代数	261	label	ladderRings[i]
+1	math	commutative-algebra	交换代数	266	readout	'dim=' + dims[i]
+1	math	commutative-algebra	交换代数	272	label	'★'
+1	math	commutative-algebra	交换代数	286	label	'Noeth?'
+1	math	commutative-algebra	交换代数	298	label	'A = k[x₁,…,xₙ]/I   affine k-algebra'
+1	math	commutative-algebra	交换代数	299	label	'Hilbert Nullstellensatz: I(V(J)) = √J'
+1	math	commutative-algebra	交换代数	302	label	'V(J) ↔ I(V)  Galois connection between geometry & algebra'
+1	math	commutative-algebra	交换代数	312	label	'R Noetherian ⇔ all ideals finitely generated ⇔ ACC on ideals'
+1	math	commutative-algebra	交换代数	313	readout	'R integral domain + dim≤1 + integrally closed = Dedekind domain'
+1	math	convex-geometry	凸几何	126	readout	'Brunn-Minkowski: vol(A+B)\u00B9\u207F \u2265 vol(A)\u00B9\u207F + vol(B)\u00B9\u207F'
+1	math	convex-geometry	凸几何	127	readout	'\u221Aarea(A+B\u1D63): ' + areaAB.toFixed(1) + '  \u221Aarea(A): ' + areaA.toFixed(1) + '  \u221Aarea(B\u1D63
+1	math	convex-geometry	凸几何	128	readout	'Holds: ' + (bmHolds ? '\u2713 Yes' : '\u2717 No')
+1	math	convex-geometry	凸几何	129	readout	'Quermassintegrals (2D): W\u2080=' + W0.toFixed(0) + ' (area)  W\u2081=' + W1.toFixed(1) + ' (perim/2)  W\u208
+1	math	convex-geometry	凸几何	130	readout	'Area: ' + area.toFixed(0) + ' px\u00B2  Perimeter: ' + perim.toFixed(1) + ' px'
+1	math	cryptography	密码学：RSA 与公钥	144	readout	`RSA：n = p·q = ${pv}·${qv} = ${n}`
+1	math	cryptography	密码学：RSA 与公钥	147	readout	`φ(n) = (p−1)(q−1) = ${Math.max(0, (pv - 1) * (qv - 1))}`
+1	math	cryptography	密码学：RSA 与公钥	173	label	title
+1	math	cryptography	密码学：RSA 与公钥	176	label	val
+1	math	cryptography	密码学：RSA 与公钥	189	label	'^e mod n'
+1	math	cryptography	密码学：RSA 与公钥	190	label	'^d mod n'
+1	math	cryptography	密码学：RSA 与公钥	196	label	'攻击视角：试除法分解 n（从 2 开始逐个试除）'
+1	math	cryptography	密码学：RSA 与公钥	199	readout	`试到第 ${steps} 步找到因子 ${Math.min(pv, qv)}`
+1	math	cryptography	密码学：RSA 与公钥	217	readout	'因子在 √n 的 ' + (frac * 100).toFixed(2) + '% 处'
+1	math	cryptography	密码学：RSA 与公钥	223	label	'每给 n 加 1 个二进制位，试除工作量 ×2（翻倍）'
+1	math	cryptography	密码学：RSA 与公钥	225	label	'真实 RSA：n = 2048 位 ⟹ 试除约 2¹⁰²⁴ 步，宇宙年龄也不够。'
+1	math	cryptography	密码学：RSA 与公钥	227	label	'量子 Shor：O((log n)³) ⟹ 几分钟 ⟹ NIST 后量子标准（格密码）已登场。'
+1	math	cryptography	密码学：RSA 与公钥	233	label	out.join('\n')
+1	math	derivative	导数与切线	131	label	"f' history"
+1	math	derivative	导数与切线	136	label	instruction
+1	math	determinant	行列式	128	readout	'λ=' + lambda.toFixed(2)
+1	math	epsilon-delta	ε-δ 语言	29	label	'|x−x₀| < δ  ⇒  |f(x)−f(x₀)| < ε'
+1	bridge	fourier-series	傅里叶级数	137	label	labels[waveType]
+1	bridge	fourier-series	傅里叶级数	170	label	'Individual harmonics:'
+1	bridge	fourier-series	傅里叶级数	191	label	'Spectrum |a_n| (blue=even, orange=odd)'
+1	bridge	fourier-series	傅里叶级数	192	label	'n = 1, 3, 5, 7, ... →'
+1	math	godel	Gödel 不完备	30	label	"Gödel's Incompleteness: Truth > Proof"
+1	math	godel	Gödel 不完备	33	readout	`Stage ${stage} — ${['Overview', 'Gödel Numbering', 'Diagonal Argument', 'Self-Reference'][stage]}`
+1	math	godel	Gödel 不完备	40	label	n
+1	math	godel	Gödel 不完备	44	label	'G:"I am unprovable"'
+1	math	godel	Gödel 不完备	46	label	'Any consistent formal system containing arithmetic'
+1	math	godel	Gödel 不完备	47	label	'contains true statements it cannot prove.'
+1	math	godel	Gödel 不完备	52	label	'Symbol  →  Gödel #'
+1	math	godel	Gödel 不完备	59	label	'Formula: ¬Provable(y,y)  →  2⁷×3¹⁹×5¹³×...'
+1	math	godel	Gödel 不完备	61	label	'Gödel numbering turns syntax into arithmetic'
+1	math	godel	Gödel 不完备	64	label	'Key insight: "x proves y" (metamathematics)'
+1	math	godel	Gödel 不完备	65	label	'becomes a number relation inside the system.'
+1	math	godel	Gödel 不完备	70	label	'List all 1-variable formulas: F₁(x)
+1	math	godel	Gödel 不完备	77	readout	isDiag ? `[F${i+1}(${j+1})]` : `F${i+1}(${j+1})`
+1	math	godel	Gödel 不完备	85	label	'The diagonal: apply each formula to its own number'
+1	math	godel	Gödel 不完备	87	label	'Define G(x) = "Fₓ(⌜Fₓ⌝) is not provable", k = ⌜G⌝'
+1	math	godel	Gödel 不完备	88	label	'→ G(k) asserts its own unprovability — the heart of the proof'
+1	math	godel	Gödel 不完备	98	label	'G: "I am not provable"'
+1	math	godel	Gödel 不完备	101	label	'If G provable → system proves false → INCONSISTENT'
+1	math	godel	Gödel 不完备	102	label	'If ¬G provable → "G provable" true → INCONSISTENT'
+1	math	godel	Gödel 不完备	103	label	'If neither → G is TRUE but UNPROVABLE → INCOMPLETE'
+1	math	godel	Gödel 不完备	105	label	'2nd Theorem: No consistent system proves its own consistency'
+1	math	graph-theory	图论与网络	285	label	v.id
+1	math	graph-theory	图论与网络	319	label	flashMsg
+1	math	group-action	群作用	61	label	'Orbit of clicked point'
+1	math	group-action	群作用	71	label	'D₃ = {e,r,r²,s,sr,sr²}  |D₃|=6  |Orb(x)|·|Stab(x)|=|G|'
+1	math	group-action	群作用	72	readout	`Click vertices/points → see orbits  Θ=${(orbitAng/Math.PI).toFixed(2)}π`
+1	math	real-analysis	实分析	26	readout	'eps='+eps.toFixed(2)+' delta='+delta.toFixed(2)+' | fn='+fl()
+1	math	real-analysis	实分析	27	label	'|x-x0|<delta => |f(x)-f(x0)|<eps — Real Analysis (Cauchy, Weierstrass)'
+1	math	real-analysis	实分析	28	label	'Drag mouse: move x0. Slider: epsilon. Button: toggle function.'
+1	math	set-theory	集合论	40	label	t.n
+1	math	set-theory	集合论	46	label	'Cantor: |P(X)| > |X| — infinitely many infinities'
+1	math	set-theory	集合论	47	label	'CH: 2^aleph0 = aleph1? Independent of ZFC (Cohen 1963)'
+1	math	set-theory	集合论	71	label	'P(N)'
+1	math	set-theory	集合论	72	label	'R'
+1	math	set-theory	集合论	73	label	'N'
+1	math	set-theory	集合论	80	readout	'Selected: ' + selName + ' — ' + s.d
+1	math	set-theory	集合论	101	label	relations[0]
+1	math	set-theory	集合论	102	label	relations[1]
+1	math	sieve	素数筛	14	label	num
+1	math	sieve	素数筛	15	label	num
+1	math	sieve	素数筛	17	readout	'Eratosthenes Sieve (3rd century BC) — current: '+Math.min(n,99)
+1	math	turing-machine	图灵机	107	label	tape[i]
+1	math	turing-machine	图灵机	112	label	i
+1	math	turing-machine	图灵机	132	readout	'State: ' + stateNames[state]
+1	math	turing-machine	图灵机	136	readout	'Head at cell ' + head + '  |  Reading: ' + tape[head]
+1	math	universal-algebra	泛代数	77	label	el.name
+1	math	universal-algebra	泛代数	93	label	sel.op + el.name
+1	math	universal-algebra	泛代数	98	readout	'Term algebra: composed ' + sel.name + ' with all elements'
+1	math	universal-algebra	泛代数	101	label	'Free algebra on generators: all well-formed terms'
+1	math	universal-algebra	泛代数	113	readout	'h(' + el.name + ')'
+1	math	universal-algebra	泛代数	152	label	'products'
+1	math	universal-algebra	泛代数	159	label	labels[step]
+1	math	universal-algebra	泛代数	163	label	'Birkhoff HSP Theorem (1935): V is an equational variety ⇔ V = HSP(V)'
+1	math	universal-algebra	泛代数	164	label	'Groups, Rings, Vector Spaces — all varieties. Fields — NOT a variety.'
+1	math	universal-algebra	泛代数	169	label	'Click another element to compose (term algebra)'
+1	math	y combinator	Y Combinator	19	label	label
+1	math	y combinator	Y Combinator	25	label	'YF = F(YF)'
+1	math	y combinator	Y Combinator	29	label	'Y = lambda f.(lambda x.f(xx))(lambda x.f(xx))'
+1	math	y combinator	Y Combinator	32	readout	'Step '+step+': '+steps[step]
+1	math	y combinator	Y Combinator	34	label	'Click canvas or Step button. Y enables recursion in pure lambda calculus.'
+2	math	additive-combinatorics	加性组合学	99	readout	'集合 A（点击切换 0..' + (N - 1) + '）'
+2	math	additive-combinatorics	加性组合学	113	label	'0'
+2	math	additive-combinatorics	加性组合学	114	label	String(N - 1)
+2	math	additive-combinatorics	加性组合学	121	readout	'A+A 的表示数 r(s)（绿 = 去重后的不同和）'
+2	math	additive-combinatorics	加性组合学	136	label	's = 0'
+2	math	additive-combinatorics	加性组合学	137	readout	's = ' + (2 * N - 1)
+2	math	additive-combinatorics	加性组合学	148	readout	`|A| = ${k}`
+2	math	additive-combinatorics	加性组合学	149	readout	`|A+A| = ${distinct}`
+2	math	additive-combinatorics	加性组合学	152	readout	`（最小 2|A|−1 = ${Math.max(0, 2 * k - 1)}，最大 k(k+1)/2 = ${Math.min(2 * N, (k * (k + 1)) / 2)}）`
+2	math	additive-combinatorics	加性组合学	156	readout	`加性能量 E = ${E}`
+2	math	additive-combinatorics	加性组合学	159	readout	`E/|A|³ = ${k ? (E / Math.pow(k, 3)).toFixed(3) : '—'}（等差 ≈ 4/3≈1.333，随机 ≈ 1/|A|→0）`
+2	math	additive-combinatorics	加性组合学	164	label	ap3 ? '⚠ 含三项等差数列 (a, b, 2b−a)' : '✓ 无三项等差数列（3-AP-free）'
+2	math	additive-combinatorics	加性组合学	167	label	'若 3-AP-free 且规模可观 ⟹ Roth/多项式方法关心的对象（见正文）。'
+2	math	additive-combinatorics	加性组合学	172	label	'观察：等差块 ⟹ |A+A| 最小、E/|A|³ 接近 1.33、必含 3-AP；随机 ⟹ 膨胀最大、能量塌缩、几乎无 3-AP。'
+2	math	algebraic-topology-homology	同调论	247	label	i
+2	math	algebraic-topology-homology	同调论	303	label	d.n
+2	math	algebraic-topology-homology	同调论	307	readout	'dim = ' + d.count
+2	math	algebraic-topology-homology	同调论	312	label	d.basis + ''
+2	math	algebraic-topology-homology	同调论	317	label	'ker(∂₀) = all vertices'
+2	math	algebraic-topology-homology	同调论	329	label	'∂₂'
+2	math	algebraic-topology-homology	同调论	330	label	'∂₁'
+2	math	algebraic-topology-homology	同调论	350	readout	'H₀ = ' + H0 + ' (components)'
+2	math	algebraic-topology-homology	同调论	351	readout	'H₁ = ' + (d1Rank > 0 ? H1 : '?') + ' (cycles)'
+2	math	algebraic-topology-homology	同调论	352	readout	'H₂ = ' + (d2Rank > 0 ? H2 : '0') + ' (voids)'
+2	math	algebraic-topology-homology	同调论	356	label	'∂² = 0   im ∂ₖ₊₁ ⊆ ker ∂ₖ'
+2	math	algebraic-topology-homology	同调论	362	readout	'→ Animating ∂(T' + boundaryAnim + ')'
+2	phys	bloch-sphere	Bloch 球	134	readout	'P(0)=' + (P0 * 100).toFixed(0) + '%'
+2	phys	bloch-sphere	Bloch 球	140	label	'|0⟩'
+2	phys	bloch-sphere	Bloch 球	142	label	'|1⟩'
+2	phys	bloch-sphere	Bloch 球	153	readout	'|ψ⟩ = cos(θ/2)|0⟩ + e^{iφ} sin(θ/2)|1⟩'
+2	phys	bloch-sphere	Bloch 球	162	readout	`P(|0⟩) = ${(P0 * 100).toFixed(0)}%  P(|1⟩) = ${(P1 * 100).toFixed(0)}%`
+2	phys	bloch-sphere	Bloch 球	163	label	'Drag to rotate | Click presets to set state'
+2	math	complex-plane	复平面与全纯函数	152	label	'90° → 90°'
+2	math	complex-plane	复平面与全纯函数	163	readout	`z = ${cx.toFixed(2)} + ${cy.toFixed(2)}i`
+2	math	complex-plane	复平面与全纯函数	166	readout	`f(z)=${fn} ⇒ ${clip ? tu.toFixed(2) + ' + ' + tv.toFixed(2) + 'i' : '(outside view)'}`
+2	math	complex-plane	复平面与全纯函数	169	label	'⊥ preserved: conformal mapping!'
+2	math	contour-integral	围道积分与留数	96	label	'dz'
+2	math	contour-integral	围道积分与留数	125	label	`∮ 1/z dz`
+2	math	contour-integral	围道积分与留数	127	readout	`Contour radius: ${radius}px`
+2	math	contour-integral	围道积分与留数	130	label	`∮ f(z) dz = 2πi × (sum of residues enclosed)`
+2	math	contour-integral	围道积分与留数	135	readout	`Pole at (${poleX.toFixed(0)}, ${poleY.toFixed(0)}) → residue = ${inside1 ? '1 (inside)' : '0 (outside)'}`
+2	math	contour-integral	围道积分与留数	138	readout	`Pole at (${p2x.toFixed(0)}, ${p2y.toFixed(0)}) → residue = ${inside2 ? '1 (inside)' : '0 (outside)'}`
+2	math	curvature	曲率	117	readout	modeNames[surfaceMode] + ' | Drag to rotate'
+2	math	curvature	曲率	131	label	'Cylinder K=0 → parallel transport returns unchanged'
+2	math	differential-topology-morse	Morse理论	129	label	'idx=0 (min)'
+2	math	differential-topology-morse	Morse理论	131	label	'idx=1 (saddle)'
+2	math	differential-topology-morse	Morse理论	136	readout	'Morse function: f(x,y) = x³/3 − 2x + y²/2'
+2	math	differential-topology-morse	Morse理论	148	label	'Morse inequalities: c₀ ≥ b₀, c₁ ≥ b₁'
+2	math	differential-topology-morse	Morse理论	149	label	'Σ (−1)ᵏ c_k = χ(M) (alternating sum = Euler char)'
+2	math	diophantine-approximation	丢番图逼近与连分数	118	readout	`${PRESETS[key].name}  连分数 = [${cf.slice(0, 14).join('; ')}${cf.length > 14 ? ', …' : ''}]`
+2	math	diophantine-approximation	丢番图逼近与连分数	121	readout	`周期连分数（二次无理数）？ ${periodic ? '是 ✓' : '未发现 / 截断'}`
+2	math	diophantine-approximation	丢番图逼近与连分数	128	label	'n  aₙ   pₙ/qₙ                 误差 |α−p/q|         1/(q·qₙ₊₁)       q·‖qα‖'
+2	math	diophantine-approximation	丢番图逼近与连分数	142	label	c0.err.toExponential(2)
+2	math	diophantine-approximation	丢番图逼近与连分数	143	label	c0.bound.toExponential(2)
+2	math	diophantine-approximation	丢番图逼近与连分数	145	label	c0.qerr.toFixed(4)
+2	math	diophantine-approximation	丢番图逼近与连分数	150	label	'← 大项！误差骤降'
+2	math	diophantine-approximation	丢番图逼近与连分数	173	label	'q=1'
+2	math	diophantine-approximation	丢番图逼近与连分数	174	label	'q=10⁸'
+2	math	diophantine-approximation	丢番图逼近与连分数	175	label	'误差=1'
+2	math	diophantine-approximation	丢番图逼近与连分数	176	label	'误差=10⁻¹⁰'
+2	math	diophantine-approximation	丢番图逼近与连分数	188	label	'1/q²'
+2	math	diophantine-approximation	丢番图逼近与连分数	214	label	'误差逐层下降；大项 aₙ 制造骤降台阶。'
+2	bridge	fourier-transform	傅里叶变换与卷积	164	readout	`时域  f(x)：${sigName}      →  ${modeName}`
+2	bridge	fourier-transform	傅里叶变换与卷积	188	label	'频域  |F̂(ξ)|：左半 k=0…N/2（阴影 = 被掩码保留）'
+2	bridge	fourier-transform	傅里叶变换与卷积	211	readout	'K=' + K
+2	bridge	fourier-transform	傅里叶变换与卷积	229	label	'掩码乘法 F̂·Mask —— 若时域做卷积 f∗h，此处就是 ĥ 的形状'
+2	math	fractal	分形	119	label	'Computing...'
+2	math	fractal	分形	127	readout	'Mandelbrot  |  Zoom: ' + zoom.toFixed(3) + '  |  Mag: ' + (magLevel >= 0 ? '+' + magLevel : magLevel)
+2	math	fractal	分形	128	label	'Scroll=zoom  |  Drag=pan  |  Hausdorff dim(boundary) = 2'
+2	math	fractal	分形	139	readout	'c=' + cx.toFixed(4) + '+' + cy.toFixed(4) + 'i'
+2	math	functional-analysis	泛函分析	108	label	'Original ||·|| = 1'
+2	math	functional-analysis	泛函分析	109	readout	'A·(unit ball)  (||A|| = ' + maxNorm.toFixed(3) + ')'
+2	math	functional-analysis	泛函分析	110	readout	'Operator: A = [[' + A[0][0] + ',' + A[0][1] + '],[' + A[1][0] + ',' + A[1][1] + ']]'
+2	math	fundamental-group	基本群	32	label	'π₁(T²)=Z×Z (blue=a, red=b)'
+2	math	fundamental-group	基本群	34	label	'π₁(S²)=0 (contractible). π₁(S¹)=Z'
+2	math	fundamental-group	基本群	35	readout	'Loops: '+classes+ ' ∈ Z×Z'
+2	math	fundamental-group	基本群	36	label	'Buttons add/clear loops on torus surface'
+2	math	galois-theory	伽罗瓦理论	128	label	towerLabels[i]
+2	math	galois-theory	伽罗瓦理论	133	readout	'[' + towerDegrees[i] + ']'
+2	math	galois-theory	伽罗瓦理论	149	label	'Gal(ℚ(ζₙ)/ℚ) ≅ (ℤ/nℤ)*'
+2	math	galois-theory	伽罗瓦理论	188	readout	'ζ' + (i === 0 ? '₀' : i)
+2	math	galois-theory	伽罗瓦理论	192	readout	'σ(ζ' + i + ')=ζ' + i + '^(' + (i + 2) + ')'
+2	math	galois-theory	伽罗瓦理论	218	readout	'Galois group: C' + g
+2	math	galois-theory	伽罗瓦理论	256	label	i + 1
+2	math	galois-theory	伽罗瓦理论	263	readout	'σ' + (cycleHighlight + 1) + ': ζ ↦ ζ^' + (cycleHighlight + 2)
+2	math	galois-theory	伽罗瓦理论	273	readout	'S' + n + ' is ' + (solvable ? 'solvable ✓ radicals exist' : 'NOT solvable ✗ no radical formula')
+2	math	geodesic	测地线	99	label	'Sphere: all geodesics = great circles (shortest path)'
+2	math	geodesic	测地线	102	readout	'Drag to rotate | Auto-rotation: ' + (autoRotate ? 'ON' : 'OFF')
+2	math	geodesic	测地线	147	label	'Torus: NOT all geodesics close simply'
+2	math	geodesic	测地线	150	label	'Only special winding ratios give closed geodesics'
+2	math	geometric-group-theory	几何群论	96	label	'F\u2082'
+2	math	geometric-group-theory	几何群论	110	label	'+'
+2	math	geometric-group-theory	几何群论	114	label	'\u2212'
+2	math	geometric-group-theory	几何群论	120	label	'gen'
+2	math	geometric-group-theory	几何群论	136	readout	'|w| = ' + wordLen + '  d(e,w) = ' + distFromRoot
+2	math	geometric-group-theory	几何群论	139	readout	'w = ' + (word.length > 20 ? word.slice(0, 20) + '...' : word)
+2	math	geometric-group-theory	几何群论	144	label	'Cayley Graph of Free Group F\u2082'
+2	math	geometric-group-theory	几何群论	145	label	'Click nodes to expand/collapse | Hover for word metrics'
+2	math	gradient	梯度与方向导数	113	label	'Gradient = steepest ascent (perpendicular to level sets)'
+2	math	gradient	梯度与方向导数	116	label	'Gradient descent: w ← w − η·∇L(w)'
+2	math	gradient	梯度与方向导数	117	readout	'Drag to rotate | Auto-rotate: ' + (autoRotate ? 'ON' : 'OFF')
+2	math	gradient	梯度与方向导数	119	label	'Green curves = level sets  |  Orange arrows = ∇f'
+2	math	higher-category-theory	高阶范畴论	73	label	expanded ? '∈' : '•'
+2	math	higher-category-theory	高阶范畴论	78	label	'0-category: just objects (elements of a set)'
+2	math	higher-category-theory	高阶范畴论	82	label	'No morphisms — only identity (equality)'
+2	math	higher-category-theory	高阶范畴论	86	label	'Click elements to expand — no morphisms exist'
+2	math	higher-category-theory	高阶范畴论	111	readout	'1-category: objects + morphisms (arrows)'
+2	math	higher-category-theory	高阶范畴论	114	label	'Composition: g∘f  |  Identity: id_A  |  Associativity'
+2	math	higher-category-theory	高阶范畴论	120	label	'g∘f: A → C (composition of arrows)'
+2	math	higher-category-theory	高阶范畴论	127	label	'id_A: A → A (identity on each object)'
+2	math	higher-category-theory	高阶范畴论	153	readout	'2-category: objects + morphisms + 2-morphisms'
+2	math	higher-category-theory	高阶范畴论	156	label	'Natural transformations = 2-morphisms between functors'
+2	math	higher-category-theory	高阶范畴论	161	label	'Click 2-morphism region for composition view'
+2	math	higher-category-theory	高阶范畴论	164	label	'Vertical composition: β ∘ α (compose 2-cells vertically)'
+2	math	higher-category-theory	高阶范畴论	165	label	'Horizontal composition: β * α (compose 2-cells horizontally)'
+2	math	higher-category-theory	高阶范畴论	192	label	'∞-category: n-morphisms for all n (Lurie 2009)'
+2	math	higher-category-theory	高阶范畴论	195	label	'Quasi-category: simplicial set with inner horn lifting'
+2	math	higher-category-theory	高阶范畴论	196	label	'Derived Algebraic Geometry · Cobordism Hypothesis'
+2	math	hilbert-problems	Hilbert 23个问题	9	readout	probs[i]+':'+st
+2	math	hilbert-problems	Hilbert 23个问题	9	label	titles[i]
+2	math	hilbert-problems	Hilbert 23个问题	9	label	titles[hoverIdx]
+2	math	hilbert-problems	Hilbert 23个问题	9	label	'Blue=Solved Yellow=Partial Red=Open — Hilbert 1900, 23 Problems'
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	229	label	String.fromCharCode(65 + i)
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	245	readout	'面积 = π − 内角和 = ' + area.toFixed(3) + ' （≤ π ≈ 3.142）'
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	248	readout	'顶角：A ' + (ang[0] * 180 / Math.PI).toFixed(1) + '° · B ' + (ang[1] * 180 / Math.PI).toFixed(1) + '° · C ' + (a
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	286	label	'A'
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	291	label	'灰色 = 直线 BC；橙色 = 过 A 的"极限平行线"'
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	294	label	'它们之间的整片扇形（过 A 的测地线）都与 BC 不相交：'
+2	math	hyperbolic-geometry	双曲几何与庞加莱圆盘	295	label	'过直线外一点有无穷多条平行线（欧氏只有一条）。'
+2	math	kakeya	Kakeya猜想	183	label	'drag'
+2	math	knot-invariant	纽结不变量	116	label	knotNames[knotType]
+2	math	knot-invariant	纽结不变量	120	readout	'Jones polynomial:  ' + jonesData[knotType]
+2	math	knot-invariant	纽结不变量	124	label	'Jones (1984): von Neumann algebras → knot invariants'
+2	math	knot-invariant	纽结不变量	125	label	'Witten (1989): Jones = Chern-Simons path integral'
+2	math	lie-algebra	李代数	62	label	'[Jx,Jy]=iJz — so(3) Lie algebra (angular momentum)'
+2	math	lie-algebra	李代数	63	readout	`λ=${strucConst.toFixed(2)} · Root system: {+α,−α} — irreducible rep of Poincaré`
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	118	readout	'U(1) = S¹：L²(S¹) 的 Peter–Weyl 基 {e^{ikθ}}，部分和 k≤K=' + K
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	144	label	'灰 = 目标，黄 = 部分和（吉布斯过冲 ≈9%）'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	162	readout	'Parseval：捕获能量 = ' + (frac * 100).toFixed(1) + '%（=Σ|c_k|²/‖f‖²）'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	173	label	'部分能量'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	183	readout	'SU(2)：V_{j₁} ⊗ V_{j₂} 的 CG 分解（j₁=' + j1 + '，j₂=' + j2 + '）'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	197	readout	'j=' + j
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	198	readout	'(' + (2 * j + 1) + ')'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	203	readout	'分解：' + outs.map((j) => 'V_' + j + (outs.length > 1 && j !== outs[outs.length - 1] ? ' ⊕ ' : '')).join('')
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	205	readout	'维数核对：(' + J1 + ')·(' + J2 + ') = ' + prod + ' = ' + sum + ' ✓'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	208	label	'j₁=j₂=½ ⟹ 单重态(0)+三重态(1)：两电子自旋的对称/反对称。'
+2	math	lie-group-representations	紧李群表示与 Peter–Weyl	211	label	'提示：把 j₁、j₂ 滑到 0.5/0.5、1/0.5、1/1 看维数 4=1+3、6=2+4、9=1+3+5。'
+2	math	measure-theory	测度论	209	readout	'|I|=' + measure.toFixed(0) + '   click to remove'
+2	math	measure-theory	测度论	237	readout	'Outer measure m*: ' + normalizedMeasure.toFixed(0) + '  (ε=' + epsilon.toFixed(2) + ')'
+2	math	measure-theory	测度论	241	label	'm*(S) = inf Σ|Iᵢ| over countable covers   |   Drag to cover the set'
+2	math	measure-theory	测度论	249	readout	'Set: ' + names[currentSet] + '    |    Click interval → remove    |    Interval count: ' + intervals.length
+2	math	model-theory	模型论	174	readout	'当前结构 ' + { custom: '自定义', path: '路径 G1', sep: '两段分离 G2', tri: '三角形+尾巴' }[preset]
+2	math	model-theory	模型论	180	label	'一阶句子在当前结构上的真值'
+2	math	model-theory	模型论	195	label	ok ? '✓ 真' : '✗ 假'
+2	math	model-theory	模型论	198	label	s.name
+2	math	model-theory	模型论	207	label	'对比 G1 与 G2（换预设）：'
+2	math	model-theory	模型论	210	label	'· "距离 ≤ k" 对每个固定 k 都写得出；'
+2	math	model-theory	模型论	211	label	'· "连通"= 存在某（不定的）k —— 不是一阶句子。'
+2	math	model-theory	模型论	212	label	'紧致性/完备性保证：任何尝试定义连通性的一阶'
+2	math	model-theory	模型论	213	label	'公式都会被某个足够大的分离图识破。'
+2	math	modular-forms	模形式	79	label	'ℝ (real axis)'
+2	math	modular-forms	模形式	125	label	'Fundamental Domain'
+2	math	modular-forms	模形式	126	label	'of SL(2,Z)'
+2	math	modular-forms	模形式	152	label	'T(z)'
+2	math	modular-forms	模形式	167	label	'S(z)'
+2	math	modular-forms	模形式	180	label	'SL(2,Z) = ⟨S, T⟩'
+2	math	modular-forms	模形式	182	label	'T: τ → τ + 1'
+2	math	modular-forms	模形式	184	label	'S: τ → −1/τ'
+2	math	modular-forms	模形式	186	label	'S² = (ST)³ = I'
+2	bridge	numerical-methods	数值计算方法	196	label	'exact'
+2	bridge	numerical-methods	数值计算方法	197	label	method.toUpperCase()
+2	bridge	numerical-methods	数值计算方法	199	readout	't ∈ [0, ' + T + ']   h = ' + h.toFixed(3) + '   steps = ' + hist.ts.length
+2	bridge	numerical-methods	数值计算方法	205	label	'error vs h  (log-log)'
+2	bridge	numerical-methods	数值计算方法	232	readout	'observed order ≈ ' + slope.toFixed(2)
+2	bridge	numerical-methods	数值计算方法	237	label	'accumulated error = max |x_exact − x_num|'
+2	bridge	numerical-methods	数值计算方法	239	readout	'max error = ' + hist.maxErr.toExponential(2)
+2	bridge	numerical-methods	数值计算方法	241	readout	'at t = ' + T.toFixed(1) + ': |exact−num| = ' + hist.es[hist.es.length - 1].toExponential(2)
+2	bridge	numerical-methods	数值计算方法	243	label	'Euler O(h) · Midpoint O(h²) · RK4 O(h⁴)'
+2	bridge	numerical-methods	数值计算方法	244	label	'coarser h → larger accumulated error'
+2	math	p-vs-np	P vs NP 与 NP 完备性	173	label	cur.clauses.map(fmtClause).join('∧')
+2	math	p-vs-np	P vs NP 与 NP 完备性	178	label	'赋值'
+2	math	p-vs-np	P vs NP 与 NP 完备性	179	readout	'x' + (i + 1)
+2	math	p-vs-np	P vs NP 与 NP 完备性	180	label	'满足?'
+2	math	p-vs-np	P vs NP 与 NP 完备性	198	label	String(bits[i])
+2	math	p-vs-np	P vs NP 与 NP 完备性	201	label	sat ? '✓' : '✗'
+2	math	p-vs-np	P vs NP 与 NP 完备性	210	label	'验证器视角（NP）'
+2	math	p-vs-np	P vs NP 与 NP 完备性	214	readout	'候选证书 w = ' + bitsOf(sel).join(' ')
+2	math	p-vs-np	P vs NP 与 NP 完备性	218	label	'✓ V=1：全部子句为真，证书合法！'
+2	math	p-vs-np	P vs NP 与 NP 完备性	220	label	'验证只检查这一行：O(m·n) ≈ 常数步'
+2	math	p-vs-np	P vs NP 与 NP 完备性	223	readout	'✗ 子句 ' + fmtClause(cur.clauses[bad]) + ' 为假'
+2	math	p-vs-np	P vs NP 与 NP 完备性	225	label	'验证器当场拒绝——但只查了这一行。'
+2	math	p-vs-np	P vs NP 与 NP 完备性	230	label	'（本公式无满足赋值；点任意行验证失败）'
+2	math	p-vs-np	P vs NP 与 NP 完备性	237	label	'暴力搜索（求解需面对）'
+2	math	p-vs-np	P vs NP 与 NP 完备性	240	readout	scanMsg || `最坏情形：查满 2^${n} = ${rows} 行。`
+2	math	p-vs-np	P vs NP 与 NP 完备性	241	readout	'本公式满足赋值：' + satRows.length + ' / ' + rows
+2	math	p-vs-np	P vs NP 与 NP 完备性	247	label	'把 n 放大：验一行 vs 找一行'
+2	math	p-vs-np	P vs NP 与 NP 完备性	250	label	'n=30：2³⁰ ≈ 10.7 亿行'
+2	math	p-vs-np	P vs NP 与 NP 完备性	251	label	'n=60：2⁶⁰ ≈ 1.15×10¹⁸ 行'
+2	math	p-vs-np	P vs NP 与 NP 完备性	252	label	'n=80：2⁸⁰ ≈ 1.2×10²⁴ 行'
+2	math	p-vs-np	P vs NP 与 NP 完备性	254	label	'验证任何一行：永远是常数步'
+2	bridge	pde	偏微分方程：热与波	200	label	title
+2	bridge	pde	偏微分方程：热与波	203	label	note
+2	bridge	pde	偏微分方程：热与波	237	readout	label + ' t=' + t.toFixed(2)
+2	bridge	probability	概率论基础	146	label	xv
+2	bridge	probability	概率论基础	149	label	'z = (Sₙ − nμ)/(σ√n)'
+2	bridge	probability	概率论基础	170	label	'N(0,1)'
+2	bridge	probability	概率论基础	174	readout	'Histogram of (Sₙ − nμ)/(σ√n)   —   R = ' + R + ' replicas, n = ' + n
+2	bridge	probability	概率论基础	176	readout	'empirical mean = ' + sMean.toFixed(4) + '   (theoretical 0)'
+2	bridge	probability	概率论基础	177	readout	'empirical std  = ' + sStd.toFixed(4) + '   (theoretical 1)'
+2	bridge	probability	概率论基础	183	readout	'outside [−4,4]: ' + (100 * outside / R).toFixed(1) + '%  (as n grows, histogram → N(0,1))'
+2	math	proof-theory	证明论	104	readout	'Proposition:  ' + ex.prop
+2	math	proof-theory	证明论	107	label	'(= Type)'
+2	math	proof-theory	证明论	127	label	'Click proof tree →'
+2	math	proof-theory	证明论	128	label	'to build step-by-step'
+2	math	proof-theory	证明论	132	label	constProofSteps[i][0]
+2	math	proof-theory	证明论	136	label	constProofSteps[proofStep - 1][1]
+2	math	proof-theory	证明论	142	label	'Click proof tree →'
+2	math	proof-theory	证明论	143	label	'to build step-by-step'
+2	math	proof-theory	证明论	147	label	sCombProofSteps[i][0]
+2	math	proof-theory	证明论	151	label	sCombProofSteps[proofStep - 1][1]
+2	math	proof-theory	证明论	156	label	'¬¬A (assume)'
+2	math	proof-theory	证明论	157	label	'── RAA'
+2	math	proof-theory	证明论	158	label	'  A'
+2	math	proof-theory	证明论	159	label	'─────── →I'
+2	math	proof-theory	证明论	160	label	'¬¬A → A (classical!)'
+2	math	proof-theory	证明论	163	label	'Click for cut elimination'
+2	math	proof-theory	证明论	167	label	'Cut: proof with lemma'
+2	math	proof-theory	证明论	168	label	'... ⊢ ¬¬A   [¬¬A]⊢A'
+2	math	proof-theory	证明论	169	label	'──────── Cut'
+2	math	proof-theory	证明论	170	label	'  ... ⊢ A'
+2	math	proof-theory	证明论	173	label	'Cut Elim: push A into proof'
+2	math	proof-theory	证明论	177	label	'After elimination:'
+2	math	proof-theory	证明论	178	label	'  ... ⊢ A  (direct!)'
+2	math	proof-theory	证明论	179	label	'  ─── →I'
+2	math	proof-theory	证明论	180	label	'¬¬A → A'
+2	math	proof-theory	证明论	183	label	'Proof without cuts!'
+2	math	proof-theory	证明论	187	label	'Gentzen\'s Hauptsatz (1935):'
+2	math	proof-theory	证明论	188	label	'Every proof can be transformed'
+2	math	proof-theory	证明论	189	label	'into a cut-free proof.'
+2	math	proof-theory	证明论	192	label	'Consistency proof for PA'
+2	math	proof-theory	证明论	211	label	'λ-term (= Program)'
+2	math	proof-theory	证明论	213	label	ex.term
+2	math	proof-theory	证明论	224	label	'Curry-Howard Isomorphism'
+2	math	proof-theory	证明论	236	label	row[0]
+2	math	representation-theory	群表示论	119	readout	'槽' + (i + 1)
+2	math	representation-theory	群表示论	146	label	String(i + 1)
+2	math	representation-theory	群表示论	174	readout	'元素 g = ' + sel.label
+2	math	representation-theory	群表示论	175	label	'标准表示 ρ₂(g)（2×2）'
+2	math	representation-theory	群表示论	189	label	fmt(val)
+2	math	representation-theory	群表示论	197	label	'顶点置换：'
+2	math	representation-theory	群表示论	199	readout	'(1 2 3) → (' + sel.perm.map((x) => x + 1).join(' ') + ')'
+2	math	representation-theory	群表示论	203	readout	'共轭类：' + CLASS_NAMES[sel.cls] + '（大小 ' + CLASS_SIZE[sel.cls] + '）'
+2	math	representation-theory	群表示论	207	label	'特征标 χ₂(g) = tr ρ₂(g) ='
+2	math	representation-theory	群表示论	213	label	String(sel.chi)
+2	math	representation-theory	群表示论	222	label	'S₃ 特征标表（行 = 不可约表示，列 = 共轭类）'
+2	math	representation-theory	群表示论	238	label	'类（大小）'
+2	math	representation-theory	群表示论	252	label	TABLE[r][0]
+2	math	representation-theory	群表示论	261	readout	'核对：1²+1²+2² = 6 = |S₃|；行正交 Σ_c |C_c|χ_i(c)χ_j(c) = 0（i≠j）'
+2	math	riemann-integral	黎曼积分	210	label	'L'
+2	math	riemann-integral	黎曼积分	211	label	'R'
+2	math	riemann-integral	黎曼积分	217	readout	'f(x) = ' + funcs[funcIdx].name + '    [' + lowerX.toFixed(1) + ', ' + upperX.toFixed(1) + ']'
+2	math	riemann-integral	黎曼积分	221	readout	'Lower sum L(f,n) = ' + actualLower.toFixed(3) + '   (blue rects)'
+2	math	riemann-integral	黎曼积分	224	readout	'Upper sum U(f,n) = ' + actualUpper.toFixed(3) + '   (orange rects)'
+2	math	riemann-integral	黎曼积分	228	readout	'Gap U-L = ' + (actualUpper - actualLower).toFixed(3) + '    n=' + n + '    → 0 as n→∞'
+2	math	riemann-integral	黎曼积分	234	label	gap < 0.1 ? '✓ Converged (gap < 0.1)' : '↻ Increase n to converge'
+2	math	several-complex-variables	多复变	86	label	'1/z'
+2	math	several-complex-variables	多复变	91	label	'C¹: Hole blocks extension'
+2	math	several-complex-variables	多复变	94	label	'f = 1/z cannot extend through 0'
+2	math	several-complex-variables	多复变	99	label	'drag hole'
+2	math	several-complex-variables	多复变	129	label	'extends!'
+2	math	several-complex-variables	多复变	135	label	'Cⁿ (n≥2): Hole filled!'
+2	math	several-complex-variables	多复变	138	label	"Hartogs: codim ≥ 2 singularities removable"
+2	math	several-complex-variables	多复变	144	label	'Holomorphic f on Ω\\K extends to Ω when n ≥ 2'
+2	math	several-complex-variables	多复变	145	label	'No isolated singularities in Cⁿ! Drag hole to resize'
+2	math	smooth-manifolds	光滑流形	189	label	'S² 的图卡（球极投影）'
+2	math	smooth-manifolds	光滑流形	191	label	chart === 'N' ? '北图卡：从 N 投影，U_N = S²∖{N}' : '南图卡：从 S 投影，U_S = S²∖{S}'
+2	math	smooth-manifolds	光滑流形	193	readout	'θ = ' + ((theta * 180) / Math.PI).toFixed(0) + '°   φ = ' + ((phi * 180) / Math.PI).toFixed(0) + '°'
+2	math	smooth-manifolds	光滑流形	195	readout	'坐标 (u, v) = (' + uv.u.toFixed(2) + ', ' + uv.v.toFixed(2) + ')'
+2	math	smooth-manifolds	光滑流形	197	readout	'切向量 p·v = ' + (Math.abs(dot) < 1e-9 ? '0' : dot.toFixed(4)) + '   (T_pS² = {p·v = 0})'
+2	math	smooth-manifolds	光滑流形	200	label	'绿/黄箭头张成切平面 T_pS² · 粉点 = 投影坐标'
+2	math	spectral-theorem	谱定理	216	label	'Eigenvectors ORTHOGONAL (green lines)'
+2	math	spectral-theorem	谱定理	218	label	'λ·v = transformed eigenvectors (yellow arrows)'
+2	math	spectral-theorem	谱定理	221	label	'Drag c ≃ b to symmetrize — then eigenvectors appear'
+2	math	spectral-theorem	谱定理	232	readout	`Complex eigenvalues! disc = ${disc.toFixed(2)} < 0`
+2	math	spectral-theorem	谱定理	242	label	'For real eigenvectors: make matrix symmetric (c = b)'
+2	math	svd	奇异值分解 SVD	135	readout	'σ₁=' + s1.toFixed(2) + ' σ₂=' + s2.toFixed(2) + '  rank=' + ((s1 > 0.01 ? 1 : 0) + (s2 > 0.01 ? 1 : 0)) + '  
+2	math	svd	奇异值分解 SVD	140	label	'◉ Circle'
+2	math	svd	奇异值分解 SVD	141	label	'◉ Vᵀ'
+2	math	svd	奇异值分解 SVD	142	label	'◉ Σ'
+2	math	svd	奇异值分解 SVD	143	label	'◉ U = A'
+2	math	svd	奇异值分解 SVD	147	label	'Drag yellow handle to rotate input  |  Green = u₁σ₁'
+2	math	variational-calculus	变分法	71	label	'straight line'
+2	math	variational-calculus	变分法	91	label	'A'
+2	math	variational-calculus	变分法	92	label	'B'
+2	math	variational-calculus	变分法	128	label	'Brachistochrone — Fastest Descent Problem'
+2	math	variational-calculus	变分法	132	label	'Cycloid = path of a point on a rolling circle'
+2	math	zeta	黎曼 ζ 函数	76	label	'Re(s) — σ'
+2	math	zeta	黎曼 ζ 函数	80	label	'Im(s) — t'
+2	math	zeta	黎曼 ζ 函数	92	label	v.toFixed(1)
+2	math	zeta	黎曼 ζ 函数	100	label	v
+2	math	zeta	黎曼 ζ 函数	113	label	'critical line Re(s)=1/2'
+2	math	zeta	黎曼 ζ 函数	123	label	zt.toFixed(1)
+2	math	zeta	黎曼 ζ 函数	158	label	'ζ(s)'
+2	math	zeta	黎曼 ζ 函数	180	readout	'|ζ| = ' + Math.sqrt(Z.zr * Z.zr + Z.zi * Z.zi).toFixed(3)
+3	math	algebraic-K-theory	代数K理论	30	label	g.name
+3	math	algebraic-K-theory	代数K理论	32	label	g.desc
+3	math	algebraic-geometry	代数几何	60	label	'(0) — generic point (dense)'
+3	math	algebraic-geometry	代数几何	81	readout	'(' + pr + ')'
+3	math	algebraic-geometry	代数几何	93	readout	'Closure: {(0), (' + pr + ')}  dim({(' + pr + ')}) = 0'
+3	math	algebraic-geometry	代数几何	94	readout	'V((' + pr + ')) = {(' + pr + ')}  is closed point'
+3	math	algebraic-geometry	代数几何	98	label	'Spec(Z) — Zariski Topology'
+3	math	algebraic-geometry	代数几何	100	readout	'n = ' + targetInteger
+3	math	algebraic-geometry	代数几何	102	readout	'V((' + targetInteger + ')) = {primes dividing ' + targetInteger + '} = {' + divArr.join(', ') + '}'
+3	math	algebraic-geometry	代数几何	106	label	'Nullstellensatz (Z): I(V(J)) = rad(J)'
+3	math	algebraic-geometry	代数几何	107	label	'Ideal (n) ↔ V((n)) = {prime divisors of n}'
+3	math	algebraic-geometry	代数几何	108	label	'rad((12)) = (6)  ↔  V((12)) = V((6)) = {2,3}'
+3	math	algebraic-geometry	代数几何	109	label	'Maximal ideals: (p) for prime p  ↔  closed points'
+3	math	algebraic-geometry	代数几何	113	label	'Click a prime to see its closure  |  Drag slider to change n'
+3	math	algebraic-number-theory	代数数论：数域与理想类	187	readout	field.name + '　O_K 的格点（范数 a²+' + Math.abs(field.d) + 'b²）'
+3	math	algebraic-number-theory	代数数论：数域与理想类	190	label	'黄圈 = 单位（N=1）'
+3	math	algebraic-number-theory	代数数论：数域与理想类	191	label	'点击右侧文字可试更多元素（当前固定 6）'
+3	math	algebraic-number-theory	代数数论：数域与理想类	198	label	'6 的不可约分解（到单位、次序）'
+3	math	algebraic-number-theory	代数数论：数域与理想类	199	readout	'链条数：' + chains.length
+3	math	algebraic-number-theory	代数数论：数域与理想类	201	readout	'类数 h=' + field.h + (field.h === 1 ? '（UFD ⟹ 唯一分解）' : '（非 UFD ⟹ 多条分解）')
+3	math	algebraic-number-theory	代数数论：数域与理想类	211	readout	'分解 ' + (i + 1) + '：'
+3	math	algebraic-number-theory	代数数论：数域与理想类	214	label	txt
+3	math	algebraic-number-theory	代数数论：数域与理想类	232	label	'例：6 = 2·3 = (1+√−5)(1−√−5)'
+3	math	algebraic-number-theory	代数数论：数域与理想类	233	label	'两链不可约因子互不关联 ⟹ 非 UFD。'
+3	math	algebraic-number-theory	代数数论：数域与理想类	234	readout	'（ℤ[i] 中 2 可再分：2=−i(1+i)²，链唯一）'
+3	math	algebraic-number-theory	代数数论：数域与理想类	239	label	'范数色阶：亮 = 小'
+3	math	algebraic-number-theory	代数数论：数域与理想类	240	label	'暗 = 大'
+3	phys	band-structure	能带结构	98	label	'−π'
+3	phys	band-structure	能带结构	99	label	'0'
+3	phys	band-structure	能带结构	100	label	'π'
+3	phys	band-structure	能带结构	101	label	'k →'
+3	phys	band-structure	能带结构	143	readout	'E_F=' + fermiEnergy.toFixed(2)
+3	phys	band-structure	能带结构	157	readout	't=' + t.toFixed(2) + ' | 1D tight-binding: E(k) = −2t cos(k) + ε_b'
+3	phys	band-structure	能带结构	158	readout	'Click to set Fermi level | Band gaps:' + gaps
+3	phys	band-structure	能带结构	177	label	'Γ'
+3	phys	band-structure	能带结构	178	label	'X(π,0)'
+3	phys	band-structure	能带结构	179	label	'M(π,π)'
+3	phys	band-structure	能带结构	184	readout	't=' + t.toFixed(2) + ' | Square lattice: E = −2t[cos(kx) + cos(ky)]'
+3	phys	band-structure	能带结构	185	readout	'−π ≤ kx, ky ≤ π     Bandwidth = ' + (8 * t).toFixed(2)
+3	math	bifurcation	分岔与 Logistic 映射	102	label	'0'
+3	math	bifurcation	分岔与 Logistic 映射	103	label	'1'
+3	math	bifurcation	分岔与 Logistic 映射	104	label	'x₀=0.4'
+3	math	bifurcation	分岔与 Logistic 映射	105	readout	'r = ' + r.toFixed(4)
+3	math	bifurcation	分岔与 Logistic 映射	111	readout	'x* = ' + (1 - 1 / r).toFixed(4)
+3	math	bifurcation	分岔与 Logistic 映射	117	label	'时间序列 xₙ（最近 120 步）'
+3	math	bifurcation	分岔与 Logistic 映射	140	readout	'周期 ≈ ' + detectPeriod().toFixed(0) + (detectPeriod() > 40 ? '（混沌/长周期）' : '')
+3	math	bifurcation	分岔与 Logistic 映射	228	readout	'Logistic 分岔图：x_{n+1} = r·xₙ(1−xₙ)（r: 2.5 → 4，点击选 r）'
+3	math	bifurcation	分岔与 Logistic 映射	239	readout	'r = ' + r.toFixed(4)
+3	math	bifurcation	分岔与 Logistic 映射	242	label	'r=3（×2 分岔）  r≈3.449（×4）  r_∞≈3.5699（混沌开始）  r≈3.8284（周期3窗口）'
+3	phys	brownian-motion	布朗运动	55	readout	`Brownian Motion — T=${temp.toFixed(1)}  <x²>=2Dt  Click canvas to add particles`
+3	phys	brownian-motion	布朗运动	56	readout	`Paths: ${paths.length}  Step: ${ti}/${maxSteps}  Speed: ×${speed}`
+3	phys	carnot-cycle	Carnot 循环	58	readout	'W = ' + work.toFixed(3)
+3	phys	carnot-cycle	Carnot 循环	95	label	'state'
+3	phys	carnot-cycle	Carnot 循环	100	readout	'η = 1−Tc/Th = ' + eta.toFixed(3)
+3	phys	carnot-cycle	Carnot 循环	101	label	'Drag the state point ● along the cycle'
+3	phys	classical-mechanics	经典力学与最小作用量	97	label	'q'
+3	phys	classical-mechanics	经典力学与最小作用量	98	label	'p'
+3	phys	classical-mechanics	经典力学与最小作用量	148	readout	'q²/a² + p²/b² = 1,  a = √(2E)/ω,  b = √(2E)'
+3	phys	classical-mechanics	经典力学与最小作用量	150	readout	'Area = πab = 2πE/ω = ' + ((2 * Math.PI * E) / omega).toFixed(2)
+3	phys	classical-mechanics	经典力学与最小作用量	153	label	'Drag the orange particle to set initial conditions'
+3	phys	classical-mechanics	经典力学与最小作用量	160	label	'H = T + V = E'
+3	phys	classical-mechanics	经典力学与最小作用量	163	readout	'm = 1,  ω = ' + omega.toFixed(1)
+3	phys	classical-mechanics	经典力学与最小作用量	181	readout	'V = ' + v.V.toFixed(3)
+3	phys	classical-mechanics	经典力学与最小作用量	183	readout	'T = ' + v.T.toFixed(3)
+3	phys	classical-mechanics	经典力学与最小作用量	186	readout	'E = ' + (v.T + v.V).toFixed(3) + '  (const)'
+3	phys	classical-mechanics	经典力学与最小作用量	190	readout	'q = ' + v.qPhys.toFixed(2)
+3	phys	classical-mechanics	经典力学与最小作用量	191	readout	'p = ' + v.pPhys.toFixed(2)
+3	phys	classical-mechanics	经典力学与最小作用量	192	label	'H = T + V = E'
+3	phys	classical-mechanics	经典力学与最小作用量	196	label	'Frequency ω is independent of E'
+3	phys	classical-mechanics	经典力学与最小作用量	197	label	'— amplitude changes, period does not'
+3	phys	classical-mechanics	经典力学与最小作用量	201	label	'T = ½p²/m'
+3	phys	classical-mechanics	经典力学与最小作用量	203	label	'V = ½mω²q²'
+3	bridge	clt	大数定律与中心极限定理	136	label	'0'
+3	bridge	clt	大数定律与中心极限定理	143	label	String(tick)
+3	bridge	clt	大数定律与中心极限定理	170	label	'N(0,1)'
+3	math	complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	196	readout	`Julia / 填充集（c = ${c.re.toFixed(3)}${c.im >= 0 ? '+' : ''}${c.im.toFixed(3)}i）`
+3	math	complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	199	label	'双击放大 · 右键复位'
+3	math	complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	222	label	'Mandelbrot 集：点击选 c（黑 ≈ 内）'
+3	math	complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	240	label	bound ? '临界轨道 0 有界 ⟹ c ≈ ∈ M（Julia 连通）' : '临界轨道逃逸 ⟹ c ≈ ∉ M（Julia ≈ Cantor 尘埃）'
+3	math	complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	244	label	'c∈M ⟺ J_c 连通（Fatou–Julia–Douady–Hubbard）；黑色只是有限迭代近似。'
+3	math	convex-optimization	凸优化与梯度流	181	label	'f(x_k) − f*（对数轴）'
+3	math	convex-optimization	凸优化与梯度流	184	label	'10⁰'
+3	math	convex-optimization	凸优化与梯度流	185	label	'10⁻⁸'
+3	math	convex-optimization	凸优化与梯度流	210	readout	'κ = L/μ = ' + (L() / mu()).toFixed(1)
+3	math	convex-optimization	凸优化与梯度流	212	readout	'纯梯度到 f−f*<10⁻⁶：' + (sGd > 0 ? sGd + ' 步' : '600+')
+3	math	convex-optimization	凸优化与梯度流	214	readout	useMomentum ? '动量到 10⁻⁶：' + (sMo > 0 ? sMo + ' 步' : '600+') : '（开启动量对比步数）'
+3	math	convex-optimization	凸优化与梯度流	217	label	'理论：纯梯度几何率 (1−1/κ)^k；强凸下动量也线性但更优；'
+3	math	convex-optimization	凸优化与梯度流	218	label	'光滑凸（无强凸）时动量 O(1/k²) 且一阶最优。'
+3	math	differential-forms	微分形式与外微分	224	label	'0'
+3	math	differential-forms	微分形式与外微分	251	label	fieldName[field]
+3	math	differential-forms	微分形式与外微分	257	readout	'∮ω = ' + (path.length >= 2 && closed ? I.toFixed(4) : (path.length >= 2 ? '（未闭合）' : '画一条路径…'))
+3	math	differential-forms	微分形式与外微分	261	label	'恰当形式：闭合积分 ≈ 0（路径无关）'
+3	math	differential-forms	微分形式与外微分	265	readout	'winding = ' + w.toFixed(2) + '，2π·w = ' + (2 * Math.PI * w).toFixed(3)
+3	math	differential-forms	微分形式与外微分	266	label	'dω = 0 但 ω ≠ dα：闭合≠恰当！'
+3	math	differential-forms	微分形式与外微分	270	readout	'∮y dx = ' + I.toFixed(3) + '  格林预测 −面积 = ' + (-A).toFixed(3)
+3	math	differential-forms	微分形式与外微分	271	label	'd(y dx) = −dx∧dy ⟹ Stokes/Green 吻合'
+3	math	differential-forms	微分形式与外微分	276	label	'左键点击加点 · 示例按钮自动闭合'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	156	label	'E (vertical, blue)'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	158	label	'B (⊙ out / ⊗ into page)'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	168	readout	'λ = c/f = ' + lam.toFixed(1) + ' px'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	172	label	'Propagation → x,  c = 1/√(μ₀ε₀)'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	175	label	'E = A sin(kx − ωt),  B = (A/c) sin(kx − ωt),  E ⊥ B ⊥ k'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	245	label	ch.q > 0 ? '+' : '−'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	251	readout	'∇·E = ρ/ε₀  —  field lines diverge from +, converge to −'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	254	readout	'Left-click: place + charge  |  Right-click: place − charge  |  C: clear'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	280	label	'+'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	282	label	'−'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	312	label	'B (conduction current)'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	313	label	'B (displacement current)'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	315	label	'E between plates'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	319	readout	'Maxwell:  ∇×B = μ₀J + μ₀ε₀ ∂E/∂t'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	322	readout	'Charge Q = ' + Q.toFixed(2) + ' accumulating on plates'
+3	phys	electromagnetism	电磁学与 Maxwell 方程组	324	label	'Displacement current I_d = ε₀ dΦ_E/dt — B in gap comes from ∂E/∂t'
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	203	label	String(gx)
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	258	label	label
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	272	readout	`E: y² = x³ + ${a.toFixed(2)}x + ${b.toFixed(2)}`
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	275	readout	`Δ ∝ 4a³+27b² = ${disc().toFixed(2)}  ${singular() ? '— 奇异！群律失效' : '— 光滑（亏格 1）'}`
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	276	readout	`P = (${P.x.toFixed(3)}, ${P.y.toFixed(3)})`
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	277	readout	`Q = (${Q.x.toFixed(3)}, ${Q.y.toFixed(3)})`
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	281	label	'P + Q = O（无穷远点）'
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	283	readout	`P + Q = (${sum.x.toFixed(3)}, ${sum.y.toFixed(3)})`
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	287	label	'再放一个 Q，或把 P、Q 放同一点做倍点'
+3	math	elliptic-curves	椭圆曲线与 Wiles 之路	292	label	'O（无穷远点）↑'
+3	phys	entanglement	量子纠缠	108	readout	correlated ? "Bell state |Φ⁺⟩ = (|00⟩+|11⟩)/√2" : 'No correlation (classical)'
+3	phys	entanglement	量子纠缠	123	label	alice
+3	phys	entanglement	量子纠缠	129	label	'?'
+3	phys	entanglement	量子纠缠	133	label	'Alice'
+3	phys	entanglement	量子纠缠	147	label	bob
+3	phys	entanglement	量子纠缠	153	label	'?'
+3	phys	entanglement	量子纠缠	157	label	'Bob'
+3	phys	entanglement	量子纠缠	183	label	'Quantum: 100% correlation expected (≠ causation!)'
+3	phys	entanglement	量子纠缠	186	label	'Classical: ~50% match (random)'
+3	phys	entanglement	量子纠缠	194	label	'Bell test: CHSH ≤ 2 (local realism) | QM: CHSH = 2√2 ≈ 2.828'
+3	phys	entanglement	量子纠缠	196	readout	'Live CHSH: ' + chsh.toFixed(3) + ' (corr=' + corrStrength.toFixed(2) + ') ' + (chsh > 2 ? '— violates!' : '— 
+3	phys	entanglement	量子纠缠	198	label	'2022 Nobel: Aspect, Clauser, Zeilinger — entanglement experiments'
+3	phys	entropy	熵与信息	15	readout	`Left: ${L}  Right: ${R}  S=${S.toFixed(2)} bits`
+3	phys	entropy	熵与信息	15	label	'S=k log W — 2nd Law: entropy never decreases'
+3	phys	entropy	熵与信息	15	label	'Click Reset -> S=0 (all left). Then watch S increase!'
+3	math	ergodic-theory	遍历理论	166	label	'x'
+3	math	ergodic-theory	遍历理论	178	readout	`圆周旋转 R_α，α = ${alpha.toFixed(6)}`
+3	math	ergodic-theory	遍历理论	181	readout	`频率（x<0.5）= ${f.toFixed(4)}   （区间长 0.5 → 等分布时趋近）`
+3	math	ergodic-theory	遍历理论	184	label	periodic ? '有理旋转：轨道是周期点，直方图只亮几根柱子' : '无理旋转：轨道稠密且等分布（Birkhoff/Weyl）'
+3	math	ergodic-theory	遍历理论	208	readout	'直方图：落点分布（N=' + N + '）'
+3	math	ergodic-theory	遍历理论	209	label	'0'
+3	math	ergodic-theory	遍历理论	210	label	'0.5'
+3	math	ergodic-theory	遍历理论	211	label	'1'
+3	math	ergodic-theory	遍历理论	223	label	'均匀'
+3	math	ergodic-theory	遍历理论	249	label	'x₀ = 0.0010000101…（二进制），轨道 x_{n+1} = {2x_n}'
+3	math	ergodic-theory	遍历理论	261	label	'x'
+3	math	ergodic-theory	遍历理论	269	label	'误差放大演示：x 与 x+2⁻¹⁴ 的距离（每步 ×2）'
+3	math	ergodic-theory	遍历理论	285	label	'倍角映射 = 二进制左移：每步丢 1 bit，熵 = ln 2'
+3	math	ergodic-theory	遍历理论	294	label	'相关性 |μ(A ∩ T⁻ⁿB) − μ(A)μ(B)|，A=B=[0,0.2]'
+3	math	ergodic-theory	遍历理论	307	label	'n'
+3	math	ergodic-theory	遍历理论	308	label	'0'
+3	math	ergodic-theory	遍历理论	332	label	'倍角映射（混合 ⟹ 衰减到 0）'
+3	math	ergodic-theory	遍历理论	334	label	'无理旋转（遍历但不混合 ⟹ 不衰减）'
+3	math	ergodic-theory	遍历理论	337	label	'旋转把 A 整块搬走再搬回来，相关性"赖着不走"；揉面式映射才真正搅拌。'
+3	phys	feynman-diagram	费曼图	105	label	't →'
+3	phys	feynman-diagram	费曼图	134	label	l.label
+3	phys	feynman-diagram	费曼图	162	label	modeNames[mode]
+3	phys	feynman-diagram	费曼图	167	label	'g-2: QED = experiment to 12 digits | Nobel: Tomonaga
+3	phys	feynman-diagram	费曼图	174	label	'fermion'
+3	phys	feynman-diagram	费曼图	178	label	'boson'
+3	phys	feynman-diagram	费曼图	184	label	'vertex (click!)'
+3	math	fiber-bundle	纤维丛	85	label	'Fiber Bundle: base × fiber at each point'
+3	math	fiber-bundle	纤维丛	87	label	'Connection = gauge potential A_μ  Curvature = F = dA + A∧A'
+3	math	fiber-bundle	纤维丛	90	label	'Local trivialization: U × F → π⁻¹(U)  (green grid)'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	81	readout	'Cohen 实数 r = 0.' + (bits.slice(0, 24).join('') || '?') + '…（已长 ' + bits.length + ' 位）'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	100	label	String(b)
+3	math	forcing-ch	集合论 II：力迫与连续统假设	106	label	'（最近 32 位窗口：条件每延长一位，r 的一位被"决定"）'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	112	label	'稠密集 Dₙ = {长度≥n}：每走到长度 n，相当于穿过了 D₁…Dₙ。'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	113	label	'通用滤 ⟹ 穿过每个 Dₙ ⟹ r 是无限序列。'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	119	label	'与"旧宇宙"里的老实数比较（差异位数）：'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	125	readout	'x' + (j + 1) + ' = 0.' + OLD[j].slice(0, 20) + '…   r≠x' + (j + 1) + '（' + d + ' 位不同）✓'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	130	label	'每个老实数 x 都被某个稠密集 E_x="在某位与 x 不同"排除：'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	131	label	'r 与所有老实数都不同 ⟹ r 是"新"实数。'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	136	label	'κ 个独立 Cohen 实数（ccc 保持基数 ℵ₂）⟹ M[G] ⊨ 2^ℵ₀ ≥ ℵ₂ ⟹ ¬CH。'
+3	math	forcing-ch	集合论 II：力迫与连续统假设	139	label	'Con(ZFC) ⟹ Con(ZFC+¬CH)（Cohen 1963）；配 Gödel 的 Con(ZFC+CH)：CH 独立。'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	133	readout	info.name + '：m=' + info.m + '，尺度=' + info.unit + ' ⟹ dim = ln' + info.m + '/ln' + info.unit + ' ≈ ' + info.di
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	137	readout	'第 ' + level + ' 层：拷贝数 N=' + Math.pow(info.m, level) + '，ε = ' + info.unit + '^−' + level
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	163	readout	'log₁₀ Ĥ(s) = k·(ln m − s·ln unit)/ln10（第 ' + level + ' 层估计）'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	164	label	's →'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	165	label	'0'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	192	readout	'dim≈' + info.dim.toFixed(3)
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	195	label	's < dim：Ĥ→∞（覆盖太细）        s > dim：Ĥ→0（H^s=0）'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	200	label	'Hausdorff：维数是"测量成本"的临界指数；Frostman 引理给下界（放质量分布）。'
+3	math	geometric-measure-theory	几何测度论与 Hausdorff 维数	203	label	'注：盒维 ≥ Hausdorff 维（ℚ∩[0,1]：盒 1、Hausdorff 0）；面积 0 ≠ 维数低（Besicovitch 集）。'
+3	math	goldbach	哥德巴赫猜想	126	readout	'Even = ' + even + '     |     ' + pairs.length + ' Goldbach pairs'
+3	math	goldbach	哥德巴赫猜想	168	readout	p1 + ' + ' + p2
+3	math	goldbach	哥德巴赫猜想	173	label	'★ pinned'
+3	math	goldbach	哥德巴赫猜想	201	readout	even + ' = ' + p1 + ' + ' + p2
+3	math	goldbach	哥德巴赫猜想	205	readout	'√' + even + ' ≈ ' + Math.sqrt(even).toFixed(1) + '    |p₁-√N|=' + Math.abs(p1 - Math.sqrt(even)).toFixed(1)
+3	math	goldbach	哥德巴赫猜想	214	readout	'Primes up to ' + even + ': ' + g.length + '    Pairs: ' + pairs.length + '    ' + (checkGoldbach(even, primes
+3	phys	harmonic-oscillator	谐振子	101	readout	'n=' + i
+3	phys	harmonic-oscillator	谐振子	105	readout	'Classical oscillator — E = ħω(n + ½)  E₀ = ½ħω (zero-point!)'
+3	phys	harmonic-oscillator	谐振子	106	label	'Click energy levels to change n  |  Ball orbits phase space'
+3	phys	harmonic-oscillator	谐振子	154	label	'Quantum harmonic oscillator — wavefunction |ψ_n|² shown'
+3	phys	harmonic-oscillator	谐振子	155	readout	'Energy = ħω(' + n + ' + ½) = ' + (n + 0.5).toFixed(1) + 'ħω  |  ' + (n + 1) + ' nodes'
+3	phys	harmonic-oscillator	谐振子	156	label	'Blue = potential  |  Red = |ψ|²  |  Green dots = nodes'
+3	phys	harmonic-oscillator	谐振子	157	label	'Click Toggle button to switch back to Classical view'
+3	math	high-dim-geometry	高维几何与测度集中	184	label	'① 立方体 [0,1]^d：点在 1% 表面壳内的占比'
+3	math	high-dim-geometry	高维几何与测度集中	197	readout	'解析：' + (cubeAnalytic * 100).toFixed(2) + '%'
+3	math	high-dim-geometry	高维几何与测度集中	199	readout	'蒙特卡洛：' + (cubeShell !== null ? (cubeShell * 100).toFixed(2) + '%' : '—（d 太大）')
+3	math	high-dim-geometry	高维几何与测度集中	202	label	'公式：1−(1−2ε)^d ≈ 1−e^{−2εd}'
+3	math	high-dim-geometry	高维几何与测度集中	208	label	'② 单位球：随机点半径分布（贴向 1 ⟹ 体积在壳）'
+3	math	high-dim-geometry	高维几何与测度集中	214	readout	'P(r>0.99)：解析 ' + ((1 - Math.pow(0.99, d)) * 100).toFixed(2) + '%'
+3	math	high-dim-geometry	高维几何与测度集中	216	readout	'实测 ' + (ballGT !== null ? (ballGT * 100).toFixed(2) + '%' : '—')
+3	math	high-dim-geometry	高维几何与测度集中	222	label	'③ 两个随机向量（高斯方向）的夹角分布 → 90°'
+3	math	high-dim-geometry	高维几何与测度集中	228	label	'0°'
+3	math	high-dim-geometry	高维几何与测度集中	229	label	'90°'
+3	math	high-dim-geometry	高维几何与测度集中	230	label	'180°'
+3	math	high-dim-geometry	高维几何与测度集中	234	readout	'理论 σ ≈ π/(2√d) = ' + thStd.toFixed(3)
+3	math	high-dim-geometry	高维几何与测度集中	236	readout	'实测 σ = ' + (cosStd !== null ? cosStd.toFixed(3) : '—')
+3	math	high-dim-geometry	高维几何与测度集中	243	readout	'④ 距离集中：‖x−y‖² ≈ 2d ± O(√d) ⟹ 最近邻相对波动 ~ ' + distRel.toFixed(4)
+3	math	high-dim-geometry	高维几何与测度集中	246	readout	'd = ' + d + '：两两距离几乎相同，最近邻 ≈ 最远邻（维数灾难）'
+3	math	homology	同调代数	98	label	'σ (2-simplex)'
+3	math	homology	同调代数	99	label	'C₂ = span{σ}'
+3	math	homology	同调代数	120	label	e.label
+3	math	homology	同调代数	136	label	'−'
+3	math	homology	同调代数	137	label	'+'
+3	math	homology	同调代数	143	readout	'∂₁(' + e.label + ')'
+3	math	homology	同调代数	144	readout	'  = ' + v2.label + ' − ' + v1.label
+3	math	homology	同调代数	160	label	v.label
+3	math	homology	同调代数	185	readout	'∂₂(σ) = e₀₁ + e₁₂ + e₂₀'
+3	math	homology	同调代数	204	label	'Homology of a triangle:'
+3	math	homology	同调代数	208	readout	'ker ∂₁ = span{e₀₁ + e₁₂ + e₂₀}  (1-cycle = boundary of triangle)'
+3	math	homology	同调代数	209	readout	'im ∂₂ = span{e₀₁ + e₁₂ + e₂₀}  (boundary of the 2-cell)'
+3	math	homology	同调代数	213	label	'H₁ = ker ∂₁ / im ∂₂ = 0  (triangle ~ point, trivial homology)'
+3	math	homology	同调代数	216	label	'∂² = 0:  boundary of a boundary is ZERO!'
+3	math	homology	同调代数	223	label	'Chain complex:  C₂ → C₁ → C₀  (∂₂∘∂₁ = 0)'
+3	phys	hydrogen-atom	氢原子轨道	168	label	'drag graph ↑'
+3	phys	hydrogen-atom	氢原子轨道	173	readout	o.name + ' orbital (n=' + o.n + ', l=' + o.l + ') — probability cloud'
+3	phys	hydrogen-atom	氢原子轨道	174	readout	'E_n = -13.6 / ' + (o.n * o.n) + ' = ' + energy.toFixed(2) + ' eV'
+3	phys	hydrogen-atom	氢原子轨道	175	readout	'Drag to rotate | Drag radial graph | Points: ' + numPoints
+3	phys	hydrogen-atom	氢原子轨道	225	label	'P(r)|'
+3	phys	hydrogen-atom	氢原子轨道	227	label	'r'
+3	bridge	kalman-filter	Kalman 滤波	30	readout	'Gray=true Red=noisy Blue=Kalman Q='+Q.toFixed(2)
+3	bridge	kalman-filter	Kalman 滤波	31	readout	'Est uncertainty σ='+Math.sqrt(lastP).toFixed(3)+' | Cov ellipse shown'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	121	readout	`模式 (m,n) = (${m}, ${n})`
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	124	readout	`λ = m²+n² = ${lam}`
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	127	readout	`频率比 √(λ/λ₁₁) = √(${lam}/2) = ${Math.sqrt(lam / 2).toFixed(3)}`
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	131	readout	`节域数 = m·n = ${domains}`
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	132	readout	`谱序 k = ${k}`
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	135	readout	ok ? `✓ Courant：节域 ${domains} ≤ k=${k}` : '✗ Courant 检查失败？'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	138	readout	m !== n ? `简并伙伴：(${n}, ${m}) 同谱 λ=${lam}` : '（m=n：无旋转简并伙伴）'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	144	label	'谱表（m,n ≤ 8 的不同值）'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	153	label	'◄'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	163	label	'Weyl 律：N(λ) ≈ (Area/4π)·λ = (π/4)·λ（Area=π²）'
+3	bridge	laplace-eigenvalue	拉普拉斯特征值与鼓的形状	165	label	'Kac：能听出形状吗？——一维能，平面鼓不能（Gordon–Webb–Wolpert 1992）'
+3	math	lattice-crypto	格与后量子密码	179	label	'2D 格与 Gauss 归约'
+3	math	lattice-crypto	格与后量子密码	184	readout	'原基长：' + len(v1).toFixed(2) + ', ' + len(v2).toFixed(2)
+3	math	lattice-crypto	格与后量子密码	186	readout	'归约后：' + len(r1).toFixed(2) + ', ' + len(r2).toFixed(2) + '（最短 ≈ ' + Math.min(len(r1), len(r2)).toFixed(2) + '
+3	math	lattice-crypto	格与后量子密码	189	label	'Gauss 归约在 2D 找到真正最短向量；高维（500）要指数时间。'
+3	math	lattice-crypto	格与后量子密码	198	readout	'LWE 玩具：秘密 s=' + secret + '（保密）'
+3	math	lattice-crypto	格与后量子密码	201	readout	'公开样本 (aᵢ, bᵢ = aᵢ·s+eᵢ mod ' + q + ')，|eᵢ|≤' + T + '：'
+3	math	lattice-crypto	格与后量子密码	205	readout	'(' + sm.a + ', ' + sm.b + ')'
+3	math	lattice-crypto	格与后量子密码	210	readout	'候选秘密 s′ 数：' + lweCandidates.length
+3	math	lattice-crypto	格与后量子密码	212	readout	'真值 s=' + secret + ' 在候选中：' + (lweCandidates.includes(secret) ? '✓' : '✗')
+3	math	lattice-crypto	格与后量子密码	215	label	lweCandidates.length === 1 ? '唯一化：再多样本也只需穷举 q。' : '噪声制造模糊：需要穷举/解格。'
+3	math	lattice-crypto	格与后量子密码	230	label	'0 ……… q（黄 = 真实 s）'
+3	math	lattice-crypto	格与后量子密码	233	readout	'q 大 + k=1：候选多；k=3：候选唯一但穷举 q 次。'
+3	phys	light-cone	光锥与时空	74	readout	'Proper time τ = ' + properTau.toFixed(1) + '  (coordinate t = ' + Math.abs(wy).toFixed(0) + ')'
+3	phys	light-cone	光锥与时空	75	readout	'Invariant: ds² = -c²t² + x² = ' + ((-wy * wy + wx * wx) / 100).toFixed(0) + '  (same in all frames!)'
+3	phys	light-cone	光锥与时空	102	label	'x'
+3	phys	light-cone	光锥与时空	102	label	'ct'
+3	phys	light-cone	光锥与时空	106	readout	'v=' + v.toFixed(2) + 'c  γ=' + gamma.toFixed(2)
+3	phys	light-cone	光锥与时空	108	label	'Drag yellow point in future cone to explore'
+3	phys	light-cone	光锥与时空	109	label	'proper time  |  Dashed curves = invariant hyperbolas'
+3	math	lorenz-attractor	Lorenz 吸引子	60	readout	`Lorenz Attractor — Deterministic Chaos (ρ=${rho.toFixed(1)})`
+3	math	lorenz-attractor	Lorenz 吸引子	61	label	'Blue: x₀=0.1  ·  Red: x₀=0.1001  →  Butterfly effect'
+3	math	lorenz-attractor	Lorenz 吸引子	62	label	'Δx₀=0.0001 → trajectories diverge exponentially (λ>0)'
+3	bridge	martingales	鞅与随机游走	211	readout	'随机游走终点（3000 条，n=' + nSteps + '）：经验均值 ' + s.toFixed(2) + '、二阶矩 ' + s2.toFixed(0) + ' ≈ n=' + nSteps
+3	bridge	martingales	鞅与随机游走	213	readout	'CLT：分布 ≈ N(0, n)，标准差 √n = ' + Math.sqrt(nSteps).toFixed(1)
+3	bridge	martingales	鞅与随机游走	218	label	'一条路径'
+3	bridge	martingales	鞅与随机游走	235	readout	'赌徒破产：本金 ' + ruinStart + '，目标 ' + ruinTarget
+3	bridge	martingales	鞅与随机游走	246	readout	'理论破产 ' + (theory * 100).toFixed(1) + '%'
+3	bridge	martingales	鞅与随机游走	247	readout	'理论到目标 ' + ((1 - theory) * 100).toFixed(1) + '%'
+3	bridge	martingales	鞅与随机游走	248	readout	'蒙特卡洛破产 ' + (ruinFreq * 100).toFixed(1) + '%'
+3	bridge	martingales	鞅与随机游走	251	label	'目标 N 越大，破产越接近必然：一维随机游走常返。'
+3	bridge	martingales	鞅与随机游走	252	label	'画布：把 N 拉到 100、本金 1 → 破产 ≈99%。'
+3	bridge	martingales	鞅与随机游走	259	readout	'加倍策略（资本 M=' + cap + '，翻倍即收手）'
+3	bridge	martingales	鞅与随机游走	265	readout	'清零（破产）频率：' + (br * 100).toFixed(1) + '%'
+3	bridge	martingales	鞅与随机游走	267	readout	'成功翻倍频率：' + (db * 100).toFixed(1) + '%'
+3	bridge	martingales	鞅与随机游走	270	label	'破产损失 ≈ M，成功收益 = M（翻倍）；频率加权后期望 ≈ 0。'
+3	bridge	martingales	鞅与随机游走	280	label	'破产  →'
+3	bridge	martingales	鞅与随机游走	281	label	'翻倍 →'
+3	bridge	martingales	鞅与随机游走	285	label	'若资本无限："几乎必然赢 1 元"（无界停时破坏公平）；'
+3	bridge	martingales	鞅与随机游走	286	label	'资本有限 = 下注上限：小赢高频、清零罕见但巨亏——总期望 0。'
+3	math	millennium-problems	千禧年大奖问题	9	label	names[i]
+3	math	millennium-problems	千禧年大奖问题	9	readout	'$1,000,000'+(i===2?' (solved by Perelman)':'')
+3	math	millennium-problems	千禧年大奖问题	9	label	descs[hoverIdx],30
+3	math	millennium-problems	千禧年大奖问题	9	readout	`[${openC} open / ${partialC} partial / ${solvedC} solved]`
+3	phys	navier-stokes	Navier-Stokes 流场	60	label	(v.strength > 0 ? '↻' : '↺')
+3	phys	navier-stokes	Navier-Stokes 流场	91	readout	'Re = ' + Re + '  (' + (Re < 2000 ? 'Laminar' : 'Turbulent') + ')'
+3	phys	navier-stokes	Navier-Stokes 流场	92	label	'Click: add vortex  |  Drag: move particle'
+3	phys	navier-stokes	Navier-Stokes 流场	94	readout	'Vortices: ' + vorticies.length
+3	math	noncommutative-geometry	非交换几何	65	label	'Classical Torus'
+3	math	noncommutative-geometry	非交换几何	67	label	'points \u00d7 points'
+3	math	noncommutative-geometry	非交换几何	68	label	'(commutative algebra)'
+3	math	noncommutative-geometry	非交换几何	118	label	'Noncommutative Torus A_\u03b8'
+3	math	noncommutative-geometry	非交换几何	120	label	'UV = e^{2\u03c0i\u03b8} VU'
+3	math	noncommutative-geometry	非交换几何	122	readout	'\u03b8 = ' + theta.toFixed(2) + (theta > 0.01 ? ' (points do not exist!)' : ' (\u2248 classical)')
+3	math	noncommutative-geometry	非交换几何	136	readout	'U(' + rx.toFixed(0) + ')V(' + ry.toFixed(0) + ')'
+3	math	noncommutative-geometry	非交换几何	138	readout	'= e^{2\u03c0i\u03b8} VU  (\u03c4 = ' + phase.toFixed(3) + ')'
+3	math	noncommutative-geometry	非交换几何	155	readout	'Spectral Triple (' + (['A', 'H', 'D'][selComponent]) + ' selected)'
+3	math	noncommutative-geometry	非交换几何	158	label	'Click below to explore components | Hover NC torus for state eval'
+3	math	noncommutative-geometry	非交换几何	168	label	'Algebra A'
+3	math	noncommutative-geometry	非交换几何	173	label	'Hilbert H'
+3	math	noncommutative-geometry	非交换几何	178	label	'Dirac D'
+3	math	operator-algebras	算子代数	53	label	'Gelfand Spectrum of C([0,1])'
+3	math	operator-algebras	算子代数	67	label	'0'
+3	math	operator-algebras	算子代数	68	label	'1'
+3	math	operator-algebras	算子代数	69	label	'Spectrum Ω(C[0,1]) ≅ [0,1]'
+3	math	operator-algebras	算子代数	144	label	'GNS Construction'
+3	math	operator-algebras	算子代数	148	label	'State ω → cyclic rep π_ω: A → B(H_ω) with Ω (cyclic vector)'
+3	math	operator-algebras	算子代数	149	label	'ω(T) = ⟨TΩ, Ω⟩  |  H_ω = completion of A/N_ω'
+3	math	operator-algebras	算子代数	157	readout	't=' + (hoverPt / nPoints).toFixed(2)
+3	phys	optics	光学	64	label	'S₁'
+3	phys	optics	光学	65	label	'S₂'
+3	phys	optics	光学	97	label	'Young Double Slit — Δx = λL/d'
+3	phys	optics	光学	98	readout	'd=' + slitSep + ' λ=' + lambda + ' spacing=' + ((lambda * L) / slitSep).toFixed(0) + 'px'
+3	phys	optics	光学	114	label	'n₁ = 1.0 (air)'
+3	phys	optics	光学	116	label	'n₂ = 1.5 (glass)'
+3	phys	optics	光学	161	readout	'θ₁=' + ((theta1 * 180) / Math.PI).toFixed(0) + '°'
+3	phys	optics	光学	162	readout	'θ₂=' + ((theta2 * 180) / Math.PI).toFixed(0) + '°'
+3	phys	optics	光学	173	label	'drag'
+3	phys	optics	光学	180	label	"Snell's Law: n₁ sin θ₁ = n₂ sin θ₂"
+3	math	optimal-transport	最优传输	31	label	'Optimal Transport: Monge-Kantorovich — Drag blue points!'
+3	math	optimal-transport	最优传输	32	readout	'Target: '+tn+' | Wasserstein dist = min cost matching'
+3	math	p-adic-numbers	p-adic 数与局部域	117	readout	'ℚ_' + base + ' 的数码展开：…a₂a₁a₀（低位在右 → 向左无限）'
+3	math	p-adic-numbers	p-adic 数与局部域	122	label	label
+3	math	p-adic-numbers	p-adic 数与局部域	125	label	'分母含 p ⟹ 不在 ℤ_p（负赋值）'
+3	math	p-adic-numbers	p-adic 数与局部域	138	label	String(on)
+3	math	p-adic-numbers	p-adic 数与局部域	145	label	'…'
+3	math	p-adic-numbers	p-adic 数与局部域	146	label	'a₀'
+3	math	p-adic-numbers	p-adic 数与局部域	147	readout	'a' + (D - 1)
+3	math	p-adic-numbers	p-adic 数与局部域	162	readout	'校验：' + ta.d + ' · (数码值) ≡ ' + ((ta.n % Math.pow(base
+3	math	p-adic-numbers	p-adic 数与局部域	169	label	'超度量距离：|A−B|_p'
+3	math	p-adic-numbers	p-adic 数与局部域	175	readout	'共享前缀 ' + pre + ' 位 ⟹ |' + ta.label + ' − ' + tb.label + '|_p = p^{−' + pre + '} = ' + dist.toExponential(2)
+3	math	p-adic-numbers	p-adic 数与局部域	178	label	'例：|−1 − 2/3|₂ = |−5/3|₂：v₂(−5/3)=0 ⟹ 距离 = 2⁻⁰ = 1（首位就不同，共享 0 位）'
+3	math	p-adic-numbers	p-adic 数与局部域	183	readout	'树视角：前 ' + pre + ' 层共享（绿）、第 ' + (pre + 1) + ' 层分叉（橙）'
+3	math	p-adic-numbers	p-adic 数与局部域	194	label	'|A−B|_p = p^{−共享长}：共享越多越"近"'
+3	math	p-adic-numbers	p-adic 数与局部域	197	label	'（A 或 B 不在 ℤ_p——选分母不含 p 的数）'
+3	math	p-adic-numbers	p-adic 数与局部域	202	label	'实数看"小数点后共享几位"；p-adic 看"左边低位共享几位"——同一串数码的镜像。'
+3	math	p-adic-numbers	p-adic 数与局部域	205	label	'−1 = …1111：等比级数 Σpᵏ = −1/(?)，在超度量下收敛——"收敛"是度量的属性。'
+3	math	parallel-transport	平行移动	191	label	'开始'
+3	math	parallel-transport	平行移动	193	label	'End'
+3	math	parallel-transport	平行移动	196	label	'Different paths between A,B → different final vector!'
+3	bridge	percolation	渗流与相变	199	readout	`p = ${prob.toFixed(3)}`
+3	bridge	percolation	渗流与相变	200	readout	`L = ${L}`
+3	bridge	percolation	渗流与相变	203	label	crossing ? '✓ 存在左→右贯通' : '✗ 无贯通'
+3	bridge	percolation	渗流与相变	206	readout	`最大团簇占比 = ${largestClusterFrac().toFixed(3)}`
+3	bridge	percolation	渗流与相变	225	label	'p_c≈0.593'
+3	bridge	percolation	渗流与相变	239	label	'穿越频率（每次 24 个样本，按 p 扫描）'
+3	bridge	percolation	渗流与相变	240	label	'0.3'
+3	bridge	percolation	渗流与相变	241	label	'0.85'
+3	math	poincare-conjecture	庞加莱猜想	149	label	'Torus: not simply connected — some loops cannot shrink'
+3	math	poincare-conjecture	庞加莱猜想	150	label	'Poincare: the ONLY closed 3-manifold'
+3	math	poincare-conjecture	庞加莱猜想	151	label	'where ALL loops shrink to a point is S³'
+3	math	poincare-conjecture	庞加莱猜想	153	label	'Drag to rotate | Blue loop = any closed curve'
+3	math	poincare-conjecture	庞加莱猜想	154	label	'Watch it shrink to a point — this IS simple connectivity'
+3	math	poincare-conjecture	庞加莱猜想	155	label	'Goal: prove only S³ has this property (Perelman 2003)'
+3	bridge	qubit-gates	量子门	139	label	'X'
+3	bridge	qubit-gates	量子门	146	label	'Y'
+3	bridge	qubit-gates	量子门	153	label	'Z'
+3	bridge	qubit-gates	量子门	161	label	'|0⟩'
+3	bridge	qubit-gates	量子门	165	label	'|1⟩'
+3	bridge	qubit-gates	量子门	210	readout	'Circuit: ' + circuitStr
+3	bridge	qubit-gates	量子门	231	readout	lastGate + ' = ' + gateInfo.name + ': ' + gateInfo.desc
+3	bridge	qubit-gates	量子门	236	label	'Build a gate sequence — each gate = Bloch sphere rotation'
+3	bridge	random-matrix	随机矩阵与半圆律	217	label	'−2'
+3	bridge	random-matrix	随机矩阵与半圆律	218	label	'2'
+3	bridge	random-matrix	随机矩阵与半圆律	219	label	'0'
+3	bridge	random-matrix	随机矩阵与半圆律	233	readout	'Wigner：N=' + N + '，谱经验矩 m₂=' + m2.toFixed(3) + '（理论 1）、m₄=' + m4.toFixed(2) + '（理论 2）'
+3	bridge	random-matrix	随机矩阵与半圆律	235	readout	'λ_max = ' + lmax.toFixed(3) + '（边缘 → 2，波动尺度 N^{−2/3}）'
+3	bridge	random-matrix	随机矩阵与半圆律	242	readout	'MP：γ=' + gamma.toFixed(2) + '（p=' + pDim + '），支撑 [' + a.toFixed(3) + ', ' + b.toFixed(3) + ']'
+3	bridge	random-matrix	随机矩阵与半圆律	244	label	'高维统计：样本谱 ≠ 总体谱；尖峰信号在 θ=√γ 处相变（BBP）'
+3	bridge	random-matrix	随机矩阵与半圆律	248	label	'橙线 = 半圆 / MP 理论密度（按直方图最大柱缩放）'
+3	math	riemann-surface	黎曼面	90	label	'Riemann Surface of \u221az \u2014 2 sheets glued'
+3	math	riemann-surface	黎曼面	91	readout	'Sheet ' + (activeSheet + 1) + ' active  |  Click to traverse | Drag to rotate'
+3	math	riemann-surface	黎曼面	94	label	'Green line: branch cut [0, \u221e)'
+3	math	schemes	概形语言导论	82	label	mode === 'specZ' ? 'Spec ℤ：一维算术曲线（点 = 素理想）' : 'Spec ℂ[t]：仿射直线（点 = (t−a)，a∈ℂ）'
+3	math	schemes	概形语言导论	98	readout	'(' + primes[i] + ')'
+3	math	schemes	概形语言导论	105	label	'一般点 (0)（稠密）'
+3	math	schemes	概形语言导论	108	label	'闭点 (p)：剩余域 F_p——"模 p 约化" = 在该点取纤维。维数 = 1。'
+3	math	schemes	概形语言导论	123	readout	'当前点 (t−' + a2.toFixed(2) + ')（闭点），一般点 (0) 稠密'
+3	math	schemes	概形语言导论	126	label	'Spec ℂ[t] 与 Spec ℤ 平行：a ∈ ℂ ↔ 素数 p。'
+3	math	schemes	概形语言导论	135	readout	'胖点 Spec k[x]/(xⁿ)，n=' + n
+3	math	schemes	概形语言导论	145	label	'x=0 的单点'
+3	math	schemes	概形语言导论	151	label	'点集：只有 1 个闭点（拓扑相同！）——'
+3	math	schemes	概形语言导论	152	label	'n 只改变结构层：xⁿ = 0（幂零阶 n）。'
+3	math	schemes	概形语言导论	153	label	'n≥2：有切向量方向 Spec k[ε]→X（无穷小箭头）'
+3	math	schemes	概形语言导论	154	label	'重数/形变/相交数都活在这里——不在点集里。'
+3	bridge	soliton	孤子	27	readout	'soliton '+(i+1)+': A='+c.amp.toFixed(1)+' v='+(c.amp*sp).toFixed(3)
+3	bridge	soliton	孤子	29	label	'KdV Soliton — nonlinear wave that never disperses'
+3	bridge	soliton	孤子	29	readout	'u_t + u_xxx + 6uu_x = 0 | Click: spawn | Slider: speed | Button: collide'
+3	bridge	soliton	孤子	30	readout	d<2?'Collision! Solitons pass through each other.':'Separation: '+d.toFixed(2)
+3	math	soul-conjecture	灵魂猜想	106	label	'Soul Conjecture (Perelman 1994) \u2014 7 pages'
+3	math	soul-conjecture	灵魂猜想	107	label	'M = S \u00d7 R\u1d37. If sec > 0 at one point \u2192 S = point'
+3	math	soul-conjecture	灵魂猜想	110	label	'Shrinking M to Soul... (Sharafutdinov retraction)'
+3	math	soul-conjecture	灵魂猜想	114	label	'Soul: compact totally geodesic submanifold'
+3	math	soul-conjecture	灵魂猜想	115	label	'Soul S = {pt}'
+3	math	spectral-sequences	谱序列与同伦论	63	readout	'p=' + pp
+3	math	spectral-sequences	谱序列与同伦论	64	readout	'q=' + qq
+3	math	spectral-sequences	谱序列与同伦论	80	label	on ? 'ℤ' : '0'
+3	math	spectral-sequences	谱序列与同伦论	85	readout	cell.id + '(总度' + (cell.p + cell.q) + ')'
+3	math	spectral-sequences	谱序列与同伦论	109	label	'd₂'
+3	math	spectral-sequences	谱序列与同伦论	116	readout	'Hopf：E' + (page === 2 ? '₂' : '₃ = E_∞') + '（Leray–Serre：E₂ = H*(S²; H*(S¹))）'
+3	math	spectral-sequences	谱序列与同伦论	122	label	'结论'
+3	math	spectral-sequences	谱序列与同伦论	141	label	l
+3	math	spectral-sequences	谱序列与同伦论	148	readout	'公式：E_{r+1}=H(E_r, d_r)；d_r 从 (p,q) 到 (p+r,q−r+1)。'
+3	math	spectral-sequences	谱序列与同伦论	151	label	'真正的功夫在算 d₂：本例由 H¹(S³)=0 逼迫。extension problem 仍在"最后一公里"等你。'
+3	math	surface-topology	曲面拓扑：分类与覆盖	131	label	S.word.length ? S.word[i] : ''
+3	math	surface-topology	曲面拓扑：分类与覆盖	137	label	S.name + '（标准多边形）'
+3	math	surface-topology	曲面拓扑：分类与覆盖	144	label	'粘合后的胞腔'
+3	math	surface-topology	曲面拓扑：分类与覆盖	157	label	k
+3	math	surface-topology	曲面拓扑：分类与覆盖	159	label	v
+3	math	surface-topology	曲面拓扑：分类与覆盖	163	label	'分类：同胚 ⟺ 可定向性 + χ 相同'
+3	math	surface-topology	曲面拓扑：分类与覆盖	170	readout	'圆覆盖 S¹ → S¹：z ↦ z^' + coverN + '（n 重）'
+3	math	surface-topology	曲面拓扑：分类与覆盖	173	readout	'π₁(S¹) = ℤ：子群 ' + coverN + 'ℤ ↔ 这 ' + coverN + ' 重覆盖（Galois 对应）'
+3	math	surface-topology	曲面拓扑：分类与覆盖	195	readout	'上：' + coverN + ' 个层'
+3	math	surface-topology	曲面拓扑：分类与覆盖	196	label	'下：基点'
+3	math	surface-topology	曲面拓扑：分类与覆盖	202	label	'绕底圆一圈 ↦ 在覆盖中沿'
+3	math	surface-topology	曲面拓扑：分类与覆盖	203	readout	coverN === 1 ? '一层走一圈（恒等）。' : '垂直爬升到第 ' + coverN + ' 层（n 倍圈）。'
+3	math	surface-topology	曲面拓扑：分类与覆盖	204	label	'度 n = |π₁| 商子群的指数。'
+3	math	surface-topology	曲面拓扑：分类与覆盖	209	readout	'n = ' + coverN + '（按钮上/下一段）'
+3	math	symplectic-geometry	辛几何	9	label	"q"
+3	math	symplectic-geometry	辛几何	9	label	"p"
+3	phys	thermodynamics	热力学与熵	114	label	'WALL'
+3	phys	thermodynamics	热力学与熵	118	readout	'N_L = ' + L
+3	phys	thermodynamics	热力学与熵	120	readout	'N_R = ' + Rc
+3	phys	thermodynamics	热力学与熵	142	label	'Entropy H(t) = −Σ p ln p   (0 … ln 2 ≈ 0.693 nats)'
+3	phys	thermodynamics	热力学与熵	143	label	'ln 2'
+3	phys	thermodynamics	热力学与熵	147	readout	'p_L = ' + pL.toFixed(3) + '   p_R = ' + (1 - pL).toFixed(3)
+3	phys	thermodynamics	热力学与熵	149	readout	'H = −Σ p ln p = ' + H.toFixed(4) + ' nats'
+3	phys	thermodynamics	热力学与熵	150	readout	'microstates  W = C(' + N + ', N_L)  →  ln W = ' + lnW.toFixed(3)
+3	phys	thermodynamics	热力学与熵	152	readout	'S = k ln W  = ' + lnW.toFixed(3) + ' · k   (k = 1 here)'
+3	math	twin-prime	孪生素数猜想	92	readout	`N=${N}  Primes: ${primes.length}  Twin pairs: ${twinPairs.length}`
+3	math	twin-prime	孪生素数猜想	126	label	n
+3	math	twin-prime	孪生素数猜想	172	readout	`(${p1}, ${p2})`
+3	math	twin-prime	孪生素数猜想	173	label	`gap = 2`
+3	math	twin-prime	孪生素数猜想	191	label	'gap≤246 (Polymath)'
+3	math	twin-prime	孪生素数猜想	244	label	g
+3	math	twin-prime	孪生素数猜想	252	label	'Prime gap distribution'
+3	math	twin-prime	孪生素数猜想	253	readout	`Gap=2 (twin): ${gapCount[2] || 0} pairs`
+3	math	twin-prime	孪生素数猜想	254	readout	`Gap=4 (cousin): ${gapCount[4] || 0} pairs`
+3	math	twin-prime	孪生素数猜想	255	readout	`Gap=6 (sexy): ${gapCount[6] || 0} pairs`
+3	phys	uncertainty	不确定性原理	110	label	prodText
+3	phys	uncertainty	不确定性原理	114	readout	'Position: σₓ = ' + sigmaX.toFixed(1) + '  |  Δx = ' + sigmaX.toFixed(1)
+3	phys	uncertainty	不确定性原理	117	readout	'Momentum: σₚ = ' + sigmaP.toFixed(1) + '  |  Δp = ' + sigmaP.toFixed(1)
+3	phys	uncertainty	不确定性原理	120	label	'Fourier transform: narrower position ⇔ wider momentum'
+3	phys	uncertainty	不确定性原理	121	label	'Drag mouse near the blue Gaussian to change its width'
+4	phys	boltzmann	Boltzmann方程	16	label	'H(t) = entropy proxy — dH/dt <= 0 (Boltzmann H-theorem)'
+4	phys	boltzmann	Boltzmann方程	16	label	'Click Reverse -> SHOULD increase (Loschmidt paradox!)'
+4	phys	cmb	宇宙微波背景	50	readout	`ℓ≈${Math.round(l)}  P≈${(300*(l/200)*Math.exp(-(l-200)*(l-200)/30000)).toFixed(0)} μK²`
+4	phys	cmb	宇宙微波背景	57	label	'ΔT/T map (hover):'
+4	phys	cmb	宇宙微波背景	66	readout	`ΔT/T = ${(tempMap[idx] * 1e6).toFixed(2)} ×10⁻⁶`
+4	phys	cmb	宇宙微波背景	70	label	'1st peak → flat universe (Ωk=0)'
+4	phys	cmb	宇宙微波背景	70	label	'2nd → baryon density'
+4	phys	cmb	宇宙微波背景	70	label	'3rd → dark matter'
+4	phys	cmb	宇宙微波背景	72	label	'CMB Power Spectrum — T=2.725K, ΔT/T ~ 10⁻⁵ (Planck 2018)'
+4	phys	cmb	宇宙微波背景	73	readout	`Angular scale: ×${scaleL.toFixed(1)}  Selected: ℓ=${selL}`
+4	phys	gravitational-lens	引力透镜	57	readout	'θ_E = ' + einsteinR.toFixed(1) + ' px'
+4	phys	gravitational-lens	引力透镜	68	label	'DRAG'
+4	phys	gravitational-lens	引力透镜	72	readout	'Mass M=' + M.toFixed(1) + '  α=4GM/c²b'
+4	phys	gravitational-lens	引力透镜	73	label	'Click rays to trace | Drag mass | Ring shows θ_E'
+4	phys	gravitational-lens	引力透镜	74	label	'Einstein 1919: Eddington measured 1.75 arcsec at eclipse'
+4	phys	higgs-mechanism	Higgs 机制	147	label	'Mexican Hat Potential — Higgs Mechanism'
+4	phys	higgs-mechanism	Higgs 机制	151	label	'Green ring = vacuum manifold (infinite degenerate vacua)'
+4	phys	higgs-mechanism	Higgs 机制	164	readout	'Drag to rotate | ' + (autoPump ? 'Auto: ON' : 'Auto: OFF')
+4	phys	higgs-mechanism	Higgs 机制	165	label	'Goldstone(dashed yellow) eaten by W/Z  |  Higgs(blue radial) = 125 GeV'
+4	phys	ising-model	Ising 模型	104	readout	'T=' + T.toFixed(1) + '  |M|=' + Math.abs(mag).toFixed(3) + '  E=' + energy
+4	phys	ising-model	Ising 模型	108	readout	'T/Tc=' + ratio.toFixed(3) + ' → ' + phase
+4	phys	ising-model	Ising 模型	127	label	'E'
+4	phys	ising-model	Ising 模型	129	label	'M'
+4	phys	lorentz-transform	Lorentz 变换	110	label	'drag me'
+4	phys	lorentz-transform	Lorentz 变换	114	readout	'v=' + v.toFixed(3) + 'c  γ=' + g.toFixed(3)
+4	phys	lorentz-transform	Lorentz 变换	117	label	'Stationary frame (blue)  —   Moving frame (red, sheared)'
+4	phys	lorentz-transform	Lorentz 变换	120	readout	'Time dilation: Δt\' = γ·Δt₀  = ' + g.toFixed(3) + ' × Δt₀'
+4	phys	lorentz-transform	Lorentz 变换	122	label	'green tick = proper time Δt₀,  red tick = dilated Δt\' = γ·Δt₀'
+4	phys	lorentz-transform	Lorentz 变换	124	readout	'Length contraction: L = L₀/γ = ' + L0.toFixed(0) + '/' + g.toFixed(2) + ' = ' + L.toFixed(1)
+4	phys	lorentz-transform	Lorentz 变换	125	label	'green bar = proper length L₀,  red bar = contracted L'
+4	phys	lorentz-transform	Lorentz 变换	128	label	'Yellow curves = invariant hyperbolas  x² − (ct)² = const'
+4	phys	lorentz-transform	Lorentz 变换	130	label	'Drag yellow handle to change velocity'
+4	phys	nuclear-physics	核物理	53	label	v
+4	phys	nuclear-physics	核物理	60	label	a
+4	phys	nuclear-physics	核物理	101	label	'Fe-56'
+4	phys	nuclear-physics	核物理	106	readout	'A=' + A + '  Z≈' + cZ + '  BE/A=' + cBE.toFixed(2) + ' MeV'
+4	phys	nuclear-physics	核物理	108	label	'Drag the red dot along curve  |  Peak at Fe-56 (BE/A≈8.8)'
+4	phys	nuclear-physics	核物理	109	label	'Fission (A>56) releases energy  ·  Fusion (A<56) releases energy'
+4	phys	nuclear-physics	核物理	112	readout	'A=' + bestPt.a + ' BE/A=' + bestPt.BE.toFixed(2)
+4	phys	standard-model	标准模型	48	label	g.name
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	55	label	'① 夸克-反夸克势 V(R)（禁闭 vs 库仑）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	86	label	'V = σR（线性：色通量管 ⟹ 禁闭）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	88	label	'V = −1/R（库仑：QED 自由）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	90	label	'R →'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	91	readout	'σ=' + sigma.toFixed(2)
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	98	label	'② Wilson 圈：−ln⟨W⟩ ~ ?（对数）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	130	label	'面积律 ∝ σR²（禁闭 ⟹ gap>0）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	132	label	'周长律 ∝ mR（无质量传播子）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	134	label	'R →'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	141	label	'③ 跑动耦合 α(Q)：QCD vs QED'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	173	label	'Q (对数)'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	174	label	'10⁰'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	175	label	'10⁵'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	177	label	'QCD：渐近自由（高能弱 → 红外禁闭）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	179	label	'QED：红外自由（光子无质量）'
+4	phys	yang-mills-mass-gap	Yang–Mills 与质量缺口	184	label	'面积律 + 线性势 ⟹ 谱间隙为正：四维 Yang–Mills 质量缺口的物理图像（Jaffe–Witten 千禧年）。'

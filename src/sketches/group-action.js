@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -8,10 +9,12 @@ const s = (p) => {
   p.touchEnded = () => { if (typeof p.mouseReleased === 'function') p.mouseReleased(); return false; };
 
   let angle = 0, speed = 0.008, selVert = -1, orbitAng = 0, clickPoint = null;
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(460, 420).parent('p5canvas');
+    info = sketchInfo();
     const col = document.querySelector('.sketch-col');
 
     const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
@@ -69,7 +72,7 @@ const s = (p) => {
 
     p.fill('#8b949e'); p.textSize(12);
     p.text('D₃ = {e,r,r²,s,sr,sr²}  |D₃|=6  |Orb(x)|·|Stab(x)|=|G|', -210, -185);
-    p.text(`Click vertices/points → see orbits  Θ=${(orbitAng/Math.PI).toFixed(2)}π`, -210, -165);
+    info.set(`点击顶点/点 → 看轨道    当前旋转角 Θ = ${(orbitAng / Math.PI).toFixed(2)}π`);
     angle += speed;
   };
 };

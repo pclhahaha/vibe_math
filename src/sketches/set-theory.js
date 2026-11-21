@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -9,6 +10,7 @@ const s = (p) => {
 
   let hl = -1;
   let selSet = -1;
+  let info;
   const tiers = [
     { n: 'P(N): 2^c', y: 0.82, c: '#ffd33d', d: 'Power set of R — even larger', venC: '#ffd33d' },
     { n: 'R: c = 2^aleph0', y: 0.62, c: '#f78166', d: 'UNCOUNTABLE — Cantor diagonal (1874)', venC: '#f78166' },
@@ -20,6 +22,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(500, 460).parent('p5canvas');
+    info = sketchInfo();
   };
 
   p.draw = () => {
@@ -77,7 +80,7 @@ const s = (p) => {
     p.textAlign(p.LEFT, p.TOP);
     const s = tiers[selSet];
     const selName = s.n.split(':')[0];
-    p.text('Selected: ' + selName + ' — ' + s.d, 10, startY + 150);
+    info.set(`选中：${selName} — ${s.d}`);
 
     const relations = [];
     if (selSet === 4) {

@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
@@ -11,10 +12,12 @@ const sketch = (p) => {
   let step = 0;
   let selectedEl = -1;
   let composed = false;
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(520, p.windowWidth - 40), 400).parent('p5canvas');
+    info = sketchInfo();
 
     const names = ['Start: Set', '+ Homomorphic images', '+ Subalgebras', '+ Products', '= Variety'];
     names.forEach((n, i) => {
@@ -95,7 +98,7 @@ const sketch = (p) => {
       p.fill('#ffd33d');
       p.textSize(12);
       p.textAlign(p.CENTER, p.TOP);
-      p.text('Term algebra: composed ' + sel.name + ' with all elements', 0, 75);
+      info.set(`项代数：把 ${sel.name} 与所有元素复合`);
       p.fill('#8b949e');
       p.textSize(10);
       p.text('Free algebra on generators: all well-formed terms', 0, 93);
