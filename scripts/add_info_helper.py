@@ -18,14 +18,16 @@ IMPORT_LINE = "import { sketchInfo } from '../shared/p5-helpers.js';"
 def add_import(src: str) -> str:
     if 'sketchInfo' in src:
         return src
-    m = re.search(r"^import p5 from 'p5';[^\n]*\n", src, re.M)
-    if not m:
-        return src
-    line = m.group(0)
-    # some files put `const sketch = ...` on the same line as the import
-    rest = line[m.end():] if m.end() < len(line) else ''
-    _ = rest
-    return src[:m.end()] + IMPORT_LINE + '\n' + src[m.end():]
+    # preferred: the import sits on its own line
+    m = re.search(r"^import p5 from 'p5';\n", src, re.M)
+    if m:
+        return src[:m.end()] + IMPORT_LINE + '\n' + src[m.end():]
+    # fallback: `import p5 from 'p5';const sketch = ...` on one line —
+    # must insert right after the import statement, not at end of line
+    m2 = re.search(r"^import p5 from 'p5';", src, re.M)
+    if m2:
+        return src[:m2.end()] + IMPORT_LINE + src[m2.end():]
+    return src
 
 
 def add_decl(src: str) -> str:

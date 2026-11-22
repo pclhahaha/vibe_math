@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -58,6 +60,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(480, 500, p.WEBGL).parent('p5canvas');
+    info = sketchInfo();
 
     // Surface mode buttons
     modeNames.forEach((name, i) => {
@@ -114,13 +117,12 @@ const sketch = (p) => {
     p.fill('#c9d1d9');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text(modeNames[surfaceMode] + ' | Drag to rotate', 10, 10);
-    p.fill('#8b949e');
-    p.text(
-      'Holonomy: ' + holonomy.toFixed(2) + ' rad  (' + ((holonomy * 180) / Math.PI).toFixed(0) + '°)',
-      10,
-      32
+    p.text(modeNames[surfaceMode] + ' | 拖动旋转', 10, 10);
+    // 和乐角读数移到画布上方的信息条
+    info.set(
+      `和乐角（绕闭路平行移动一周后的旋转） = ${holonomy.toFixed(2)} rad（${((holonomy * 180) / Math.PI).toFixed(0)}°）`
     );
+    p.fill('#8b949e');
     if (surfaceMode === 0) {
       p.text(
         'Gauss-Bonnet: ʃʃ K dA = 2πχ(M) | Holonomy = area × K',

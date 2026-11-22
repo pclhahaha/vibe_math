@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -29,6 +31,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(620, p.windowWidth - 40), 540).parent('p5canvas');
+    info = sketchInfo();
 
     const wrap = document.querySelector('.sketch-col');
     const btnRow = document.createElement('div');
@@ -155,18 +158,13 @@ const sketch = (p) => {
     p.fill('#0d1117');
     p.stroke('#30363d');
     p.strokeWeight(1);
-    const px = -p.width / 2 + 8, py = -p.height / 2 + 6;
-    p.rect(px, py, 260, 56, 6);
-    p.fill('#58a6ff');
-    p.textSize(13);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text(`z = ${cx.toFixed(2)} + ${cy.toFixed(2)}i`, px + 10, py + 8);
-    const fn = funcMode === 'pow' ? `z^${n}` : funcMode === 'exp' ? 'e^z' : '1/z';
-    p.fill('#f78166');
-    p.text(`f(z)=${fn} ⇒ ${clip ? tu.toFixed(2) + ' + ' + tv.toFixed(2) + 'i' : '(outside view)'}`, px + 10, py + 28);
-    p.fill('#ffd33d');
-    p.textSize(11);
-    p.text('⊥ preserved: conformal mapping!', px + 10, py + 44);
+    // z、f(z) 与保角性读数移到画布上方的信息条
+    const fn2 = funcMode === 'pow' ? `z^${n}` : funcMode === 'exp' ? 'e^z' : '1/z';
+    info.set(
+      `z = ${cx.toFixed(2)} + ${cy.toFixed(2)}i　　` +
+      `f(z) = ${fn2} ⇒ ${clip ? tu.toFixed(2) + ' + ' + tv.toFixed(2) + 'i' : '（在视野外）'}　　` +
+      `· 直角保持 → 保角映射`
+    );
   };
 
   p.mouseMoved = () => {

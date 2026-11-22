@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -22,6 +24,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(580, 480).parent('p5canvas');
+    info = sketchInfo();
     const wrap = document.querySelector('.sketch-col');
 
     // Radius slider
@@ -121,29 +124,16 @@ const sketch = (p) => {
     // Text display
     p.textSize(13);
     p.textAlign(p.CENTER, p.TOP);
-    p.fill('#58a6ff');
-    p.text(`∮ 1/z dz`, 0, -200);
-    p.fill('#8b949e');
-    p.text(`Contour radius: ${radius}px`, 0, -178);
-
     p.fill('#f78166');
-    p.text(`∮ f(z) dz = 2πi × (sum of residues enclosed)`, 0, -155);
+    p.text('∮ f(z) dz = 2πi × (围道内的留数之和)', 0, -200);
 
-    const color1 = inside1 ? '#58a6ff' : '#8b949e';
-    const color2 = inside2 ? '#58a6ff' : '#8b949e';
-    p.fill(color1);
-    p.text(`Pole at (${poleX.toFixed(0)}, ${poleY.toFixed(0)}) → residue = ${inside1 ? '1 (inside)' : '0 (outside)'}`, 0, -130);
-    if (secondPole) {
-      p.fill(color2);
-      p.text(`Pole at (${p2x.toFixed(0)}, ${p2y.toFixed(0)}) → residue = ${inside2 ? '1 (inside)' : '0 (outside)'}`, 0, -110);
-    }
-
-    p.fill('#58a6ff');
-    p.textSize(15);
-    p.text(`Result = 2πi × ${totalResidue} = ${totalResidue === 0 ? '0' : '2πi'}`, 0, secondPole ? -85 : -105);
-    p.textSize(11);
-    p.fill('#8b949e');
-    p.text('(contour-independent! only poles inside matter — Residue Theorem)', 0, secondPole ? -65 : -85);
+    // 半径 / 留数 / 结果移到画布上方的信息条
+    const poleInfo = `极点 (${poleX.toFixed(0)}, ${poleY.toFixed(0)}) 留数 = ${inside1 ? '1（在内）' : '0（在外）'}`
+      + (secondPole ? `　极点 (${p2x.toFixed(0)}, ${p2y.toFixed(0)}) 留数 = ${inside2 ? '1（在内）' : '0（在外）'}` : '');
+    info.set(
+      `围道半径 = ${radius}px　　${poleInfo}　　` +
+      `结果 = 2πi × ${totalResidue} = ${totalResidue === 0 ? '0' : '2πi'}　　· 只与围道内的极点有关，与围道形状无关`
+    );
   };
 
   p.mousePressed = () => {

@@ -1,8 +1,10 @@
 // Diophantine Approximation — continued fraction convergents & error decay
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -79,6 +81,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(700, p.windowWidth - 40), 620).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -111,14 +114,11 @@ const sketch = (p) => {
     const my = 6;
     const LW = 340;
 
-    // header
-    p.noStroke();
-    p.fill('#c9d1d9');
-    p.textSize(13);
-    p.text(`${PRESETS[key].name}  连分数 = [${cf.slice(0, 14).join('; ')}${cf.length > 14 ? ', …' : ''}]`, mx, my);
-    p.fill('#8b949e');
-    p.textSize(11.5);
-    p.text(`周期连分数（二次无理数）？ ${periodic ? '是 ✓' : '未发现 / 截断'}` , mx, my + 20);
+    // 头部的连分数信息移到画布上方的信息条
+    info.set(
+      `${PRESETS[key].name}　连分数 = [${cf.slice(0, 14).join('; ')}${cf.length > 14 ? ', …' : ''}]　　` +
+      `${periodic ? '周期连分数（二次无理数）✓' : '未发现周期 / 截断'}`
+    );
 
     // table
     const tx = mx;

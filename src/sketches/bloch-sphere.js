@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -16,6 +18,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(480, 500, p.WEBGL).parent('p5canvas');
+    info = sketchInfo();
 
     // Preset states
     const states = [
@@ -152,15 +155,11 @@ const sketch = (p) => {
     p.textSize(13);
     p.text('|ψ⟩ = cos(θ/2)|0⟩ + e^{iφ} sin(θ/2)|1⟩', 20, 18);
 
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text(
-      `θ = ${((theta * 180) / Math.PI).toFixed(0)}°  φ = ${((phi * 180) / Math.PI).toFixed(0)}°`,
-      20,
-      38
+    // 角度与概率读数移到画布上方的信息条（态的定义式保留在画布上）
+    info.set(
+      `θ = ${((theta * 180) / Math.PI).toFixed(0)}°　φ = ${((phi * 180) / Math.PI).toFixed(0)}°　　` +
+      `P(|0⟩) = ${(P0 * 100).toFixed(0)}%　P(|1⟩) = ${(P1 * 100).toFixed(0)}%　　· 拖动旋转，点预设设置态`
     );
-    p.text(`P(|0⟩) = ${(P0 * 100).toFixed(0)}%  P(|1⟩) = ${(P1 * 100).toFixed(0)}%`, 20, 56);
-    p.text('Drag to rotate | Click presets to set state', 20, 74);
     p.pop();
   };
 

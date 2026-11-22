@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s=(p)=>{
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -12,6 +14,7 @@ let rx=0.4,ry=0.3,loops=[];
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
 p.createCanvas(480,440,p.WEBGL).parent('p5canvas');
+info = sketchInfo();
 const addBtn=document.createElement('button');addBtn.textContent='添加回路';addBtn.style.cssText='background:#161b22;color:#ffd33d;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;font-size:0.78em;margin:2px';addBtn.addEventListener('click',()=>{const m=Math.floor(Math.random()*3)+1;const n=Math.floor(Math.random()*3);const cols=['#ffd33d','#f778ba','#7ee787','#f78166'];loops.push({m,n,color:cols[loops.length%cols.length]});});document.querySelector('.sketch-col')?.appendChild(addBtn);
 const clrBtn=document.createElement('button');clrBtn.textContent='清除回路';clrBtn.style.cssText='background:#161b22;color:#8b949e;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;font-size:0.78em;margin:2px';clrBtn.addEventListener('click',()=>{loops=[];});document.querySelector('.sketch-col')?.appendChild(clrBtn);
 };
@@ -32,7 +35,7 @@ p.fill('#c9d1d9');p.textSize(14);
 p.text('π₁(T²)=Z×Z (blue=a, red=b)',20,40);
 p.fill('#8b949e');
 p.text('π₁(S²)=0 (contractible). π₁(S¹)=Z',20,62);
-if(loops.length>0){const classes=loops.map(l=>'('+l.m+','+l.n+')').join(' ');p.fill('#ffd33d');p.textSize(12);p.text('Loops: '+classes+ ' ∈ Z×Z',20,392);}
+if(loops.length>0){const classes=loops.map(l=>'('+l.m+','+l.n+')').join(' ');info.set(`环路同伦类：${classes}　∈ Z×Z（基础群 π₁(T²)）`);}
 p.fill('#8b949e');p.textSize(12);p.text('Buttons add/clear loops on torus surface',20,414);
 p.pop();
 };

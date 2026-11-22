@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -56,6 +58,7 @@ const sketch = (p) => {
   p.setup = () => {
     const c = p.createCanvas(Math.min(520, p.windowWidth - 50), Math.min(450, p.windowWidth - 50));
     c.parent('p5canvas');
+    info = sketchInfo();
     p.pixelDensity(1);
     computeMandelbrot();
 
@@ -124,8 +127,7 @@ const sketch = (p) => {
     p.fill('#8b949e');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text('Mandelbrot  |  Zoom: ' + zoom.toFixed(3) + '  |  Mag: ' + (magLevel >= 0 ? '+' + magLevel : magLevel), 10, 8);
-    p.text('Scroll=zoom  |  Drag=pan  |  Hausdorff dim(boundary) = 2', 10, 26);
+    p.text('滚轮=缩放  |  拖动=平移', 10, 8);
 
     // Crosshair at center
     p.stroke('#ffd33d');
@@ -134,9 +136,11 @@ const sketch = (p) => {
     p.line(p.width / 2, 0, p.width / 2, p.height);
     p.line(0, p.height / 2, p.width, p.height / 2);
     p.drawingContext.setLineDash([]);
-    p.fill('#ffd33d');
-    p.textSize(10);
-    p.text('c=' + cx.toFixed(4) + '+' + cy.toFixed(4) + 'i', p.width / 2 + 6, p.height / 2 + 4);
+    info.set(
+      `Mandelbrot 集　　Zoom = ${zoom.toFixed(3)}　　放大 ${magLevel} 个二进位　　` +
+      `中心 c = ${cx.toFixed(4)} ${cy >= 0 ? '+' : '−'} ${Math.abs(cy).toFixed(4)}i　　` +
+      `· 边界 Hausdorff 维数 = 2`
+    );
   };
 
   p.mouseWheel = (e) => {
