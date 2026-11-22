@@ -28,6 +28,20 @@
     "entry": true
   },
   {
+    "id": "limit-intro",
+    "title": "极限是什么",
+    "emoji": "♾️",
+    "category": "微积分",
+    "desc": "无限多项相加，为什么结果是有限的",
+    "tier": "★",
+    "part": "Part 0: 预备",
+    "depth": 0,
+    "level": 1,
+    "track": "math",
+    "prereqs": [],
+    "entry": true
+  },
+  {
     "id": "linear-transform",
     "title": "线性变换",
     "emoji": "📐",
