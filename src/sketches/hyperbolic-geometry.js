@@ -237,18 +237,12 @@ const sketch = (p) => {
       // readouts
       p.noStroke();
       p.textAlign(p.LEFT, p.TOP);
-      p.fill('#c9d1d9');
-      p.textSize(13);
-      p.text(
-        '内角和 = ' + sumDeg.toFixed(1) + '°  （< 180°）',
-        20,
-        p.height - 92
+      // 内角和、面积、顶角移到画布上方的信息条
+      info.set(
+        `内角和 = ${sumDeg.toFixed(1)}°（&lt; 180°）　　` +
+        `面积 = π − 内角和 = ${area.toFixed(3)}（≤ π ≈ 3.142）　　` +
+        `顶角 A ${(ang[0] * 180 / Math.PI).toFixed(1)}° · B ${(ang[1] * 180 / Math.PI).toFixed(1)}° · C ${(ang[2] * 180 / Math.PI).toFixed(1)}°`
       );
-      p.fill('#3fb950');
-      p.text('面积 = π − 内角和 = ' + area.toFixed(3) + ' （≤ π ≈ 3.142）', 20, p.height - 68);
-      p.fill('#8b949e');
-      p.textSize(11.5);
-      p.text('顶角：A ' + (ang[0] * 180 / Math.PI).toFixed(1) + '° · B ' + (ang[1] * 180 / Math.PI).toFixed(1) + '° · C ' + (ang[2] * 180 / Math.PI).toFixed(1) + '°', 20, p.height - 44);
     } else {
       // parallel demo: side BC + geodesics from A
       const A = pts[0];

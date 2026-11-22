@@ -174,7 +174,9 @@ const sketch = (p) => {
     p.fill('#484f58');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
-    p.text('当前结构 ' + { custom: '自定义', path: '路径 G1', sep: '两段分离 G2', tri: '三角形+尾巴' }[preset], 40, 40);
+    // 当前结构读数移到画布上方的信息条
+  const curName = { custom: '自定义', path: '路径 G1', sep: '两段分离 G2', tri: '三角形+尾巴' }[preset];
+  info.set(`当前结构：${curName}　· 下方列出若干一阶句子在这个结构上的真值`);
 
     // ---- right: sentence verdicts ----
     p.noStroke();

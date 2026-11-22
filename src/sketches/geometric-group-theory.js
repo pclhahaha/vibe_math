@@ -136,10 +136,12 @@ const sketch = (p) => {
       p.fill('#c9d1d9'); p.textSize(11); p.textAlign(p.LEFT, p.TOP); p.noStroke();
       const wordLen = node.path ? node.path.length - 1 : 0;
       const distFromRoot = node.depth;
-      p.text('|w| = ' + wordLen + '  d(e,w) = ' + distFromRoot, tx - 75, ty - 28);
-      p.fill('#58a6ff'); p.textSize(10);
       const word = node.path || 'e';
-      p.text('w = ' + (word.length > 20 ? word.slice(0, 20) + '...' : word), tx - 75, ty - 14);
+      // 词长与距离读数移到画布上方的信息条
+      info.set(
+        `当前词 w = ${word.length > 24 ? word.slice(0, 24) + '…' : word}　　` +
+        `词长 |w| = ${wordLen}　　到单位元距离 d(e,w) = ${distFromRoot}`
+      );
     }
 
     // Info

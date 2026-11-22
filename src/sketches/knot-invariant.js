@@ -120,7 +120,8 @@ const sketch = (p) => {
 
     p.fill('#58a6ff');
     p.textSize(12);
-    p.text('Jones polynomial:  ' + jonesData[knotType], 20, 46);
+    // Jones 多项式读数移到画布上方的信息条
+  info.set(`Jones 多项式：${jonesData[knotType]}　　· Jones (1984)　von Neumann 代数 → 纽结不变量`);
 
     p.fill('#8b949e');
     p.textSize(11);

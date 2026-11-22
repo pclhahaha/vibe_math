@@ -237,7 +237,8 @@ const s = (p) => {
     p.fill('#c9d1d9');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text('Outer measure m*: ' + normalizedMeasure.toFixed(0) + '  (ε=' + epsilon.toFixed(2) + ')', 30, 10);
+    // 外测度读数移到画布上方的信息条
+    info.set(`外测度 m*(S) = ${normalizedMeasure.toFixed(0)}　（ε = ${epsilon.toFixed(2)}）　· 拖动覆盖集合，点区间可删除`);
 
     p.fill('#8b949e');
     p.textSize(11);

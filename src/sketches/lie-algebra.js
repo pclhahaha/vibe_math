@@ -63,7 +63,8 @@ const s = (p) => {
     p.textAlign(p.LEFT, p.TOP);
     p.fill('#8b949e'); p.textSize(12);
     p.text('[Jx,Jy]=iJz — so(3) Lie algebra (angular momentum)', 12, 12);
-    p.text(`λ=${strucConst.toFixed(2)} · Root system: {+α,−α} — irreducible rep of Poincaré`, 12, 32);
+    // 结构常数与根系读数移到画布上方的信息条
+  info.set(`结构常数 λ = ${strucConst.toFixed(2)}　　根系 {+α, −α}　　· 对应 Poincaré 群的不可约表示`);
     p.pop();
   };
 };

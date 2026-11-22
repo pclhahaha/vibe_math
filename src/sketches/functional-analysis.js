@@ -108,9 +108,13 @@ const s = (p) => {
     p.circle(tpt.x * scl, tpt.y * scl, 10);
 
     p.fill('#8b949e'); p.textSize(12);
-    p.text('Original ||·|| = 1', -240, -195);
-    p.text('A·(unit ball)  (||A|| = ' + maxNorm.toFixed(3) + ')', -240, -180);
-    p.text('Operator: A = [[' + A[0][0] + ',' + A[0][1] + '],[' + A[1][0] + ',' + A[1][1] + ']]', -240, -165);
+    p.text('Original ||·|| = 1（单位圆）', -240, -195);
+    p.text('A·(单位球)', -240, -180);
+    // 算子矩阵与算子范数移到画布上方的信息条
+    info.set(
+      `算子 A = [[${A[0][0]}, ${A[0][1]}], [${A[1][0]}, ${A[1][1]}]]　　` +
+      `算子范数 ‖A‖ = ${maxNorm.toFixed(3)}（单位球被放大的最大倍数）`
+    );
   };
 
   p.mousePressed = () => {
