@@ -237,7 +237,8 @@ const sketch = (p) => {
     p.fill(color);
     p.textSize(11);
     p.textAlign(p.RIGHT, p.TOP);
-    p.text(label + ' t=' + t.toFixed(2), p.width - 28, y0 + 2);
+    // t 读数移到画布上方的信息条（两个面板共享同一时间轴）
+    info.set(`时间 t = ${t.toFixed(2)} / ${T_MAX}　· 热方程与波动方程共享同一时间轴，曲线形态对比两种 PDE`);
   }
 
   p.draw = () => {

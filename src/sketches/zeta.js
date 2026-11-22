@@ -172,15 +172,11 @@ const sketch = (p) => {
     p.noStroke();
     p.circle(rx + rw / 2 + vzx, ry + rh / 2 - vzy, 4);
 
-    // Zeta value text
-    p.fill('#f78166');
-    p.textSize(10);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text(
-      'ζ(s) = ' + Z.zr.toFixed(3) + (Z.zi >= 0 ? '+' : '') + Z.zi.toFixed(3) + 'i',
-      rx, ry + rh + 8
+    // ζ(s) 值与模长移到画布上方的信息条
+    info.set(
+      `ζ(s) = ${Z.zr.toFixed(3)}${Z.zi >= 0 ? '+' : ''}${Z.zi.toFixed(3)}i　　` +
+      `|ζ| = ${Math.sqrt(Z.zr * Z.zr + Z.zi * Z.zi).toFixed(3)}`
     );
-    p.text('|ζ| = ' + Math.sqrt(Z.zr * Z.zr + Z.zi * Z.zi).toFixed(3), rx, ry + rh + 22);
 
     // Info bar
     p.fill('#8b949e');

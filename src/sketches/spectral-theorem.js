@@ -206,13 +206,10 @@ const sketch = (p) => {
       p.textAlign(p.LEFT, p.TOP);
       const xOff = -5 * sc + 8;
       const yBase = -5 * sc + 8;
-      p.text(
-        `${sym ? 'Symmetric ✓' : 'NOT symmetric'} — λ₁=${l1.toFixed(2)}, λ₂=${l2.toFixed(2)}`,
-        xOff, yBase
-      );
-      p.text(
-        `det = ${det.toFixed(2)}, tr = ${tr.toFixed(2)}, disc = ${disc.toFixed(2)}${disc < 0 ? ' (complex!)' : ''}`,
-        xOff, yBase + 22
+      // λ / det / tr / disc 读数移到画布上方的信息条
+      info.set(
+        `${sym ? '对称 ✓' : '非对称'}　λ₁ = ${l1.toFixed(2)}　λ₂ = ${l2.toFixed(2)}　` +
+        `det = ${det.toFixed(2)}　tr = ${tr.toFixed(2)}　disc = ${disc.toFixed(2)}${disc < 0 ? '（复数！）' : ''}`
       );
       if (sym) {
         p.fill('#7ee787');
@@ -232,14 +229,10 @@ const sketch = (p) => {
       p.textAlign(p.LEFT, p.TOP);
       const xOff = -5 * sc + 8;
       const yBase = -5 * sc + 8;
-      p.text(`Complex eigenvalues! disc = ${disc.toFixed(2)} < 0`, xOff, yBase);
-      p.text(
-        `λ = ${(tr/2).toFixed(2)} ± ${(Math.sqrt(-disc)/2).toFixed(2)}i (rotation components)`,
-        xOff, yBase + 22
-      );
-      p.text(
-        `det = ${det.toFixed(2)}, tr = ${tr.toFixed(2)}`,
-        xOff, yBase + 44
+      info.set(
+        `复数特征值（disc = ${disc.toFixed(2)} &lt; 0）　` +
+        `λ = ${(tr / 2).toFixed(2)} ± ${(Math.sqrt(-disc) / 2).toFixed(2)}i（旋转分量）　` +
+        `det = ${det.toFixed(2)}　tr = ${tr.toFixed(2)}`
       );
       p.fill('#8b949e');
       p.text('For real eigenvectors: make matrix symmetric (c = b)', xOff, yBase + 68);

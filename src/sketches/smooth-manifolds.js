@@ -192,12 +192,12 @@ const sketch = (p) => {
     p.text('S² 的图卡（球极投影）', x0 + 10, y0 + 8);
     p.fill(chart === 'N' ? '#58a6ff' : '#ffd33d');
     p.text(chart === 'N' ? '北图卡：从 N 投影，U_N = S²∖{N}' : '南图卡：从 S 投影，U_S = S²∖{S}', x0 + 10, y0 + 28);
-    p.fill('#8b949e');
-    p.text('θ = ' + ((theta * 180) / Math.PI).toFixed(0) + '°   φ = ' + ((phi * 180) / Math.PI).toFixed(0) + '°', x0 + 10, y0 + 48);
-    p.fill('#f778ba');
-    p.text('坐标 (u, v) = (' + uv.u.toFixed(2) + ', ' + uv.v.toFixed(2) + ')', x0 + 10, y0 + 68);
-    p.fill('#7ee787');
-    p.text('切向量 p·v = ' + (Math.abs(dot) < 1e-9 ? '0' : dot.toFixed(4)) + '   (T_pS² = {p·v = 0})', x0 + 10, y0 + 88);
+    // 角度、图卡坐标、切向量读数移到画布上方的信息条
+    info.set(
+      `θ = ${((theta * 180) / Math.PI).toFixed(0)}°　φ = ${((phi * 180) / Math.PI).toFixed(0)}°　　` +
+      `图卡坐标 (u, v) = (${uv.u.toFixed(2)}, ${uv.v.toFixed(2)})　　` +
+      `切向量 p·v = ${Math.abs(dot) < 1e-9 ? '0' : dot.toFixed(4)}（T_pS² = {p·v = 0}）`
+    );
     p.fill('#484f58');
     p.textSize(10.5);
     p.text('绿/黄箭头张成切平面 T_pS² · 粉点 = 投影坐标', x0 + 10, y0 + 110);

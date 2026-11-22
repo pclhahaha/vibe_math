@@ -135,7 +135,11 @@ const sketch = (p) => {
 
     p.scale(1, -1);
     p.fill('#8b949e'); p.noStroke(); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
-    p.text('σ₁=' + s1.toFixed(2) + ' σ₂=' + s2.toFixed(2) + '  rank=' + ((s1 > 0.01 ? 1 : 0) + (s2 > 0.01 ? 1 : 0)) + '  cond=' + (s2 > 0.01 ? (s1 / s2).toFixed(1) : '∞'), -5 * sc + 8, -5 * sc + 8);
+    // 奇异值、秩、条件数移到画布上方的信息条
+    info.set(
+      `σ₁ = ${s1.toFixed(2)}　σ₂ = ${s2.toFixed(2)}　rank = ${(s1 > 0.01 ? 1 : 0) + (s2 > 0.01 ? 1 : 0)}　` +
+      `cond = ${s2 > 0.01 ? (s1 / s2).toFixed(1) : '∞'}　· 奇异值 = 两个主轴被拉伸的倍数，条件数 = σ₁/σ₂`
+    );
 
     // Step labels when overlay is on
     if (showSteps) {
