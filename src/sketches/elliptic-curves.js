@@ -1,8 +1,10 @@
 // Elliptic Curves — drag a,b; chord-and-tangent group law on y^2 = x^3 + ax + b
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -74,6 +76,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(580, p.windowWidth - 40), 470).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -270,22 +273,18 @@ const sketch = (p) => {
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(`E: y² = x³ + ${a.toFixed(2)}x + ${b.toFixed(2)}`, 14, 8);
-    p.fill('#8b949e');
-    p.textSize(11);
-    p.text(`Δ ∝ 4a³+27b² = ${disc().toFixed(2)}  ${singular() ? '— 奇异！群律失效' : '— 光滑（亏格 1）'}`, 14, 26);
-    if (P) p.text(`P = (${P.x.toFixed(3)}, ${P.y.toFixed(3)})`, 14, p.height - 44);
-    if (Q) p.text(`Q = (${Q.x.toFixed(3)}, ${Q.y.toFixed(3)})`, 14, p.height - 26);
-    if (P && Q) {
-      p.fill('#3fb950');
-      p.textSize(13);
-      if (sum && sum.o) p.text('P + Q = O（无穷远点）', 330, p.height - 30);
-      else if (sum)
-        p.text(`P + Q = (${sum.x.toFixed(3)}, ${sum.y.toFixed(3)})`, 330, p.height - 30);
-    } else if (P) {
-      p.fill('#8b949e');
-      p.textSize(12);
-      p.text('再放一个 Q，或把 P、Q 放同一点做倍点', 330, p.height - 30);
-    }
+    // 判别式、P/Q 坐标与 P+Q 结果移到画布上方的信息条
+    const sumTxt = (P && Q)
+      ? (sum && sum.o ? 'P + Q = O（无穷远点）'
+        : (sum ? `P + Q = (${sum.x.toFixed(3)}, ${sum.y.toFixed(3)})` : ''))
+      : (P ? '再放一个 Q，或把 P、Q 放同一点做倍点' : '');
+    info.set(
+      `E: y² = x³ + ${a.toFixed(2)}x + ${b.toFixed(2)}　　` +
+      `Δ ∝ 4a³+27b² = ${disc().toFixed(2)}（${singular() ? '奇异，群律失效' : '光滑，亏格 1'}）　　` +
+      (P ? `P = (${P.x.toFixed(3)}, ${P.y.toFixed(3)})　` : '') +
+      (Q ? `Q = (${Q.x.toFixed(3)}, ${Q.y.toFixed(3)})　` : '') +
+      sumTxt
+    );
     p.textAlign(p.RIGHT, p.TOP);
     p.fill('#484f58');
     p.textSize(11);

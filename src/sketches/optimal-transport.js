@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s=(p)=>{
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -19,6 +21,7 @@ else{for(let i=0;i<6;i++)dst.push({x:310+Math.random()*30,y:140+Math.random()*30
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
 p.createCanvas(480,400).parent('p5canvas');
+info = sketchInfo();
 for(let i=0;i<12;i++)src.push({x:Math.random()*100+40,y:Math.random()*320+40});regenDst();
 const btn=document.createElement('button');btn.textContent='Target: Random';btn.style.cssText='background:#161b22;color:#f78166;border:1px solid #30363d;padding:4px 12px;border-radius:4px;cursor:pointer;font-size:0.82em;margin:4px';btn.addEventListener('click',()=>{distType=(distType+1)%3;btn.textContent='Target: '+(distType===0?'Random':distType===1?'Circle':'Clusters');regenDst();});document.querySelector('.sketch-col')?.appendChild(btn);
 const rst=document.createElement('button');rst.textContent='重置源';rst.style.cssText='background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:4px;cursor:pointer;font-size:0.82em;margin:4px';rst.addEventListener('click',()=>{src=[];for(let i=0;i<12;i++)src.push({x:Math.random()*100+40,y:Math.random()*320+40});});document.querySelector('.sketch-col')?.appendChild(rst);

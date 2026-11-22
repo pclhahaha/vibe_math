@@ -1,8 +1,10 @@
 // Bifurcation — Logistic map: interactive bifurcation diagram + cobweb
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -102,14 +104,8 @@ const sketch = (p) => {
     p.text('0', bx - 10, by + bs + 2);
     p.text('1', bx + bs + 2, by + bs + 2);
     p.text('x₀=0.4', bx - 44, by + bs + 24);
-    p.text('r = ' + r.toFixed(4), bx, by - 24);
-    // fixed point x*=1-1/r marker
-    if (r > 1) {
-      p.noStroke();
-      p.fill('#3fb950');
-      p.textSize(11);
-      p.text('x* = ' + (1 - 1 / r).toFixed(4), bx, by + bs + 40);
-    }
+    // r 与不动点读数移到画布上方的信息条（见函数末尾）
+
     // time series strip
     const sy0 = by + bs + 66;
     p.fill('#8b949e');
@@ -137,7 +133,12 @@ const sketch = (p) => {
     p.noStroke();
     p.fill('#8b949e');
     p.textSize(11);
-    p.text('周期 ≈ ' + detectPeriod().toFixed(0) + (detectPeriod() > 40 ? '（混沌/长周期）' : ''), bx + tw + 16, sy0 + 30);
+    const per = detectPeriod();
+    info.set(
+      `r = ${r.toFixed(4)}　　` +
+      (r > 1 ? `不动点 x* = ${(1 - 1 / r).toFixed(4)}　　` : '') +
+      `周期 ≈ ${per.toFixed(0)}${per > 40 ? '（混沌 / 长周期）' : ''}　· 点分岔图选 r`
+    );
   }
 
   function detectPeriod() {
@@ -163,6 +164,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(680, p.windowWidth - 40), 600).parent('p5canvas');
+    info = sketchInfo();
     makeBifImage();
 
     const ctrl = document.createElement('div');

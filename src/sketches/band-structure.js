@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -16,6 +18,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(540, 460).parent('p5canvas');
+    info = sketchInfo();
 
     const sl = document.createElement('input');
     sl.type = 'range';
@@ -140,7 +143,7 @@ const s = (p) => {
     p.fill('#f78166');
     p.noStroke();
     p.textSize(11);
-    p.text('E_F=' + fermiEnergy.toFixed(2), w - 72, fy - 5);
+    info.set(`费米能 E_F = ${fermiEnergy.toFixed(2)}　· 点击曲线设置费米能级，观察能带如何被填充`);
 
     const bands = [];
     for (let b = 0; b < 4; b++) {
@@ -182,7 +185,7 @@ const s = (p) => {
     p.fill('#8b949e');
     p.textSize(12);
     p.text('t=' + t.toFixed(2) + ' | Square lattice: E = −2t[cos(kx) + cos(ky)]', 10, -45);
-    p.text('−π ≤ kx, ky ≤ π     Bandwidth = ' + (8 * t).toFixed(2), 10, -25);
+    info.set(`−π ≤ kx, ky ≤ π　　带宽 = ${(8 * t).toFixed(2)}　· 跃迁积分 t = ${t.toFixed(2)}`);
   }
 };
 new p5(s);

@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s=(p)=>{
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -12,6 +14,7 @@ let t=0,speed=0.02,solitons=[{x0:-4,amp:1.0}];
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
 p.createCanvas(500,380).parent('p5canvas');
+info = sketchInfo();
 const slRow=document.createElement('div');slRow.style.cssText='display:flex;align-items:center;gap:6px;margin:2px 0';
 const sl=document.createElement('input');sl.type='range';sl.min='0.005';sl.max='0.08';sl.step='0.001';sl.value='0.02';sl.style.cssText='width:180px;accent-color:#58a6ff;margin:4px';sl.addEventListener('input',()=>{speed=parseFloat(sl.value);document.getElementById('sol-speed').textContent=speed.toFixed(3);});
 const lbl=document.createElement('span');lbl.textContent='Speed:';lbl.style.cssText='color:#8b949e;font-size:0.8em';const spVal=document.createElement('span');spVal.id='sol-speed';spVal.textContent='0.020';spVal.style.cssText='color:#58a6ff;font-size:0.8em;min-width:36px';

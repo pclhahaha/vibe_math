@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -14,6 +16,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(480, 420, p.WEBGL).parent('p5canvas');
+    info = sketchInfo();
     const col = document.querySelector('.sketch-col');
     const toggle = document.createElement('button');
     toggle.textContent = '切换分支割线';

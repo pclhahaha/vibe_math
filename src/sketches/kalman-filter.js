@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s=(p)=>{
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -12,6 +14,7 @@ let truth=[],meas=[],est=[],Pvals=[],P=1,Q=0.1,R=2,x=0,xEst=0,started=false;
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
 p.createCanvas(500,380).parent('p5canvas');
+info = sketchInfo();
 const btn=document.createElement('button');btn.textContent='开始';btn.style.cssText='background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 14px;border-radius:6px;cursor:pointer;margin:4px';btn.addEventListener('click',()=>{started=true;});document.querySelector('.sketch-col')?.appendChild(btn);
 const qRow=document.createElement('div');qRow.style.cssText='display:flex;align-items:center;gap:6px;margin:2px 4px;flex-wrap:wrap';
 const qLabel=document.createElement('span');qLabel.textContent='Process noise Q:';qLabel.style.cssText='color:#8b949e;font-size:0.8em';

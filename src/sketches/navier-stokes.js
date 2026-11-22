@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -12,6 +14,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     const c = p.createCanvas(500, 380); c.parent('p5canvas');
+    info = sketchInfo();
     for (let i = 0; i < 200; i++) particles.push({ x: p.random(20, 480), y: p.random(20, 360), vx: p.random(-1, 1), vy: p.random(-1, 1) });
     const col = document.querySelector('.sketch-col');
     const slider = document.createElement('input');
