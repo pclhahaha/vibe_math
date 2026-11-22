@@ -197,16 +197,12 @@ const sketch = (p) => {
     const px = gx + G + 22;
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
-    p.textSize(13);
-    p.text(`p = ${prob.toFixed(3)}`, px, 40);
-    p.text(`L = ${L}`, px, 60);
-    p.fill(crossing ? '#3fb950' : '#f85149');
-    p.textSize(14);
-    p.text(crossing ? '✓ 存在左→右贯通' : '✗ 无贯通', px, 82);
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text(`最大团簇占比 = ${largestClusterFrac().toFixed(3)}`, px, 108);
+    // p、L、贯通状态与最大团簇移到画布上方的信息条
+    info.set(
+      `占据概率 p = ${prob.toFixed(3)}　晶格 L = ${L}　　` +
+      `${crossing ? '✓ 存在左→右贯通' : '✗ 无贯通'}　　` +
+      `最大团簇占比 = ${largestClusterFrac().toFixed(3)}　· 方格子临界值 p_c ≈ 0.593`
+    );
 
     // sweep chart
     const cx0 = px;

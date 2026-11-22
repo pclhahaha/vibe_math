@@ -231,20 +231,20 @@ const sketch = (p) => {
       }
       m2 /= eig.length;
       m4 /= eig.length;
-      p.fill('#c9d1d9');
-      p.textSize(13);
-      p.text('Wigner：N=' + N + '，谱经验矩 m₂=' + m2.toFixed(3) + '（理论 1）、m₄=' + m4.toFixed(2) + '（理论 2）', px0, py0 + ph + 36);
-      p.fill('#3fb950');
-      p.text('λ_max = ' + lmax.toFixed(3) + '（边缘 → 2，波动尺度 N^{−2/3}）', px0, py0 + ph + 58);
+      // Wigner 谱矩移到画布上方的信息条
+      info.set(
+        `Wigner（GOE）N = ${N}　　经验矩 m₂ = ${m2.toFixed(3)}（理论 1）、m₄ = ${m4.toFixed(2)}（理论 2）　　` +
+        `λ_max = ${lmax.toFixed(3)}（边缘 → 2，波动尺度 N^{−2/3}）`
+      );
     } else {
       const pDim = Math.round(Math.min(90, 40 + 50 * gamma));
       const a = Math.pow(1 - Math.sqrt(gamma), 2);
       const b = Math.pow(1 + Math.sqrt(gamma), 2);
-      p.fill('#c9d1d9');
-      p.textSize(13);
-      p.text('MP：γ=' + gamma.toFixed(2) + '（p=' + pDim + '），支撑 [' + a.toFixed(3) + ', ' + b.toFixed(3) + ']', px0, py0 + ph + 36);
-      p.fill('#8b949e');
-      p.text('高维统计：样本谱 ≠ 总体谱；尖峰信号在 θ=√γ 处相变（BBP）', px0, py0 + ph + 58);
+      // MP 支撑区间移到画布上方的信息条
+      info.set(
+        `Marchenko–Pastur：γ = ${gamma.toFixed(2)}（p = ${pDim}）　支撑 [${a.toFixed(3)}, ${b.toFixed(3)}]　` +
+        `· 样本谱 ≠ 总体谱，尖峰信号在 θ = √γ 处相变（BBP）`
+      );
     }
     p.fill('#484f58');
     p.textSize(11);

@@ -27,7 +27,10 @@ p.background('#0d1117');p.translate(10,50);const h=p.height-150;const H=0.9;
 for(let i=0;i<solitons.length;i++){const sp=solitons[i].speed||speed;solitons[i].x0+=solitons[i].amp*sp;}
 solitons=solitons.filter(s=>s.x0>-15&&s.x0<18);
 for(let i=0;i<solitons.length;i++){const c=solitons[i];const col=i===0?'#58a6ff':'#f78166';p.noFill();p.stroke(col);p.strokeWeight(3);p.beginShape();for(let px=0;px<=480;px+=2){const x=p.map(px,0,480,-8+t,14+t);let uTotal=0;for(const s of solitons){const xx=x-s.x0;uTotal+=s.amp/Math.cosh(Math.sqrt(s.amp)*xx/2)**2;}p.vertex(px,h-uTotal*h*H);}p.endShape();}
-for(let i=0;i<solitons.length;i++){const c=solitons[i];const col=i===0?'#58a6ff':'#f78166';const sp=c.speed||speed;p.fill(col);p.noStroke();p.textSize(11);p.text('soliton '+(i+1)+': A='+c.amp.toFixed(1)+' v='+(c.amp*sp).toFixed(3),370,h-5+i*14);}
+const solInfo=solitons.map((c,i)=>`soliton ${i+1}: A=${c.amp.toFixed(1)} v=${(c.amp*(c.speed||speed)).toFixed(3)}`).join('　');
+let sepInfo='';
+if(solitons.length>1){const d=Math.abs(solitons[0].x0-solitons[1].x0);sepInfo=d<2?'　碰撞中！孤子互相穿过':'　间距 '+d.toFixed(2);}
+info.set(`${solInfo}${sepInfo}　· 点击画布生成孤子，滑块调速`);
 p.stroke('#484f58');p.strokeWeight(1);p.line(0,h,480,h);t+=speed;
 p.fill('#8b949e');p.textSize(14);p.text('KdV Soliton — nonlinear wave that never disperses',20,20);p.text('u_t + u_xxx + 6uu_x = 0 | Click: spawn | Slider: speed | Button: collide',20,45);
 if(solitons.length>1){const d=Math.abs(solitons[0].x0-solitons[1].x0);p.fill(d<2?'#f778ba':'#8b949e');p.textSize(12);p.text(d<2?'Collision! Solitons pass through each other.':'Separation: '+d.toFixed(2),20,70);}

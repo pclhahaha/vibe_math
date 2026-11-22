@@ -91,7 +91,8 @@ const s = (p) => {
     p.textAlign(p.LEFT, p.TOP);
     p.fill('#8b949e'); p.textSize(13);
     p.text('Riemann Surface of \u221az \u2014 2 sheets glued', 12, 12);
-    p.text('Sheet ' + (activeSheet + 1) + ' active  |  Click to traverse | Drag to rotate', 12, 32);
+    // 活动层读数移到画布上方的信息条
+  info.set(`当前激活层：第 ${activeSheet + 1} 层（共 2 层，沿分支割线 [0, ∞) 粘合）　· 点击穿越，拖动旋转`);
     if (highlightBranch) {
       p.fill('#7ee787'); p.textSize(11);
       p.text('Green line: branch cut [0, \u221e)', 12, 52);

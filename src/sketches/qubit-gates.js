@@ -209,30 +209,16 @@ const sketch = (p) => {
     p.fill('#7ee787');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    const circuitStr = circuit.length > 0 ? circuit.join(' → ') : '(empty)';
-    p.text('Circuit: ' + circuitStr, 20, 18);
-
+    const circuitStr = circuit.length > 0 ? circuit.join(' → ') : '（空）';
     const lastGate = circuit.length > 0 ? circuit[circuit.length - 1] : '';
     const gateInfo = lastGate ? gates[lastGate] : null;
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text(
-      'State: |ψ⟩ = cos(θ/2)|0⟩ + e^{iφ} sin(θ/2)|1⟩',
-      20,
-      36
+    // 线路、角度与门说明移到画布上方的信息条
+    info.set(
+      `线路：${circuitStr}　　` +
+      `θ = ${((currentState.theta * 180) / Math.PI).toFixed(0)}°　φ = ${((currentState.phi * 180) / Math.PI).toFixed(0)}°　` +
+      `门数 ${circuit.length}` +
+      (gateInfo ? `　　${lastGate} = ${gateInfo.name}：${gateInfo.desc}` : '')
     );
-    p.text(
-      `θ = ${((currentState.theta * 180) / Math.PI).toFixed(0)}°  φ = ${((currentState.phi * 180) / Math.PI).toFixed(0)}°  gates: ${circuit.length}`,
-      20,
-      52
-    );
-
-    // Gate description
-    if (gateInfo) {
-      p.fill('#ffd33d');
-      p.textSize(11);
-      p.text(lastGate + ' = ' + gateInfo.name + ': ' + gateInfo.desc, 20, 68);
-    }
 
     p.fill('#484f58');
     p.textSize(10);

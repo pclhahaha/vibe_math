@@ -196,7 +196,8 @@ const sketch = (p) => {
     p.fill('#c9d1d9');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
-    p.text(`Julia / 填充集（c = ${c.re.toFixed(3)}${c.im >= 0 ? '+' : ''}${c.im.toFixed(3)}i）`, jx, 16);
+    // 参数 c 读数移到画布上方的信息条（标题保留在画布上）
+  info.set(`当前参数 c = ${c.re.toFixed(3)} ${c.im >= 0 ? '+' : '−'} ${Math.abs(c.im).toFixed(3)}i　· 双击放大，右键复位`);
     p.fill('#8b949e');
     p.textSize(11);
     p.text('双击放大 · 右键复位', jx, 30);
