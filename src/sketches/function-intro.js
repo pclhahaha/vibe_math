@@ -27,13 +27,13 @@ const sketch = (p) => {
 
     const col = document.querySelector('.sketch-col');
     const hint = document.createElement('div');
-    hint.style.cssText = 'font-size:.78em;color:#6e7681;margin:6px 0';
+    hint.style.cssText = 'font-size:.78em;color:#7a7770;margin:6px 0';
     hint.textContent = '拖动鼠标（或手指）左右移动竖线，看它与两条曲线各交几个点。';
     if (col) col.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cx = p.width / 2;
     const cy = p.height / 2;
 
@@ -42,13 +42,13 @@ const sketch = (p) => {
     p.scale(1, -1);
 
     // grid
-    p.stroke('#161b22'); p.strokeWeight(1);
+    p.stroke('#1f1f25'); p.strokeWeight(1);
     for (let i = -4; i <= 4; i++) {
       p.line(i * U, -3.4 * U, i * U, 3.4 * U);
       p.line(-4.4 * U, i * U, 4.4 * U, i * U);
     }
     // axes
-    p.stroke('#30363d'); p.strokeWeight(1.3);
+    p.stroke('#3a3a45'); p.strokeWeight(1.3);
     p.line(-4.4 * U, 0, 4.4 * U, 0);
     p.line(0, -3.4 * U, 0, 3.4 * U);
 
@@ -69,7 +69,7 @@ const sketch = (p) => {
     p.endShape(p.CLOSE);
 
     // scan line
-    p.stroke('#e6edf3'); p.strokeWeight(1.5);
+    p.stroke('#f2efe9'); p.strokeWeight(1.5);
     p.drawingContext.setLineDash([5, 4]);
     p.line(vx * U, -3.2 * U, vx * U, 3.2 * U);
     p.drawingContext.setLineDash([]);

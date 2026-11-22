@@ -20,7 +20,7 @@ const sketch = (p) => {
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const label = document.createElement('span');
-    label.style.cssText = 'font-size:0.8em;color:#8b949e';
+    label.style.cssText = 'font-size:0.8em;color:#8f8c84';
     label.textContent = 'σₓ (position width):';
     slRow.appendChild(label);
     const sl = document.createElement('input');
@@ -50,7 +50,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(30, 20);
     const w = p.width - 60, h = p.height - 40;
     const sigmaP = 1600 / sigmaX;
@@ -61,7 +61,7 @@ const sketch = (p) => {
     const baseY = h * 0.55;
 
     // Draw axis
-    p.stroke('#484f58'); p.strokeWeight(1);
+    p.stroke('#5c5952'); p.strokeWeight(1);
     p.line(0, baseY, w, baseY);
 
     // Position space Gaussian
@@ -113,7 +113,7 @@ const sketch = (p) => {
       `Δx·Δp = ${prod.toFixed(3)}${passes ? ' ≥ ħ/2 ✓' : ' < ħ/2（不可能！）'}`
     );
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Fourier transform: narrower position ⇔ wider momentum', 20, 64);
     p.text('Drag mouse near the blue Gaussian to change its width', 20, 82);
 

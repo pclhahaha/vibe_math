@@ -49,26 +49,26 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:' +
-        (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.82em';
+        'background:#1f1f25;color:' +
+        (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.82em';
       btn.addEventListener('click', () => {
         knotType = i;
         document.querySelectorAll('.sketch-col button').forEach((b, j) => {
-          b.style.color = j === i ? '#58a6ff' : '#8b949e';
+          b.style.color = j === i ? '#58a6ff' : '#8f8c84';
         });
       });
       document.querySelector('.sketch-col')?.appendChild(btn);
     });
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin:2px 0 0 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin:2px 0 0 4px';
     hint.textContent = '左右拖动旋转纽结';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2 - 10);
 
     if (!dragging) rotAngle += 0.005;
@@ -99,7 +99,7 @@ const sketch = (p) => {
       for (let i = 0; i < 3 + knotType; i++) {
         const idx = Math.floor((i / (3 + knotType)) * pts.length);
         const pt = pts[idx % pts.length];
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.stroke('#f78166');
         p.strokeWeight(2);
         p.circle(pt.x, pt.y, 12);
@@ -108,12 +108,12 @@ const sketch = (p) => {
 
     // Info panel
     p.resetMatrix();
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(10, 10, 205, 85, 8);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(16);
     p.textAlign(p.LEFT, p.TOP);
     p.text(knotNames[knotType], 20, 22);
@@ -123,13 +123,13 @@ const sketch = (p) => {
     // Jones 多项式读数移到画布上方的信息条
   info.set(`Jones 多项式：${jonesData[knotType]}　　· Jones (1984)　von Neumann 代数 → 纽结不变量`);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('Jones (1984): von Neumann algebras → knot invariants', 20, 66);
     p.text('Witten (1989): Jones = Chern-Simons path integral', 20, 82);
 
     // Reidemeister moves hint
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10);
     p.textAlign(p.LEFT, p.BOTTOM);
     p.text(

@@ -8,23 +8,23 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:#0d1117;color:#c9d1d9;overflow:hidden;height:100vh}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:#16161a;color:#d8d5cf;overflow:hidden;height:100vh}
     ::selection{background:rgba(88,166,255,.35)}
     .header{position:fixed;top:0;left:0;right:0;z-index:10;padding:14px 20px;display:flex;align-items:center;gap:16px;background:linear-gradient(180deg,rgba(13,17,23,.95),rgba(13,17,23,0));pointer-events:none}
-    .header a{color:#58a6ff;text-decoration:none;font-size:.9em;pointer-events:auto}
-    .header h1{font-size:1.2em;color:#58a6ff;font-weight:700}
-    .header .sub{color:#8b949e;font-size:.8em}
+    .header a{color:#a78bfa;text-decoration:none;font-size:.9em;pointer-events:auto}
+    .header h1{font-size:1.2em;color:#a78bfa;font-weight:700}
+    .header .sub{color:#8f8c84;font-size:.8em}
     #p5wrap{width:100vw;height:100vh}
     canvas{display:block}
-    .legend{position:fixed;right:16px;top:60px;z-index:10;background:#161b22;border:1px solid #21262d;border-radius:10px;padding:14px 16px;font-size:.75em;max-width:220px}
-    .legend h3{color:#8b949e;font-size:.75em;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
-    .legend .row{display:flex;align-items:center;gap:7px;margin:3px 0;color:#8b949e}
+    .legend{position:fixed;right:16px;top:60px;z-index:10;background:#1f1f25;border:1px solid #2e2e37;border-radius:10px;padding:14px 16px;font-size:.75em;max-width:220px}
+    .legend h3{color:#8f8c84;font-size:.75em;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+    .legend .row{display:flex;align-items:center;gap:7px;margin:3px 0;color:#8f8c84}
     .legend .dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
-    .legend .tip{margin-top:8px;color:#484f58;font-size:.7em;line-height:1.5}
+    .legend .tip{margin-top:8px;color:#5c5952;font-size:.7em;line-height:1.5}
     .filters{position:fixed;left:16px;top:60px;z-index:10;display:flex;flex-direction:column;gap:4px;max-height:64vh;overflow-y:auto;padding-right:6px;scrollbar-width:thin}
-    .filters button{background:#161b22;color:#8b949e;border:1px solid #30363d;border-radius:16px;padding:4px 12px;font-size:.75em;cursor:pointer;transition:all .15s;text-align:left}
-    .filters button:hover{color:#c9d1d9}
-    .filters button.on{color:#58a6ff;border-color:#58a6ff;background:#1a2a3a}
+    .filters button{background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;border-radius:16px;padding:4px 12px;font-size:.75em;cursor:pointer;transition:all .15s;text-align:left}
+    .filters button:hover{color:#d8d5cf}
+    .filters button.on{color:#a78bfa;border-color:#a78bfa;background:#2a2438}
     @media(max-width:600px){.legend{display:none}}
   </style>
 </head>
@@ -59,10 +59,10 @@ const inCat = (n) => activeCat === 'all' || n.category === activeCat;
 let hoverNode = null, dragNode = null, dragOffset = null;
 let scale = 1, panX = 0, panY = 0;
 
-const tierColors = { '★': '#7ee787', '★★': '#58a6ff', '★★★': '#f78166' };
+const tierColors = { '★': '#7ee787', '★★': '#a78bfa', '★★★': '#f78166' };
 const categoryColors = {};
 let colorIdx = 0;
-const palette = ['#58a6ff', '#f78166', '#7ee787', '#ffd33d', '#f778ba', '#79c0ff', '#d2a8ff', '#7ee0ff', '#ffa657', '#a5d6ff', '#56d364', '#ff7b72'];
+const palette = ['#a78bfa', '#f78166', '#7ee787', '#ffd33d', '#f778ba', '#c4b5fd', '#d2a8ff', '#7ee0ff', '#ffa657', '#a5d6ff', '#56d364', '#ff7b72'];
 
 fetch(import.meta.env.BASE_URL + 'graph.json').then(r => r.json()).then(g => {
   graph = g;
@@ -76,7 +76,7 @@ fetch(import.meta.env.BASE_URL + 'graph.json').then(r => r.json()).then(g => {
 
 function buildCatButtons() {
   const wrap = document.createElement('div');
-  wrap.style.cssText = 'margin:6px 0 2px;color:#484f58;font-size:.7em'; wrap.textContent = '分类（点击筛选）';
+  wrap.style.cssText = 'margin:6px 0 2px;color:#5c5952;font-size:.7em'; wrap.textContent = '分类（点击筛选）';
   document.querySelector('.filters').appendChild(wrap);
   const cats = [...new Set(graph.nodes.map(n => n.category))].sort((a,b)=>a.localeCompare(b,'zh'));
   const all = document.createElement('button');
@@ -231,7 +231,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.push();
     p.translate(panX, panY);
     p.scale(scale);
@@ -302,7 +302,7 @@ const sketch = (p) => {
       p.textSize(n.r * 0.9);
       p.text(n.emoji, n.x, n.y + 1);
       if (hover) {
-        p.fill('#c9d1d9');
+        p.fill('#d8d5cf');
         p.textSize(11);
         p.noStroke();
         p.text(n.title, n.x, n.y + n.r + 12);
@@ -312,15 +312,15 @@ const sketch = (p) => {
     p.pop();
 
     if (hoverNode) {
-      p.fill('#0d1117');
-      p.stroke('#30363d');
+      p.fill('#16161a');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
       p.rect(20, p.height - 100, 280, 80, 8);
-      p.fill(hoverNode.tier === '★' ? '#7ee787' : hoverNode.tier === '★★' ? '#58a6ff' : '#f78166');
+      p.fill(hoverNode.tier === '★' ? '#7ee787' : hoverNode.tier === '★★' ? '#a78bfa' : '#f78166');
       p.textSize(14);
       p.textAlign(p.LEFT, p.TOP);
       p.text(hoverNode.emoji + ' ' + hoverNode.title, 32, p.height - 90);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11);
       const degree = edges.filter(e => e.a === hoverNode || e.b === hoverNode).length;
       p.text(hoverNode.category + ' · ' + hoverNode.tier + ' · ' + degree + ' 关联', 32, p.height - 68);
@@ -328,7 +328,7 @@ const sketch = (p) => {
       p.fill('#7ee787');
       p.textSize(10);
       p.text('前置: ' + (prereqs.length ? prereqs.join(' · ') : '无'), 32, p.height - 54);
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.text('点击进入 →', 32, p.height - 40);
     }
   };

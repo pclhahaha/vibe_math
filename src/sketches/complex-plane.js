@@ -45,13 +45,13 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = m.label;
       b.style.cssText =
-        'padding:5px 14px;border:1px solid #30363d;border-radius:6px;background:' +
-        (funcMode === m.id ? '#1a2a3a' : '#161b22') +
+        'padding:5px 14px;border:1px solid #3a3a45;border-radius:6px;background:' +
+        (funcMode === m.id ? '#2a2438' : '#1f1f25') +
         ';color:#58a6ff;cursor:pointer;font-size:0.82em;margin:2px';
       b.addEventListener('click', () => {
         funcMode = m.id;
         btnRow.querySelectorAll('button').forEach(bb => {
-          bb.style.background = bb._fmode === funcMode ? '#1a2a3a' : '#161b22';
+          bb.style.background = bb._fmode === funcMode ? '#2a2438' : '#1f1f25';
         });
       });
       b._fmode = m.id;
@@ -69,13 +69,13 @@ const sketch = (p) => {
     sl.addEventListener('input', () => { n = parseInt(sl.value); });
     wrap?.appendChild(sl);
     const slLabel = document.createElement('span');
-    slLabel.style.cssText = 'color:#8b949e;font-size:0.75em;margin-left:4px';
+    slLabel.style.cssText = 'color:#8f8c84;font-size:0.75em;margin-left:4px';
     slLabel.textContent = '次数 n';
     wrap?.appendChild(slLabel);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     const sc = 42;
 
@@ -127,7 +127,7 @@ const sketch = (p) => {
     p.fill('#58a6ff');
     p.noStroke();
     p.circle(cx * sc, cy * sc, 9);
-    p.stroke('#0d1117');
+    p.stroke('#16161a');
     p.strokeWeight(1.5);
     p.circle(cx * sc, cy * sc, 9);
 
@@ -136,7 +136,7 @@ const sketch = (p) => {
       p.fill('#f78166');
       p.noStroke();
       p.circle(tu * sc, tv * sc, 9);
-      p.stroke('#0d1117');
+      p.stroke('#16161a');
       p.strokeWeight(1.5);
       p.circle(tu * sc, tv * sc, 9);
     }
@@ -155,8 +155,8 @@ const sketch = (p) => {
     p.text('90° → 90°', 0, sq + 16);
 
     // Info panel
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     // z、f(z) 与保角性读数移到画布上方的信息条
     const fn2 = funcMode === 'pow' ? `z^${n}` : funcMode === 'exp' ? 'e^z' : '1/z';

@@ -85,7 +85,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = lab;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', () => {
         sig = k;
         recompute();
@@ -94,14 +94,14 @@ const sketch = (p) => {
     });
     ctrl.appendChild(document.createTextNode('  '));
     [
-      ['off', '全通', '#8b949e'],
+      ['off', '全通', '#8f8c84'],
       ['low', '▽ 低通', '#3fb950'],
       ['high', '△ 高通', '#f78166'],
     ].forEach(([k, lab, col]) => {
       const b = document.createElement('button');
       b.textContent = lab;
       b.style.cssText =
-        'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+        'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', () => {
         mode = k;
         recompute();
@@ -113,7 +113,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.76em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.76em';
     lab.textContent = '截止频率（bin）：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -141,7 +141,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '上：时域信号（灰 = 原信号，彩色 = 滤波后）。下：频谱 |F̂|（阴影 = 被保留的频段）。滤波 = 频域乘一个 0/1 掩码，再逆变换——这就是卷积定理的工程形态。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -150,7 +150,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const W = p.width;
     const sigT = 42; // top of signal panel
     const sigH = 180;
@@ -159,7 +159,7 @@ const sketch = (p) => {
 
     // ---------- signal panel ----------
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     const sigName = { noise: '正弦(3Hz) + 高频噪声(42Hz)', square: '方波', gauss: '高斯脉冲' }[sig];
@@ -175,7 +175,7 @@ const sketch = (p) => {
     p.line(40, toY(0), W - 26, toY(0));
 
     // original (grey)
-    p.stroke('#8b949e');
+    p.stroke('#8f8c84');
     p.strokeWeight(1.1);
     for (let i = 0; i < N - 1; i += 2) p.line(toX(i), toY(sigArr[i]), toX(i + 1), toY(sigArr[i + 1]));
     // filtered (colored)
@@ -186,7 +186,7 @@ const sketch = (p) => {
 
     // ---------- spectrum panel ----------
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12);
     p.text('频域  |F̂(ξ)|：左半 k=0…N/2（阴影 = 被掩码保留）', 14, specT - 16);
 
@@ -227,7 +227,7 @@ const sketch = (p) => {
 
     // legend
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('掩码乘法 F̂·Mask —— 若时域做卷积 f∗h，此处就是 ĥ 的形状', 14, p.height - 14);
   };

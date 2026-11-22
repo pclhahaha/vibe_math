@@ -42,7 +42,7 @@ const sketch = (p) => {
     // N slider
     const labelN = document.createElement('span');
     labelN.textContent = 'N: ';
-    labelN.style.cssText = 'color:#8b949e;font-size:0.78em;margin-left:4px';
+    labelN.style.cssText = 'color:#8f8c84;font-size:0.78em;margin-left:4px';
     document.querySelector('.sketch-col')?.appendChild(labelN);
 
     const sl = document.createElement('input');
@@ -64,7 +64,7 @@ const sketch = (p) => {
     const gapBtn = document.createElement('button');
     gapBtn.textContent = '显示间隔';
     gapBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
     gapBtn.addEventListener('click', () => {
       showGaps = !showGaps;
       gapBtn.textContent = showGaps ? 'Show Pairs' : '显示间隔';
@@ -73,13 +73,13 @@ const sketch = (p) => {
 
     // Zoom instructions
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 0 0 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 0 0 4px';
     hint.textContent = 'Scroll to zoom · Drag to pan · Zhang 2013 → gap ≤ 70M';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (showGaps) {
       drawGapsView();
@@ -88,7 +88,7 @@ const sketch = (p) => {
     }
 
     // Legend
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     const y0 = p.height - 30;
@@ -112,14 +112,14 @@ const sketch = (p) => {
     const viewWidth = viewEnd - viewStart;
 
     // Number line
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(x0, yMid, x0 + w, yMid);
 
     // Tick marks every 50
-    p.stroke('#21262d');
+    p.stroke('#2e2e37');
     p.strokeWeight(0.5);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     for (let n = Math.floor(viewStart / 50) * 50; n <= viewEnd; n += 50) {
@@ -140,9 +140,9 @@ const sketch = (p) => {
         p.fill('#58a6ff');
         p.circle(x, yTop, 5);
       } else {
-        p.stroke('#484f58');
+        p.stroke('#5c5952');
         p.strokeWeight(1);
-        p.fill('#30363d');
+        p.fill('#3a3a45');
         p.circle(x, yTop, 3);
       }
     }
@@ -169,7 +169,7 @@ const sketch = (p) => {
         p.noStroke();
         // Show connection and label
         p.rect(x1 - 25, yBot, 50, 40, 6);
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.textSize(12);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(`(${p1}, ${p2})`, (x1 + x2) / 2, yBot + 12);
@@ -219,7 +219,7 @@ const sketch = (p) => {
     const maxCount = Math.max(...Object.values(gapCount));
 
     // Axes
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(x0, 20, x0, y0);
     p.line(x0, y0, x0 + w, y0);
@@ -234,14 +234,14 @@ const sketch = (p) => {
       if (g === 2) p.fill('#ffd33d');
       else if (g <= 10) p.fill('#58a6ff');
       else if (g <= 30) p.fill('#7ee787');
-      else p.fill('#30363d');
+      else p.fill('#3a3a45');
 
       p.noStroke();
       p.rect(x - barW / 2, y0 - barH, barW, barH);
 
       // Label for small gaps
       if (g <= 10 || g % 20 === 0) {
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.textAlign(p.CENTER, p.TOP);
         p.text(g, x, y0 + 4);
@@ -249,7 +249,7 @@ const sketch = (p) => {
     }
 
     // Labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Prime gap distribution', 20, 4);

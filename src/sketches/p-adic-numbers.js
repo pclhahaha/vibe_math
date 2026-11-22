@@ -61,7 +61,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -74,10 +74,10 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSel = (lab, list, idx, set) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.76em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.76em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('select');
-      sl.style.cssText = 'background:#161b22;color:#c9d1d9;border:1px solid #30363d;border-radius:6px;padding:2px 6px;font-size:0.85em';
+      sl.style.cssText = 'background:#1f1f25;color:#d8d5cf;border:1px solid #3a3a45;border-radius:6px;padding:2px 6px;font-size:0.85em';
       list.forEach((t, i) => {
         const o = document.createElement('option');
         o.value = String(i);
@@ -94,14 +94,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '上：p-adic 数码 …a₂a₁a₀（低位在右，向左无限）。每格标的是"模 p^{k+1} 已定"的第 k 位；下：数 A 与 B 的距离 |A−B|_p = p^{−共享前缀长}——超度量。选 p 与两个数看数码（分母含 p 的数不在 ℤ_p，自动跳过）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const ta = TARGETS[selA];
     const tb = TARGETS[selB];
@@ -115,12 +115,12 @@ const sketch = (p) => {
     const cellH = 40;
 
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(16);
     p.text('ℚ_' + base + ' 的数码展开：…a₂a₁a₀（低位在右 → 向左无限）', pad, 12);
 
     const drawRow = (label, digs, col, y) => {
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12.5);
       p.text(label, pad, y);
       if (!digs) {
@@ -135,14 +135,14 @@ const sketch = (p) => {
         p.noStroke();
         p.fill(col);
         p.rect(x, y, cellW - 2, cellH - 4, 4);
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.textSize(14);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(String(on), x + (cellW - 2) / 2, y + cellH / 2 - 2);
         p.textAlign(p.LEFT, p.TOP);
       }
       // labels for low/high index + ellipsis
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.textSize(10);
       p.textAlign(p.LEFT, p.CENTER);
       p.text('…', x0 - 16, y + cellH / 2 - 2);
@@ -160,14 +160,14 @@ const sketch = (p) => {
       for (let k = 0; k < D; k++) cur += dA[k] * Math.pow(base, k);
       const check = ((ta.d * cur - ta.n) % Math.pow(base, D) + Math.pow(base, D)) % Math.pow(base, D);
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('校验：' + ta.d + ' · (数码值) ≡ ' + ((ta.n % Math.pow(base, D)) + Math.pow(base, D)) % Math.pow(base, D) + ' (mod ' + base + '^' + D + ') ' + (check === 0 ? '✓' : '✗'), pad, y0 + 2 * rowH + 4);
     }
     // distance section
     const dy = y0 + 2 * rowH + 40;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     p.text('超度量距离：|A−B|_p', pad, dy);
     if (dA && dB) {
@@ -176,12 +176,12 @@ const sketch = (p) => {
       p.fill('#ffd33d');
       p.textSize(13);
       p.text('共享前缀 ' + pre + ' 位 ⟹ |' + ta.label + ' − ' + tb.label + '|_p = p^{−' + pre + '} = ' + dist.toExponential(2), pad, dy + 26);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('例：|−1 − 2/3|₂ = |−5/3|₂：v₂(−5/3)=0 ⟹ 距离 = 2⁻⁰ = 1（首位就不同，共享 0 位）', pad, dy + 50);
       // draw tree prefix visualization: horizontal row of shared vs split
       const ty = dy + 84;
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.textSize(11);
       p.text('树视角：前 ' + pre + ' 层共享（绿）、第 ' + (pre + 1) + ' 层分叉（橙）', pad, ty);
       const x0 = pad + 320;
@@ -192,7 +192,7 @@ const sketch = (p) => {
         p.rect(x0 + k * 22, ty + 10, 18, 18, 3);
       }
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('|A−B|_p = p^{−共享长}：共享越多越"近"', pad, dy + 124);
     } else {
@@ -200,7 +200,7 @@ const sketch = (p) => {
       p.text('（A 或 B 不在 ℤ_p——选分母不含 p 的数）', pad, dy + 24);
     }
     // takeaway
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('实数看"小数点后共享几位"；p-adic 看"左边低位共享几位"——同一串数码的镜像。', pad, 520);
     p.fill('#f7c948');

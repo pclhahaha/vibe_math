@@ -52,7 +52,7 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:10px;align-items:center;margin:6px 2px;flex-wrap:wrap';
     const mk = (label, id, mx) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8f8c84';
       wrap.textContent = label;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -75,14 +75,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '方形鼓 (0,π)² 的驻波模式 φ=sin(mx)sin(ny)，谱值 λ=m²+n²。红 = 正、蓝 = 负、暗 = 节线。右侧给出谱序、Courant 节域检查与谱表。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const x0 = 30;
     const y0 = 40;
     const cell = SIZE / N;
@@ -110,7 +110,7 @@ const sketch = (p) => {
       }
     }
     // boundary
-    p.stroke('#c9d1d9');
+    p.stroke('#d8d5cf');
     p.strokeWeight(2);
     p.noFill();
     p.rect(x0 - 1, y0 - 1, SIZE + 2, SIZE + 2);
@@ -119,37 +119,37 @@ const sketch = (p) => {
     const ix = x0 + SIZE + 24;
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.text(`模式 (m,n) = (${m}, ${n})`, ix, 40);
     p.fill('#ffd33d');
     p.textSize(15);
     p.text(`λ = m²+n² = ${lam}`, ix, 64);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text(`频率比 √(λ/λ₁₁) = √(${lam}/2) = ${Math.sqrt(lam / 2).toFixed(3)}`, ix, 90);
     const domains = m * n;
     const k = idxOf(m, n);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.text(`节域数 = m·n = ${domains}`, ix, 116);
     p.text(`谱序 k = ${k}`, ix, 138);
     const ok = domains <= k;
     p.fill(ok ? '#3fb950' : '#f85149');
     p.text(ok ? `✓ Courant：节域 ${domains} ≤ k=${k}` : '✗ Courant 检查失败？', ix, 160);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text(m !== n ? `简并伙伴：(${n}, ${m}) 同谱 λ=${lam}` : '（m=n：无旋转简并伙伴）', ix, 186);
 
     // spectrum table
     const rows = spectrumRows(8);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('谱表（m,n ≤ 8 的不同值）', ix, 230);
     p.textSize(11);
     let yy = 252;
     for (const [val, mult] of rows) {
       const hi = val === lam;
-      p.fill(hi ? '#ffd33d' : '#8b949e');
+      p.fill(hi ? '#ffd33d' : '#8f8c84');
       p.text(`λ=${val}${mult > 1 ? ' ×' + mult : ''}`, ix + (yy % 2 ? 0 : 0), yy);
       if (hi) {
         p.fill('#ffd33d');
@@ -160,7 +160,7 @@ const sketch = (p) => {
     }
 
     // Weyl note
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Weyl 律：N(λ) ≈ (Area/4π)·λ = (π/4)·λ（Area=π²）', x0, y0 + SIZE + 16);

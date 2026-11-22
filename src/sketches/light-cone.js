@@ -20,7 +20,7 @@ const sketch = (p) => {
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const label = document.createElement('span');
-    label.style.cssText = 'font-size:0.8em;color:#8b949e';
+    label.style.cssText = 'font-size:0.8em;color:#8f8c84';
     label.textContent = 'v/c:';
     slRow.appendChild(label);
     const sl = document.createElement('input');
@@ -46,7 +46,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     const gamma = 1 / Math.sqrt(1 - v * v);
 
@@ -69,7 +69,7 @@ const sketch = (p) => {
       p.stroke('#ffd33d'); p.strokeWeight(2); p.noFill();
       p.line(0, wx > 0 ? -220 : 220, wx, wy);
       p.fill('#ffd33d'); p.noStroke(); p.circle(wx, wy, 12);
-      p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+      p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
 
       const properTau = Math.sqrt(Math.max(0, wy * wy - wx * wx));
       const propLabel = properTau / p.max(wy, 1);
@@ -81,7 +81,7 @@ const sketch = (p) => {
     }
 
     // Invariant hyperbola
-    p.stroke('#484f58'); p.strokeWeight(1.5);
+    p.stroke('#5c5952'); p.strokeWeight(1.5);
     p.noFill();
     p.beginShape();
     for (let t = -80; t <= 80; t += 2) {
@@ -103,13 +103,13 @@ const sketch = (p) => {
     // Axes
     p.stroke('#555'); p.strokeWeight(1);
     p.line(-250, 0, 250, 0); p.line(0, -230, 0, 230);
-    p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
     p.text('x', 245, 10); p.text('ct', 10, -225);
 
     // Slider info
     p.fill('#58a6ff');
     p.text('v=' + v.toFixed(2) + 'c  γ=' + gamma.toFixed(2), -220, -190);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Drag yellow point in future cone to explore', -220, -168);
     p.text('proper time  |  Dashed curves = invariant hyperbolas', -220, -150);
   };

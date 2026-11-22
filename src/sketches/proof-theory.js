@@ -57,9 +57,9 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = ex.name;
       btn.style.cssText =
-        'background:#161b22;color:' +
-        (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.8em';
+        'background:#1f1f25;color:' +
+        (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.8em';
       btn.addEventListener('click', () => {
         step = i;
         proofStep = 0;
@@ -90,13 +90,13 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (pulse > 0) pulse -= 0.02;
     const ex = examples[step];
     const cx = p.width / 2;
 
     const yProp = 55;
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#58a6ff');
     p.strokeWeight(2);
     p.rect(cx - 220, yProp, 440, 50, 8);
@@ -105,7 +105,7 @@ const sketch = (p) => {
     p.textSize(14);
     p.textAlign(p.CENTER, p.CENTER);
     p.text('Proposition:  ' + ex.prop, cx, yProp + 16);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('(= Type)', cx, yProp + 38);
 
@@ -114,7 +114,7 @@ const sketch = (p) => {
     p.line(cx - 60, yProp + 52, cx - 60, yProp + 82);
 
     const yProof = 130;
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#f78166');
     p.strokeWeight(2);
     p.rect(20, yProof, 220, 120, 8);
@@ -125,7 +125,7 @@ const sketch = (p) => {
 
     if (step === 0) {
       if (proofStep === 0) {
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(13);
         p.text('Click proof tree →', 40, yProof + 40);
         p.text('to build step-by-step', 40, yProof + 60);
@@ -134,13 +134,13 @@ const sketch = (p) => {
           p.fill(i === proofStep - 1 ? '#ffd33d' : '#f78166');
           p.text(constProofSteps[i][0], 30, yProof + 10 + i * 22);
         }
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.text(constProofSteps[proofStep - 1][1], 30, yProof + 6 + (proofStep - 1) * 22 + 16);
       }
     } else if (step === 1) {
       if (proofStep === 0) {
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(13);
         p.text('Click proof tree →', 40, yProof + 40);
         p.text('to build step-by-step', 40, yProof + 60);
@@ -149,7 +149,7 @@ const sketch = (p) => {
           p.fill(i === proofStep - 1 ? '#ffd33d' : '#f78166');
           p.text(sCombProofSteps[i][0], 30, yProof + 10 + i * 11);
         }
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.text(sCombProofSteps[proofStep - 1][1], 30, yProof + 4 + (proofStep - 1) * 11 + 9);
       }
@@ -161,7 +161,7 @@ const sketch = (p) => {
         p.text('  A', 30, yProof + 50);
         p.text('─────── →I', 30, yProof + 70);
         p.text('¬¬A → A (classical!)', 30, yProof + 90);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.text('Click for cut elimination', 30, yProof + 108);
       } else if (cutStep === 1) {
@@ -203,7 +203,7 @@ const sketch = (p) => {
     p.line(100, arrY + 30, 280, arrY + 30);
     p.line(280, arrY + 30, 280, arrY + 50);
 
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#7ee787');
     p.strokeWeight(2);
     p.rect(260, yProof + 50, 220, 70, 8);
@@ -212,11 +212,11 @@ const sketch = (p) => {
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('λ-term (= Program)', 270, yProof + 58);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.text(ex.term, 270, yProof + 80);
 
     const bridgeY = 300;
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#ffd33d');
     p.strokeWeight(2);
     p.rect(cx - 240, bridgeY, 480, 100, 8);
@@ -226,7 +226,7 @@ const sketch = (p) => {
     p.textAlign(p.CENTER, p.TOP);
     p.text('Curry-Howard Isomorphism', cx, bridgeY + 10);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     const table = [
       ['Proposition            ↔  Type', '#58a6ff'],

@@ -89,14 +89,14 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = pr.name;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
       b.addEventListener('click', () => loadPreset(key));
       ctrl.appendChild(b);
     });
     const reset = document.createElement('button');
     reset.textContent = '↺ 重置';
     reset.style.cssText =
-      'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+      'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
     reset.addEventListener('click', () => {
       trail = null;
       if (statusEl) statusEl.textContent = '已重置。点击任意一条边开始走。';
@@ -105,7 +105,7 @@ const sketch = (p) => {
     const solve = document.createElement('button');
     solve.textContent = '⚡ 自动求解（Hierholzer）';
     solve.style.cssText =
-      'background:#161b22;color:#3fb950;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+      'background:#1f1f25;color:#3fb950;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
     solve.addEventListener('click', () => {
       autoSolve();
     });
@@ -113,7 +113,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     statusEl = document.createElement('p');
-    statusEl.style.cssText = 'color:#8b949e;font-size:0.78em;line-height:1.5;margin:4px 2px 0;max-width:520px';
+    statusEl.style.cssText = 'color:#8f8c84;font-size:0.78em;line-height:1.5;margin:4px 2px 0;max-width:520px';
     statusEl.textContent = '点击任意一条边开始走；之后每次点击必须接着当前顶点。绿色 = 已走。';
     document.querySelector('.sketch-col')?.appendChild(statusEl);
 
@@ -239,7 +239,7 @@ const sketch = (p) => {
 
   // ---------- draw ----------
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.stroke('#141920');
     p.strokeWeight(0.4);
     for (let i = 0; i < p.width; i += 30) {
@@ -258,7 +258,7 @@ const sketch = (p) => {
         p.stroke('#3fb950');
         p.strokeWeight(3.4);
       } else if (hoverEdge === e) {
-        p.stroke('#8b949e');
+        p.stroke('#8f8c84');
         p.strokeWeight(2.8);
       } else {
         p.stroke('#2d333b');
@@ -278,7 +278,7 @@ const sketch = (p) => {
       p.fill(odd ? '#f78166' : '#58a6ff');
       p.noStroke();
       p.circle(v.x, v.y, 34);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(15);
       p.textAlign(p.CENTER, p.CENTER);
       p.textStyle(p.BOLD);
@@ -301,7 +301,7 @@ const sketch = (p) => {
 
     // degree readout
     const odds = oddIds();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text(

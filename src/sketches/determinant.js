@@ -20,7 +20,7 @@ const sketch = (p) => {
     slRow.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:4px 0';
     [['a', 2], ['b', 0.5], ['c', 0.3], ['d', 1.5]].forEach(([name, val]) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'font-size:0.78em;color:#8f8c84';
       wrap.textContent = name + ':';
       const sp = document.createElement('span');
       sp.style.color = '#58a6ff';
@@ -76,7 +76,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);
     const sc = 50;

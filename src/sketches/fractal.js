@@ -67,7 +67,7 @@ const sketch = (p) => {
     slWrap.style.cssText = 'display:flex;align-items:center;gap:6px;margin:4px 0';
     const slLabel = document.createElement('span');
     slLabel.textContent = 'Zoom:';
-    slLabel.style.cssText = 'color:#8b949e;font-size:0.78em';
+    slLabel.style.cssText = 'color:#8f8c84;font-size:0.78em';
     slWrap.appendChild(slLabel);
     const sl = document.createElement('input');
     sl.type = 'range';
@@ -91,7 +91,7 @@ const sketch = (p) => {
     const resetBtn = document.createElement('button');
     resetBtn.textContent = '重置';
     resetBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:6px;cursor:pointer;margin:0 4px;font-size:0.78em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 12px;border-radius:6px;cursor:pointer;margin:0 4px;font-size:0.78em';
     resetBtn.addEventListener('click', () => {
       cx = -0.5; cy = 0; zoom = 1.2;
       sl.value = '1.2';
@@ -109,14 +109,14 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // If computed, draw the cached graphic buffer
     if (graphicBuffer && !needsRedraw) {
       p.image(graphicBuffer, 0, 0);
     } else if (needsRedraw) {
       // While computing, show a text indicator
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(14);
       p.textAlign(p.CENTER, p.CENTER);
       p.text('Computing...', p.width / 2, p.height / 2);
@@ -124,7 +124,7 @@ const sketch = (p) => {
 
     // Zoom level indicator
     const magLevel = Math.log2(1.2 / zoom).toFixed(1);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('滚轮=缩放  |  拖动=平移', 10, 8);

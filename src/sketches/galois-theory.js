@@ -42,7 +42,7 @@ const s = (p) => {
     document.querySelector('.sketch-col')?.appendChild(sl);
 
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.85em';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.85em';
     lbl.textContent = ' degree n=' + n;
     lbl.id = 'galois-n-label';
     document.querySelector('.sketch-col')?.appendChild(lbl);
@@ -52,7 +52,7 @@ const s = (p) => {
     });
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Click left tower → build extensions | Click cycle nodes → automorphism | Drag root circle → rotate';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -110,7 +110,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!dragging) autoAngle += 0.003;
 
     // --- Field extension tower (top-left) ---
@@ -121,16 +121,16 @@ const s = (p) => {
     for (let i = 0; i <= extensionLayers; i++) {
       const y = i * 48;
       const active = i < extensionLayers || i === extensionLayers;
-      p.fill('#161b22');
-      p.stroke(active ? '#58a6ff' : '#30363d');
+      p.fill('#1f1f25');
+      p.stroke(active ? '#58a6ff' : '#3a3a45');
       p.strokeWeight(active ? 2.5 : 1);
       p.rect(0, y, 135, 36, 4);
-      p.fill(active ? '#58a6ff' : '#8b949e');
+      p.fill(active ? '#58a6ff' : '#8f8c84');
       p.textSize(11);
       p.textAlign(p.LEFT, p.CENTER);
       p.text(towerLabels[i], 8, y + 18);
       if (active) {
-        p.fill('#c9d1d9');
+        p.fill('#d8d5cf');
         p.textSize(11);
         p.textAlign(p.RIGHT, p.CENTER);
         p.text('[' + towerDegrees[i] + ']', 128, y + 18);
@@ -185,7 +185,7 @@ const s = (p) => {
       p.fill(isSel ? '#f78166' : '#58a6ff');
       p.noStroke();
       p.circle(x, y, isSel ? 16 : 10);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(11);
       p.textAlign(p.CENTER);
       p.text('ζ' + (i === 0 ? '₀' : i), x, y - 14);
@@ -198,7 +198,7 @@ const s = (p) => {
 
     // Connecting lines
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.8);
     for (let i = 0; i < n; i++) {
       for (let j = i + 1; j < n; j++) {
@@ -215,14 +215,14 @@ const s = (p) => {
     const g = n - 1;
     const cycR = 40;
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.CENTER, p.BOTTOM);
     p.text('Galois group: C' + g, 0, -50);
 
     // Draw cycle nodes
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1.5);
     p.beginShape();
     for (let i = 0; i <= g; i++) {
@@ -253,7 +253,7 @@ const s = (p) => {
       p.fill(isHL ? '#f78166' : '#58a6ff');
       p.noStroke();
       p.circle(x, y, isHL ? 14 : 9);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(11);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(i + 1, x, y + 1);

@@ -9,10 +9,10 @@ let nums=[],marked={},n=2;
 let info;
 p.setup=()=>{
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));p.createCanvas(500,400).parent('p5canvas');info=sketchInfo();for(let i=2;i<=99;i++)nums.push(i);
-const btn=document.createElement('button');btn.textContent='重置';btn.style.cssText='background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:4px;cursor:pointer;margin:4px';btn.addEventListener('click',()=>{n=2;marked={};});document.querySelector('.sketch-col')?.appendChild(btn);};
-p.draw=()=>{p.background('#0d1117');const cols=10,cw=48,ch=36;
+const btn=document.createElement('button');btn.textContent='重置';btn.style.cssText='background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 12px;border-radius:4px;cursor:pointer;margin:4px';btn.addEventListener('click',()=>{n=2;marked={};});document.querySelector('.sketch-col')?.appendChild(btn);};
+p.draw=()=>{p.background('#16161a');const cols=10,cw=48,ch=36;
 for(const num of nums){const col=(num-2)%cols,row=Math.floor((num-2)/cols),x=5+col*cw,y=5+row*ch;
-if(num===n&&!marked[num]){p.fill('#58a6ff');p.noStroke();p.rect(x,y,cw-3,ch-3,4);p.fill('#0d1117');p.textSize(14);p.textAlign(p.CENTER,p.CENTER);p.text(num,x+cw/2,y+ch/2);}
-else{p.fill(marked[num]?'#30363d':'#161b22');p.noStroke();p.rect(x,y,cw-3,ch-3,4);p.fill(marked[num]?'#555':'#c9d1d9');p.textSize(13);p.textAlign(p.CENTER,p.CENTER);p.text(num,x+cw/2,y+ch/2);}}
+if(num===n&&!marked[num]){p.fill('#58a6ff');p.noStroke();p.rect(x,y,cw-3,ch-3,4);p.fill('#16161a');p.textSize(14);p.textAlign(p.CENTER,p.CENTER);p.text(num,x+cw/2,y+ch/2);}
+else{p.fill(marked[num]?'#3a3a45':'#1f1f25');p.noStroke();p.rect(x,y,cw-3,ch-3,4);p.fill(marked[num]?'#555':'#d8d5cf');p.textSize(13);p.textAlign(p.CENTER,p.CENTER);p.text(num,x+cw/2,y+ch/2);}}
 if(p.frameCount%30===0&&n<=99){if(!marked[n]){for(let m=n*n;m<=99;m+=n)marked[m]=true;}n++;while(n<=99&&marked[n])n++;}
-p.fill('#8b949e');p.textSize(14);p.textAlign(p.LEFT,p.TOP);info.set('埃拉托斯特尼筛法（公元前 3 世纪）  ·  当前素数 p = '+Math.min(n,99)+'  ·  已划去 '+Object.keys(marked).length+' 个合数');};};new p5(sketch);
+p.fill('#8f8c84');p.textSize(14);p.textAlign(p.LEFT,p.TOP);info.set('埃拉托斯特尼筛法（公元前 3 世纪）  ·  当前素数 p = '+Math.min(n,99)+'  ·  已划去 '+Object.keys(marked).length+' 个合数');};};new p5(sketch);

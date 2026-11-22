@@ -21,7 +21,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '0.1'; sl.max = '0.95'; sl.step = '0.01'; sl.value = '0.8';
     sl.style.cssText = 'width:120px;accent-color:#58a6ff;margin:4px 6px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lbl.textContent = 'hole size: 0.80';
     sl.addEventListener('input', () => { sigma = parseFloat(sl.value); lbl.textContent = 'hole size: ' + sigma.toFixed(2); });
     document.querySelector('.sketch-col')?.appendChild(sl);
@@ -29,7 +29,7 @@ const sketch = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = '显示延拓';
-    btn.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+    btn.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     btn.addEventListener('click', () => { showExtend = !showExtend; extendAnim = 0; });
     document.querySelector('.sketch-col')?.appendChild(btn);
   };
@@ -54,7 +54,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     if (showExtend && extendAnim < 1) extendAnim += 0.02;
 
@@ -85,11 +85,11 @@ const sketch = (p) => {
     p.textAlign(p.CENTER, p.CENTER);
     p.text('1/z', 0, 0);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.CENTER, p.TOP);
     p.text('C¹: Hole blocks extension', 0, R / 2 + 14);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('f = 1/z cannot extend through 0', 0, R / 2 + 34);
 
@@ -129,16 +129,16 @@ const sketch = (p) => {
       p.text('extends!', 0, -holeR - 20);
     }
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.CENTER, p.TOP);
     p.text('Cⁿ (n≥2): Hole filled!', 0, R / 2 + 14);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text("Hartogs: codim ≥ 2 singularities removable", 0, R / 2 + 34);
     p.pop();
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     p.text('Holomorphic f on Ω\\K extends to Ω when n ≥ 2', 0, p.height / 2 - 12);

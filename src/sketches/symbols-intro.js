@@ -54,24 +54,24 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     for (let i = 0; i < SYMS.length; i++) {
       const { x, y, w, h } = cellRect(i);
       const isSel = i === sel;
 
-      p.stroke(isSel ? '#58a6ff' : '#21262d');
+      p.stroke(isSel ? '#58a6ff' : '#2e2e37');
       p.strokeWeight(isSel ? 2 : 1);
-      p.fill(isSel ? '#1a2332' : '#161b22');
+      p.fill(isSel ? '#26262e' : '#1f1f25');
       p.rect(x, y, w, h, 8);
 
       p.noStroke();
-      p.fill(isSel ? '#79c0ff' : '#c9d1d9');
+      p.fill(isSel ? '#79c0ff' : '#d8d5cf');
       p.textAlign(p.LEFT, p.CENTER);
       p.textSize(27);
       p.text(SYMS[i].s, x + 13, y + h / 2 - 2);
 
-      p.fill(isSel ? '#8b949e' : '#6e7681');
+      p.fill(isSel ? '#8f8c84' : '#7a7770');
       p.textSize(11);
       p.text(SYMS[i].read, x + 52, y + h / 2 - 2);
     }

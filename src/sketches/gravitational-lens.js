@@ -17,18 +17,18 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '0.1'; sl.max = '3'; sl.step = '0.1'; sl.value = '1';
     sl.style.cssText = 'width:200px;accent-color:#58a6ff;margin:4px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.75em;margin:0 8px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.75em;margin:0 8px';
     lbl.textContent = 'M=1.0';
     sl.addEventListener('input', () => { M = parseFloat(sl.value); lbl.textContent = 'M=' + M.toFixed(1); });
     col?.appendChild(sl); col?.appendChild(lbl);
     const toggle = document.createElement('button');
     toggle.textContent = '切换爱因斯坦环';
-    toggle.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    toggle.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     toggle.addEventListener('click', () => { showRing = !showRing; });
     col?.appendChild(toggle);
   };
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2 + mx, p.height / 2 + my);
 
     const nRays = 9;
@@ -68,7 +68,7 @@ const sketch = (p) => {
     p.text('DRAG', 0, -22);
 
     p.translate(-p.width / 2 - mx, -p.height / 2 - my);
-    p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT);
+    p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT);
     p.text('Mass M=' + M.toFixed(1) + '  α=4GM/c²b', 20, 20);
     p.text('Click rays to trace | Drag mass | Ring shows θ_E', 20, 42);
     p.text('Einstein 1919: Eddington measured 1.75 arcsec at eclipse', 20, 62);

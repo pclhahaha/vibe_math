@@ -66,21 +66,21 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
     ctrl.appendChild(mk('🎻 U(1) 谐波合成（Peter–Weyl）', () => { mode = 'u1'; }, '#58a6ff'));
     ctrl.appendChild(mk('🧲 SU(2) CG 分解', () => { mode = 'cg'; }, '#f7c948'));
-    ctrl.appendChild(mk('方波', () => { wave = 'square'; }, '#8b949e'));
-    ctrl.appendChild(mk('锯齿', () => { wave = 'saw'; }, '#8b949e'));
+    ctrl.appendChild(mk('方波', () => { wave = 'square'; }, '#8f8c84'));
+    ctrl.appendChild(mk('锯齿', () => { wave = 'saw'; }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -99,14 +99,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '模式 ①：圆群 S¹ 的 Peter–Weyl = 傅里叶级数——部分和逼近方波/锯齿（吉布斯过冲 9%），能量条 = Parseval。模式 ②：SU(2) 张量积 CG 分解：维数核对 (2j₁+1)(2j₂+1)=Σ(2j+1)；½⊗½=0⊕1 即单重态+三重态。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     if (mode === 'u1') {
       const px0 = 70;
@@ -116,10 +116,10 @@ const sketch = (p) => {
       const Y = (v) => py0 + ph / 2 - v * (ph / 2 - 20);
       const X = (t) => px0 + ((t + Math.PI) / (2 * Math.PI)) * pw;
       p.noStroke();
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.text('U(1) = S¹：L²(S¹) 的 Peter–Weyl 基 {e^{ikθ}}，部分和 k≤K=' + K, px0 - 30, 16);
-      p.stroke('#8b949e');
+      p.stroke('#8f8c84');
       p.strokeWeight(1);
       p.line(px0, Y(0), px0 + pw, Y(0));
       // target
@@ -142,7 +142,7 @@ const sketch = (p) => {
       }
       p.endShape();
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('灰 = 目标，黄 = 部分和（吉布斯过冲 ≈9%）', px0, py0 + ph + 16);
       // energy
@@ -160,10 +160,10 @@ const sketch = (p) => {
       }
       const frac = e2 / etot;
       p.noStroke();
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(12.5);
       p.text('Parseval：捕获能量 = ' + (frac * 100).toFixed(1) + '%（=Σ|c_k|²/‖f‖²）', px0, py0 + ph + 42);
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
       const bx = px0;
       const by = py0 + ph + 66;
@@ -171,7 +171,7 @@ const sketch = (p) => {
       p.noStroke();
       p.fill('#3fb950');
       p.rect(bx, by, Math.max(1, frac * 300), 12);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11);
       p.text('部分能量', bx + 306, by);
     } else {
@@ -181,7 +181,7 @@ const sketch = (p) => {
       const J1 = 2 * j1 + 1;
       const J2 = 2 * j2 + 1;
       p.noStroke();
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(15);
       p.text('SU(2)：V_{j₁} ⊗ V_{j₂} 的 CG 分解（j₁=' + j1 + '，j₂=' + j2 + '）', px0 - 30, 30);
       const outs = [];
@@ -195,21 +195,21 @@ const sketch = (p) => {
         p.noStroke();
         p.fill(j === 0 ? '#f778ba' : '#58a6ff');
         p.rect(x, py0 + 60, w, 90);
-        p.fill('#c9d1d9');
+        p.fill('#d8d5cf');
         p.textSize(11.5);
         p.text('j=' + j, x + w / 2 - 10, py0 + 60 + 96);
         p.text('(' + (2 * j + 1) + ')', x + w / 2 - 8, py0 + 60 + 112);
         x += w + 16;
       }
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(13);
       p.text('分解：' + outs.map((j) => 'V_' + j + (outs.length > 1 && j !== outs[outs.length - 1] ? ' ⊕ ' : '')).join(''), px0 - 30, py0 + 200);
       p.fill('#ffd33d');
       p.text('维数核对：(' + J1 + ')·(' + J2 + ') = ' + prod + ' = ' + sum + ' ✓', px0 - 30, py0 + 224);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('j₁=j₂=½ ⟹ 单重态(0)+三重态(1)：两电子自旋的对称/反对称。', px0 - 30, py0 + 252);
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.textSize(11);
       p.text('提示：把 j₁、j₂ 滑到 0.5/0.5、1/0.5、1/1 看维数 4=1+3、6=2+4、9=1+3+5。', px0 - 30, py0 + 274);
     }

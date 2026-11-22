@@ -89,7 +89,7 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = lab;
       btn.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       btn.addEventListener('click', () => {
         setAB(aa, bb);
         P = Q = null;
@@ -99,14 +99,14 @@ const sketch = (p) => {
     ctrl.appendChild(document.createTextNode('  '));
     const pk = document.createElement('button');
     pk.textContent = '▸ 放置 P';
-    pk.style.cssText = 'background:#161b22;color:#f78166;border:1px solid #f78166;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+    pk.style.cssText = 'background:#1f1f25;color:#f78166;border:1px solid #f78166;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
     const qk = document.createElement('button');
     qk.textContent = '▸ 放置 Q';
-    qk.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #58a6ff;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+    qk.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #58a6ff;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
     const setTarget = (t) => {
       target = t;
-      pk.style.borderColor = target === 'P' ? '#f78166' : '#30363d';
-      qk.style.borderColor = target === 'Q' ? '#58a6ff' : '#30363d';
+      pk.style.borderColor = target === 'P' ? '#f78166' : '#3a3a45';
+      qk.style.borderColor = target === 'Q' ? '#58a6ff' : '#3a3a45';
     };
     pk.addEventListener('click', () => setTarget('P'));
     qk.addEventListener('click', () => setTarget('Q'));
@@ -114,7 +114,7 @@ const sketch = (p) => {
     ctrl.appendChild(qk);
     const clr = document.createElement('button');
     clr.textContent = '✕ 清除点';
-    clr.style.cssText = 'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+    clr.style.cssText = 'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
     clr.addEventListener('click', () => {
       P = Q = null;
     });
@@ -126,7 +126,7 @@ const sketch = (p) => {
     slRow.style.cssText = 'display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     [['a', 'a', -3, 3], ['b', 'b', -3, 3]].forEach(([id, lab, mn, mx]) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8f8c84';
       wrap.textContent = lab + '=';
       const val = document.createElement('span');
       val.id = 'v' + id;
@@ -155,7 +155,7 @@ const sketch = (p) => {
     setAB(a, b);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '先点"放置 P / Q"再在曲线上点击取点；程序自动完成弦切法：连线找第三交点 R，翻折得 P+Q=−R。试试把 P、Q 放同一处（倍点）或关于 x 轴对称的位置（和为 O）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -183,7 +183,7 @@ const sketch = (p) => {
 
   // ---------- drawing ----------
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // grid + axes
     p.stroke('#1a1f2b');
@@ -194,11 +194,11 @@ const sketch = (p) => {
     for (let gy = -5; gy <= 5; gy++) {
       p.line(sx(XMIN), sy(gy), sx(XMAX), sy(gy));
     }
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(sx(XMIN), sy(0), sx(XMAX), sy(0));
     p.line(sx(0), sy(YMAX), sx(0), sy(-YMAX));
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     for (let gx = -4; gx <= 4; gx++) {
@@ -207,7 +207,7 @@ const sketch = (p) => {
     }
 
     // the curve y^2 = f(x)
-    const curveCol = singular() ? '#8b949e' : '#58a6ff';
+    const curveCol = singular() ? '#8f8c84' : '#58a6ff';
     const step = (XMAX - XMIN) / 640;
     for (const sign of [1, -1]) {
       p.stroke(curveCol);
@@ -255,21 +255,21 @@ const sketch = (p) => {
       p.noStroke();
       p.fill(col);
       p.circle(sx(pt.x), sy(pt.y), r * 2);
-      p.fill(lcol || '#0d1117');
+      p.fill(lcol || '#16161a');
       p.textSize(11);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(label, sx(pt.x), sy(pt.y) + 0.6);
     };
-    dot(P, '#f78166', 9, 'P', '#0d1117');
-    dot(Q, '#58a6ff', 9, 'Q', '#0d1117');
+    dot(P, '#f78166', 9, 'P', '#16161a');
+    dot(Q, '#58a6ff', 9, 'Q', '#16161a');
     if (sum && !sum.o) {
-      dot({ x: sum.x3, y: sum.m * (sum.x3 - P.x) + (P.y - sum.m * P.x) }, '#484f58', 6, 'R');
-      dot({ x: sum.x, y: sum.y }, '#3fb950', 11, 'P+Q', '#0d1117');
+      dot({ x: sum.x3, y: sum.m * (sum.x3 - P.x) + (P.y - sum.m * P.x) }, '#5c5952', 6, 'R');
+      dot({ x: sum.x, y: sum.y }, '#3fb950', 11, 'P+Q', '#16161a');
     }
 
     // readouts
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(`E: y² = x³ + ${a.toFixed(2)}x + ${b.toFixed(2)}`, 14, 8);
@@ -286,7 +286,7 @@ const sketch = (p) => {
       sumTxt
     );
     p.textAlign(p.RIGHT, p.TOP);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.text('O（无穷远点）↑', p.width - 16, 30);
     p.textAlign(p.LEFT, p.TOP);

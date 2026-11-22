@@ -65,7 +65,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = SRC[k].name;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
       b.addEventListener('click', () => {
         src = k;
         run();
@@ -77,7 +77,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.76em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.76em';
     lab.textContent = '每个均值含多少样本 n：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -101,7 +101,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '每次画 4000 个"样本均值"：每个均值 = n 个独立样本的平均，标准化后画直方图。黄区 = 标准正态 N(0,1)。n 增大时任何"方差有限"的分布都向钟形收敛；柯西是反例。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -110,7 +110,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const R = SRC[src].R;
     const binR = (2 * R) / BINS;
     const left = 46;
@@ -125,12 +125,12 @@ const sketch = (p) => {
     const toY = (d) => p.map(d, 0, maxD, top + H, top);
 
     // axes + ticks
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(left, top + H, left + W, top + H);
     p.line(toX(0), top + H, toX(0), top);
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('0', toX(0) - 14, top + H + 3);
@@ -139,7 +139,7 @@ const sketch = (p) => {
       p.strokeWeight(0.6);
       p.line(toX(tick), top + H, toX(tick), top + H + 5);
       p.noStroke();
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.text(String(tick), toX(tick) - 6, top + H + 6);
     }
 
@@ -172,7 +172,7 @@ const sketch = (p) => {
     // readouts
     const ty = top + H + 30;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(
@@ -200,7 +200,7 @@ const sketch = (p) => {
         left,
         ty + 22
       );
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.text(
         n >= 64
           ? '✓ 直方图已贴合钟形：这就是中心极限定理。'

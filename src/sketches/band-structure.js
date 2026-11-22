@@ -32,7 +32,7 @@ const s = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = '1D Chain';
-    btn.style.cssText = 'background:#161b22;color:#c9d1d9;border:1px solid #30363d;padding:4px 8px;border-radius:4px;margin:4px;cursor:pointer';
+    btn.style.cssText = 'background:#1f1f25;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 8px;border-radius:4px;margin:4px;cursor:pointer';
     btn.addEventListener('click', () => {
       latticeType = latticeType === '1d' ? '2d' : '1d';
       btn.textContent = latticeType === '1d' ? '1D Chain' : 'Square Lattice';
@@ -55,7 +55,7 @@ const s = (p) => {
         const val = Math.cos(kx) + Math.cos(ky);
         const E = -2 * t * val;
         const norm = p.constrain(p.map(E, -4 * t, 4 * t, 0, 1), 0, 1);
-        pg.fill(p.lerpColor(p.color('#0d1117'), p.color('#58a6ff'), norm));
+        pg.fill(p.lerpColor(p.color('#16161a'), p.color('#58a6ff'), norm));
         pg.noStroke();
         pg.rect(ix * cw, iy * ch, cw + 1, ch + 1);
       }
@@ -75,7 +75,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (latticeType === '1d') draw1D();
     else draw2D();
@@ -86,16 +86,16 @@ const s = (p) => {
     const w = p.width - 90, h = p.height - 120;
     p.translate(ox, oy);
 
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.noFill();
     p.rect(0, 0, w, h);
 
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.5);
     p.line(0, h / 2, w, h / 2);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.textAlign(p.CENTER, p.TOP);
     p.text('−π', 8, h / 2 + 4);
@@ -111,7 +111,7 @@ const s = (p) => {
       const offset = 0.5 + b * 0.7;
       const amp = 0.3 * t;
 
-      p.fill(p.lerpColor(p.color(bandColors[b]), p.color('#0d1117'), 0.55));
+      p.fill(p.lerpColor(p.color(bandColors[b]), p.color('#16161a'), 0.55));
       p.noStroke();
       p.beginShape();
       for (let kx = 0; kx <= w; kx += 2) {
@@ -155,7 +155,7 @@ const s = (p) => {
       gaps += ' Δ' + (b + 1) + (b + 2) + '=' + g.toFixed(2);
     }
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('t=' + t.toFixed(2) + ' | 1D tight-binding: E(k) = −2t cos(k) + ε_b', 10, -45);
     p.text('Click to set Fermi level | Band gaps:' + gaps, 10, -25);
@@ -169,12 +169,12 @@ const s = (p) => {
     if (contourDirty) buildContour();
     p.image(pg, 0, 0, sz, sz);
 
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.noFill();
     p.rect(0, 0, sz, sz);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.textAlign(p.CENTER);
     p.text('Γ', -8, sz + 13);
@@ -182,7 +182,7 @@ const s = (p) => {
     p.text('M(π,π)', sz + 12, sz / 2);
     p.textAlign(p.LEFT);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('t=' + t.toFixed(2) + ' | Square lattice: E = −2t[cos(kx) + cos(ky)]', 10, -45);
     info.set(`−π ≤ kx, ky ≤ π　　带宽 = ${(8 * t).toFixed(2)}　· 跃迁积分 t = ${t.toFixed(2)}`);

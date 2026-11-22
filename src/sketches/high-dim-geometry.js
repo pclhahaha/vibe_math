@@ -114,7 +114,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = 'd=' + dd;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', () => {
         setD(dd);
       });
@@ -125,7 +125,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '维度 d（滑杆 ≤600 有蒙特卡洛，更大按钮看解析值）：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -144,7 +144,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '三条定律随 d 增大：① 立方体 1% 壳内的点占比 → 1−(1−2ε)^d；② 球内随机点半径直方图贴向 1（体积贴壳）；③ 两随机向量夹角 → 90°，标准差 ~1/√d。蓝条 = 蒙特卡洛；黄色数字 = 解析预测。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -175,19 +175,19 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const W = p.width;
 
     // ---------- panel 1: cube shell ----------
     const y1 = 16;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('① 立方体 [0,1]^d：点在 1% 表面壳内的占比', 14, y1);
     const cubeAnalytic = 1 - Math.pow(1 - 2 * EPS, d);
     // bar
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(30, y1 + 26, W - 40, y1 + 26);
     p.stroke('#58a6ff');
@@ -198,15 +198,15 @@ const sketch = (p) => {
     p.fill('#ffd33d');
     p.textSize(12);
     p.text('解析：' + (cubeAnalytic * 100).toFixed(2) + '%', W - 230, y1 + 40);
-    p.fill(cubeShell !== null ? '#3fb950' : '#484f58');
+    p.fill(cubeShell !== null ? '#3fb950' : '#5c5952');
     p.text('蒙特卡洛：' + (cubeShell !== null ? (cubeShell * 100).toFixed(2) + '%' : '—（d 太大）'), 30, y1 + 40);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('公式：1−(1−2ε)^d ≈ 1−e^{−2εd}', 30, y1 + 60);
 
     // ---------- panel 2: ball shell ----------
     const y2 = y1 + 96;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('② 单位球：随机点半径分布（贴向 1 ⟹ 体积在壳）', 14, y2);
     if (ballHist.length) {
@@ -215,18 +215,18 @@ const sketch = (p) => {
     p.fill('#ffd33d');
     p.textSize(12);
     p.text('P(r>0.99)：解析 ' + ((1 - Math.pow(0.99, d)) * 100).toFixed(2) + '%', W - 250, y2 + 86);
-    p.fill(ballGT !== null ? '#3fb950' : '#484f58');
+    p.fill(ballGT !== null ? '#3fb950' : '#5c5952');
     p.text('实测 ' + (ballGT !== null ? (ballGT * 100).toFixed(2) + '%' : '—'), W - 250, y2 + 104);
 
     // ---------- panel 3: angle ----------
     const y3 = y2 + 128;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('③ 两个随机向量（高斯方向）的夹角分布 → 90°', 14, y3);
     if (cosHist.length) {
       drawHist(cosHist, 0, Math.PI, 40, y3 + 20, W - 90, 60, '#f778ba');
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('0°', 40, y3 + 86);
     p.text('90°', W / 2 - 12, y3 + 86);
@@ -235,13 +235,13 @@ const sketch = (p) => {
     p.fill('#ffd33d');
     p.textSize(12);
     p.text('理论 σ ≈ π/(2√d) = ' + thStd.toFixed(3), W - 250, y3 + 104);
-    p.fill(cosStd !== null ? '#3fb950' : '#484f58');
+    p.fill(cosStd !== null ? '#3fb950' : '#5c5952');
     p.text('实测 σ = ' + (cosStd !== null ? cosStd.toFixed(3) : '—'), W - 250, y3 + 122);
 
     // ---------- bottom: distance concentration ----------
     const y4 = y3 + 150;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('④ 距离集中：‖x−y‖² ≈ 2d ± O(√d) ⟹ 最近邻相对波动 ~ ' + distRel.toFixed(4), 14, y4);
     p.fill('#f78166');

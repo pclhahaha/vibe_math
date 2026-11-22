@@ -25,7 +25,7 @@ const sketch = (p) => {
     const sphereBtn = document.createElement('button');
     sphereBtn.textContent = 'Sphere (S³)';
     sphereBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
     sphereBtn.addEventListener('click', () => {
       showTorus = !showTorus;
       sphereBtn.textContent = showTorus ? 'Torus (NOT S³)' : 'Sphere (S³)';
@@ -36,7 +36,7 @@ const sketch = (p) => {
     const autoBtn = document.createElement('button');
     autoBtn.textContent = 'Auto: ON';
     autoBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.78em';
     autoBtn.addEventListener('click', () => {
       autoMode = !autoMode;
       autoBtn.textContent = autoMode ? 'Auto: ON' : 'Auto: OFF';
@@ -45,7 +45,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.ambientLight(60, 60, 80);
 
     // Auto mode: animate loop shrinking, tilting
@@ -64,13 +64,13 @@ const sketch = (p) => {
     // Draw the manifold (sphere or torus)
     if (!showTorus) {
       // Sphere with wireframe
-      p.stroke('#21262d');
+      p.stroke('#2e2e37');
       p.strokeWeight(0.4);
       p.noFill();
       p.sphere(150, 32, 18);
 
       // Highlight some meridians/parallels
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(0.6);
       p.push();
       for (let i = 0; i < 6; i++) {
@@ -84,7 +84,7 @@ const sketch = (p) => {
       p.pop();
     } else {
       // Torus
-      p.stroke('#21262d');
+      p.stroke('#2e2e37');
       p.strokeWeight(0.4);
       p.noFill();
       p.torus(100, 30, 40, 20);
@@ -142,7 +142,7 @@ const sketch = (p) => {
     // Info text (2D)
     p.push();
     p.resetMatrix();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     if (showTorus) {

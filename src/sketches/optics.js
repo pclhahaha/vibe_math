@@ -27,8 +27,8 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:' + (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
+        'background:#1f1f25;color:' + (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
       btn.addEventListener('click', () => { mode = i === 0 ? 'interference' : 'refraction'; });
       btnRow.appendChild(btn);
     });
@@ -38,7 +38,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '2'; sl.max = '40'; sl.step = '1'; sl.value = '15';
     sl.style.cssText = 'width:100px;accent-color:#58a6ff;margin:4px 6px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.72em';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.72em';
     lbl.textContent = 'slit sep: 15';
     sl.addEventListener('input', () => {
       slitSep = parseFloat(sl.value); lbl.textContent = 'slit sep: ' + slitSep;
@@ -48,7 +48,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (mode === 'interference') drawInterference();
     else drawRefraction();
   };
@@ -61,7 +61,7 @@ const sketch = (p) => {
     p.noStroke();
     p.circle(-slitSep / 2, -10, 6);
     p.circle(slitSep / 2, -10, 6);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('S₁', -slitSep / 2, 2);
@@ -81,12 +81,12 @@ const sketch = (p) => {
     }
 
     // Screen
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(2);
     p.line(0, 0, 0, h);
 
     // Wavefront arcs
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.6);
     p.noFill();
     for (let r = 30; r < L; r += 12) {
@@ -94,7 +94,7 @@ const sketch = (p) => {
       p.arc(slitSep / 2, -10, r * 2, r * 2, p.PI - p.PI / 3, p.PI + p.PI / 3);
     }
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     p.text('Young Double Slit — Δx = λL/d', 0, h + 8);
@@ -110,7 +110,7 @@ const sketch = (p) => {
     const rayLen = 180;
 
     // Interface
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(2.5);
     p.line(-p.width / 2, 0, p.width / 2, 0);
 
@@ -123,7 +123,7 @@ const sketch = (p) => {
     p.text('n₂ = 1.5 (glass)', -p.width / 2 + 10, 12);
 
     // Normal
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.drawingContext.setLineDash([4, 6]);
     p.line(0, -200, 0, 200);
@@ -171,14 +171,14 @@ const sketch = (p) => {
     p.noStroke();
     p.circle(rpx, rpy, tipR);
     if (!dragging) {
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(10);
       p.textAlign(p.CENTER, p.CENTER);
       p.text('drag', rpx, rpy);
     }
 
     // Formula
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     p.text("Snell's Law: n₁ sin θ₁ = n₂ sin θ₂", 0, p.height / 2 - 50);

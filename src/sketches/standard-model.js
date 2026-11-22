@@ -22,7 +22,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     for (let i = 0; i < groups.length; i++) {
@@ -49,7 +49,7 @@ const s = (p) => {
       }
     }
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.noStroke();
     p.textSize(14);
     p.textAlign(p.CENTER, p.CENTER);
@@ -65,10 +65,10 @@ const s = (p) => {
       p.textSize(12);
       p.textAlign(p.CENTER, p.TOP);
       p.text('═══ ' + g.force + ' Force ═══', 0, groups[2].r / 2 + 72);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(11);
       p.text(g.particles, 0, groups[2].r / 2 + 92);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(10);
       const words = g.detail.split('. ');
       words.forEach((w, j) => {

@@ -68,7 +68,7 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = key;
       btn.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
       btn.addEventListener('click', () => {
         circuit.push(key);
         currentState = applyGate(currentState, g);
@@ -80,7 +80,7 @@ const sketch = (p) => {
     const resetBtn = document.createElement('button');
     resetBtn.textContent = '重置';
     resetBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
     resetBtn.addEventListener('click', () => {
       circuit = [];
       currentState = { theta: 0, phi: 0 };
@@ -90,7 +90,7 @@ const sketch = (p) => {
     const undoBtn = document.createElement('button');
     undoBtn.textContent = '撤销';
     undoBtn.style.cssText =
-      'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
+      'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.82em';
     undoBtn.addEventListener('click', () => {
       if (circuit.length === 0) return;
       circuit.pop();
@@ -104,7 +104,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -117,7 +117,7 @@ const sketch = (p) => {
     p.sphere(R, 20, 12);
 
     // Equator
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1.2);
     p.noFill();
     p.beginShape();
@@ -127,7 +127,7 @@ const sketch = (p) => {
     p.endShape();
 
     // Coordinate axes
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(0.5);
     p.line(-R - 15, 0, 0, R + 15, 0, 0);
     p.line(0, -R - 15, 0, 0, R + 15, 0);
@@ -157,7 +157,7 @@ const sketch = (p) => {
     p.pop();
 
     // |0⟩ and |1⟩ labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(14);
     p.push();
     p.translate(0, -R - 14, 0);
@@ -201,8 +201,8 @@ const sketch = (p) => {
     p.resetMatrix();
 
     // Circuit panel
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(10, 10, 210, 55, 6);
 
@@ -220,7 +220,7 @@ const sketch = (p) => {
       (gateInfo ? `　　${lastGate} = ${gateInfo.name}：${gateInfo.desc}` : '')
     );
 
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10);
     p.text('Build a gate sequence — each gate = Bloch sphere rotation', 14, 88);
     p.pop();

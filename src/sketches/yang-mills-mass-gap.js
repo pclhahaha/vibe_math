@@ -18,7 +18,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:6px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '弦张力 σ（禁闭强度）：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -35,14 +35,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '① 夸克-反夸克势：σ>0 ⟹ V=σR 线性（色通量管，禁闭）；σ=0 ⟹ 库仑 −1/R（自由）。② Wilson 圈：面积律 e^{−σR²}（禁闭，gap>0）vs 周长律 e^{−mR}（无质量传播）。③ 跑动耦合：QCD 渐近自由（高能弱）vs QED（高能强）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const W = p.width;
     const pad = 20;
@@ -50,17 +50,17 @@ const sketch = (p) => {
     // ---------- panel 1: potential ----------
     const y0 = 34;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('① 夸克-反夸克势 V(R)（禁闭 vs 库仑）', pad, 10);
     const bx1 = pad;
     const bw1 = 330;
     const bh1 = 200;
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(bx1, y0, bw1, bh1);
     // confining V = sigma*R (draw in R 0..10, V scaled)
-    p.stroke(sigma > 0.02 ? '#f78166' : '#484f58');
+    p.stroke(sigma > 0.02 ? '#f78166' : '#5c5952');
     p.strokeWeight(2.2);
     for (let i = 1; i < 200; i++) {
       const R1 = (i - 1) / 20;
@@ -86,17 +86,17 @@ const sketch = (p) => {
     p.text('V = σR（线性：色通量管 ⟹ 禁闭）', bx1 + 8, y0 + bh1 - 52);
     p.fill('#58a6ff');
     p.text('V = −1/R（库仑：QED 自由）', bx1 + 8, y0 + bh1 - 32);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('R →', bx1 + bw1 - 26, y0 + bh1 + 4);
     p.text('σ=' + sigma.toFixed(2), bx1 + 8, y0 + 4);
 
     // ---------- panel 2: Wilson loop ----------
     const bx2 = bx1 + bw1 + 46;
     const bw2 = 330;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('② Wilson 圈：−ln⟨W⟩ ~ ?（对数）', bx2, 10);
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(bx2, y0, bw2, bh1);
     // area law: R^2 (times sigma) ; perimeter law: 4R * m
@@ -128,21 +128,21 @@ const sketch = (p) => {
     p.noStroke();
     p.fill('#f78166');
     p.text('面积律 ∝ σR²（禁闭 ⟹ gap>0）', bx2 + 8, y0 + bh1 - 52);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('周长律 ∝ mR（无质量传播子）', bx2 + 8, y0 + bh1 - 32);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('R →', bx2 + bw2 - 26, y0 + bh1 + 4);
 
     // ---------- panel 3: running couplings ----------
     const y3 = y0 + bh1 + 54;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('③ 跑动耦合 α(Q)：QCD vs QED', pad, y3 - 14);
     const bx3 = pad;
     const bw3 = W - 2 * pad;
     const bh3 = 160;
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(bx3, y3, bw3, bh3);
     const XQ = (q) => bx3 + (Math.log10(q) / 5) * (bw3 - 40) + 20;
@@ -168,7 +168,7 @@ const sketch = (p) => {
       p.line(XQ(q1), YQ(a1), XQ(q2), YQ(a2));
     }
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('Q (对数)', bx3 + bw3 - 34, y3 + bh3 + 2);
     p.text('10⁰', bx3 + 10, y3 + bh3 + 2);
@@ -179,7 +179,7 @@ const sketch = (p) => {
     p.text('QED：红外自由（光子无质量）', bx3 + 10, y3 + bh3 - 22);
 
     // bottom note
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('面积律 + 线性势 ⟹ 谱间隙为正：四维 Yang–Mills 质量缺口的物理图像（Jaffe–Witten 千禧年）。', pad, y3 + bh3 + 24);
   };

@@ -19,7 +19,7 @@ const sketch = (p) => {
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const label = document.createElement('span');
-    label.style.cssText = 'font-size:0.8em;color:#8b949e';
+    label.style.cssText = 'font-size:0.8em;color:#8f8c84';
     label.textContent = 'Energy level n:';
     slRow.appendChild(label);
     const sl = document.createElement('input');
@@ -30,7 +30,7 @@ const sketch = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = '切换 量子/经典';
-    btn.style.cssText = 'font-size:0.75em;background:#21262d;color:#8b949e;border:1px solid #30363d;border-radius:4px;padding:2px 8px;cursor:pointer;margin-left:8px';
+    btn.style.cssText = 'font-size:0.75em;background:#2e2e37;color:#8f8c84;border:1px solid #3a3a45;border-radius:4px;padding:2px 8px;cursor:pointer;margin-left:8px';
     btn.addEventListener('click', () => { viewMode = viewMode === 'classical' ? 'quantum' : 'classical'; });
     slRow.appendChild(btn);
 
@@ -60,7 +60,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const margin = 25;
 
     if (viewMode === 'classical') {
@@ -104,7 +104,7 @@ const sketch = (p) => {
         p.text('n=' + i, cx + 140, ey + 4);
       }
 
-      p.noStroke(); p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+      p.noStroke(); p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
       p.text('Classical oscillator — E = ħω(n + ½)  E₀ = ½ħω (zero-point!)', margin, margin - 6);
       p.text('Click energy levels to change n  |  Ball orbits phase space', margin + 120, margin + 14);
 
@@ -153,7 +153,7 @@ const sketch = (p) => {
         p.circle(nodeX, eLineY, 4);
       }
 
-      p.noStroke(); p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+      p.noStroke(); p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
       p.text('Quantum harmonic oscillator — wavefunction |ψ_n|² shown', margin, margin - 6);
       // 能级读数移到画布上方的信息条
   info.set(`谐振子能级 n = ${n}　　E = ħω(n + ½) = ${(n + 0.5).toFixed(1)} ħω　　波函数节点数 = ${n + 1}`);

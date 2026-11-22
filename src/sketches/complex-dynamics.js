@@ -87,7 +87,7 @@ const sketch = (p) => {
     const mk = (label, rc, ic, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
       b.addEventListener('click', () => {
         c = { re: rc, im: ic };
         dirty = true;
@@ -100,7 +100,7 @@ const sketch = (p) => {
     ctrl.appendChild(mk('尘埃 c=1', 1, 0, '#f78166'));
     ctrl.appendChild(mk('线段 c=−2', -2, 0, '#f78166'));
     ctrl.appendChild(mk('c=i', 0, 1, '#58a6ff'));
-    ctrl.appendChild(mk('↺ 复位视图', 0, 0, '#8b949e'));
+    ctrl.appendChild(mk('↺ 复位视图', 0, 0, '#8f8c84'));
     ctrl.lastChild.addEventListener('click', () => {
       view = { cx: 0, cy: 0, span: 3.6 };
       dirty = true;
@@ -110,7 +110,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '最大迭代：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -136,7 +136,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左：c 固定时 z²+c 的填充 Julia 集（黑 = 轨道有界 ≈ K_c，色 = 逃逸时间）。右：Mandelbrot 集（点它选 c；黑 = c∈M 近似）。双击 Julia 图放大，复位按钮回默认。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -169,7 +169,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (dirty) {
       computeJulia();
       computeMB();
@@ -193,12 +193,12 @@ const sketch = (p) => {
     }
     // Julia label + c
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     // 参数 c 读数移到画布上方的信息条（标题保留在画布上）
   info.set(`当前参数 c = ${c.re.toFixed(3)} ${c.im >= 0 ? '+' : '−'} ${Math.abs(c.im).toFixed(3)}i　· 双击放大，右键复位`);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('双击放大 · 右键复位', jx, 30);
 
@@ -221,7 +221,7 @@ const sketch = (p) => {
     p.noFill();
     p.circle(mbx, mby, 9);
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('Mandelbrot 集：点击选 c（黑 ≈ 内）', x, y - 16);
 
@@ -243,7 +243,7 @@ const sketch = (p) => {
     p.textSize(13);
     p.text(bound ? '临界轨道 0 有界 ⟹ c ≈ ∈ M（Julia 连通）' : '临界轨道逃逸 ⟹ c ≈ ∉ M（Julia ≈ Cantor 尘埃）', x, y + h + 20);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('c∈M ⟺ J_c 连通（Fatou–Julia–Douady–Hubbard）；黑色只是有限迭代近似。', x, y + h + 40);
   };

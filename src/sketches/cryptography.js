@@ -92,7 +92,7 @@ let info;
       const b = document.createElement('button');
       b.textContent = ['经典 61·53', '微型 5·11', '小 7·13', '中 17·19'][i];
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', () => {
         pv = pp; qv = qq; ev = ee; mv = mm;
         syncInputs();
@@ -103,12 +103,12 @@ let info;
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
-    row.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0;font-size:0.76em;color:#8b949e';
+    row.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0;font-size:0.76em;color:#8f8c84';
     row.innerHTML =
       'p <input id="inP" style="width:56px">  q <input id="inQ" style="width:56px">  e <input id="inE" style="width:56px">  消息 m <input id="inM" style="width:90px">';
     row.querySelectorAll('input').forEach((el) => {
       el.style.cssText +=
-        ';background:#161b22;border:1px solid #30363d;color:#c9d1d9;border-radius:5px;padding:3px 6px;font-size:0.95em';
+        ';background:#1f1f25;border:1px solid #3a3a45;color:#d8d5cf;border-radius:5px;padding:3px 6px;font-size:0.95em';
       el.addEventListener('change', () => {
         pv = parseInt(document.getElementById('inP').value) || pv;
         qv = parseInt(document.getElementById('inQ').value) || qv;
@@ -120,7 +120,7 @@ let info;
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '改 p、q、e、m 或点预设即时重算。右图绿色进度条 = "试除法攻击"找到第一个因子所需的步数（每多 1 位密钥翻倍——真实 2048 位 = 2¹⁰²⁴ 步）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -138,7 +138,7 @@ let info;
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
 
     // --- top-left: parameters & flow ---
@@ -155,29 +155,29 @@ let info;
     const bh2 = 56;
     const box = (x, y, title, val, col) => {
       p.noStroke();
-      p.fill('#161b22');
+      p.fill('#1f1f25');
       p.rect(x, y, bw2, bh2, 8);
       p.stroke(col);
       p.strokeWeight(1.4);
       p.rect(x, y, bw2, bh2, 8);
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text(title, x + 10, y + 8);
       p.fill(col);
       p.textSize(15);
       p.text(val, x + 10, y + 30);
     };
-    box(bx, by, '消息 m', String(mv % Math.max(1, n)), '#c9d1d9');
+    box(bx, by, '消息 m', String(mv % Math.max(1, n)), '#d8d5cf');
     box(bx + bw2 + 34, by, '密文 c = m^e', String(okE ? c : '—'), '#ffd33d');
     box(bx + 2 * (bw2 + 34), by, '还原 m = c^d', String(okE ? dec : '—'), '#3fb950');
     // arrows
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(2);
     p.line(bx + bw2 + 8, by + bh2 / 2, bx + bw2 + 26, by + bh2 / 2);
     p.line(bx + 2 * bw2 + 42, by + bh2 / 2, bx + 2 * bw2 + 60, by + bh2 / 2);
     p.noStroke();
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('^e mod n', bx + bw2 + 26, by - 4);
     p.text('^d mod n', bx + 2 * bw2 + 60, by - 4);
@@ -187,7 +187,7 @@ let info;
     p.fill('#f78166');
     p.textSize(14);
     p.text('攻击视角：试除法分解 n（从 2 开始逐个试除）', 24, y2);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text(`试到第 ${steps} 步找到因子 ${Math.min(pv, qv)}`, 24, y2 + 26);
 
@@ -196,7 +196,7 @@ let info;
     const spanW = p.width - 48;
     const barY = y2 + 48;
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(8);
     p.line(spanX, barY, spanX + spanW, barY);
     const limit = Math.sqrt(n);
@@ -211,10 +211,10 @@ let info;
 
     // scale note
     const y3 = barY + 40;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12.5);
     p.text('每给 n 加 1 个二进制位，试除工作量 ×2（翻倍）', 24, y3);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.text('真实 RSA：n = 2048 位 ⟹ 试除约 2¹⁰²⁴ 步，宇宙年龄也不够。', 24, y3 + 24);
     p.fill('#f78166');
     p.text('量子 Shor：O((log n)³) ⟹ 几分钟 ⟹ NIST 后量子标准（格密码）已登场。', 24, y3 + 48);

@@ -85,7 +85,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -97,7 +97,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:12px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '递归层数 k：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -120,22 +120,22 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左上：递归造形到第 k 层（m^k 个拷贝、尺度 unit^{-k}）。下方：第 k 层覆盖估计 Ĥ(s) = (m^k)·ε^s 的 log10——s<dim 时随 k 爆炸、s>dim 时塌缩，临界线 = Hausdorff 维数（Frostman/覆盖双方向）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const info = dimInfo();
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(16);
     p.text(info.name + '：m=' + info.m + '，尺度=' + info.unit + ' ⟹ dim = ln' + info.m + '/ln' + info.unit + ' ≈ ' + info.dim.toFixed(4), 40, 16);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.text('第 ' + level + ' 层：拷贝数 N=' + Math.pow(info.m, level) + '，ε = ' + info.unit + '^−' + level, 40, 44);
 
@@ -157,11 +157,11 @@ const sketch = (p) => {
     const py0 = 400;
     const pw = p.width - 140;
     const ph = 150;
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(px0, py0, pw, ph);
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('log₁₀ Ĥ(s) = k·(ln m − s·ln unit)/ln10（第 ' + level + ' 层估计）', px0, py0 - 18);
     p.text('s →', px0 + pw - 18, py0 + ph + 2);
@@ -193,15 +193,15 @@ const sketch = (p) => {
     p.fill('#f7c948');
     p.textSize(12);
     p.text('dim≈' + info.dim.toFixed(3), xd + 4, py0 + ph + 6);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('s < dim：Ĥ→∞（覆盖太细）        s > dim：Ĥ→0（H^s=0）', px0, py0 + ph - 14);
 
     // footer
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('Hausdorff：维数是"测量成本"的临界指数；Frostman 引理给下界（放质量分布）。', 40, 560);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11.5);
     p.text('注：盒维 ≥ Hausdorff 维（ℚ∩[0,1]：盒 1、Hausdorff 0）；面积 0 ≠ 维数低（Besicovitch 集）。', 40, 580);
   };

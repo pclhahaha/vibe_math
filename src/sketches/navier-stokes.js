@@ -21,18 +21,18 @@ const sketch = (p) => {
     slider.type = 'range'; slider.min = '1'; slider.max = '5000'; slider.value = '50';
     slider.style.cssText = 'width:180px;accent-color:#58a6ff;margin:4px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.75em;margin:0 8px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.75em;margin:0 8px';
     lbl.textContent = 'Re=50';
     slider.addEventListener('input', () => { Re = parseInt(slider.value); lbl.textContent = 'Re=' + Re; });
     col?.appendChild(slider); col?.appendChild(lbl);
     const toggle = document.createElement('button');
     toggle.textContent = '切换速度箭头';
-    toggle.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    toggle.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     toggle.addEventListener('click', () => { showArrows = !showArrows; });
     col?.appendChild(toggle);
   };
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const dt = 0.5, visc = 100 / Re;
 
     if (showArrows) {
@@ -48,9 +48,9 @@ const sketch = (p) => {
           const mag = Math.sqrt(tvx * tvx + tvy * tvy);
           if (mag > 0.2) {
             const nx = tvx / mag, ny = tvy / mag;
-            p.stroke('#484f58'); p.strokeWeight(0.8);
+            p.stroke('#5c5952'); p.strokeWeight(0.8);
             p.line(gx, gy, gx + nx * 10, gy + ny * 10);
-            p.fill('#484f58'); p.noStroke();
+            p.fill('#5c5952'); p.noStroke();
             p.circle(gx + nx * 10, gy + ny * 10, 2.5);
           }
         }
@@ -90,7 +90,7 @@ const sketch = (p) => {
       p.circle(pt.x, pt.y, isDragged ? 6 : 3);
     }
 
-    p.fill('#8b949e'); p.textSize(13);
+    p.fill('#8f8c84'); p.textSize(13);
     // Re 读数已合并进信息条（见下方）
     p.text('Click: add vortex  |  Drag: move particle', 20, 48);
     p.fill('#ffd33d'); p.textSize(11);

@@ -29,7 +29,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '2'; sl.max = '240'; sl.value = '56'; sl.step = '1';
     sl.style.cssText = 'width:150px;accent-color:#58a6ff;margin:4px 6px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#c9d1d9;font-size:0.78em';
+    lbl.style.cssText = 'color:#d8d5cf;font-size:0.78em';
     sl.id = 'np-slider';
     sl.addEventListener('input', () => { A = parseInt(sl.value); });
     document.querySelector('.sketch-col')?.appendChild(sl);
@@ -37,27 +37,27 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const ox = 45, oy = 25;
     const w = p.width - ox - 15, h = p.height - 155;
 
     // Axes
-    p.stroke('#30363d'); p.strokeWeight(1);
+    p.stroke('#3a3a45'); p.strokeWeight(1);
     p.line(ox, oy, ox, oy + h);
     p.line(ox, oy + h, ox + w, oy + h);
 
     // Y ticks
     for (let v = 0; v <= 10; v += 2) {
       const y = p.map(v, 0, 10, oy + h, oy);
-      p.stroke('#21262d'); p.strokeWeight(0.4); p.line(ox - 3, y, ox, y);
-      p.noStroke(); p.fill('#484f58'); p.textSize(11); p.textAlign(p.RIGHT, p.CENTER); p.text(v, ox - 6, y);
+      p.stroke('#2e2e37'); p.strokeWeight(0.4); p.line(ox - 3, y, ox, y);
+      p.noStroke(); p.fill('#5c5952'); p.textSize(11); p.textAlign(p.RIGHT, p.CENTER); p.text(v, ox - 6, y);
     }
 
     // X ticks
     for (let a = 0; a <= 240; a += 50) {
       const x = ox + (w * a) / 240;
-      p.stroke('#21262d'); p.strokeWeight(0.4); p.line(x, oy + h, x, oy + h + 3);
-      p.noStroke(); p.fill('#484f58'); p.textSize(11); p.textAlign(p.CENTER, p.TOP); p.text(a, x, oy + h + 5);
+      p.stroke('#2e2e37'); p.strokeWeight(0.4); p.line(x, oy + h, x, oy + h + 3);
+      p.noStroke(); p.fill('#5c5952'); p.textSize(11); p.textAlign(p.CENTER, p.TOP); p.text(a, x, oy + h + 5);
     }
 
     // Curve
@@ -102,9 +102,9 @@ const sketch = (p) => {
 
     // Info
     const iy = oy + h + 6;
-    p.fill('#c9d1d9'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#d8d5cf'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
     p.text('A=' + A + '  Z≈' + cZ + '  BE/A=' + cBE.toFixed(2) + ' MeV', 10, iy);
-    p.fill('#8b949e'); p.textSize(11);
+    p.fill('#8f8c84'); p.textSize(11);
     p.text('Drag the red dot along curve  |  Peak at Fe-56 (BE/A≈8.8)', 10, iy + 22);
     p.text('Fission (A>56) releases energy  ·  Fusion (A<56) releases energy', 10, iy + 38);
 

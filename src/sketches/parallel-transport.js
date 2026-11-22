@@ -58,14 +58,14 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:' +
-        (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
+        'background:#1f1f25;color:' +
+        (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
       btn.addEventListener('click', () => {
         pathMode = i;
         transpProgress = 0;
         document.querySelectorAll('.sketch-col button').forEach((b, j) => {
-          if (modeNames[j]) b.style.color = j === i ? '#58a6ff' : '#8b949e';
+          if (modeNames[j]) b.style.color = j === i ? '#58a6ff' : '#8f8c84';
         });
       });
       document.querySelector('.sketch-col')?.appendChild(btn);
@@ -74,7 +74,7 @@ const sketch = (p) => {
     const pauseBtn = document.createElement('button');
     pauseBtn.textContent = '暂停';
     pauseBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
     pauseBtn.addEventListener('click', () => {
       moving = !moving;
       pauseBtn.textContent = moving ? '暂停' : '播放';
@@ -83,7 +83,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -174,7 +174,7 @@ const sketch = (p) => {
     // Connection formula
     p.push();
     p.resetMatrix();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(
@@ -191,7 +191,7 @@ const sketch = (p) => {
     p.text('开始', -230, -182);
     p.fill('#7ee787');
     p.text('End', -230, -166);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('Different paths between A,B → different final vector!', -230, -150);
     p.pop();

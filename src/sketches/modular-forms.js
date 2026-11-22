@@ -20,7 +20,7 @@ const sketch = (p) => {
     const btn = document.createElement('button');
     btn.textContent = '添加点';
     btn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     btn.addEventListener('click', () => {
       points.push({ x: 0.2 + Math.random() * 0.6, y: 0.2 + Math.random() * 0.5 });
     });
@@ -29,7 +29,7 @@ const sketch = (p) => {
     const clearBtn = document.createElement('button');
     clearBtn.textContent = '清除';
     clearBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     clearBtn.addEventListener('click', () => { points = []; });
     document.querySelector('.sketch-col')?.appendChild(clearBtn);
   };
@@ -44,7 +44,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(60, 40);
     const w = p.width - 100, h = p.height - 80;
 
@@ -65,16 +65,16 @@ const sketch = (p) => {
     for (let r = 0.5; r <= 2; r += 0.5) {
       p.stroke('#141920');
       p.strokeWeight(0.3);
-      if (r === 1) { p.stroke('#21262d'); p.strokeWeight(0.8); }
+      if (r === 1) { p.stroke('#2e2e37'); p.strokeWeight(0.8); }
       const sy = h - (r * h * 0.8);
       p.line(0, sy, w, sy);
     }
 
     // Real axis
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(2);
     p.line(0, h, w, h);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('ℝ (real axis)', -40, h + 4);
 
@@ -170,8 +170,8 @@ const sketch = (p) => {
     }
 
     // Legend
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(10, 10, 140, 72, 6);
     p.fill('#58a6ff');
@@ -182,7 +182,7 @@ const sketch = (p) => {
     p.text('T: τ → τ + 1', 18, 32);
     p.fill('#7ee787');
     p.text('S: τ → −1/τ', 18, 48);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('S² = (ST)³ = I', 18, 64);
   };
 

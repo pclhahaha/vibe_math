@@ -23,7 +23,7 @@ const sketch = (p) => {
     const torusBtn = document.createElement('button');
     torusBtn.textContent = '显示环面';
     torusBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     torusBtn.addEventListener('click', () => {
       showTorus = !showTorus;
       torusBtn.textContent = showTorus ? 'Show Sphere' : '显示环面';
@@ -33,7 +33,7 @@ const sketch = (p) => {
     const autoBtn = document.createElement('button');
     autoBtn.textContent = 'Auto: ON';
     autoBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     autoBtn.addEventListener('click', () => {
       autoRotate = !autoRotate;
       autoBtn.textContent = autoRotate ? 'Auto: ON' : 'Auto: OFF';
@@ -42,7 +42,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (autoRotate && !dragging) {
       rotY += 0.004;
@@ -61,7 +61,7 @@ const sketch = (p) => {
       p.sphere(155, 24, 14);
 
       // Highlight equator
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(0.8);
       p.beginShape();
       for (let a = 0; a <= p.TWO_PI; a += 0.03) {
@@ -96,11 +96,11 @@ const sketch = (p) => {
       p.push();
       p.resetMatrix();
       p.translate(p.width / 2, p.height / 2);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.LEFT, p.TOP);
       p.text('Sphere: all geodesics = great circles (shortest path)', 10, 30);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('Drag to rotate | Auto-rotation: ' + (autoRotate ? 'ON' : 'OFF'), 10, 52);
       p.pop();
@@ -144,11 +144,11 @@ const sketch = (p) => {
       p.push();
       p.resetMatrix();
       p.translate(p.width / 2, p.height / 2);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.LEFT, p.TOP);
       p.text('Torus: NOT all geodesics close simply', 10, 30);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('Only special winding ratios give closed geodesics', 10, 52);
       p.pop();

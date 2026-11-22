@@ -45,7 +45,7 @@ const s = (p) => {
 
     const lbl = document.createElement('span');
     lbl.id = 'comm-dim-label';
-    lbl.style.cssText = 'color:#8b949e;font-size:0.85em;margin-left:6px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.85em;margin-left:6px';
     lbl.textContent = 'dim=' + krullSlider;
     document.querySelector('.sketch-col')?.appendChild(lbl);
     sl.addEventListener('input', () => {
@@ -62,14 +62,14 @@ const s = (p) => {
     for (let i = 0; i < rings.length; i++) {
       const btn = document.createElement('button');
       btn.textContent = rings[i].n;
-      btn.style.cssText = 'background:#21262d;color:' + rings[i].color + ';border:1px solid ' + (i === ringIdx ? rings[i].color : '#30363d') + ';border-radius:4px;padding:3px 10px;font-size:0.78em;cursor:pointer';
+      btn.style.cssText = 'background:#2e2e37;color:' + rings[i].color + ';border:1px solid ' + (i === ringIdx ? rings[i].color : '#3a3a45') + ';border-radius:4px;padding:3px 10px;font-size:0.78em;cursor:pointer';
       btn.addEventListener('click', () => {
         ringIdx = i;
         selectedPrime = -1;
         hoverPrime = -1;
         for (let j = 0; j < 4; j++) {
-          buttons[j].style.borderColor = j === i ? rings[j].color : '#30363d';
-          buttons[j].style.color = j === i ? rings[j].color : '#8b949e';
+          buttons[j].style.borderColor = j === i ? rings[j].color : '#3a3a45';
+          buttons[j].style.color = j === i ? rings[j].color : '#8f8c84';
         }
       });
       btnContainer.appendChild(btn);
@@ -79,12 +79,12 @@ const s = (p) => {
     // Toggle Krull dim
     const toggleBtn = document.createElement('button');
     toggleBtn.textContent = 'Krull 维数链';
-    toggleBtn.style.cssText = 'margin:4px 4px;background:#21262d;color:#ffd33d;border:1px solid #ffd33d;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    toggleBtn.style.cssText = 'margin:4px 4px;background:#2e2e37;color:#ffd33d;border:1px solid #ffd33d;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     toggleBtn.addEventListener('click', () => { showKrullDim = !showKrullDim; });
     document.querySelector('.sketch-col')?.appendChild(toggleBtn);
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Click ring buttons → switch ring | Click spectrum points → view prime ideals | Toggle Krull dim → see chains';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -125,7 +125,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const ring = rings[ringIdx];
 
     // --- Draw spectrum of current ring (center area) ---
@@ -136,13 +136,13 @@ const s = (p) => {
     p.text('Spec(' + ring.n + ')', 10, 22);
 
     // Draw the affine scheme region
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke(ring.color);
     p.strokeWeight(2);
     const specX = 10, specY = 38, specW = 380, specH = 220;
     p.rect(specX, specY, specW, specH, 6);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('Affine Scheme', specX + 10, specY + 16);
 
@@ -223,7 +223,7 @@ const s = (p) => {
     if (selectedPrime >= 0 && selectedPrime < ring.spec.length) {
       p.push();
       p.translate(10, 265);
-      p.fill('#161b22');
+      p.fill('#1f1f25');
       p.stroke(ring.color);
       p.strokeWeight(2);
       p.rect(0, 0, 380, 80, 6);
@@ -247,18 +247,18 @@ const s = (p) => {
     for (let i = 0; i < ladderRings.length; i++) {
       const y = i * 72;
       const active = i === ringIdx;
-      p.fill('#161b22');
-      p.stroke(active ? ladderColors[i] : '#30363d');
+      p.fill('#1f1f25');
+      p.stroke(active ? ladderColors[i] : '#3a3a45');
       p.strokeWeight(active ? 2.5 : 1);
       p.rect(0, y, 105, 48, 4);
 
-      p.fill(active ? ladderColors[i] : '#8b949e');
+      p.fill(active ? ladderColors[i] : '#8f8c84');
       p.textSize(13);
       p.textAlign(p.LEFT, p.CENTER);
       p.text(ladderRings[i], 8, y + 16);
 
       const dims = [1, 2, 3, i === 3 ? krullSlider : 3];
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11);
       p.text('dim=' + dims[i], 8, y + 34);
 
@@ -287,7 +287,7 @@ const s = (p) => {
     // --- Hilbert Basis Theorem + info ---
     p.push();
     p.translate(10, 370);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
 
@@ -295,7 +295,7 @@ const s = (p) => {
     p.text('A = k[x₁,…,xₙ]/I   affine k-algebra', 0, 0);
     p.text('Hilbert Nullstellensatz: I(V(J)) = √J', 0, 18);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.text('V(J) ↔ I(V)  Galois connection between geometry & algebra', 0, 38);
 
     const hasKrull = ring.dim >= krullSlider;

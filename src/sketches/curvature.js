@@ -67,9 +67,9 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:' +
-        (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
+        'background:#1f1f25;color:' +
+        (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
       btn.addEventListener('click', () => {
         surfaceMode = i;
         transportActive = false;
@@ -77,7 +77,7 @@ const sketch = (p) => {
         holonomy = 0;
         transpAngle = 0;
         document.querySelectorAll('.sketch-col button').forEach((b, j) => {
-          if (j < 3) b.style.color = j === i ? '#58a6ff' : '#8b949e';
+          if (j < 3) b.style.color = j === i ? '#58a6ff' : '#8f8c84';
         });
       });
       document.querySelector('.sketch-col')?.appendChild(btn);
@@ -87,7 +87,7 @@ const sketch = (p) => {
     const tBtn = document.createElement('button');
     tBtn.textContent = '开启平行移动';
     tBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     tBtn.addEventListener('click', () => {
       transportActive = !transportActive;
       tBtn.textContent = transportActive ? 'Transport Off' : '开启平行移动';
@@ -98,7 +98,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -114,7 +114,7 @@ const sketch = (p) => {
     p.push();
     p.resetMatrix();
     p.translate(p.width / 2, p.height / 2);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(modeNames[surfaceMode] + ' | 拖动旋转', 10, 10);
@@ -122,7 +122,7 @@ const sketch = (p) => {
     info.set(
       `和乐角（绕闭路平行移动一周后的旋转） = ${holonomy.toFixed(2)} rad（${((holonomy * 180) / Math.PI).toFixed(0)}°）`
     );
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     if (surfaceMode === 0) {
       p.text(
         'Gauss-Bonnet: ʃʃ K dA = 2πχ(M) | Holonomy = area × K',

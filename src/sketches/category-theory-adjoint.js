@@ -31,30 +31,30 @@ const sketch = (p) => {
     p.createCanvas(Math.min(540, p.windowWidth - 30), 420).parent('p5canvas');
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 0 0 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 0 0 4px';
     hint.textContent = 'Click objects above (Set) or below (Grp) — see F ⊣ G correspondence';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (pulseTimer > 0) pulseTimer--;
     if (showMorphism) morphAnim = p.constrain(morphAnim + 0.03, 0, 1);
 
     // Category labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Category C (Set)', 20, 18);
     p.text('Category D (Grp)', 20, 198);
 
     // Divider line
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(10, 180, p.width - 10, 180);
 
     // Functor labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.textAlign(p.CENTER, p.CENTER);
     p.text('F: Free Group ↓', p.width / 2 - 80, 190);
@@ -96,7 +96,7 @@ const sketch = (p) => {
     }
 
     // Legend
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text('F ⊣ G  ⇔  Hom_D(FX, Y) ≅ Hom_C(X, GY)', 20, p.height - 30);
@@ -112,12 +112,12 @@ const sketch = (p) => {
       p.fill('#f78166');
       p.noStroke();
     } else if (hover) {
-      p.fill('#1a2a3a');
+      p.fill('#2a2438');
       p.stroke('#58a6ff');
       p.strokeWeight(2);
     } else {
-      p.fill('#161b22');
-      p.stroke('#30363d');
+      p.fill('#1f1f25');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
     }
     p.circle(s.x, s.y, r * 2);
@@ -129,7 +129,7 @@ const sketch = (p) => {
     p.text(s.label, s.x, s.y);
 
     // Size marker
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('|' + s.id + '|=' + s.size, s.x, s.y + r + 14);
   }
@@ -143,12 +143,12 @@ const sketch = (p) => {
       p.fill('#f78166');
       p.noStroke();
     } else if (hover) {
-      p.fill('#1a2a3a');
+      p.fill('#2a2438');
       p.stroke('#58a6ff');
       p.strokeWeight(2);
     } else {
-      p.fill('#161b22');
-      p.stroke('#30363d');
+      p.fill('#1f1f25');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
     }
     p.circle(g.x, g.y, r * 2);
@@ -159,7 +159,7 @@ const sketch = (p) => {
     p.text(g.label, g.x, g.y);
 
     // Order
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text(
       '|' + g.id + '|=' + (g.order === Infinity ? '∞' : g.order),
@@ -176,12 +176,12 @@ const sketch = (p) => {
     const botY = midY + 40;
 
     // Hom sets as boxes
-    p.fill('#0d1117');
+    p.fill('#16161a');
     p.stroke('#58a6ff');
     p.strokeWeight(1.5);
     p.rect(midX - 110, topY - 16, 220, 30, 6);
 
-    p.fill('#0d1117');
+    p.fill('#16161a');
     p.stroke('#f78166');
     p.strokeWeight(1.5);
     p.rect(midX - 110, botY - 16, 220, 30, 6);
@@ -219,7 +219,7 @@ const sketch = (p) => {
     p.text('≅', midX - 60, (topY + botY) / 2);
 
     // Explanation
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.CENTER);
     p.text(

@@ -23,7 +23,7 @@ const sketch = (p) => {
     const symBtn = document.createElement('button');
     symBtn.textContent = 'Broken (SSB)';
     symBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     symBtn.addEventListener('click', () => {
       if (targetV > 0.1) {
         targetV = 0;
@@ -42,7 +42,7 @@ const sketch = (p) => {
     const autoBtn = document.createElement('button');
     autoBtn.textContent = 'Auto: ON';
     autoBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;margin:4px;font-size:0.82em';
     autoBtn.addEventListener('click', () => {
       autoPump = !autoPump;
       autoBtn.textContent = autoPump ? 'Auto: ON' : 'Auto: OFF';
@@ -52,7 +52,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -141,7 +141,7 @@ const sketch = (p) => {
     p.push();
     p.resetMatrix();
     p.translate(p.width / 2, p.height / 2);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Mexican Hat Potential — Higgs Mechanism', 12, 12);
@@ -159,7 +159,7 @@ const sketch = (p) => {
       51
     );
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('Drag to rotate | ' + (autoPump ? 'Auto: ON' : 'Auto: OFF'), 12, 71);
     p.text('Goldstone(dashed yellow) eaten by W/Z  |  Higgs(blue radial) = 125 GeV', 12, 89);

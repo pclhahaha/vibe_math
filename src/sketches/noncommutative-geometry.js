@@ -24,7 +24,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '0'; sl.max = '1'; sl.step = '0.01'; sl.value = '0.3';
     sl.style.cssText = 'width:140px;accent-color:#58a6ff;margin:4px 6px';
     const lbl = document.createElement('span');
-    lbl.id = 'nc-lbl'; lbl.style.cssText = 'color:#8b949e;font-size:0.78em';
+    lbl.id = 'nc-lbl'; lbl.style.cssText = 'color:#8f8c84;font-size:0.78em';
     lbl.textContent = '\u03b8 = 0.30';
     sl.addEventListener('input', () => {
       theta = parseFloat(sl.value);
@@ -33,13 +33,13 @@ const sketch = (p) => {
     col?.appendChild(sl); col?.appendChild(lbl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin:2px 0 0 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin:2px 0 0 4px';
     hint.textContent = '\u03b8=0 \u2192 commutative space  |  \u03b8>0 \u2192 noncommutative (UV = e^{2\u03c0i\u03b8} VU)';
     col?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     const R = 110, n = 20;
@@ -66,7 +66,7 @@ const sketch = (p) => {
     }
     p.fill('#58a6ff'); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
     p.text('Classical Torus', 0, R / 2 + 10);
-    p.fill('#8b949e'); p.textSize(11);
+    p.fill('#8f8c84'); p.textSize(11);
     p.text('points \u00d7 points', 0, R / 2 + 30);
     p.text('(commutative algebra)', 0, R / 2 + 46);
     p.pop();
@@ -130,11 +130,11 @@ const sketch = (p) => {
       const rx = hoverX - (p.width / 2 + R + 30);
       const ry = hoverY - (p.height / 2);
       if (rx > -R / 2 && rx < R / 2 && ry > -R / 2 && ry < R / 2) {
-        p.fill('#21262d'); p.stroke('#58a6ff'); p.strokeWeight(1);
+        p.fill('#2e2e37'); p.stroke('#58a6ff'); p.strokeWeight(1);
         const tx = p.width / 2 + R + 30 + rx;
         const ty = p.height / 2 + ry - 40;
         p.rect(tx - 65, ty, 130, 35, 4);
-        p.fill('#c9d1d9'); p.textSize(11); p.textAlign(p.CENTER, p.TOP); p.noStroke();
+        p.fill('#d8d5cf'); p.textSize(11); p.textAlign(p.CENTER, p.TOP); p.noStroke();
         const phase = Math.exp(2 * Math.PI * theta * rx * ry * 0.001);
         p.text('U(' + rx.toFixed(0) + ')V(' + ry.toFixed(0) + ')', tx, ty + 4);
         p.fill('#58a6ff'); p.textSize(10);
@@ -143,10 +143,10 @@ const sketch = (p) => {
     }
 
     // Bottom: spectral triple info
-    p.fill('#0d1117'); p.stroke('#30363d'); p.strokeWeight(1);
+    p.fill('#16161a'); p.stroke('#3a3a45'); p.strokeWeight(1);
     p.rect(-p.width / 2 + 10, p.height / 2 - 70, p.width - 20, 60, 6);
 
-    p.fill('#c9d1d9'); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#d8d5cf'); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
     const components = [
       'Algebra A = C\u221e(T\u00b2_\u03b8)  \u25c0 click',
       'Hilbert space H = L\u00b2-spinors \u25c0 click',
@@ -157,7 +157,7 @@ const sketch = (p) => {
     p.fill(selColor);
     p.text('Spectral Triple (' + (['A', 'H', 'D'][selComponent]) + ' selected)', -p.width / 2 + 20, p.height / 2 - 62);
 
-    p.fill('#8b949e'); p.textSize(11);
+    p.fill('#8f8c84'); p.textSize(11);
     p.text('Click below to explore components | Hover NC torus for state eval', -p.width / 2 + 20, p.height / 2 - 44);
     p.text(
       'Connes: Standard Model = spectral triple \u2192 Higgs emerges from geometry',
@@ -165,22 +165,22 @@ const sketch = (p) => {
     );
 
     // Component buttons drawn on canvas
-    p.fill(selComponent === 0 ? '#58a6ff' : '#21262d');
+    p.fill(selComponent === 0 ? '#58a6ff' : '#2e2e37');
     p.noStroke(); p.rect(-p.width / 2 + 20, p.height / 2 - 18, 100, 14, 3);
-    p.fill(selComponent === 0 ? '#0d1117' : '#8b949e'); p.textSize(10);
+    p.fill(selComponent === 0 ? '#16161a' : '#8f8c84'); p.textSize(10);
     p.text('Algebra A', -p.width / 2 + 25, p.height / 2 - 15);
 
-    p.fill(selComponent === 1 ? '#f78166' : '#21262d');
+    p.fill(selComponent === 1 ? '#f78166' : '#2e2e37');
     p.noStroke(); p.rect(-p.width / 2 + 130, p.height / 2 - 18, 100, 14, 3);
-    p.fill(selComponent === 1 ? '#0d1117' : '#8b949e');
+    p.fill(selComponent === 1 ? '#16161a' : '#8f8c84');
     p.text('Hilbert H', -p.width / 2 + 135, p.height / 2 - 15);
 
-    p.fill(selComponent === 2 ? '#7ee787' : '#21262d');
+    p.fill(selComponent === 2 ? '#7ee787' : '#2e2e37');
     p.noStroke(); p.rect(-p.width / 2 + 240, p.height / 2 - 18, 100, 14, 3);
-    p.fill(selComponent === 2 ? '#0d1117' : '#8b949e');
+    p.fill(selComponent === 2 ? '#16161a' : '#8f8c84');
     p.text('Dirac D', -p.width / 2 + 245, p.height / 2 - 15);
 
-    p.stroke('#30363d'); p.strokeWeight(1);
+    p.stroke('#3a3a45'); p.strokeWeight(1);
   };
 
   p.mouseClicked = () => {

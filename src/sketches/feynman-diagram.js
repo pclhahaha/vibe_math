@@ -79,11 +79,11 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;margin:3px;font-size:0.78em';
       btn.addEventListener('click', () => {
         mode = i;
         document.querySelectorAll('.sketch-col button').forEach((b, j) => {
-          if (j < modeNames.length) b.style.borderColor = j === i ? '#58a6ff' : '#30363d';
+          if (j < modeNames.length) b.style.borderColor = j === i ? '#58a6ff' : '#3a3a45';
         });
       });
       document.querySelector('.sketch-col')?.appendChild(btn);
@@ -91,16 +91,16 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     tAnim += 0.03;
 
     const diag = getDiagram(mode);
 
     // Time axis
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(440, 0, 440, 340);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10);
     p.text('t →', 410, 18);
 
@@ -128,7 +128,7 @@ const sketch = (p) => {
 
       // Label
       if (l.label) {
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(12);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(l.label, l.lblX, l.lblY);
@@ -139,7 +139,7 @@ const sketch = (p) => {
     diag.vtx.forEach((v, i) => {
       p.stroke(v.col);
       p.strokeWeight(2);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       const r = 7;
       p.circle(v.x, v.y, r * 2);
 
@@ -156,31 +156,31 @@ const sketch = (p) => {
     });
 
     // Title
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(16);
     p.textAlign(p.LEFT, p.TOP);
     p.text(modeNames[mode], 20, 20);
 
     // Info bar
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('g-2: QED = experiment to 12 digits | Nobel: Tomonaga, Schwinger, Feynman (1965)', 20, 350);
 
     // Legend
     p.fill('#58a6ff');
     p.circle(20, 45, 6);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('fermion', 30, 46);
     p.fill('#ffd33d');
     p.circle(85, 45, 6);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('boson', 94, 46);
     p.stroke('#7ee787');
     p.strokeWeight(2);
     p.noFill();
     p.circle(150, 45, 12);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('vertex (click!)', 160, 46);
   };
 
@@ -191,7 +191,7 @@ const sketch = (p) => {
         // Cycle to a random mode on vertex click
         mode = (mode + 1) % modeNames.length;
         document.querySelectorAll('.sketch-col button').forEach((b, j) => {
-          if (j < modeNames.length) b.style.borderColor = j === mode ? '#58a6ff' : '#30363d';
+          if (j < modeNames.length) b.style.borderColor = j === mode ? '#58a6ff' : '#3a3a45';
         });
       }
     });

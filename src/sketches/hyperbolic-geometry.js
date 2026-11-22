@@ -139,7 +139,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.style.cssText =
-        'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+        'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', () => {
         mode = m;
       });
@@ -148,7 +148,7 @@ const sketch = (p) => {
     ctrl.appendChild(mk('△ 三角形（可拖顶点）', 'tri', '#58a6ff'));
     ctrl.appendChild(mk('∥ 平行线演示', 'parallel', '#f78166'));
     ctrl.appendChild(
-      mk('↺ 复位', 'tri', '#8b949e')
+      mk('↺ 复位', 'tri', '#8f8c84')
     );
     const resetBtn = ctrl.lastChild;
     resetBtn.addEventListener('click', () => {
@@ -162,7 +162,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '拖三个顶点：蓝色圆弧是双曲"直线"（测地线）。圆盘保角 ⟹ 可直接量角。内角和恒 <180°；面积 = π−内角和（高斯–博内，曲率 −1）。把顶点往边界拖：三角形"瘦"向理想三角形。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -193,22 +193,22 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const col3 = ['#f78166', '#3fb950', '#f778ba'];
 
     // disk boundary
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(2);
     p.circle(p.width / 2, p.height / 2 - 10, RAD * 2);
 
     if (mode === 'tri') {
       // faint geodesic grid
-      p.stroke('#161b22');
+      p.stroke('#1f1f25');
       p.strokeWeight(0.6);
       for (let i = 0; i < 6; i++) {
         const a = (i / 6) * Math.PI * 2;
-        drawArcPts(arc({ x: 0, y: 0 }, { x: 0.999 * Math.cos(a), y: 0.999 * Math.sin(a) }, 20), '#161b22', 1);
+        drawArcPts(arc({ x: 0, y: 0 }, { x: 0.999 * Math.cos(a), y: 0.999 * Math.sin(a) }, 20), '#1f1f25', 1);
       }
       // sides
       for (let i = 0; i < 3; i++) {
@@ -225,7 +225,7 @@ const sketch = (p) => {
         p.noStroke();
         p.fill(col3[i]);
         p.circle(toSX(q.x), toSY(q.y), drag === i ? 22 : 16);
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.textSize(12);
         p.textAlign(p.CENTER, p.CENTER);
         p.textStyle(p.BOLD);
@@ -251,9 +251,9 @@ const sketch = (p) => {
       // draw triangle sides faint
       p.stroke('#1f2833');
       p.strokeWeight(1.4);
-      drawArcPts(arc(B, C), '#c9d1d9', 2);
-      drawArcPts(arc(A, B), '#c9d1d9', 1);
-      drawArcPts(arc(A, C), '#c9d1d9', 1);
+      drawArcPts(arc(B, C), '#d8d5cf', 2);
+      drawArcPts(arc(A, B), '#d8d5cf', 1);
+      drawArcPts(arc(A, C), '#d8d5cf', 1);
       // boundary ends of BC geodesic
       const side = arc(B, C);
       // find circle centre of BC from first & last sample? recompute via formula
@@ -270,23 +270,23 @@ const sketch = (p) => {
         p.circle(toSX(ends[1].x), toSY(ends[1].y), 6);
         p.textSize(11);
         p.textAlign(p.CENTER, p.TOP);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('∞', toSX(ends[0].x), toSY(ends[0].y) + 6);
         p.text('∞', toSX(ends[1].x), toSY(ends[1].y) + 6);
       }
       p.noStroke();
       p.fill('#ffd33d');
       p.circle(toSX(A.x), toSY(A.y), 14);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(11);
       p.textAlign(p.CENTER, p.CENTER);
       p.text('A', toSX(A.x), toSY(A.y) + 1);
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textAlign(p.LEFT, p.TOP);
       p.textSize(13);
       p.text('灰色 = 直线 BC；橙色 = 过 A 的"极限平行线"', 20, p.height - 88);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(12.5);
       p.text('它们之间的整片扇形（过 A 的测地线）都与 BC 不相交：', 20, p.height - 64);
       p.text('过直线外一点有无穷多条平行线（欧氏只有一条）。', 20, p.height - 44);

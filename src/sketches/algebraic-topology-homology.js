@@ -48,12 +48,12 @@ const s = (p) => {
     for (let i = 0; i < 3; i++) {
       const btn = document.createElement('button');
       btn.textContent = modes[i];
-      btn.style.cssText = 'background:#21262d;color:' + colors[i] + ';border:1px solid ' + (i === mode ? colors[i] : '#30363d') + ';border-radius:4px;padding:3px 8px;font-size:0.78em;cursor:pointer';
+      btn.style.cssText = 'background:#2e2e37;color:' + colors[i] + ';border:1px solid ' + (i === mode ? colors[i] : '#3a3a45') + ';border-radius:4px;padding:3px 8px;font-size:0.78em;cursor:pointer';
       btn.addEventListener('click', () => {
         mode = i;
         for (let j = 0; j < 3; j++) {
-          buttons[j].style.borderColor = j === i ? colors[j] : '#30363d';
-          buttons[j].style.color = j === i ? colors[j] : '#8b949e';
+          buttons[j].style.borderColor = j === i ? colors[j] : '#3a3a45';
+          buttons[j].style.color = j === i ? colors[j] : '#8f8c84';
         }
         selectedVertex = -1;
       });
@@ -63,7 +63,7 @@ const s = (p) => {
 
     // Dimension slider
     const slLabel = document.createElement('span');
-    slLabel.style.cssText = 'color:#8b949e;font-size:0.78em;margin-left:4px';
+    slLabel.style.cssText = 'color:#8f8c84;font-size:0.78em;margin-left:4px';
     slLabel.textContent = 'dim:';
     document.querySelector('.sketch-col')?.appendChild(slLabel);
 
@@ -80,7 +80,7 @@ const s = (p) => {
     // Clear button
     const clr = document.createElement('button');
     clr.textContent = '清除全部';
-    clr.style.cssText = 'margin:4px 6px;background:#21262d;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    clr.style.cssText = 'margin:4px 6px;background:#2e2e37;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     clr.addEventListener('click', () => {
       simplices = { vertices: [], edges: [], triangles: [] };
     });
@@ -89,7 +89,7 @@ const s = (p) => {
     // Boundary animate button
     const banim = document.createElement('button');
     banim.textContent = 'Animate ∂';
-    banim.style.cssText = 'margin:4px 4px;background:#21262d;color:#ffd33d;border:1px solid #ffd33d;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    banim.style.cssText = 'margin:4px 4px;background:#2e2e37;color:#ffd33d;border:1px solid #ffd33d;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     banim.addEventListener('click', () => {
       if (simplices.triangles.length > 0) {
         boundaryAnim = 0;
@@ -99,7 +99,7 @@ const s = (p) => {
     document.querySelector('.sketch-col')?.appendChild(banim);
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Click canvas → add (mode: vertex/edge/triangle) | Click simplex → remove | Select 2 vertices for edge, 3 for triangle';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -202,7 +202,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // --- Draw simplicial complex (top-left) ---
     p.push();
@@ -244,7 +244,7 @@ const s = (p) => {
         p.noFill();
         p.circle(v.x - 10, v.y - 10, 18);
       }
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(11);
       p.textAlign(p.CENTER);
       p.text(i, v.x - 10, v.y - 26);
@@ -295,17 +295,17 @@ const s = (p) => {
     const colW = 140;
     for (const d of dims) {
       const highlight = dimSlider === (2 - dims.indexOf(d));
-      p.fill('#161b22');
-      p.stroke(highlight ? '#f78166' : '#30363d');
+      p.fill('#1f1f25');
+      p.stroke(highlight ? '#f78166' : '#3a3a45');
       p.strokeWeight(highlight ? 3 : 1.5);
       p.rect(chainX, d.y, colW, 60, 6);
 
-      p.fill(highlight ? '#f78166' : '#c9d1d9');
+      p.fill(highlight ? '#f78166' : '#d8d5cf');
       p.textSize(13);
       p.textAlign(p.LEFT, p.CENTER);
       p.text(d.n, chainX + 8, d.y + 18);
 
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(10);
       p.text('dim = ' + d.count, chainX + 8, d.y + 38);
 
@@ -353,7 +353,7 @@ const s = (p) => {
       `H₀ = ${H0}（连通分量）    H₁ = ${d1Rank > 0 ? H1 : '?'}（环）    H₂ = ${d2Rank > 0 ? H2 : '0'}（空洞）`
     );
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('∂² = 0   im ∂ₖ₊₁ ⊆ ker ∂ₖ', chainX, 345);
 
@@ -368,7 +368,7 @@ const s = (p) => {
     // Stats bar
     p.push();
     p.translate(10, p.height - 30);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('V:' + simplices.vertices.length + '  E:' + simplices.edges.length + '  T:' + simplices.triangles.length +

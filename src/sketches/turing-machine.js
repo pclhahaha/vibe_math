@@ -53,14 +53,14 @@ const sketch = (p) => {
     const stepBtn = document.createElement('button');
     stepBtn.textContent = '单步';
     stepBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:8px;cursor:pointer;font-size:0.85em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:6px 16px;border-radius:8px;cursor:pointer;font-size:0.85em';
     stepBtn.addEventListener('click', step);
     hintRow.appendChild(stepBtn);
 
     const resetBtn = document.createElement('button');
     resetBtn.textContent = '重置';
     resetBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:6px 16px;border-radius:8px;cursor:pointer;font-size:0.85em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:6px 16px;border-radius:8px;cursor:pointer;font-size:0.85em';
     resetBtn.addEventListener('click', () => {
       tape = [0, 1, 1, 0, 0, 1, 0, 1, 1, 0, 0, 1, 0, 0, 1];
       head = 7;
@@ -69,14 +69,14 @@ const sketch = (p) => {
     hintRow.appendChild(resetBtn);
 
     const hint = document.createElement('span');
-    hint.style.cssText = 'color:#8b949e;font-size:0.78em;margin-left:4px;line-height:2.2';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.78em;margin-left:4px;line-height:2.2';
     hint.textContent = 'Keyboard: Space=step  Click=flip bit  ←→ move head';
     hintRow.appendChild(hint);
     document.querySelector('.sketch-col')?.appendChild(hintRow);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cw = 42;
     const sx = Math.max(5, (p.width - tape.length * cw) / 2);
     const y0 = 130;
@@ -89,28 +89,28 @@ const sketch = (p) => {
 
       // Cell background
       if (i === head) {
-        p.fill('#1a2a3a');
+        p.fill('#2a2438');
         p.stroke('#58a6ff');
         p.strokeWeight(2);
       } else if (tape[i] === 1) {
-        p.fill('#1a2332');
-        p.stroke('#30363d');
+        p.fill('#26262e');
+        p.stroke('#3a3a45');
         p.strokeWeight(1);
       } else {
-        p.fill('#161b22');
-        p.stroke('#21262d');
+        p.fill('#1f1f25');
+        p.stroke('#2e2e37');
         p.strokeWeight(0.8);
       }
       p.rect(bx, by, cw - 2, cw - 2, 5);
 
       // Cell value
-      p.fill(tape[i] === 1 ? '#7ee787' : '#484f58');
+      p.fill(tape[i] === 1 ? '#7ee787' : '#5c5952');
       p.textSize(20);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(tape[i], bx + cw / 2, by + cw / 2);
 
       // Index
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.textSize(10);
       p.text(i, bx + cw / 2, by + cw + 14);
     }
@@ -123,8 +123,8 @@ const sketch = (p) => {
 
     // State info panel
     const px = 15, py = 8;
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(px, py, 240, 72, 7);
 
@@ -134,11 +134,11 @@ const sketch = (p) => {
     const stateNames = ['q₀', 'q₁', 'q₂', 'HALT'];
     info.set(`状态：${stateNames[state]}    读写头在第 ${head} 格，读到 ${tape[head]}`);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     // 状态与读写头读数已移到画布上方的信息条
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text(
       state === 3
@@ -156,7 +156,7 @@ const sketch = (p) => {
     }
 
     // Info at bottom
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text(

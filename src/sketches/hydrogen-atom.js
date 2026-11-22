@@ -41,7 +41,7 @@ const sketch = (p) => {
       opt.textContent = o.name;
       sel.appendChild(opt);
     });
-    sel.style.cssText = 'background:#161b22;color:#c9d1d9;border:1px solid #30363d;padding:4px 8px;border-radius:4px;margin:4px';
+    sel.style.cssText = 'background:#1f1f25;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 8px;border-radius:4px;margin:4px';
     sel.addEventListener('change', () => { idx = parseInt(sel.value); generateCloud(); });
     document.querySelector('.sketch-col')?.appendChild(sel);
 
@@ -55,7 +55,7 @@ const sketch = (p) => {
     ptsl.addEventListener('input', () => { numPoints = parseInt(ptsl.value); generateCloud(); });
     const lbl = document.createElement('span');
     lbl.textContent = ' Points: 3000';
-    lbl.style.cssText = 'color:#8b949e;font-size:13px;margin:4px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:13px;margin:4px';
     ptsl.addEventListener('input', () => { lbl.textContent = ' Points: ' + ptsl.value; });
     document.querySelector('.sketch-col')?.appendChild(ptsl);
     document.querySelector('.sketch-col')?.appendChild(lbl);
@@ -125,7 +125,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const o = orbs[idx];
 
     if (dragging) {
@@ -148,7 +148,7 @@ const sketch = (p) => {
     }
     p.endShape();
 
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.5);
     p.line(-140, 0, 0, 140, 0, 0);
     p.line(0, -140, 0, 0, 140, 0);
@@ -171,7 +171,7 @@ const sketch = (p) => {
     p.text('drag graph ↑', 170, p.height - 14);
 
     const energy = -13.6 / (o.n * o.n);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(14);
     // 轨道参数与能级移到画布上方的信息条
     info.set(`${o.name} 轨道（n = ${o.n}, l = ${o.l}）—— 概率云　　E_n = −13.6/${o.n}² = ${energy.toFixed(2)} eV`);
@@ -184,7 +184,7 @@ const sketch = (p) => {
     pg.fill(0, 0, 0, 70);
     pg.noStroke();
     pg.rect(0, 0, pg.width, pg.height);
-    pg.stroke('#30363d');
+    pg.stroke('#3a3a45');
     pg.strokeWeight(1);
     pg.noFill();
     pg.rect(0, 0, pg.width, pg.height);
@@ -192,7 +192,7 @@ const sketch = (p) => {
     const w = pg.width, h = pg.height;
     const ml = 28, mr = 8, mt = 12, mb = 18;
 
-    pg.stroke('#30363d');
+    pg.stroke('#3a3a45');
     pg.strokeWeight(0.5);
     pg.line(ml, h - mb, w - mr, h - mb);
     pg.line(ml, mt, ml, h - mb);
@@ -226,7 +226,7 @@ const sketch = (p) => {
     pg.fill('#7ee787');
     pg.textSize(11);
     pg.text('P(r)|', ml + 2, mt + 9);
-    pg.fill('#8b949e');
+    pg.fill('#8f8c84');
     pg.text('r', w - mr - 8, h - mb + 10);
   }
 };

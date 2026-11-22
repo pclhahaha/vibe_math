@@ -33,14 +33,14 @@ const sketch = (p) => {
     sl.addEventListener('input', () => { T = parseFloat(sl.value); });
     const lbl = document.createElement('span');
     lbl.textContent = ' T=2.0';
-    lbl.style.cssText = 'color:#8b949e;font-size:13px;margin:4px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:13px;margin:4px';
     sl.addEventListener('input', () => { lbl.textContent = ' T=' + parseFloat(sl.value).toFixed(1); });
     document.querySelector('.sketch-col')?.appendChild(sl);
     document.querySelector('.sketch-col')?.appendChild(lbl);
 
     const quenchBtn = document.createElement('button');
     quenchBtn.textContent = 'Quench (T=0.5)';
-    quenchBtn.style.cssText = 'background:#161b22;color:#f78166;border:1px solid #30363d;padding:4px 8px;border-radius:4px;margin:4px;cursor:pointer';
+    quenchBtn.style.cssText = 'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:4px 8px;border-radius:4px;margin:4px;cursor:pointer';
     quenchBtn.addEventListener('click', () => {
       T = 0.5;
       sl.value = '0.5';
@@ -66,7 +66,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cw = 22;
 
     for (let step = 0; step < 50; step++) {
@@ -99,7 +99,7 @@ const sketch = (p) => {
     const phase = T < Tc ? 'ORDERED (ferromagnetic)' : 'DISORDERED (paramagnetic)';
     const phaseCol = T < Tc ? '#58a6ff' : '#f78166';
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.text('T=' + T.toFixed(1) + '  |M|=' + Math.abs(mag).toFixed(3) + '  E=' + energy, 10, 430);
 
@@ -114,7 +114,7 @@ const sketch = (p) => {
     pg.noStroke();
     pg.rect(0, 0, pg.width, pg.height);
 
-    pg.stroke('#30363d');
+    pg.stroke('#3a3a45');
     pg.strokeWeight(1);
     pg.noFill();
     pg.rect(0, 0, pg.width, pg.height);
@@ -128,7 +128,7 @@ const sketch = (p) => {
     pg.fill('#f78166');
     pg.text('M', pad + 2, h / 2 + 8);
 
-    pg.stroke('#30363d');
+    pg.stroke('#3a3a45');
     pg.strokeWeight(0.5);
     pg.line(pad, h / 2, w - pad, h / 2);
 

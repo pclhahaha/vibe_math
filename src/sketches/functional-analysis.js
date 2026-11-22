@@ -24,18 +24,18 @@ const s = (p) => {
     ['L1', 'L2', 'L∞'].forEach(n => {
       const b = document.createElement('button');
       b.textContent = n;
-      b.style.cssText = 'margin: 6px 4px; padding: 4px 10px; background: ' + (n === 'L2' ? '#30363d' : '#21262d') + '; color: #58a6ff; border: 1px solid #30363d; border-radius: 4px; cursor: pointer; font-size: 12px;';
+      b.style.cssText = 'margin: 6px 4px; padding: 4px 10px; background: ' + (n === 'L2' ? '#3a3a45' : '#2e2e37') + '; color: #58a6ff; border: 1px solid #3a3a45; border-radius: 4px; cursor: pointer; font-size: 12px;';
       b.onclick = () => {
         norm = n;
-        for (const k in btns) btns[k].style.background = '#21262d';
-        b.style.background = '#30363d';
+        for (const k in btns) btns[k].style.background = '#2e2e37';
+        b.style.background = '#3a3a45';
       };
       btns[n] = b;
     });
 
     const lbl = document.createElement('span');
     lbl.textContent = '  Drag point on unit ball';
-    lbl.style.cssText = 'color: #8b949e; font-size: 12px;';
+    lbl.style.cssText = 'color: #8f8c84; font-size: 12px;';
 
     const div = document.createElement('div');
     div.style.cssText = 'margin: 4px 0;';
@@ -58,14 +58,14 @@ const s = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     const scl = 140;
 
     p.stroke('#1a1f2b'); p.strokeWeight(0.5);
     for (let i = -6; i <= 6; i++) { p.line(i * 40, -200, i * 40, 200); p.line(-200, i * 40, 200, i * 40); }
 
-    p.noFill(); p.stroke('#30363d'); p.strokeWeight(1.5);
+    p.noFill(); p.stroke('#3a3a45'); p.strokeWeight(1.5);
     p.beginShape();
     for (let a = 0; a < 2 * Math.PI; a += 0.04) {
       const v = unitBallVertex(a, norm);
@@ -107,7 +107,7 @@ const s = (p) => {
     p.circle(pt.x * scl, pt.y * scl, 10);
     p.circle(tpt.x * scl, tpt.y * scl, 10);
 
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     p.text('Original ||·|| = 1（单位圆）', -240, -195);
     p.text('A·(单位球)', -240, -180);
     // 算子矩阵与算子范数移到画布上方的信息条

@@ -75,7 +75,7 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:6px 2px';
     const mkSl = (label, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.75em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.75em;color:#8f8c84';
       wrap.textContent = label;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -100,7 +100,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -113,7 +113,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左：椭圆谷 f=½(ax²+by²) 的等高线与两条下山路径（灰=纯梯度，黄=动量 β=0.9）。右：f(x_k)−f* 的收敛曲线（对数轴），灰斜率 ~线性几何率，动量拖出加速。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -122,7 +122,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     // contour map
     const bx = 40;
     const by = 30;
@@ -149,7 +149,7 @@ const sketch = (p) => {
       p.endShape();
     }
     // axes
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(cx, by, cx, by + bs);
     p.line(bx, cy, bx + bs, cy);
@@ -163,7 +163,7 @@ const sketch = (p) => {
       for (let i = 0; i < arr.length; i += skip) p.vertex(SX(arr[i].x), SY(arr[i].y));
       p.endShape();
     };
-    drawPath(gdPath, '#8b949e', 1.6, 1);
+    drawPath(gdPath, '#8f8c84', 1.6, 1);
     if (useMomentum) drawPath(momPath, '#f7c948', 2.2, 1);
     // start marker
     p.noStroke();
@@ -175,14 +175,14 @@ const sketch = (p) => {
     const iy = by;
     const iw = p.width - ix - 16;
     const ih = 300;
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(ix, iy, iw, ih);
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12);
     p.text('f(x_k) − f*（对数轴）', ix, iy - 6);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('10⁰', ix - 4, iy + 6);
     p.text('10⁻⁸', ix - 4, iy + ih - 6);
@@ -200,13 +200,13 @@ const sketch = (p) => {
       p.endShape();
     };
     const kmax = Math.max(gdPath.length, momPath.length, 10);
-    plot(fHist, '#8b949e', kmax);
+    plot(fHist, '#8f8c84', kmax);
     if (useMomentum) plot(mHist, '#f7c948', kmax);
 
     // readouts
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     const sGd = stepsTo(fHist, 1e-6);
     const sMo = stepsTo(mHist, 1e-6);
@@ -215,7 +215,7 @@ const sketch = (p) => {
       `条件数 κ = L/μ = ${(L() / mu()).toFixed(1)}　　纯梯度到 f−f* &lt; 10⁻⁶：${sGd > 0 ? sGd + ' 步' : '600+'}` +
       (useMomentum ? `　　动量法：${sMo > 0 ? sMo + ' 步' : '600+'}` : '　（开启动量可对比）')
     );
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('理论：纯梯度几何率 (1−1/κ)^k；强凸下动量也线性但更优；' , ix, iy + ih + 82);
     p.text('光滑凸（无强凸）时动量 O(1/k²) 且一阶最优。', ix, iy + ih + 100);

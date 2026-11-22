@@ -31,13 +31,13 @@ const sketch = (p) => {
     types.forEach(tp => {
       const b = document.createElement('button');
       b.textContent = tp.label;
-      b.style.cssText = `padding:3px 10px;border:1px solid #30363d;border-radius:4px;background:${
-        waveType === tp.id ? '#1f2a3a' : '#0d1117'
+      b.style.cssText = `padding:3px 10px;border:1px solid #3a3a45;border-radius:4px;background:${
+        waveType === tp.id ? '#1f2a3a' : '#16161a'
       };color:#58a6ff;cursor:pointer;font-size:0.8em;`;
       b.addEventListener('click', () => {
         waveType = tp.id;
         document.querySelectorAll('[data-wave-btn]').forEach(bb => {
-          bb.style.background = bb.dataset.waveId === waveType ? '#1f2a3a' : '#0d1117';
+          bb.style.background = bb.dataset.waveId === waveType ? '#1f2a3a' : '#16161a';
         });
       });
       b.dataset.waveId = tp.id;
@@ -50,11 +50,11 @@ const sketch = (p) => {
     playBtn.id = 'play-btn';
     playBtn.textContent = '▶ Play';
     playBtn.style.cssText =
-      'padding:3px 12px;border:1px solid #30363d;border-radius:4px;background:#0d1117;color:#58a6ff;cursor:pointer;font-size:0.8em;margin:2px;';
+      'padding:3px 12px;border:1px solid #3a3a45;border-radius:4px;background:#16161a;color:#58a6ff;cursor:pointer;font-size:0.8em;margin:2px;';
     playBtn.addEventListener('click', () => {
       playing = !playing;
       playBtn.textContent = playing ? '⏸ Stop' : '▶ Play';
-      playBtn.style.background = playing ? '#1f2a3a' : '#0d1117';
+      playBtn.style.background = playing ? '#1f2a3a' : '#16161a';
     });
     btnRow.appendChild(playBtn);
 
@@ -63,7 +63,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '1'; sl.max = '30'; sl.step = '1'; sl.value = '1';
     sl.style.cssText = 'width:160px;accent-color:#58a6ff;margin:2px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.85em;margin-left:6px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.85em;margin-left:6px';
     lbl.textContent = '1 harmonic';
     sl.addEventListener('input', () => {
       harmonics = parseInt(sl.value);
@@ -98,7 +98,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const w = p.width, h = p.height;
 
     // Auto-play
@@ -127,7 +127,7 @@ const sketch = (p) => {
     p.line(x0, mainY, x1, mainY);
 
     // Labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     const labels = {
       square: 'Square = 4/π (sin x + 1/3 sin 3x + 1/5 sin 5x + ...)',
@@ -165,7 +165,7 @@ const sketch = (p) => {
       }
       p.endShape();
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.text('Individual harmonics:', x0, compY0 - 10);
 
@@ -185,7 +185,7 @@ const sketch = (p) => {
       p.noStroke();
       p.rect(specStart + (k - 1) * barGap, specY - bh, barW, bh);
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Spectrum |a_n| (blue=even, orange=odd)', x0, specY + 6);

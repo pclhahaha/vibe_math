@@ -126,7 +126,7 @@ const sketch = (p) => {
     FIELDS.forEach((f) => {
       const b = document.createElement('button');
       b.textContent = f.name + '（h=' + f.h + '）';
-      b.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
       b.addEventListener('click', () => {
         field = f;
         computeChains();
@@ -136,7 +136,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '格点 = ℤ[√d] 的元素 a+b√d（画在复平面 a + b√|d|·i）。颜色 = 范数 a²+|d|b²；黄圈 = 单位。右栏：元素 6 的"不可约分解链"——UFD（h=1）只有 1 条，ℤ[√−5]（h=2）有 2 条。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -153,7 +153,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const sc = Math.min(30, 380 / (2 * Math.max(B, Math.ceil(B * Math.sqrt(Math.abs(field.d)))) + 8));
     const cx = 210;
@@ -179,16 +179,16 @@ const sketch = (p) => {
         }
       }
     }
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(sx(-B, 0), sy(-B, 0), sx(B, 0), sy(B, 0));
     p.line(sx(0, -B), sy(0, -B), sx(0, B), sy(0, B));
 
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.text(field.name + '　O_K 的格点（范数 a²+' + Math.abs(field.d) + 'b²）', 14, 10);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('黄圈 = 单位（N=1）', 14, 34);
     p.text('点击右侧文字可试更多元素（当前固定 6）', 14, 52);
@@ -196,7 +196,7 @@ const sketch = (p) => {
     // right info
     const ix = 470;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     p.text('6 的不可约分解（到单位、次序）', ix, 60);
     // 链条数与类数移到画布上方的信息条
@@ -213,10 +213,10 @@ const sketch = (p) => {
         const [a, b] = k.split(',').map(Number);
         return fmt(el(a, b));
       }).join(' · ');
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(13);
       p.text('分解 ' + (i + 1) + '：', ix, y);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(12.5);
       p.text(txt, ix + 70, y);
       y += 26;
@@ -234,14 +234,14 @@ const sketch = (p) => {
         p.circle(sx(a, b), sy(a, b), 16);
       }
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('例：6 = 2·3 = (1+√−5)(1−√−5)', ix, y + 14);
     p.text('两链不可约因子互不关联 ⟹ 非 UFD。', ix, y + 34);
     p.text('（ℤ[i] 中 2 可再分：2=−i(1+i)²，链唯一）', ix, y + 54);
 
     // legend for norm scale
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('范数色阶：亮 = 小', 14, 590);
     p.text('暗 = 大', 14, 604);

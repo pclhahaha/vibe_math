@@ -89,7 +89,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -100,14 +100,14 @@ const sketch = (p) => {
       const u1 = [Math.floor(Math.random() * 7) - 3, Math.floor(Math.random() * 7) - 3];
       const u2 = [Math.floor(Math.random() * 7) - 3, Math.floor(Math.random() * 7) - 3];
       setBasis(u1, u2);
-    }, '#8b949e'));
+    }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -128,7 +128,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左：格点（灰点）与原基（蓝）/ Gauss 归约后的短基（橙）——2D 找最短几乎免费。右：LWE 玩具（n=1）：滑动 q/T/样本数，看"候选秘密"如何被噪声模糊、又被更多样本唯一化。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -138,7 +138,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     // ---- left lattice ----
     const bx = 200;
     const by = 290;
@@ -171,23 +171,23 @@ const sketch = (p) => {
       drawV(r1, '#f7c948', 2.4);
       drawV(r2, '#f7c948', 2.4);
     }
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(bx - 270, by, bx + 270, by);
     p.line(bx, by - 270, bx, by + 270);
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('2D 格与 Gauss 归约', 40, 20);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     const len = (v) => Math.sqrt(v.x * v.x + v.y * v.y);
     if (r1) {
       p.text('原基长：' + len(v1).toFixed(2) + ', ' + len(v2).toFixed(2), 40, 44);
       p.fill('#f7c948');
       p.text('归约后：' + len(r1).toFixed(2) + ', ' + len(r2).toFixed(2) + '（最短 ≈ ' + Math.min(len(r1), len(r2)).toFixed(2) + '）', 40, 66);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11);
       p.text('Gauss 归约在 2D 找到真正最短向量；高维（500）要指数时间。', 40, 92);
     }
@@ -196,28 +196,28 @@ const sketch = (p) => {
     const px = 500;
     const py = 24;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('LWE 玩具：秘密 s=' + secret + '（保密）', px, py);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('公开样本 (aᵢ, bᵢ = aᵢ·s+eᵢ mod ' + q + ')，|eᵢ|≤' + T + '：', px, py + 22);
     let yy = py + 46;
     for (const sm of samples) {
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.text('(' + sm.a + ', ' + sm.b + ')', px, yy);
       yy += 18;
     }
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('候选秘密 s′ 数：' + lweCandidates.length, px, yy + 6);
     p.fill(lweCandidates.includes(secret) ? '#3fb950' : '#f85149');
     p.text('真值 s=' + secret + ' 在候选中：' + (lweCandidates.includes(secret) ? '✓' : '✗'), px, yy + 28);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text(lweCandidates.length === 1 ? '唯一化：再多样本也只需穷举 q。' : '噪声制造模糊：需要穷举/解格。', px, yy + 50);
     // bar of candidates
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     const bw0 = 230;
     const barY = yy + 84;
@@ -228,10 +228,10 @@ const sketch = (p) => {
       p.fill(c0 === secret ? '#f7c948' : '#3fb950');
       p.rect(x0, barY, Math.max(2, bw0 / q), 14);
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('0 ……… q（黄 = 真实 s）', px, barY + 26);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('q 大 + k=1：候选多；k=3：候选唯一但穷举 q 次。', px, barY + 46);
   };

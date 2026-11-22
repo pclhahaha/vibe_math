@@ -40,7 +40,7 @@ const sketch = (p) => {
 
     const col = document.querySelector('.sketch-col');
     const row = document.createElement('div');
-    row.style.cssText = 'display:flex;align-items:center;gap:9px;margin:6px 0;font-size:.82em;color:#8b949e';
+    row.style.cssText = 'display:flex;align-items:center;gap:9px;margin:6px 0;font-size:.82em;color:#8f8c84';
 
     const lab = document.createElement('span');
     lab.textContent = '抛掷次数 n';
@@ -60,26 +60,26 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     const x0 = 64, y0 = 34, w = 452, h = 296;
 
     // grid lines at 0, 0.25, 0.5, 0.75, 1
-    p.stroke('#161b22'); p.strokeWeight(1);
+    p.stroke('#1f1f25'); p.strokeWeight(1);
     p.textSize(10); p.textAlign(p.RIGHT, p.CENTER);
     p.noStroke();
     for (let k = 0; k <= 4; k++) {
       const v = k / 4;
       const y = y0 + (1 - v) * h;
-      p.stroke('#161b22'); p.strokeWeight(1);
+      p.stroke('#1f1f25'); p.strokeWeight(1);
       p.line(x0, y, x0 + w, y);
       p.noStroke();
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.text(v.toFixed(2), x0 - 8, y);
     }
 
     // axes
-    p.stroke('#30363d'); p.strokeWeight(1.4);
+    p.stroke('#3a3a45'); p.strokeWeight(1.4);
     p.line(x0, y0, x0, y0 + h);
     p.line(x0, y0 + h, x0 + w, y0 + h);
 
@@ -109,7 +109,7 @@ const sketch = (p) => {
     p.circle(ex, ey, 6);
 
     // labels
-    p.fill('#6e7681'); p.textSize(10); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#7a7770'); p.textSize(10); p.textAlign(p.LEFT, p.TOP);
     p.text('正面比例', x0 - 52, y0 - 18);
     p.text('抛掷次数 →', x0 + w - 78, y0 + h + 10);
 

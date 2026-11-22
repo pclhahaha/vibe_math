@@ -18,13 +18,13 @@ const s = (p) => {
     const col = document.querySelector('.sketch-col');
     const toggle = document.createElement('button');
     toggle.textContent = '切换平凡化';
-    toggle.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    toggle.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     toggle.addEventListener('click', () => { showTriv = !showTriv; });
     col?.appendChild(toggle);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!dragging) {
       rotY += 0.005;
       if (rotY > p.TWO_PI) rotY -= p.TWO_PI;
@@ -81,9 +81,9 @@ const s = (p) => {
     p.resetMatrix();
     p.translate(p.width / 2, p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9'); p.textSize(14);
+    p.fill('#d8d5cf'); p.textSize(14);
     p.text('Fiber Bundle: base × fiber at each point', 10, 10);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Connection = gauge potential A_μ  Curvature = F = dA + A∧A', 10, 30);
     if (showTriv) {
       p.fill('#7ee787'); p.textSize(11);

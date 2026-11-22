@@ -53,7 +53,7 @@ const sketch = (p) => {
     const bndBtn = document.createElement('button');
     bndBtn.textContent = 'Show ∂(triangle)';
     bndBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
     bndBtn.addEventListener('click', () => {
       showBoundary = !showBoundary;
       boundaryAnim = showBoundary ? 0 : 1;
@@ -63,14 +63,14 @@ const sketch = (p) => {
     btnRow.appendChild(bndBtn);
 
     const hint = document.createElement('span');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin-left:4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin-left:4px';
     hint.textContent = '点击边查看它的边界顶点';
     btnRow.appendChild(hint);
     document.querySelector('.sketch-col')?.appendChild(btnRow);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cx = p.width / 2;
 
     if (showBoundary && boundaryAnim < 1) boundaryAnim += 0.02;
@@ -87,7 +87,7 @@ const sketch = (p) => {
 
     // ========== C_2: draw the 2-simplex (triangle) ==========
     // Triangle edges
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(2);
     p.noFill();
     p.beginShape();
@@ -115,7 +115,7 @@ const sketch = (p) => {
       }
 
       // Edge label
-      p.fill(isSel ? '#ffd33d' : '#8b949e');
+      p.fill(isSel ? '#ffd33d' : '#8f8c84');
       p.textSize(13);
       p.textAlign(p.CENTER, p.CENTER);
       const offX = i === 0 ? 0 : i === 1 ? 10 : -10;
@@ -157,7 +157,7 @@ const sketch = (p) => {
       p.noStroke();
       p.circle(v.x, v.y, hover ? 14 : 10);
 
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(13);
       p.textAlign(p.CENTER, p.BOTTOM);
       p.text(v.label, v.x, v.y - 14);
@@ -196,17 +196,17 @@ const sketch = (p) => {
 
     // Sidebar: Homology computation
     const sx = 10, sy = 300;
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(sx, sy, 320, 105, 6);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Homology of a triangle:', sx + 8, sy + 8);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('ker ∂₁ = span{e₀₁ + e₁₂ + e₂₀}  (1-cycle = boundary of triangle)', sx + 8, sy + 28);
     p.text('im ∂₂ = span{e₀₁ + e₁₂ + e₂₀}  (boundary of the 2-cell)', sx + 8, sy + 46);
@@ -219,7 +219,7 @@ const sketch = (p) => {
     p.text('∂² = 0:  boundary of a boundary is ZERO!', sx + 8, sy + 86);
 
     // Chain complex at very top
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.CENTER, p.CENTER);
     const tc = triCenter;

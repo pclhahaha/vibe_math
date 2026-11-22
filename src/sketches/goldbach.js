@@ -37,7 +37,7 @@ const s = (p) => {
     document.querySelector('.sketch-col')?.appendChild(sl);
 
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.85em;margin-left:6px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.85em;margin-left:6px';
     lbl.id = 'goldbach-n-label';
     lbl.textContent = 'N=' + even;
     document.querySelector('.sketch-col')?.appendChild(lbl);
@@ -48,7 +48,7 @@ const s = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = 'Toggle: Show All';
-    btn.style.cssText = 'margin:4px 6px;background:#21262d;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    btn.style.cssText = 'margin:4px 6px;background:#2e2e37;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     btn.addEventListener('click', () => {
       showAllMode = !showAllMode;
       btn.textContent = showAllMode ? 'Toggle: Show All' : 'Toggle: Highlight Best';
@@ -60,7 +60,7 @@ const s = (p) => {
     document.querySelector('.sketch-col')?.appendChild(btn);
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Hover bars → highlight | Click bar → pin decomposition | Toggle mode above';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -114,7 +114,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const w = p.width - 60;
     const primes = getPrimes(even);
     const pairs = getGoldbachPairs(even, primes);
@@ -123,7 +123,7 @@ const s = (p) => {
     p.translate(30, 30);
 
     // Title
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Even = ' + even + '     |     ' + pairs.length + ' Goldbach pairs', 5, 2);
@@ -165,7 +165,7 @@ const s = (p) => {
         p.rect(frac1 * w, y, frac2 * w, barH, 3);
 
         // Label
-        p.fill(isHover || isPinned || isHighlight ? '#fff' : '#8b949e');
+        p.fill(isHover || isPinned || isHighlight ? '#fff' : '#8f8c84');
         p.textSize(isHighlight ? 12 : 10);
         p.textAlign(p.LEFT, p.CENTER);
         p.text(p1 + ' + ' + p2, frac1 * w + frac2 * w + 6, y + barH / 2);
@@ -186,7 +186,7 @@ const s = (p) => {
         const y = 80;
         const barH = 28;
 
-        p.fill('#161b22');
+        p.fill('#1f1f25');
         p.stroke('#58a6ff');
         p.strokeWeight(2);
         p.rect(0, y, w, barH + 30, 8);
@@ -203,7 +203,7 @@ const s = (p) => {
         p.textAlign(p.CENTER, p.TOP);
         p.text(even + ' = ' + p1 + ' + ' + p2, w / 2, y + barH + 20);
 
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.text('√' + even + ' ≈ ' + Math.sqrt(even).toFixed(1) + '    |p₁-√N|=' + Math.abs(p1 - Math.sqrt(even)).toFixed(1), w / 2, y + barH + 40);
       }

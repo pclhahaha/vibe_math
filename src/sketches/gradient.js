@@ -22,7 +22,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (autoRotate && !dragging) rotZ += 0.003;
 
     p.ambientLight(70, 70, 90);
@@ -111,10 +111,10 @@ const sketch = (p) => {
     p.resetMatrix();
     p.translate(p.width / 2, p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.text('Gradient = steepest ascent (perpendicular to level sets)', 40, 40);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('Gradient descent: w ← w − η·∇L(w)', 40, 62);
     p.text('Drag to rotate | Auto-rotate: ' + (autoRotate ? 'ON' : 'OFF'), 40, 84);

@@ -33,7 +33,7 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = st.name;
       btn.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.78em';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.78em';
       btn.addEventListener('click', () => {
         theta = st.t;
         phi = st.p;
@@ -43,7 +43,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -56,7 +56,7 @@ const sketch = (p) => {
     p.sphere(R, 22, 14);
 
     // Equator ring
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1.5);
     p.noFill();
     p.beginShape();
@@ -82,7 +82,7 @@ const sketch = (p) => {
     const sz = R * Math.cos(theta);
 
     // Axes
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(0.5);
     p.line(0, 0, -R - 20, 0, 0, R + 20);
     p.line(0, -R - 20, 0, 0, R + 20, 0);
@@ -146,8 +146,8 @@ const sketch = (p) => {
 
     // Info box
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(10, 10, 210, 70, 6);
 

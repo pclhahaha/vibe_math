@@ -27,13 +27,13 @@ const sketch = (p) => {
     const mkBtn = (txt, m) => {
       const b = document.createElement('button');
       b.textContent = txt;
-      b.style.cssText = 'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
+      b.style.cssText = 'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
       b.classList.add('em-mode');
       b.addEventListener('click', () => {
         mode = m;
         document.querySelectorAll('.em-mode').forEach((x) => {
-          x.style.color = '#8b949e';
-          x.style.borderColor = '#30363d';
+          x.style.color = '#8f8c84';
+          x.style.borderColor = '#3a3a45';
         });
         b.style.color = '#f78166';
         b.style.borderColor = '#f78166';
@@ -53,7 +53,7 @@ const sketch = (p) => {
       const row = document.createElement('div');
       row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:2px 0';
       const lab = document.createElement('span');
-      lab.style.cssText = 'font-size:0.78em;color:#8b949e;width:118px';
+      lab.style.cssText = 'font-size:0.78em;color:#8f8c84;width:118px';
       lab.textContent = labelText;
       row.appendChild(lab);
       const sl = document.createElement('input');
@@ -114,7 +114,7 @@ const sketch = (p) => {
     const x0 = 35, x1 = 475;
     const Apx = amp * 52;
 
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(x0, yE, x1, yE);
     p.line(x0, yB, x1, yB);
@@ -170,10 +170,10 @@ const sketch = (p) => {
     p.textSize(11);
     p.text('λ = c/f = ' + lam.toFixed(1) + ' px', x0 + 6, markerY + 18);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('Propagation → x,  c = 1/√(μ₀ε₀)', x0, 24);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('E = A sin(kx − ωt),  B = (A/c) sin(kx − ωt),  E ⊥ B ⊥ k', x0, yE + Apx + 34);
   }
@@ -242,17 +242,17 @@ const sketch = (p) => {
       p.noStroke();
       p.fill(ch.q > 0 ? '#58a6ff' : '#f78166');
       p.circle(ch.x, ch.y, R * 2);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(13);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(ch.q > 0 ? '+' : '−', ch.x, ch.y + 1);
     }
     p.textAlign(p.LEFT, p.TOP);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('∇·E = ρ/ε₀  —  field lines diverge from +, converge to −', 30, 20);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('Left-click: place + charge  |  Right-click: place − charge  |  C: clear', 30, 400);
   }
@@ -262,7 +262,7 @@ const sketch = (p) => {
     const Q = amp * (1 - Math.cos(t * 0.9)) / 2;
     const px0 = 60, px1 = 440, yTop = 170, yBot = 260;
 
-    p.stroke('#c9d1d9');
+    p.stroke('#d8d5cf');
     p.strokeWeight(3);
     p.line(px0, yTop, px1, yTop);
     p.line(px0, yBot, px1, yBot);
@@ -317,18 +317,18 @@ const sketch = (p) => {
     p.fill('#58a6ff');
     p.text('E between plates', px0 + 110, yBot + 40);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('Maxwell:  ∇×B = μ₀J + μ₀ε₀ ∂E/∂t', 60, 20);
     p.fill('#7ee787');
     p.textSize(11);
     p.text('Charge Q = ' + Q.toFixed(2) + ' accumulating on plates', 60, 400);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.text('Displacement current I_d = ε₀ dΦ_E/dt — B in gap comes from ∂E/∂t', 60, 380);
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (mode === 'wave') drawWave();
     else if (mode === 'lines') drawLines();
     else drawCapacitor();

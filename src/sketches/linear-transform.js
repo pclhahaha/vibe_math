@@ -38,7 +38,7 @@ const sketch = (p) => {
       const btn = document.createElement('button');
       btn.textContent = name;
       btn.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
       btn.addEventListener('click', () => {
         a = na; b = nb; c = nc; d = nd;
         const ids = [['sa', a], ['sb', b], ['sc', c], ['sd', d]];
@@ -60,7 +60,7 @@ const sketch = (p) => {
     slRow.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:6px 0;align-items:center';
     [['a', 3], ['b', 1], ['c', 0.5], ['d', 2]].forEach(([name, val]) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:3px;font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:3px;font-size:0.78em;color:#8f8c84';
       wrap.textContent = name + ':';
       const span = document.createElement('span');
       span.id = 'v' + name;
@@ -87,7 +87,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);
     const sc = 65;
@@ -99,7 +99,7 @@ const sketch = (p) => {
       p.line(i * sc, -4 * sc, i * sc, 4 * sc);
       p.line(-4 * sc, i * sc, 4 * sc, i * sc);
     }
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(-4 * sc, 0, 4 * sc, 0);
     p.line(0, -4 * sc, 0, 4 * sc);

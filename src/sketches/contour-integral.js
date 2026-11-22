@@ -37,11 +37,11 @@ const sketch = (p) => {
     const tog = document.createElement('button');
     tog.textContent = '2nd Pole: OFF';
     tog.style.cssText =
-      'padding:3px 10px;border:1px solid #30363d;border-radius:4px;background:#0d1117;color:#58a6ff;cursor:pointer;font-size:0.8em;margin:2px;';
+      'padding:3px 10px;border:1px solid #3a3a45;border-radius:4px;background:#16161a;color:#58a6ff;cursor:pointer;font-size:0.8em;margin:2px;';
     tog.addEventListener('click', () => {
       secondPole = !secondPole;
       tog.textContent = '2nd Pole: ' + (secondPole ? 'ON' : 'OFF');
-      tog.style.background = secondPole ? '#1f2a3a' : '#0d1117';
+      tog.style.background = secondPole ? '#1f2a3a' : '#16161a';
     });
 
     wrap?.appendChild(rs);
@@ -49,7 +49,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     // Background grid

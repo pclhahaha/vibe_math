@@ -29,7 +29,7 @@ const sketch = (p) => {
     genTraj(x, y, z, pts); genTraj(x2, y2, z2, pts2);
     const col = document.querySelector('.sketch-col');
 
-    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
+    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8f8c84;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
     const mkSl = (min, max, step, val, accent, cb) => {
       const sl = document.createElement('input'); sl.type = 'range'; sl.min = min; sl.max = max; sl.step = step; sl.value = val;
       sl.style.cssText = `width:100px;accent-color:${accent};margin:2px`;
@@ -42,7 +42,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.orbitControl();
     p.scale(8);
     p.noFill();
@@ -59,7 +59,7 @@ const sketch = (p) => {
     p.resetMatrix();
     p.translate(-p.width / 2, -p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     p.text(`Lorenz Attractor — Deterministic Chaos (ρ=${rho.toFixed(1)})`, 12, 12);
     p.text('Blue: x₀=0.1  ·  Red: x₀=0.1001  →  Butterfly effect', 12, 34);
     p.text('Δx₀=0.0001 → trajectories diverge exponentially (λ>0)', 12, 56);

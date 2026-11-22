@@ -122,14 +122,14 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = pr.name;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
       b.addEventListener('click', () => loadPreset(i));
       ctrl.appendChild(b);
     });
     const scanBtn = document.createElement('button');
     scanBtn.textContent = '🚀 暴力搜索';
     scanBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
     scanBtn.addEventListener('click', () => {
       const rows = 1 << cur.n;
       if (satRows.length === 0) {
@@ -144,7 +144,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent = '绿行 = 使公式为真的赋值（证书）。点击任意行扮演"验证器"：只查这一行（常数步）；而"求解"在最坏情形要扫 2ⁿ 行。';
     document.querySelector('.sketch-col')?.appendChild(hint);
 
@@ -162,7 +162,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const n = cur.n;
     const rows = 1 << n;
     const rh = rowH();
@@ -176,7 +176,7 @@ const sketch = (p) => {
     p.text(cur.clauses.map(fmtClause).join('∧'), LEFT, 10);
 
     // header
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('赋值', LEFT, TOP - 2);
     for (let i = 0; i < n; i++) p.text('x' + (i + 1), LEFT + N_VAR_HEAD + 6 + i * COLW, TOP - 2);
@@ -186,7 +186,7 @@ const sketch = (p) => {
       const y = TOP + a * rh;
       const sat = satRows.includes(a);
       p.noStroke();
-      p.fill(sat ? '#134a26' : '#161b22');
+      p.fill(sat ? '#134a26' : '#1f1f25');
       p.rect(LEFT, y, tw - 2, rh - 1, 3);
       if (a === sel) {
         p.noFill();
@@ -197,7 +197,7 @@ const sketch = (p) => {
       const bits = bitsOf(a);
       p.textSize(11.5);
       for (let i = 0; i < n; i++) {
-        p.fill(bits[i] ? '#58a6ff' : '#484f58');
+        p.fill(bits[i] ? '#58a6ff' : '#5c5952');
         p.text(String(bits[i]), LEFT + N_VAR_HEAD + 6 + i * COLW + 4, y + rh * 0.26);
       }
       p.fill(sat ? '#3fb950' : '#f85149');
@@ -208,27 +208,27 @@ const sketch = (p) => {
     const px = RIGHT;
     const py = 56;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('验证器视角（NP）', px, py - 16);
     if (sel >= 0) {
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('候选证书 w = ' + bitsOf(sel).join(' '), px, py);
       const bad = firstBad(sel);
       if (bad < 0) {
         p.fill('#3fb950');
         p.text('✓ V=1：全部子句为真，证书合法！', px, py + 20);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('验证只检查这一行：O(m·n) ≈ 常数步', px, py + 38);
       } else {
         p.fill('#f85149');
         p.text('✗ 子句 ' + fmtClause(cur.clauses[bad]) + ' 为假', px, py + 20);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('验证器当场拒绝——但只查了这一行。', px, py + 38);
       }
     } else {
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('（本公式无满足赋值；点任意行验证失败）', px, py);
     }
@@ -238,18 +238,18 @@ const sketch = (p) => {
     p.fill('#f78166');
     p.textSize(13);
     p.text('暴力搜索（求解需面对）', px, by - 16);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(11.5);
     // 搜索进度与满足赋值数移到画布上方的信息条
     info.set(`${scanMsg || `最坏情形：查满 2^${n} = ${rows} 行。`}    本公式满足赋值：${satRows.length} / ${rows}`);
 
     // scaling lesson
     const sy = by + 86;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('把 n 放大：验一行 vs 找一行', px, sy - 8);
     p.textSize(11.5);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('n=30：2³⁰ ≈ 10.7 亿行', px, sy + 12);
     p.text('n=60：2⁶⁰ ≈ 1.15×10¹⁸ 行', px, sy + 30);
     p.text('n=80：2⁸⁰ ≈ 1.2×10²⁴ 行', px, sy + 48);

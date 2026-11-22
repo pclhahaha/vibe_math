@@ -28,7 +28,7 @@ const sketch = (p) => {
     const mBtn = document.createElement('button');
     mBtn.textContent = '测量';
     mBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
     mBtn.addEventListener('click', () => {
       measAnim = 1;
       setTimeout(() => {
@@ -45,7 +45,7 @@ const sketch = (p) => {
     const tBtn = document.createElement('button');
     tBtn.textContent = 'Correlated: ON';
     tBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
     tBtn.addEventListener('click', () => {
       correlated = !correlated;
       tBtn.textContent = correlated ? 'Correlated: ON' : 'Correlated: OFF';
@@ -60,7 +60,7 @@ const sketch = (p) => {
     const rBtn = document.createElement('button');
     rBtn.textContent = '重置';
     rBtn.style.cssText =
-      'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
+      'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:0.85em;margin:2px';
     rBtn.addEventListener('click', () => {
       count = 0;
       agree = 0;
@@ -73,7 +73,7 @@ const sketch = (p) => {
     corrRow.style.cssText = 'display:flex;align-items:center;gap:6px;margin:2px 0;flex-wrap:wrap';
     const corrLabel = document.createElement('span');
     corrLabel.textContent = 'Correlation strength:';
-    corrLabel.style.cssText = 'color:#8b949e;font-size:0.82em';
+    corrLabel.style.cssText = 'color:#8f8c84;font-size:0.82em';
     const corrSpan = document.createElement('span');
     corrSpan.textContent = '1.00';
     corrSpan.style.cssText = 'color:#7ee787;font-size:0.82em;min-width:32px';
@@ -93,7 +93,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cx = p.width / 2;
     const cy = 180;
 
@@ -112,7 +112,7 @@ const sketch = (p) => {
 
     // Alice's qubit (left)
     const ax = cx - 160, ay = cy;
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#58a6ff');
     p.strokeWeight(2.5);
     p.circle(ax, ay, 80);
@@ -131,13 +131,13 @@ const sketch = (p) => {
       p.textAlign(p.CENTER, p.CENTER);
       p.text('?', ax, ay);
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.text('Alice', ax, ay + 52);
 
     // Bob's qubit (right)
     const bx = cx + 160, by = ay;
-    p.fill('#161b22');
+    p.fill('#1f1f25');
     p.stroke('#f78166');
     p.strokeWeight(2.5);
     p.circle(bx, by, 80);
@@ -155,7 +155,7 @@ const sketch = (p) => {
       p.textAlign(p.CENTER, p.CENTER);
       p.text('?', bx, by);
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.text('Bob', bx, by + 52);
 
@@ -168,11 +168,11 @@ const sketch = (p) => {
 
     // Stats panel
     const sx = 15, sy = 8;
-    p.fill('#0d1117');
-    p.stroke('#30363d');
+    p.fill('#16161a');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(sx, sy, 220, 52, 6);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text(
@@ -191,7 +191,7 @@ const sketch = (p) => {
 
     const chsh = correlated ? corrStrength * 2 * Math.sqrt(2) : 0;
     const chshCol = chsh > 2 ? '#7ee787' : '#f78166';
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Bell test: CHSH ≤ 2 (local realism) | QM: CHSH = 2√2 ≈ 2.828', sx, p.height - 34);
@@ -200,7 +200,7 @@ const sketch = (p) => {
       `实测 CHSH = ${chsh.toFixed(3)}（关联强度 ${corrStrength.toFixed(2)}）—— ` +
       `${chsh > 2 ? '违反 Bell 不等式！' : '未违反（经典）'}`
     );
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('2022 Nobel: Aspect, Clauser, Zeilinger — entanglement experiments', sx, p.height - 10);
   };
 };

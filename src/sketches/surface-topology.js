@@ -33,7 +33,7 @@ const sketch = (p) => {
     SURF.forEach((s, i) => {
       const b = document.createElement('button');
       b.textContent = s.name;
-      b.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', () => {
         sel = i;
       });
@@ -42,7 +42,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '上：标准多边形（同色边 = 同一条边，箭头方向 = 粘合方向）。右表：粘合后 V′=1、E′=边对数，χ=V′−E′+1 = 2−2g（定向）/ 2−k（非定向）。下：S¹ 的 n 重覆盖 z↦zⁿ 与 π₁(S¹)=ℤ 的子群 nℤ。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -50,7 +50,7 @@ const sketch = (p) => {
     const row2 = document.createElement('div');
     row2.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.74em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.74em';
     lab.textContent = '覆盖层数 n：';
     row2.appendChild(lab);
     const sl2 = document.createElement('input');
@@ -75,7 +75,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const S = SURF[sel];
     // ---------- polygon ----------
     const cx0 = 250;
@@ -108,7 +108,7 @@ const sketch = (p) => {
       const y1 = cy0 + R * p.sin(a1);
       const w = S.word.length ? S.word[i] : '';
       const letter = w.replace('⁻¹', '');
-      p.stroke(colOf[letter] || '#8b949e');
+      p.stroke(colOf[letter] || '#8f8c84');
       p.strokeWeight(3);
       p.line(x0, y0, x1, y1);
       // arrowhead along or against traversal
@@ -124,17 +124,17 @@ const sketch = (p) => {
       const bx = midx - ux * 12;
       const by = midy - uy * 12;
       p.noStroke();
-      p.fill(colOf[letter] || '#8b949e');
+      p.fill(colOf[letter] || '#8f8c84');
       p.triangle(bx, by, bx - uy * 6 + ux * 6, by + ux * 6 + uy * 6, bx + uy * 6 + ux * 6, by - ux * 6 + uy * 6);
       // label outward
       const nx = -ux;
       const ny = -uy;
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(13);
       p.text(S.word.length ? S.word[i] : '', cx0 + (R + 16) * p.cos((a0 + a1) / 2), cy0 + (R + 16) * p.sin((a0 + a1) / 2));
     }
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     p.textAlign(p.LEFT, p.TOP);
     p.text(S.name + '（标准多边形）', 40, 20);
@@ -142,7 +142,7 @@ const sketch = (p) => {
     // ---------- right table ----------
     const px = 560;
     const py = 40;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.text('粘合后的胞腔', px, py);
     const lines = [
@@ -155,44 +155,44 @@ const sketch = (p) => {
       ['亏格 g / k', S.orientable ? 'g=' + S.g : 'k=' + S.k],
     ];
     lines.forEach(([k, v], i) => {
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12.5);
       p.text(k, px, py + 24 + i * 24);
       p.fill('#ffd33d');
       p.text(v, px + 170, py + 24 + i * 24);
     });
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('分类：同胚 ⟺ 可定向性 + χ 相同', px, py + 24 + lines.length * 24 + 8);
 
     // ---------- circle cover ----------
     const cyy = 430;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.text('圆覆盖 S¹ → S¹：z ↦ z^' + coverN + '（n 重）', 40, cyy);
     p.textSize(11.5);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('π₁(S¹) = ℤ：子群 ' + coverN + 'ℤ ↔ 这 ' + coverN + ' 重覆盖（Galois 对应）', 40, cyy + 22);
     // base circle
     const bcr = 70;
     const bx = 180;
     p.noFill();
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1.6);
     p.circle(bx, cyy + 70, bcr * 2);
     // lifts: n points around with connecting same target? draw n small circles above on cover circle radius different? Represent covering as n layers vertical: draw vertical segment with n dots mapping to single base point.
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     for (let k = 0; k < coverN; k++) {
       p.fill('#3fb950');
       p.circle(bx, cyy + 70 - 26 - k * 16, 7);
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
       p.line(bx, cyy + 70 - 26 - k * 16, bx, cyy + 70);
     }
     p.fill('#3fb950');
     p.circle(bx, cyy + 70, 8);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('上：' + coverN + ' 个层', bx + 30, cyy + 20);
@@ -200,14 +200,14 @@ const sketch = (p) => {
 
     // winding loop text right
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12.5);
     p.text('绕底圆一圈 ↦ 在覆盖中沿', 420, cyy + 30);
     p.text(coverN === 1 ? '一层走一圈（恒等）。' : '垂直爬升到第 ' + coverN + ' 层（n 倍圈）。', 420, cyy + 52);
     p.text('度 n = |π₁| 商子群的指数。', 420, cyy + 74);
     // cover degree slider as keyboard: buttons for n
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('n = ' + coverN + '（按钮上/下一段）', 420, cyy + 130);
 

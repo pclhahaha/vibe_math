@@ -27,22 +27,22 @@ const sketch = (p) => {
     const surfBtn = document.createElement('button');
     surfBtn.textContent = '曲面';
     surfBtn.style.cssText =
-      'background:#1a2a3a;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:2px';
+      'background:#2a2438;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:2px';
     surfBtn.addEventListener('click', () => {
       mode = 'surface';
-      surfBtn.style.background = '#1a2a3a';
-      document.querySelectorAll('.sketch-col button')[1].style.background = '#161b22';
+      surfBtn.style.background = '#2a2438';
+      document.querySelectorAll('.sketch-col button')[1].style.background = '#1f1f25';
     });
     btnRow.appendChild(surfBtn);
 
     const lvlBtn = document.createElement('button');
     lvlBtn.textContent = '水平集';
     lvlBtn.style.cssText =
-      'background:#161b22;color:#8b949e;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:2px';
+      'background:#1f1f25;color:#8f8c84;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:2px';
     lvlBtn.addEventListener('click', () => {
       mode = 'levelset';
-      surfBtn.style.background = '#161b22';
-      lvlBtn.style.background = '#1a2a3a';
+      surfBtn.style.background = '#1f1f25';
+      lvlBtn.style.background = '#2a2438';
       lvlBtn.style.color = '#58a6ff';
     });
     btnRow.appendChild(lvlBtn);
@@ -59,7 +59,7 @@ const sketch = (p) => {
     });
     btnRow.appendChild(sl);
     const slLabel = document.createElement('span');
-    slLabel.style.cssText = 'color:#8b949e;font-size:0.72em';
+    slLabel.style.cssText = 'color:#8f8c84;font-size:0.72em';
     slLabel.textContent = '水平';
     btnRow.appendChild(slLabel);
 
@@ -72,7 +72,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.ambientLight(60, 60, 65);
 
     levelAnim += (showLevel - levelAnim) * 0.1;
@@ -133,7 +133,7 @@ const sketch = (p) => {
     p.fill('#f78166');
     p.text('idx=1 (saddle)', projSad.x, projSad.y);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Morse function: f(x,y) = x³/3 − 2x + y²/2', 16, 14);
@@ -213,7 +213,7 @@ const sketch = (p) => {
     p.endShape();
 
     // Flat plane at level
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.5);
     p.noFill();
     const sz = 4 * sc;

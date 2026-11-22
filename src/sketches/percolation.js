@@ -125,21 +125,21 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
     ctrl.appendChild(mk('🎲 再生', () => { regen(); }, '#58a6ff'));
     ctrl.appendChild(mk('▶ 连续采样', () => { playing = !playing; }, '#f78166'));
     ctrl.appendChild(mk('📈 扫描相变曲线', () => { doSweep(); regen(); }, '#3fb950'));
-    ctrl.appendChild(mk('✕ 清曲线', () => { sweep = null; }, '#8b949e'));
+    ctrl.appendChild(mk('✕ 清曲线', () => { sweep = null; }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb, w) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.75em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.75em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -161,7 +161,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '深蓝 = 开孔点；青色 = 从左边界可达；黄色 = 找到的一条左→右贯穿路径。p < p_c≈0.5927 几乎不贯通，p 更大几乎必贯通。盒子越大相变越陡（临界窗口 ~L^{-3/4}）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -170,7 +170,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (playing) regen();
     const gx = 16;
     const gy = 30;
@@ -188,7 +188,7 @@ const sketch = (p) => {
         p.rect(gx + x * cell, gy + y * cell, cell + 0.5, cell + 0.5);
       }
     }
-    p.stroke('#c9d1d9');
+    p.stroke('#d8d5cf');
     p.strokeWeight(1.2);
     p.noFill();
     p.rect(gx, gy, G, G);
@@ -209,7 +209,7 @@ const sketch = (p) => {
     const cy0 = 190;
     const cw = p.width - cx0 - 20;
     const ch = 180;
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(cx0, cy0, cw, ch);
     // p_c line for site square ~0.5927
@@ -233,7 +233,7 @@ const sketch = (p) => {
       p.endShape();
     }
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('穿越频率（每次 24 个样本，按 p 扫描）', cx0, cy0 - 14);
     p.text('0.3', cx0 - 14, cy0 + ch);

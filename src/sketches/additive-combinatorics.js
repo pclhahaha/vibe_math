@@ -54,20 +54,20 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
-    ctrl.appendChild(mk('✎ 点击上方单元格切换', () => {}, '#8b949e'));
+    ctrl.appendChild(mk('✎ 点击上方单元格切换', () => {}, '#8f8c84'));
     ctrl.appendChild(mk('等差 {0..9}', () => { A = new Set(Array.from({ length: 10 }, (_, i) => i)); }, '#58a6ff'));
     ctrl.appendChild(mk('随机 14 点', () => { A = new Set(); while (A.size < 14) A.add(Math.floor(Math.random() * N)); }, '#f778ba'));
     ctrl.appendChild(mk('两个等差块', () => { A = new Set([...Array.from({ length: 7 }, (_, i) => i), ...Array.from({ length: 7 }, (_, i) => 30 + i)]); }, '#f78166'));
     ctrl.appendChild(mk('无 3-AP（贪心）', greedy3free, '#3fb950'));
-    ctrl.appendChild(mk('清空', () => { A = new Set(); }, '#8b949e'));
+    ctrl.appendChild(mk('清空', () => { A = new Set(); }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '第一行：点选集合 A（0..43）。第二行：A+A 每个和的表示数 r(s)（柱子越高表示方式越多）。右侧读数：|A+A| 与上下界、加性能量 E、是否含三项等差数列。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -89,14 +89,14 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const cell = 12;
     const gap = 2;
     const x0 = 20;
     const yA = 60;
 
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text('集合 A（点击切换 0..' + (N - 1) + '）', x0, yA - 20);
@@ -105,13 +105,13 @@ const sketch = (p) => {
     for (let i = 0; i < N; i++) {
       const x = x0 + i * (cell + gap);
       const on = A.has(i);
-      p.fill(on ? '#58a6ff' : '#161b22');
-      p.stroke(on ? '#58a6ff' : '#30363d');
+      p.fill(on ? '#58a6ff' : '#1f1f25');
+      p.stroke(on ? '#58a6ff' : '#3a3a45');
       p.strokeWeight(0.8);
       p.rect(x, yA, cell, cell, 3);
     }
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('0', x0, yA + cell + 14);
     p.text(String(N - 1), x0 + (N - 1) * (cell + gap), yA + cell + 14);
@@ -119,7 +119,7 @@ const sketch = (p) => {
     // row A+A reps
     const reps = sumsetReps();
     const yS = yA + 60;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('A+A 的表示数 r(s)（绿 = 去重后的不同和）', x0, yS - 16);
     const maxR = Math.max(...reps, 1);
@@ -127,14 +127,14 @@ const sketch = (p) => {
     for (let s = 0; s < 2 * N; s++) {
       const x = x0 + s * (sW + 1);
       const h = reps[s] > 0 ? 14 + (reps[s] / maxR) * 90 : 0;
-      p.fill(reps[s] > 0 ? '#3fb950' : '#161b22');
+      p.fill(reps[s] > 0 ? '#3fb950' : '#1f1f25');
       p.rect(x, yS + 100 - h, sW, h);
     }
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(x0, yS + 100, x0 + (2 * N) * (sW + 1), yS + 100);
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('s = 0', x0, yS + 114);
     p.text('s = ' + (2 * N - 1), x0 + (2 * N) * (sW + 1) - 40, yS + 114);
@@ -155,7 +155,7 @@ const sketch = (p) => {
     p.fill(apCol);
     p.textSize(14);
     p.text(ap3 ? '⚠ 含三项等差数列 (a, b, 2b−a)' : '✓ 无三项等差数列（3-AP-free）', x0, statsY + 112);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('若 3-AP-free 且规模可观 ⟹ Roth/多项式方法关心的对象（见正文）。', x0, statsY + 136);
 

@@ -86,7 +86,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = el.label;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
       b.addEventListener('click', () => {
         sel = el;
       });
@@ -95,14 +95,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '点击元素，观察标准表示（2×2 矩阵）如何搬动三角形的三个顶点。灰方块 = 顶点原位的"槽"；同色圆点 = 顶点 1、2、3 移动后的位置。注意：同一共轭类的元素 trace（特征标）相同，与坐标无关。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // ---------- left: triangle ----------
     const cx = 165;
@@ -114,16 +114,16 @@ const sketch = (p) => {
     p.noStroke();
     for (let i = 0; i < 3; i++) {
       const q = P(i);
-      p.fill('#484f58');
+      p.fill('#5c5952');
       p.rect(q.x - 8, q.y - 8, 16, 16, 3);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(11);
       p.textAlign(p.CENTER, p.CENTER);
       p.text('槽' + (i + 1), q.x, q.y + 0.5);
     }
 
     // ghost triangle outline
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1.2);
     p.noFill();
     p.triangle(P(0).x, P(0).y, P(1).x, P(1).y, P(2).x, P(2).y);
@@ -142,7 +142,7 @@ const sketch = (p) => {
       p.noStroke();
       p.fill(cols[i]);
       p.circle(q.x, q.y, 20);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(12);
       p.textAlign(p.CENTER, p.CENTER);
       p.textStyle(p.BOLD);
@@ -171,7 +171,7 @@ const sketch = (p) => {
     const mx0 = 330;
     const my0 = 60;
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text('标准表示 ρ₂(g)（2×2）', mx0, my0 + 82);
@@ -185,7 +185,7 @@ const sketch = (p) => {
       for (let c = 0; c < 2; c++) {
         const val = sel.mat[2 * r + c];
         p.noStroke();
-        p.fill('#c9d1d9');
+        p.fill('#d8d5cf');
         p.textSize(15);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(fmt(val), mx0 + c * cell + cell / 2, my0 + r * cell + cell / 2 + 1);
@@ -193,7 +193,7 @@ const sketch = (p) => {
     }
 
     // permutation
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text('顶点置换：', mx0, my0 + 2 * cell + 30);
@@ -205,7 +205,7 @@ const sketch = (p) => {
     info.set(`元素 g = ${sel.label}    共轭类 ${CLASS_NAMES[sel.cls]}（大小 ${CLASS_SIZE[sel.cls]}）`);
 
     // trace (character)
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('特征标 χ₂(g) = tr ρ₂(g) =', mx0, my0 + 2 * cell + 102);
     const chiColor = sel.cls === 0 ? '#3fb950' : sel.cls === 1 ? '#f78166' : '#58a6ff';
     p.fill(chiColor);
@@ -218,7 +218,7 @@ const sketch = (p) => {
     // ---------- bottom: character table ----------
     const ty = 380;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('S₃ 特征标表（行 = 不可约表示，列 = 共轭类）', 20, ty + 2);
@@ -235,13 +235,13 @@ const sketch = (p) => {
     p.rect(colsX[sel.cls] - 38, ty + 20, 110, 92, 6);
 
     // header
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('类（大小）', 20, ty + 34);
     for (let c = 0; c < 3; c++) {
       p.text(clsLabels[c] + '  ×' + sizes[c], colsX[c] - 24, ty + 34);
     }
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.6);
     p.line(20, ty + 48, 500, ty + 48);
 
@@ -249,7 +249,7 @@ const sketch = (p) => {
     for (let r = 0; r < 3; r++) {
       const y = ty + 58 + r * 26;
       p.noStroke();
-      p.fill(r === 2 ? '#58a6ff' : '#c9d1d9');
+      p.fill(r === 2 ? '#58a6ff' : '#d8d5cf');
       p.textSize(12);
       p.text(TABLE[r][0], 20, y);
       for (let c = 0; c < 3; c++) {
@@ -258,7 +258,7 @@ const sketch = (p) => {
     }
 
     // footnote
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('核对：1²+1²+2² = 6 = |S₃|；行正交 Σ_c |C_c|χ_i(c)χ_j(c) = 0（i≠j）', 20, ty + 132);
   };

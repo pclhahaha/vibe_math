@@ -59,7 +59,7 @@ const sketch = (p) => {
     sl.type = 'range'; sl.min = '2'; sl.max = '6'; sl.step = '1'; sl.value = '4';
     sl.style.cssText = 'width:120px;accent-color:#58a6ff;margin:4px 6px';
     const lbl = document.createElement('span');
-    lbl.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lbl.textContent = 'Depth: ' + maxDepth;
     sl.addEventListener('input', () => {
       maxDepth = parseInt(sl.value);
@@ -71,11 +71,11 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, 30);
 
     // Draw edges (only for visible nodes)
-    p.stroke('#21262d'); p.strokeWeight(1);
+    p.stroke('#2e2e37'); p.strokeWeight(1);
     for (const node of nodes) {
       if (node.parent !== null && isVisible(node)) {
         const par = nodes.find((n) => n.id === node.parent);
@@ -94,7 +94,7 @@ const sketch = (p) => {
       if (node.parent === null) {
         p.fill('#ffd33d'); p.noStroke();
         p.circle(node.x, node.y, r + 3);
-        p.fill('#0d1117'); p.textSize(10);
+        p.fill('#16161a'); p.textSize(10);
         p.textAlign(p.CENTER, p.CENTER);
         p.text('F\u2082', node.x, node.y);
       } else {
@@ -109,16 +109,16 @@ const sketch = (p) => {
 
       // Clickable hint for collapsed nodes
       if (!expanded && node.depth < maxDepth - 1) {
-        p.fill('#484f58'); p.textSize(10); p.textAlign(p.CENTER, p.CENTER);
+        p.fill('#5c5952'); p.textSize(10); p.textAlign(p.CENTER, p.CENTER);
         p.text('+', node.x + r + 4, node.y);
       }
       if (expanded && node.depth < maxDepth - 1) {
-        p.fill('#484f58'); p.textSize(10); p.textAlign(p.CENTER, p.CENTER);
+        p.fill('#5c5952'); p.textSize(10); p.textAlign(p.CENTER, p.CENTER);
         p.text('\u2212', node.x + r + 4, node.y);
       }
 
       if (node.depth === maxDepth - 1) {
-        p.fill('#484f58'); p.textSize(11);
+        p.fill('#5c5952'); p.textSize(11);
         p.textAlign(p.LEFT, p.CENTER);
         p.text('gen', node.x + 8, node.y);
       }
@@ -130,10 +130,10 @@ const sketch = (p) => {
       const tx = p.width / 2 + node.x + 15;
       const ty = node.y + 25 + 10;
 
-      p.fill('#21262d'); p.stroke('#58a6ff'); p.strokeWeight(1);
+      p.fill('#2e2e37'); p.stroke('#58a6ff'); p.strokeWeight(1);
       p.rect(tx - 80, ty - 32, 155, 38, 4);
 
-      p.fill('#c9d1d9'); p.textSize(11); p.textAlign(p.LEFT, p.TOP); p.noStroke();
+      p.fill('#d8d5cf'); p.textSize(11); p.textAlign(p.LEFT, p.TOP); p.noStroke();
       const wordLen = node.path ? node.path.length - 1 : 0;
       const distFromRoot = node.depth;
       const word = node.path || 'e';
@@ -145,7 +145,7 @@ const sketch = (p) => {
     }
 
     // Info
-    p.fill('#8b949e'); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#8f8c84'); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
     p.text('Cayley Graph of Free Group F\u2082', -p.width / 2 + 10, -p.height / 2 + 4);
     p.text('Click nodes to expand/collapse | Hover for word metrics', -p.width / 2 + 10, -p.height / 2 + 24);
     p.textSize(11);

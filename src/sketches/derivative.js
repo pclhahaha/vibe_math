@@ -24,7 +24,7 @@ const sketch = (p) => {
 
     ['sin', 'x³', 'x²'].forEach((name) => {
       const label = document.createElement('label');
-      label.style.cssText = 'font-size:0.8em;color:#8b949e;cursor:pointer';
+      label.style.cssText = 'font-size:0.8em;color:#8f8c84;cursor:pointer';
       const rb = document.createElement('input');
       rb.type = 'radio';
       rb.name = 'func';
@@ -39,7 +39,7 @@ const sketch = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = '清除切点';
-    btn.style.cssText = 'font-size:0.75em;background:#21262d;color:#8b949e;border:1px solid #30363d;border-radius:4px;padding:2px 8px;cursor:pointer';
+    btn.style.cssText = 'font-size:0.75em;background:#2e2e37;color:#8f8c84;border:1px solid #3a3a45;border-radius:4px;padding:2px 8px;cursor:pointer';
     btn.addEventListener('click', () => { tangentSet = false; history.length = 0; });
     row.appendChild(btn);
 
@@ -61,7 +61,7 @@ const sketch = (p) => {
   const fLabel = () => { if (funcType === 'x³') return 'x³·0.15'; if (funcType === 'x²') return 'x²·0.3'; return 'sin(x)+0.3sin(3x)'; };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const xRange = 2.8;
     p.translate(40, p.height / 2);
     p.scale(1, -1);
@@ -77,7 +77,7 @@ const sketch = (p) => {
       const gy = j * 60;
       p.line(0, gy, w, gy);
     }
-    p.stroke('#484f58'); p.strokeWeight(1.5); p.line(0, 0, w, 0); p.line(p.map(0, -xRange, xRange, 0, w), -200, p.map(0, -xRange, xRange, 0, w), 200);
+    p.stroke('#5c5952'); p.strokeWeight(1.5); p.line(0, 0, w, 0); p.line(p.map(0, -xRange, xRange, 0, w), -200, p.map(0, -xRange, xRange, 0, w), 200);
 
     // Curve
     p.stroke('#58a6ff'); p.strokeWeight(2.5); p.noFill();
@@ -114,7 +114,7 @@ const sketch = (p) => {
     if (history.length > 1) {
       p.stroke('#f78166'); p.strokeWeight(1.2); p.noFill();
       const hx = 140, hy = 60, hw = 200, hh = 40;
-      p.stroke('#30363d'); p.strokeWeight(0.5); p.rect(hx, hy, hw, hh);
+      p.stroke('#3a3a45'); p.strokeWeight(0.5); p.rect(hx, hy, hw, hh);
       let hmin = Infinity, hmax = -Infinity;
       for (const v of history) { if (v < hmin) hmin = v; if (v > hmax) hmax = v; }
       const hrange = Math.max(Math.abs(hmax - hmin), 0.5);
@@ -127,11 +127,11 @@ const sketch = (p) => {
         p.vertex(px, py);
       }
       p.endShape();
-      p.noStroke(); p.fill('#8b949e'); p.textSize(10);
+      p.noStroke(); p.fill('#8f8c84'); p.textSize(10);
       p.text("f' history", hx, hy - 14);
     }
 
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     const instruction = tangentSet ? 'Click/drag to move tangent point  |  "Clear point" to follow mouse again' : 'Click on canvas to pin a tangent point (drag to move it)';
     p.text(instruction, 20, p.height / 2 + 18);
   };

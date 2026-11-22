@@ -22,7 +22,7 @@ const sketch = (p) => {
 
     const col = document.querySelector('.sketch-col');
     const row = document.createElement('div');
-    row.style.cssText = 'display:flex;align-items:center;gap:9px;margin:6px 0;font-size:.82em;color:#8b949e';
+    row.style.cssText = 'display:flex;align-items:center;gap:9px;margin:6px 0;font-size:.82em;color:#8f8c84';
 
     const lab = document.createElement('span');
     lab.textContent = '取走次数 n';
@@ -44,14 +44,14 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     const S = 360;                       // square side in px
     const x0 = (p.width - S) / 2;
     const y0 = 52;
 
     // outer frame
-    p.noFill(); p.stroke('#30363d'); p.strokeWeight(2);
+    p.noFill(); p.stroke('#3a3a45'); p.strokeWeight(2);
     p.rect(x0, y0, S, S);
 
     // fill first n pieces: widths 1/2, 1/4, 1/8, ...
@@ -72,7 +72,7 @@ const sketch = (p) => {
       p.rect(x, y0, w, S);
 
       // thin divider so the split is visible
-      p.stroke('#0d1117'); p.strokeWeight(1);
+      p.stroke('#16161a'); p.strokeWeight(1);
       p.line(x, y0, x, y0 + S);
 
       acc += w;

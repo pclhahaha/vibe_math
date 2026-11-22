@@ -42,8 +42,8 @@ const sketch = (p) => {
     const mk = (label, fn, color) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + (color || '#58a6ff') +
-        ';border:1px solid #30363d;padding:5px 13px;border-radius:6px;cursor:pointer;font-size:.8em';
+      b.style.cssText = 'background:#1f1f25;color:' + (color || '#58a6ff') +
+        ';border:1px solid #3a3a45;padding:5px 13px;border-radius:6px;cursor:pointer;font-size:.8em';
       b.addEventListener('click', fn);
       row.appendChild(b);
     };
@@ -53,12 +53,12 @@ const sketch = (p) => {
     mk('抽掉中间一块', () => {
       if (phase === 'idle') gapAt = Math.floor(N / 2) + 1;
     }, '#f78166');
-    mk('重置', () => reset(), '#8b949e');
+    mk('重置', () => reset(), '#8f8c84');
     if (col) col.appendChild(row);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (phase === 'falling') {
       prog += 0.085;
@@ -67,7 +67,7 @@ const sketch = (p) => {
     }
 
     // ground
-    p.stroke('#21262d'); p.strokeWeight(2);
+    p.stroke('#2e2e37'); p.strokeWeight(2);
     p.line(44, BASE_Y + 2, 524, BASE_Y + 2);
 
     for (let i = 0; i < N; i++) {
@@ -89,7 +89,7 @@ const sketch = (p) => {
       p.rotate(ang);
       p.noStroke();
       // standing: blue ; stalled behind the gap: dim grey ; already fallen: green tint
-      if (stalled) p.fill('#30363d');
+      if (stalled) p.fill('#3a3a45');
       else if (ang > 0.05) p.fill('#3fb950');
       else p.fill('#58a6ff');
       p.rect(-5, -92, 10, 92, 3);

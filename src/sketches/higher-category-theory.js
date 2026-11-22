@@ -23,9 +23,9 @@ const sketch = (p) => {
     names.forEach((n, i) => {
       const btn = document.createElement('button');
       btn.textContent = n;
-      btn.style.cssText = 'background:#161b22;color:' +
-        (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.74em';
+      btn.style.cssText = 'background:#1f1f25;color:' +
+        (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.74em';
       btn.addEventListener('click', () => { level = i; expanded = false; });
       document.querySelector('.sketch-col')?.appendChild(btn);
     });
@@ -59,7 +59,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     const col1 = '#58a6ff', col2 = '#f78166', col3 = '#7ee787';
@@ -70,12 +70,12 @@ const sketch = (p) => {
         p.fill(col1);
         p.noStroke();
         p.circle(o.x, o.y, expanded ? 24 : 20);
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.textSize(10);
         p.textAlign(p.CENTER, p.CENTER);
         p.text(expanded ? '∈' : '•', o.x, o.y);
       }
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.CENTER, p.TOP);
       p.text('0-category: just objects (elements of a set)', 0, 100);
@@ -84,7 +84,7 @@ const sketch = (p) => {
         p.textSize(12);
         p.text('No morphisms — only identity (equality)', 0, 124);
       } else {
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(12);
         p.text('Click elements to expand — no morphisms exist', 0, 124);
       }
@@ -108,11 +108,11 @@ const sketch = (p) => {
         p.strokeWeight(1.5);
         p.arc(o.x, o.y - 14, 14, 14, Math.PI, p.TWO_PI);
       }
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.CENTER, p.TOP);
       p.text('1-category: objects + morphisms (arrows)', 0, 100);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('Composition: g∘f  |  Identity: id_A  |  Associativity', 0, 124);
 
@@ -150,11 +150,11 @@ const sketch = (p) => {
       p.fill(col3);
       p.triangle(midX + 8, -20, midX + 14, -16, midX + 14, -24);
 
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.CENTER, p.TOP);
       p.text('2-category: objects + morphisms + 2-morphisms', 0, 100);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('Natural transformations = 2-morphisms between functors', 0, 124);
 
@@ -189,11 +189,11 @@ const sketch = (p) => {
           }
         }
       }
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.CENTER, p.TOP);
       p.text('∞-category: n-morphisms for all n (Lurie 2009)', 0, 100);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('Quasi-category: simplicial set with inner horn lifting', 0, 124);
       p.text('Derived Algebraic Geometry · Cobordism Hypothesis', 0, 144);

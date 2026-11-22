@@ -30,7 +30,7 @@ const sketch = (p) => {
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0';
     const label = document.createElement('span');
-    label.style.cssText = 'font-size:0.8em;color:#8b949e';
+    label.style.cssText = 'font-size:0.8em;color:#8f8c84';
     label.textContent = 'Total energy E:';
     slRow.appendChild(label);
 
@@ -71,7 +71,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!dragging) {
       phase += omega * (p.deltaTime / 1000);
     } else {
@@ -82,7 +82,7 @@ const sketch = (p) => {
     }
 
     // Grid
-    p.stroke('#161b22');
+    p.stroke('#1f1f25');
     p.strokeWeight(1);
     for (let i = -4; i <= 4; i++) {
       p.line(cx + i * 40, pt, cx + i * 40, pb);
@@ -90,11 +90,11 @@ const sketch = (p) => {
     }
 
     // Axes
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1.5);
     p.line(pl, cy, pr, cy);
     p.line(cx, pt, cx, pb);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.noStroke();
     p.textSize(12);
     p.text('q', pr + 6, cy - 4);
@@ -107,7 +107,7 @@ const sketch = (p) => {
       const a = (Math.sqrt(2 * e) / omega) * qScale;
       const b = Math.sqrt(2 * e) * qScale;
       p.noFill();
-      p.stroke('#21262d');
+      p.stroke('#2e2e37');
       p.strokeWeight(1.2);
       p.ellipse(cx, cy, a * 2, b * 2);
     }
@@ -149,9 +149,9 @@ const sketch = (p) => {
     p.fill('#58a6ff');
     p.textSize(12);
     p.text('q²/a² + p²/b² = 1,  a = √(2E)/ω,  b = √(2E)', pl, pb + 10);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Area = πab = 2πE/ω = ' + ((2 * Math.PI * E) / omega).toFixed(2), pl, pb + 26);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.text('Drag the orange particle to set initial conditions', pl, pb + 42);
 
@@ -161,7 +161,7 @@ const sketch = (p) => {
     p.fill('#58a6ff');
     p.textSize(14);
     p.text('H = T + V = E', px0, py0);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('m = 1,  ω = ' + omega.toFixed(1), px0, py0 + 18);
 
@@ -173,7 +173,7 @@ const sketch = (p) => {
     p.rect(px0, py0 + 34, vw, bh);
     p.fill('#f78166');
     p.rect(px0 + vw, py0 + 34, bw - vw, bh);
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.noFill();
     p.rect(px0, py0 + 34, bw, bh);
@@ -188,13 +188,13 @@ const sketch = (p) => {
     p.textSize(13);
     p.text('E = ' + (v.T + v.V).toFixed(3) + '  (const)', px0, py0 + 92);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('q = ' + v.qPhys.toFixed(2), px0, py0 + 116);
     p.text('p = ' + v.pPhys.toFixed(2), px0, py0 + 132);
     p.text('H = T + V = E', px0, py0 + 152);
 
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('Frequency ω is independent of E', px0, py0 + 176);
     p.text('— amplitude changes, period does not', px0, py0 + 190);

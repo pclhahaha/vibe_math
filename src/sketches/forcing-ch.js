@@ -49,7 +49,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -57,18 +57,18 @@ const sketch = (p) => {
     ctrl.appendChild(mk('⏩ 长到 60 位', () => growTo(60), '#58a6ff'));
     ctrl.appendChild(mk('⏯ 自动生长', () => { playing = !playing; }, '#f7c948'));
     ctrl.appendChild(mk('➕ 再加一个"老实数"', addOneReal, '#f78166'));
-    ctrl.appendChild(mk('↺ 重置', () => { bits = []; }, '#8b949e'));
+    ctrl.appendChild(mk('↺ 重置', () => { bits = []; }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '每次走一步 = 在 Cohen 条件树上选一个有限 0/1 条件并延长（穿过稠密集 Dₙ）。无限步后得到通用实数 r——与下方每个"老实数"逐位比较，差异数持续为正（r 不属于旧宇宙）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (playing && bits.length < 60) {
       for (let i = 0; i < 3; i++) stepOnce();
     }
@@ -79,7 +79,7 @@ const sketch = (p) => {
     const x0 = 40;
     const y0 = 40;
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     info.set(`Cohen 实数 r = 0.${bits.slice(0, 24).join('') || '?'}…（已生成 ${bits.length} 位）`);
 
@@ -97,27 +97,27 @@ const sketch = (p) => {
       p.strokeWeight(1);
       p.rect(x0 + c * cw, y0 + r * ch, 34, 24, 5);
       p.noStroke();
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(13);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(String(b), x0 + c * cw + 17, y0 + r * ch + 13);
       p.textAlign(p.LEFT, p.TOP);
     }
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('（最近 32 位窗口：条件每延长一位，r 的一位被"决定"）', x0, y0 + rows * ch + 8);
 
     // ---- dense-set notes ----
     const ny = y0 + rows * ch + 36;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('稠密集 Dₙ = {长度≥n}：每走到长度 n，相当于穿过了 D₁…Dₙ。', x0, ny);
     p.text('通用滤 ⟹ 穿过每个 Dₙ ⟹ r 是无限序列。', x0, ny + 20);
 
     // ---- comparison with old reals ----
     const cy = ny + 60;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13.5);
     p.text('与"旧宇宙"里的老实数比较（差异位数）：', x0, cy);
     let y = cy + 24;
@@ -128,7 +128,7 @@ const sketch = (p) => {
       p.text('x' + (j + 1) + ' = 0.' + OLD[j].slice(0, 20) + '…   r≠x' + (j + 1) + '（' + d + ' 位不同）✓', x0, y);
       y += 22;
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('每个老实数 x 都被某个稠密集 E_x="在某位与 x 不同"排除：', x0, y + 4);
     p.text('r 与所有老实数都不同 ⟹ r 是"新"实数。', x0, y + 24);
@@ -137,7 +137,7 @@ const sketch = (p) => {
     p.fill('#f7c948');
     p.textSize(12.5);
     p.text('κ 个独立 Cohen 实数（ccc 保持基数 ℵ₂）⟹ M[G] ⊨ 2^ℵ₀ ≥ ℵ₂ ⟹ ¬CH。', x0, y + 60);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('Con(ZFC) ⟹ Con(ZFC+¬CH)（Cohen 1963）；配 Gödel 的 Con(ZFC+CH)：CH 独立。', x0, y + 82);
   };

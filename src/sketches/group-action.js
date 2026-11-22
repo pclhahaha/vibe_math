@@ -17,7 +17,7 @@ const s = (p) => {
     info = sketchInfo();
     const col = document.querySelector('.sketch-col');
 
-    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
+    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8f8c84;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
     const mkSl = (min, max, step, val, accent, cb) => {
       const sl = document.createElement('input'); sl.type = 'range'; sl.min = min; sl.max = max; sl.step = step; sl.value = val;
       sl.style.cssText = `width:100px;accent-color:${accent};margin:2px`;
@@ -39,7 +39,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117'); p.translate(230, 210);
+    p.background('#16161a'); p.translate(230, 210);
     const verts = []; for (let i = 0; i < 3; i++) { const a = angle + i * Math.PI * 2 / 3; verts.push({ x: 100 * Math.cos(a), y: 100 * Math.sin(a) }); }
 
     if (selVert >= 0) {
@@ -66,11 +66,11 @@ const s = (p) => {
 
     p.stroke('#58a6ff'); p.strokeWeight(2.5); p.noFill(); p.beginShape(); for (const v of verts) p.vertex(v.x, v.y); p.endShape(p.CLOSE);
     for (let i = 0; i < 3; i++) {
-      p.fill(selVert === i ? '#f78166' : '#c9d1d9'); p.noStroke(); p.textSize(15);
+      p.fill(selVert === i ? '#f78166' : '#d8d5cf'); p.noStroke(); p.textSize(15);
       p.text(String.fromCharCode(65 + i), verts[i].x * 1.15, verts[i].y * 1.15);
     }
 
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     p.text('D₃ = {e,r,r²,s,sr,sr²}  |D₃|=6  |Orb(x)|·|Stab(x)|=|G|', -210, -185);
     info.set(`点击顶点/点 → 看轨道    当前旋转角 Θ = ${(orbitAng / Math.PI).toFixed(2)}π`);
     angle += speed;

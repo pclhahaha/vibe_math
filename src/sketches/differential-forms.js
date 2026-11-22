@@ -96,7 +96,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = { exact: '恰当场', vortex: '涡旋场 dθ', shear: '切变场 y dx' }[k];
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', () => {
         field = k;
         path = [];
@@ -108,19 +108,19 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.style.cssText =
-        'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+        'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
     ctrl.appendChild(mkBtn('⭕ 圆', () => loadPath(circlePts(1.9, 48)), '#f78166'));
     ctrl.appendChild(mkBtn('▣ 方块', () => loadPath(squarePts(2.1, true)), '#f78166'));
     ctrl.appendChild(mkBtn('🔺 三角', () => loadPath(trianglePts()), '#f78166'));
-    ctrl.appendChild(mkBtn('✕ 清空', () => { path = []; closed = false; }, '#8b949e'));
+    ctrl.appendChild(mkBtn('✕ 清空', () => { path = []; closed = false; }, '#8f8c84'));
     ctrl.appendChild(mkBtn('🔗 闭合', () => { if (path.length >= 3) closed = true; }, '#ffd33d'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '在画布上点击添加路径点（沿场画闭合路径），或直接点示例按钮。右下方实时显示 ∮ω：恰当场闭合积分 ≈ 0；dθ 闭合积分 = 2π×绕原点圈数；y dx 满足格林公式（= −面积）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -176,7 +176,7 @@ const sketch = (p) => {
 
   // ---------- draw ----------
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const col = fieldColor[field];
 
     // grid + axes
@@ -186,7 +186,7 @@ const sketch = (p) => {
       p.line(sxp(g), syp(-R), sxp(g), syp(R));
       p.line(sxp(-R), syp(g), sxp(R), syp(g));
     }
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(sxp(-R), syp(0), sxp(R), syp(0));
     p.line(sxp(0), syp(-R), sxp(0), syp(R));
@@ -221,7 +221,7 @@ const sketch = (p) => {
 
     // origin mark
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('0', sxp(0) - 8, syp(0) + 4);
@@ -229,7 +229,7 @@ const sketch = (p) => {
     // path
     p.noFill();
     if (path.length >= 2) {
-      p.stroke('#c9d1d9');
+      p.stroke('#d8d5cf');
       p.strokeWeight(2);
       p.beginShape();
       for (const pt of path) p.vertex(sxp(pt.x), syp(pt.y));
@@ -238,7 +238,7 @@ const sketch = (p) => {
     }
     p.noStroke();
     for (const pt of path) {
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.circle(sxp(pt.x), syp(pt.y), 5);
     }
     if (path.length && !closed) {
@@ -248,7 +248,7 @@ const sketch = (p) => {
 
     // readouts
     const I = path.length >= 2 ? integrate() : 0;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12.5);
     p.textAlign(p.LEFT, p.TOP);
     p.text(fieldName[field], 14, 6);
@@ -271,7 +271,7 @@ const sketch = (p) => {
       }
     }
     info.set(`∮ω = ${integralTxt}${detail}`);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('左键点击加点 · 示例按钮自动闭合', rx, ry + 64);
   };

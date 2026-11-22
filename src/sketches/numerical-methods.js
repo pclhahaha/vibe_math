@@ -98,7 +98,7 @@ const sketch = (p) => {
     row1.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const lbl = document.createElement('span');
     lbl.textContent = 'Equation:';
-    lbl.style.cssText = 'font-size:0.75em;color:#8b949e';
+    lbl.style.cssText = 'font-size:0.75em;color:#8f8c84';
     row1.appendChild(lbl);
     const sel = document.createElement('select');
     Object.keys(EQS).forEach(k => {
@@ -106,7 +106,7 @@ const sketch = (p) => {
       o.value = k; o.textContent = EQS[k].label;
       sel.appendChild(o);
     });
-    sel.style.cssText = 'background:#0d1117;color:#c9d1d9;border:1px solid #30363d;border-radius:4px;padding:2px 6px;font-size:0.75em';
+    sel.style.cssText = 'background:#16161a;color:#d8d5cf;border:1px solid #3a3a45;border-radius:4px;padding:2px 6px;font-size:0.75em';
     sel.addEventListener('change', () => { eq = sel.value; recompute(); });
     row1.appendChild(sel);
     col?.appendChild(row1);
@@ -115,7 +115,7 @@ const sketch = (p) => {
     row2.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const hl = document.createElement('span');
     hl.textContent = 'Step size h:';
-    hl.style.cssText = 'font-size:0.75em;color:#8b949e';
+    hl.style.cssText = 'font-size:0.75em;color:#8f8c84';
     row2.appendChild(hl);
     const sl = document.createElement('input');
     sl.type = 'range'; sl.min = '0.01'; sl.max = '0.5'; sl.step = '0.01'; sl.value = '0.25';
@@ -139,12 +139,12 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = name;
       b.dataset.m = key;
-      b.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
+      b.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
       b.addEventListener('click', () => {
         method = key;
         methods.forEach(([k2]) => {
           const bb = col?.querySelector('button[data-m="' + k2 + '"]');
-          if (bb) bb.style.color = '#c9d1d9';
+          if (bb) bb.style.color = '#d8d5cf';
         });
         b.style.color = colr;
         recompute();
@@ -153,14 +153,14 @@ const sketch = (p) => {
     });
     const rst = document.createElement('button');
     rst.textContent = '重置';
-    rst.style.cssText = 'background:#21262d;color:#f78166;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em;margin-left:8px';
+    rst.style.cssText = 'background:#2e2e37;color:#f78166;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em;margin-left:8px';
     rst.addEventListener('click', () => recompute());
     row3.appendChild(rst);
     col?.appendChild(row3);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!hist) return;
     const T = EQS[eq].T;
 
@@ -172,9 +172,9 @@ const sketch = (p) => {
     yMin -= pad; yMax += pad;
 
     const ax = 55, ay = 15, aw = 440, ah = 235;
-    p.stroke('#30363d'); p.strokeWeight(1); p.noFill();
+    p.stroke('#3a3a45'); p.strokeWeight(1); p.noFill();
     p.rect(ax, ay, aw, ah);
-    p.stroke('#30363d'); p.strokeWeight(0.5);
+    p.stroke('#3a3a45'); p.strokeWeight(0.5);
     p.line(ax, ay + ah / 2, ax + aw, ay + ah / 2);
 
     const X = (t) => p.map(t, 0, T, ax + 6, ax + aw - 6);
@@ -198,13 +198,13 @@ const sketch = (p) => {
     p.noStroke(); p.textAlign(p.LEFT, p.TOP); p.textSize(12);
     p.fill('#f78166'); p.text('exact', ax + 6, ay + 2);
     p.fill(colr); p.text(method.toUpperCase(), ax + 6, ay + 16);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('t ∈ [0, ' + T + ']   h = ' + h.toFixed(3) + '   steps = ' + hist.ts.length, ax + 6, ay + 32);
 
     const gx = 55, gy = 275, gw = 250, gh = 130;
-    p.stroke('#30363d'); p.strokeWeight(1); p.noFill();
+    p.stroke('#3a3a45'); p.strokeWeight(1); p.noFill();
     p.rect(gx, gy, gw, gh);
-    p.noStroke(); p.fill('#8b949e'); p.textSize(11); p.textAlign(p.LEFT, p.TOP);
+    p.noStroke(); p.fill('#8f8c84'); p.textSize(11); p.textAlign(p.LEFT, p.TOP);
     p.text('error vs h  (log-log)', gx + 4, gy + 2);
 
     const hvals = [];
@@ -231,14 +231,14 @@ const sketch = (p) => {
       sx += lx; sy += ly; sxx += lx * lx; sxy += lx * ly; cnt++;
     }
     const slope = (cnt * sxy - sx * sy) / (cnt * sxx - sx * sx);
-    p.noStroke(); p.fill('#c9d1d9'); p.textSize(12);
+    p.noStroke(); p.fill('#d8d5cf'); p.textSize(12);
     // 收敛阶与误差读数移到画布上方的信息条
 
     const tx = 320, ty = 285;
     p.textAlign(p.LEFT, p.TOP); p.textSize(12);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('accumulated error = max |x_exact − x_num|', tx, ty);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Euler O(h) · Midpoint O(h²) · RK4 O(h⁴)', tx, ty + 22);
     p.text('coarser h → larger accumulated error', tx, ty + 40);
 

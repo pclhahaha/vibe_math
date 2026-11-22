@@ -38,7 +38,7 @@ const sketch = (p) => {
       sl.parent('p5canvas');
       // Add label + value readout via plain DOM next to it
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:inline-flex;align-items:center;gap:4px;font-size:0.78em;color:#8b949e;margin:4px 6px 0 0';
+      wrap.style.cssText = 'display:inline-flex;align-items:center;gap:4px;font-size:0.78em;color:#8f8c84;margin:4px 6px 0 0';
       wrap.textContent = name + ': ';
       const valSpan = document.createElement('span');
       valSpan.id = 'ev_' + name;
@@ -53,9 +53,9 @@ const sketch = (p) => {
 
     // Symmetric button
     const symBtn = p.createButton('Symmetric (c=b)');
-    symBtn.style('background', '#161b22');
+    symBtn.style('background', '#1f1f25');
     symBtn.style('color', '#7ee787');
-    symBtn.style('border', '1px solid #30363d');
+    symBtn.style('border', '1px solid #3a3a45');
     symBtn.style('padding', '5px 12px');
     symBtn.style('border-radius', '6px');
     symBtn.style('cursor', 'pointer');
@@ -69,9 +69,9 @@ const sketch = (p) => {
     symBtn.parent('p5canvas');
 
     const rotBtn = p.createButton('旋转');
-    rotBtn.style('background', '#161b22');
+    rotBtn.style('background', '#1f1f25');
     rotBtn.style('color', '#58a6ff');
-    rotBtn.style('border', '1px solid #30363d');
+    rotBtn.style('border', '1px solid #3a3a45');
     rotBtn.style('padding', '5px 12px');
     rotBtn.style('border-radius', '6px');
     rotBtn.style('cursor', 'pointer');
@@ -90,7 +90,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);
     const sc = 48;
@@ -101,7 +101,7 @@ const sketch = (p) => {
       p.line(i * sc, -5 * sc, i * sc, 5 * sc);
       p.line(-5 * sc, i * sc, 5 * sc, i * sc);
     }
-    p.stroke('#30363d'); p.strokeWeight(1);
+    p.stroke('#3a3a45'); p.strokeWeight(1);
     p.line(-5 * sc, 0, 5 * sc, 0);
     p.line(0, -5 * sc, 0, 5 * sc);
 

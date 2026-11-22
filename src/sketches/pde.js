@@ -140,7 +140,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.style.cssText =
-        'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+        'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
       b.addEventListener('click', () => {
         shape = key;
         tFrac = 0;
@@ -153,7 +153,7 @@ const sketch = (p) => {
     playingBtn = document.createElement('button');
     playingBtn.textContent = '⏸ 暂停';
     playingBtn.style.cssText =
-      'background:#161b22;color:#ffd33d;border:1px solid #30363d;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
+      'background:#1f1f25;color:#ffd33d;border:1px solid #3a3a45;padding:4px 10px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:2px';
     playingBtn.addEventListener('click', () => {
       playing = !playing;
       playingBtn.textContent = playing ? '⏸ 暂停' : '▶ 播放';
@@ -164,7 +164,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.78em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.78em';
     lab.textContent = '时间 t：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -186,7 +186,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin:2px 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin:2px 4px';
     hint.textContent =
       '同一初值，分别按热方程（上，不可逆）与波动方程（下，可逆）演化。拖动时间轴或播放对比。虚线 = 初始形状。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -197,11 +197,11 @@ const sketch = (p) => {
   // ---------- drawing ----------
   function panelHeader(y, title, note) {
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12.5);
     p.textAlign(p.LEFT, p.TOP);
     p.text(title, 10, y);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text(note, p.width * 0.42, y);
   }
@@ -213,7 +213,7 @@ const sketch = (p) => {
     p.strokeWeight(1);
     p.line(24, y0 + H, p.width - 24, y0 + H);
     // initial (dashed)
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.setLineDash([3, 3]);
     p.beginShape();
@@ -242,7 +242,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (playing) {
       tFrac += 0.0016;

@@ -23,7 +23,7 @@ const sketch = (p) => {
     slRow.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:4px 0';
     [['a', 3], ['b', 1], ['c', 0.5], ['d', 2]].forEach(([name, val]) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'font-size:0.78em;color:#8f8c84';
       wrap.textContent = name + ':';
       const span = document.createElement('span');
       span.style.color = '#58a6ff'; span.textContent = val.toFixed(1);
@@ -43,7 +43,7 @@ const sketch = (p) => {
 
     const btn = document.createElement('button');
     btn.textContent = '切换步长叠加';
-    btn.style.cssText = 'font-size:0.75em;background:#21262d;color:#8b949e;border:1px solid #30363d;border-radius:4px;padding:2px 8px;cursor:pointer';
+    btn.style.cssText = 'font-size:0.75em;background:#2e2e37;color:#8f8c84;border:1px solid #3a3a45;border-radius:4px;padding:2px 8px;cursor:pointer';
     btn.addEventListener('click', () => { showSteps = !showSteps; });
     document.querySelector('.sketch-col')?.appendChild(btn);
 
@@ -60,7 +60,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);
     const sc = 45;
@@ -89,7 +89,7 @@ const sketch = (p) => {
 
     const layers = [
       { name: 'Original circle (input)', color: '#58a6ff', pts: [] },
-      { name: 'After V^T rotation', color: '#8b949e', pts: [] },
+      { name: 'After V^T rotation', color: '#8f8c84', pts: [] },
       { name: 'After Σ scaling', color: '#f78166', pts: [] },
       { name: 'After U rotation (output A)', color: '#ffd33d', pts: [] },
     ];
@@ -107,7 +107,7 @@ const sketch = (p) => {
     if (showSteps) {
       for (const layer of layers) {
         p.stroke(layer.color);
-        if (layer.color === '#8b949e') { p.strokeWeight(1.5); p.drawingContext.setLineDash([3, 3]); }
+        if (layer.color === '#8f8c84') { p.strokeWeight(1.5); p.drawingContext.setLineDash([3, 3]); }
         else p.strokeWeight(2);
         p.noFill();
         p.beginShape();
@@ -134,7 +134,7 @@ const sketch = (p) => {
     p.line(0, 0, hx, hy);
 
     p.scale(1, -1);
-    p.fill('#8b949e'); p.noStroke(); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#8f8c84'); p.noStroke(); p.textSize(13); p.textAlign(p.LEFT, p.TOP);
     // 奇异值、秩、条件数移到画布上方的信息条
     info.set(
       `σ₁ = ${s1.toFixed(2)}　σ₂ = ${s2.toFixed(2)}　rank = ${(s1 > 0.01 ? 1 : 0) + (s2 > 0.01 ? 1 : 0)}　` +
@@ -145,7 +145,7 @@ const sketch = (p) => {
     if (showSteps) {
       const lblY = -5 * sc + 26;
       p.fill('#58a6ff'); p.text('◉ Circle', -5 * sc + 8, lblY);
-      p.fill('#8b949e'); p.text('◉ Vᵀ', -5 * sc + 110, lblY);
+      p.fill('#8f8c84'); p.text('◉ Vᵀ', -5 * sc + 110, lblY);
       p.fill('#f78166'); p.text('◉ Σ', -5 * sc + 175, lblY);
       p.fill('#ffd33d'); p.text('◉ U = A', -5 * sc + 225, lblY);
     }

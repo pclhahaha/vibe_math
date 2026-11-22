@@ -58,10 +58,10 @@ const sketch = (p) => {
     const Y = (x) => by + bs - x * bs;
     // frame
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(bx, by, bs, bs);
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(bx, by + bs, bx + bs, by + bs);
     p.line(bx, by, bx, by + bs);
@@ -74,7 +74,7 @@ const sketch = (p) => {
       p.line(X(x1), Y(logistic(x1)), X(x2), Y(logistic(x2)));
     }
     // diagonal
-    p.stroke('#8b949e');
+    p.stroke('#8f8c84');
     p.strokeWeight(1.2);
     p.setLineDash([6, 4]);
     p.line(X(0), Y(0), X(1), Y(1));
@@ -98,7 +98,7 @@ const sketch = (p) => {
     }
     // axes labels
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('0', bx - 10, by + bs + 2);
@@ -108,7 +108,7 @@ const sketch = (p) => {
 
     // time series strip
     const sy0 = by + bs + 66;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('时间序列 xₙ（最近 120 步）', bx, sy0);
     let y = x0;
@@ -131,7 +131,7 @@ const sketch = (p) => {
     }
     // period hint
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     const per = detectPeriod();
     info.set(
@@ -172,7 +172,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -180,14 +180,14 @@ const sketch = (p) => {
     ctrl.appendChild(mk('🕸️ 蛛网', () => { mode = 'web'; }, '#f7c948'));
     ctrl.appendChild(document.createTextNode(' r：'));
     [2.8, 3.2, 3.5, 3.8284, 3.9, 4.0].forEach((rr) => {
-      ctrl.appendChild(mk(String(rr), () => { r = rr; mode = 'web'; }, '#8b949e'));
+      ctrl.appendChild(mk(String(rr), () => { r = rr; mode = 'web'; }, '#8f8c84'));
     });
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = 'r：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -204,7 +204,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '分岔图：每个 r 迭代 300+220 步画轨迹。点击图内任意点跳到对应 r（r 轴 2.5→4）。蛛网模式：拖动 r 滑杆，观察稳定点→2-环→级联→混沌；周期 3 窗口 r≈3.8284 内部有缩微分岔图。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -221,10 +221,10 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (mode === 'bif') {
       p.noStroke();
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(14);
       p.textAlign(p.LEFT, p.TOP);
       p.text('Logistic 分岔图：x_{n+1} = r·xₙ(1−xₙ)（r: 2.5 → 4，点击选 r）', plotL, 4);
@@ -239,7 +239,7 @@ const sketch = (p) => {
       p.noStroke();
       p.fill('#ffd33d');
       p.text('r = ' + r.toFixed(4), cx - 30, plotT + plotH + 22);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('r=3（×2 分岔）  r≈3.449（×4）  r_∞≈3.5699（混沌开始）  r≈3.8284（周期3窗口）', plotL, plotT + plotH + 46);
     } else {

@@ -46,7 +46,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // Layout: left = critical strip panel, right = complex plane panel
     const leftW = p.width - 160;
@@ -67,13 +67,13 @@ const sketch = (p) => {
     p.translate(ox, oy);
 
     // === Critical strip panel ===
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.noFill();
     p.rect(0, 0, pw, ph, 4);
 
     // Axis labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('Re(s) — σ', pw / 2, ph + 6);
@@ -84,9 +84,9 @@ const sketch = (p) => {
     p.pop();
 
     // Tick marks on σ axis
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.5);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     for (let v = 0; v <= 1; v += 0.2) {
@@ -132,7 +132,7 @@ const sketch = (p) => {
     p.fill('#f78166');
     p.noStroke();
     p.circle(sx, sy, 7);
-    p.stroke('#0d1117');
+    p.stroke('#16161a');
     p.strokeWeight(2);
     p.circle(sx, sy, 7);
 
@@ -149,13 +149,13 @@ const sketch = (p) => {
     const rw = 100, rh = 100;
 
     // Axes
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(1);
     p.line(rx, ry + rh / 2, rx + rw, ry + rh / 2);
     p.line(rx + rw / 2, ry, rx + rw / 2, ry + rh);
 
     // Label
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.CENTER, p.TOP);
     p.text('ζ(s)', rx + rw / 2, ry - 14);
@@ -179,7 +179,7 @@ const sketch = (p) => {
     );
 
     // Info bar
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     const infoY = ph + 30;

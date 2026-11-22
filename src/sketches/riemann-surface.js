@@ -20,13 +20,13 @@ const s = (p) => {
     const col = document.querySelector('.sketch-col');
     const toggle = document.createElement('button');
     toggle.textContent = '切换分支割线';
-    toggle.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    toggle.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     toggle.addEventListener('click', () => { highlightBranch = !highlightBranch; });
     col?.appendChild(toggle);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!dragging) { rotY += 0.008; if (rotY > p.TWO_PI) rotY -= p.TWO_PI; }
     rotX += (rotXtar - rotX) * 0.1; rotY += (rotYtar - rotY) * 0.1;
     rotXtar = rotX; rotYtar = rotY;
@@ -89,7 +89,7 @@ const s = (p) => {
     p.resetMatrix();
     p.translate(-p.width / 2, -p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#8b949e'); p.textSize(13);
+    p.fill('#8f8c84'); p.textSize(13);
     p.text('Riemann Surface of \u221az \u2014 2 sheets glued', 12, 12);
     // 活动层读数移到画布上方的信息条
   info.set(`当前激活层：第 ${activeSheet + 1} 层（共 2 层，沿分支割线 [0, ∞) 粘合）　· 点击穿越，拖动旋转`);

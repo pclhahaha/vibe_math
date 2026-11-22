@@ -26,7 +26,7 @@ const sketch = (p) => {
 
     names.forEach((name) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.78em;color:#8f8c84';
       const label = document.createElement('span');
       label.textContent = name + ':';
       wrap.appendChild(label);
@@ -61,7 +61,7 @@ const sketch = (p) => {
     const symBtn = document.createElement('button');
     symBtn.textContent = 'Symmetrize (c=b)';
     symBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
     symBtn.addEventListener('click', () => {
       c = b;
       const ref = sliderRefs['c'];
@@ -75,7 +75,7 @@ const sketch = (p) => {
     const normBtn = document.createElement('button');
     normBtn.textContent = '旋转';
     normBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
     normBtn.addEventListener('click', () => {
       const theta = Math.random() * Math.PI;
       a = Math.cos(theta).toFixed(1); b = -Math.sin(theta).toFixed(1);
@@ -93,7 +93,7 @@ const sketch = (p) => {
     const scaleBtn = document.createElement('button');
     scaleBtn.textContent = '缩放';
     scaleBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:4px';
     scaleBtn.addEventListener('click', () => {
       a = (Math.random() * 4 - 2).toFixed(1);
       d = (Math.random() * 4 - 2).toFixed(1);
@@ -110,7 +110,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);
 
@@ -121,7 +121,7 @@ const sketch = (p) => {
     const disc = tr * tr - 4 * det;
 
     // Light grid
-    p.stroke('#161b22');
+    p.stroke('#1f1f25');
     p.strokeWeight(0.4);
     for (let i = -5; i <= 5; i++) {
       p.line(i * sc, -5 * sc, i * sc, 5 * sc);
@@ -129,7 +129,7 @@ const sketch = (p) => {
     }
 
     // Axes
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(-5 * sc, 0, 5 * sc, 0);
     p.line(0, -5 * sc, 0, 5 * sc);
@@ -200,7 +200,7 @@ const sketch = (p) => {
 
       // Mark eigenvalues on screen
       p.scale(1, -1);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.noStroke();
       p.textSize(14);
       p.textAlign(p.LEFT, p.TOP);
@@ -234,7 +234,7 @@ const sketch = (p) => {
         `λ = ${(tr / 2).toFixed(2)} ± ${(Math.sqrt(-disc) / 2).toFixed(2)}i（旋转分量）　` +
         `det = ${det.toFixed(2)}　tr = ${tr.toFixed(2)}`
       );
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.text('For real eigenvectors: make matrix symmetric (c = b)', xOff, yBase + 68);
     }
   };

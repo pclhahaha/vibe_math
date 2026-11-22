@@ -24,12 +24,12 @@ const s = (p) => {
     sl.style.cssText = 'margin: 6px 8px; vertical-align: middle; width: 120px;';
     const lbl = document.createElement('span');
     lbl.textContent = ' Integer n: 30';
-    lbl.style.cssText = 'color: #8b949e; font-size: 12px;';
+    lbl.style.cssText = 'color: #8f8c84; font-size: 12px;';
     sl.oninput = () => { targetInteger = parseInt(sl.value); lbl.textContent = ' Integer n: ' + targetInteger; };
 
     const btn = document.createElement('button');
     btn.textContent = '显示零点定理';
-    btn.style.cssText = 'margin: 6px 8px; padding: 4px 12px; background: #21262d; color: #58a6ff; border: 1px solid #30363d; border-radius: 4px; cursor: pointer; font-size: 12px;';
+    btn.style.cssText = 'margin: 6px 8px; padding: 4px 12px; background: #2e2e37; color: #58a6ff; border: 1px solid #3a3a45; border-radius: 4px; cursor: pointer; font-size: 12px;';
     btn.onclick = () => { showNSS = !showNSS; btn.textContent = showNSS ? 'Hide Nullstellensatz' : '显示零点定理'; };
 
     const div = document.createElement('div');
@@ -51,7 +51,7 @@ const s = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(40, 40);
     const w = p.width - 80;
     const h = p.height - 80;
@@ -62,7 +62,7 @@ const s = (p) => {
     p.fill('#f78166'); p.textSize(13);
     p.text('(0) — generic point (dense)', genX - 70, genY - 10);
 
-    p.stroke('#30363d'); p.strokeWeight(1);
+    p.stroke('#3a3a45'); p.strokeWeight(1);
     p.line(genX, genY, genX, genY + 20);
 
     const divs = primeDivisors(targetInteger);
@@ -75,11 +75,11 @@ const s = (p) => {
       const isDiv = divs.has(pr);
       const isSel = (selectedPrime !== null && selectedPrime === i);
 
-      p.fill(isSel ? '#f78166' : (isDiv ? '#58a6ff' : '#30363d'));
+      p.fill(isSel ? '#f78166' : (isDiv ? '#58a6ff' : '#3a3a45'));
       p.noStroke();
       p.circle(px, py, isSel ? 14 : 10);
 
-      p.fill(isSel ? '#f78166' : (isDiv ? '#58a6ff' : '#484f58'));
+      p.fill(isSel ? '#f78166' : (isDiv ? '#58a6ff' : '#5c5952'));
       p.textSize(11);
       p.text('(' + pr + ')', px + 8, py + 4);
     }
@@ -97,7 +97,7 @@ const s = (p) => {
       p.text('V((' + pr + ')) = {(' + pr + ')}  is closed point', 10, h - 78);
     }
 
-    p.fill('#8b949e'); p.textSize(13);
+    p.fill('#8f8c84'); p.textSize(13);
     p.text('Spec(Z) — Zariski Topology', 10, 22);
     p.textSize(11);
     // n 与 V((n)) 读数移到画布上方的信息条（见下）
@@ -113,7 +113,7 @@ const s = (p) => {
       p.text('Maximal ideals: (p) for prime p  ↔  closed points', 10, h - 8);
     }
 
-    p.fill('#8b949e'); p.textSize(10);
+    p.fill('#8f8c84'); p.textSize(10);
     p.text('Click a prime to see its closure  |  Drag slider to change n', 10, h);
   };
 

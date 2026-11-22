@@ -73,11 +73,11 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
-    ctrl.appendChild(mk('✎ 自定义（点击连线）', () => { preset = 'custom'; edges = []; }, '#8b949e'));
+    ctrl.appendChild(mk('✎ 自定义（点击连线）', () => { preset = 'custom'; edges = []; }, '#8f8c84'));
     ctrl.appendChild(mk('路径 G1（a 到 b 距离 4）', () => { preset = 'path'; loadEdges([[0,1],[1,2],[2,3],[3,4]]); }, '#58a6ff'));
     ctrl.appendChild(mk('两段分离 G2', () => { preset = 'sep'; loadEdges([[0,1],[1,2],[3,4]]); }, '#f78166'));
     ctrl.appendChild(mk('三角形+尾巴', () => { preset = 'tri'; loadEdges([[0,1],[1,2],[2,0],[3,4]]); }, '#3fb950'));
@@ -87,7 +87,7 @@ const sketch = (p) => {
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '句子"a–b 距离 ≤ k"的 k：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -107,7 +107,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左：在图上点击顶点之间的区域加边。右：逐个句子显示在当前图上的真值。关键对比：G1（路径，a–b 距离 4）与 G2（分离，a–b 不连通）——把 k 调到 4：G1 满足"距离≤k"而 G2 永不满足；但"连通"这个性质对任意固定 k 都无法用一阶句子表达（需要任意大的 k）。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -134,7 +134,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const adj = adjOf();
     const px = 420;
     const py = 60;
@@ -157,21 +157,21 @@ const sketch = (p) => {
     for (let i = 0; i < V; i++) {
       const deg = adj[i].filter((e, j) => e && j !== i).length;
       p.noStroke();
-      p.fill(i === 0 || i === 4 ? '#ffd33d' : '#c9d1d9');
+      p.fill(i === 0 || i === 4 ? '#ffd33d' : '#d8d5cf');
       p.circle(cx + verts[i].x * R, cy + verts[i].y * R, i === 0 || i === 4 ? 30 : 24);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(12);
       p.textAlign(p.CENTER, p.CENTER);
       p.textStyle(p.BOLD);
       p.text(vertId(i), cx + verts[i].x * R, cy + verts[i].y * R + 1);
       p.textStyle(p.NORMAL);
       // degree badge
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(10);
       p.text('deg=' + deg, cx + verts[i].x * R + 22, cy + verts[i].y * R - 14);
     }
     p.noStroke();
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     // 当前结构读数移到画布上方的信息条
@@ -180,7 +180,7 @@ const sketch = (p) => {
 
     // ---- right: sentence verdicts ----
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('一阶句子在当前结构上的真值', px, py - 16);
     SENT.forEach((s, idx) => {
@@ -198,7 +198,7 @@ const sketch = (p) => {
       p.textSize(15);
       p.textAlign(p.LEFT, p.CENTER);
       p.text(ok ? '✓ 真' : '✗ 假', px + 10, y + 14);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(10.5);
       p.text(s.name, px + 60, y + 14);
     });
@@ -206,11 +206,11 @@ const sketch = (p) => {
     // lesson text
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     const y0 = py + SENT.length * 34 + 16;
     p.text('对比 G1 与 G2（换预设）：', px, y0);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(11);
     p.text('· "距离 ≤ k" 对每个固定 k 都写得出；', px, y0 + 20);
     p.text('· "连通"= 存在某（不定的）k —— 不是一阶句子。', px, y0 + 38);

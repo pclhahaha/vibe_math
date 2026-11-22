@@ -46,7 +46,7 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const lbl = document.createElement('span');
     lbl.textContent = 'Particles on left:';
-    lbl.style.cssText = 'font-size:0.75em;color:#8b949e';
+    lbl.style.cssText = 'font-size:0.75em;color:#8f8c84';
     row.appendChild(lbl);
     const sl = document.createElement('input');
     sl.type = 'range'; sl.min = '0'; sl.max = String(N); sl.step = '10'; sl.value = '150';
@@ -63,19 +63,19 @@ const sketch = (p) => {
     row2.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap;margin:4px 0';
     const rel = document.createElement('button');
     rel.textContent = '释放隔板';
-    rel.style.cssText = 'background:#21262d;color:#58a6ff;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
+    rel.style.cssText = 'background:#2e2e37;color:#58a6ff;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
     rel.addEventListener('click', () => { if (!released) { released = true; } });
     row2.appendChild(rel);
     const rst = document.createElement('button');
     rst.textContent = 'Reset to Non-Equilibrium';
-    rst.style.cssText = 'background:#21262d;color:#f78166;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
+    rst.style.cssText = 'background:#2e2e37;color:#f78166;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
     rst.addEventListener('click', () => reset());
     row2.appendChild(rst);
     col?.appendChild(row2);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (released) {
       let L = 0;
@@ -97,9 +97,9 @@ const sketch = (p) => {
     const Rc = N - L;
 
     const bx = 30, by = 18, bw = 440, bh = 190, midX = bx + bw / 2;
-    p.stroke('#30363d'); p.strokeWeight(2); p.noFill();
+    p.stroke('#3a3a45'); p.strokeWeight(2); p.noFill();
     p.rect(bx, by, bw, bh);
-    p.stroke('#8b949e');
+    p.stroke('#8f8c84');
     p.line(midX, by, midX, by + bh);
 
     p.noStroke();
@@ -123,9 +123,9 @@ const sketch = (p) => {
     p.text('N_R = ' + Rc, midX + 6, by + 6);
 
     const gx = 30, gy = 245, gw = 440, gh = 150;
-    p.stroke('#30363d'); p.strokeWeight(1); p.noFill();
+    p.stroke('#3a3a45'); p.strokeWeight(1); p.noFill();
     p.rect(gx, gy, gw, gh);
-    p.stroke('#30363d'); p.strokeWeight(0.5);
+    p.stroke('#3a3a45'); p.strokeWeight(0.5);
     p.line(gx, gy + gh / 2, gx + gw, gy + gh / 2);
 
     const yMax = 0.75;
@@ -146,14 +146,14 @@ const sketch = (p) => {
     p.text('ln 2', gx + 4, yOf(Math.LN2));
 
     const pL = L / N;
-    p.fill('#8b949e'); p.textSize(12); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#8f8c84'); p.textSize(12); p.textAlign(p.LEFT, p.TOP);
     p.text('p_L = ' + pL.toFixed(3) + '   p_R = ' + (1 - pL).toFixed(3), gx, gy + gh + 8);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.text('H = −Σ p ln p = ' + H.toFixed(4) + ' nats', gx, gy + gh + 26);
     p.text('microstates  W = C(' + N + ', N_L)  →  ln W = ' + lnW.toFixed(3), gx, gy + gh + 44);
     p.fill('#f78166');
     p.text('S = k ln W  = ' + lnW.toFixed(3) + ' · k   (k = 1 here)', gx, gy + gh + 62);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text(released ? 'Second law: dS ≥ 0 — entropy rises to its maximum' : 'Press "释放隔板" to let the gas diffuse',
       gx, gy + gh + 80);
   };

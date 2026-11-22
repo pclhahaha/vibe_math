@@ -119,23 +119,23 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
     ctrl.appendChild(mk('⭕ Wigner（半圆）', () => { mode = 'wigner'; regenerate(); }, '#58a6ff'));
     ctrl.appendChild(mk('🧮 Marchenko–Pastur', () => { mode = 'mp'; regenerate(); }, '#f7c948'));
     ctrl.appendChild(mk('🎲 重新采样', regenerate, '#3fb950'));
-    ctrl.appendChild(mk('高斯', () => { dist = 'gauss'; regenerate(); }, '#8b949e'));
-    ctrl.appendChild(mk('±1', () => { dist = 'sign'; regenerate(); }, '#8b949e'));
-    ctrl.appendChild(mk('均匀', () => { dist = 'uniform'; regenerate(); }, '#8b949e'));
+    ctrl.appendChild(mk('高斯', () => { dist = 'gauss'; regenerate(); }, '#8f8c84'));
+    ctrl.appendChild(mk('±1', () => { dist = 'sign'; regenerate(); }, '#8f8c84'));
+    ctrl.appendChild(mk('均匀', () => { dist = 'uniform'; regenerate(); }, '#8f8c84'));
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -158,7 +158,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '直方图 = 真实特征值（Jacobi 求解）；橙线 = 理论谱密度。Wigner 模式换分布谱不变（普适性）；拖 N 看收敛。MP 模式 γ=p/N 滑杆改变支撑 [a₋,a₊]。滑块松手后重算。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -167,7 +167,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
     if (!eig.length) return;
@@ -187,7 +187,7 @@ const sketch = (p) => {
       p.rect(px0 + i * barW, py0 + ph - bh, barW - 1, bh);
     }
     // axis
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(px0, py0 + ph, px0 + pw, py0 + ph);
 
@@ -215,7 +215,7 @@ const sketch = (p) => {
 
     // labels
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('−2', px0 + ((0 + 2.5) / 5) * pw - 4, py0 + ph + 12);
     p.text('2', px0 + ((2 + 2.5) / 5) * pw - 4, py0 + ph + 12);
@@ -246,7 +246,7 @@ const sketch = (p) => {
         `· 样本谱 ≠ 总体谱，尖峰信号在 θ = √γ 处相变（BBP）`
       );
     }
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11);
     p.text('橙线 = 半圆 / MP 理论密度（按直方图最大柱缩放）', px0, py0 + ph + 80);
   };

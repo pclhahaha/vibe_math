@@ -12,7 +12,7 @@ const s = (p) => {
     p.createCanvas(500, 380).parent('p5canvas');
   };
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(30, 30);
     const w = p.width - 60;
     const groups = [
@@ -25,14 +25,14 @@ const s = (p) => {
       p.fill(g.col);
       p.noStroke();
       p.rect(20, g.y, w - 20, 50, 8);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(16);
       p.text(g.name, 40, g.y + 20);
       p.textSize(11);
       p.text(g.desc, 40, g.y + 38);
     }
     for (let i = 0; i < groups.length - 1; i++) {
-      p.stroke('#8b949e');
+      p.stroke('#8f8c84');
       p.strokeWeight(2);
       p.line(w / 2, groups[i].y + 50, w / 2, groups[i + 1].y);
     }
@@ -42,7 +42,7 @@ const s = (p) => {
     if (!el) {
       const d = document.createElement('p');
       d.id = 'info-algebraic-K-theory';
-      d.style.cssText = 'color:#8b949e;font-size:12px;margin:2px 0 0 4px';
+      d.style.cssText = 'color:#8f8c84;font-size:12px;margin:2px 0 0 4px';
       d.textContent = '移动鼠标探索';
       document.querySelector('.sketch-col')?.appendChild(d);
     }

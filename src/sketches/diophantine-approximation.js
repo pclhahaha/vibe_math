@@ -88,7 +88,7 @@ const sketch = (p) => {
     Object.keys(PRESETS).forEach((k) => {
       const b = document.createElement('button');
       b.textContent = PRESETS[k].name;
-      b.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:3px 9px;border-radius:6px;cursor:pointer;font-size:0.72em;margin:2px';
       b.addEventListener('click', () => {
         key = k;
         compute();
@@ -98,7 +98,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '左表：部分商 aₙ 与收敛子 pₙ/qₙ（含误差 |α−p/q|、1/(q q_{n+1}) 上界、q·‖qα‖）。右图（对数坐标）：误差随分母下降——每条竖线是一次"纪录刷新"。虚线 = 1/q² 参考线；黄金比的点贴着 1/(√5 q²)，π 因大项 292 骤降。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -107,7 +107,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const alpha = PRESETS[key].val;
     const mx = 8;
@@ -123,14 +123,14 @@ const sketch = (p) => {
     // table
     const tx = mx;
     const ty = 54;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('n  aₙ   pₙ/qₙ                 误差 |α−p/q|         1/(q·qₙ₊₁)       q·‖qα‖', tx, ty - 14);
     let y = ty;
     for (let i = 0; i < Math.min(conv.length, 16); i++) {
       const c0 = conv[i];
       const big = i + 1 < conv.length && conv[i + 1].a >= 100;
-      p.fill(i === conv.length - 1 ? '#ffd33d' : '#c9d1d9');
+      p.fill(i === conv.length - 1 ? '#ffd33d' : '#d8d5cf');
       p.textSize(11);
       const bigA = c0.a >= 100;
       p.text(
@@ -138,10 +138,10 @@ const sketch = (p) => {
         tx,
         y
       );
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.text(c0.err.toExponential(2), tx + 118, y);
       p.text(c0.bound.toExponential(2), tx + 218, y);
-      p.fill(big ? '#f78166' : '#8b949e');
+      p.fill(big ? '#f78166' : '#8f8c84');
       p.text(c0.qerr.toFixed(4), tx + 290, y);
       y += 16;
       if (big) {
@@ -164,11 +164,11 @@ const sketch = (p) => {
     const X = (q) => px0 + ((Math.log10(q) - q0) / (q1 - q0)) * pw;
     const Y = (err) => py0 + ((e0 - Math.log10(Math.max(err, 1e-10))) / (e0 - e1)) * ph;
     // frame
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.rect(px0, py0, pw, ph);
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(10.5);
     p.text('q=1', px0, py0 + ph + 2);
     p.text('q=10⁸', px0 + pw - 40, py0 + ph + 2);
@@ -209,7 +209,7 @@ const sketch = (p) => {
     }
     // golden special: draw 1/(√5 q²) line when φ selected (slope -2 constant log10(1/√5))
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('误差逐层下降；大项 aₙ 制造骤降台阶。', px0, py0 + ph + 16);
   };

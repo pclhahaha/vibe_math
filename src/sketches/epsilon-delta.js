@@ -17,16 +17,16 @@ p.setup=()=>{
 p.createCanvas(520,400).parent('p5canvas');
 info = sketchInfo();
 const sl=document.createElement('input');sl.type='range';sl.min='0.05';sl.max='0.8';sl.step='0.01';sl.value='0.3';sl.style.cssText='width:200px;accent-color:#58a6ff;margin:4px';sl.addEventListener('input',()=>{eps=parseFloat(sl.value);});document.querySelector('.sketch-col')?.appendChild(sl);
-const btn=document.createElement('button');btn.textContent='Fn: √x+0.3sin(3x)';btn.style.cssText='background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:4px';btn.addEventListener('click',()=>{fnType=(fnType+1)%3;btn.textContent='Fn: '+fl();});document.querySelector('.sketch-col')?.appendChild(btn);
+const btn=document.createElement('button');btn.textContent='Fn: √x+0.3sin(3x)';btn.style.cssText='background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.82em;margin:4px';btn.addEventListener('click',()=>{fnType=(fnType+1)%3;btn.textContent='Fn: '+fl();});document.querySelector('.sketch-col')?.appendChild(btn);
 };
 p.draw=()=>{
-p.background('#0d1117');p.translate(40,30);const w=p.width-80,h=p.height-60;const delta=eps/2;
+p.background('#16161a');p.translate(40,30);const w=p.width-80,h=p.height-60;const delta=eps/2;
 p.stroke('#58a6ff');p.strokeWeight(2.5);p.noFill();p.beginShape();for(let px=0;px<=w;px+=2){const x=p.map(px,0,w,0,4);p.vertex(px,h-f(x)*h/3.5);}p.endShape();
 const fx=f(x0);const px0=p.map(x0,0,4,0,w);
 p.fill(88,166,255,25);p.noStroke();p.rect(p.map(x0-delta,0,4,0,w),0,p.map(2*delta,0,4,0,w),h);
 p.fill(248,113,102,25);p.noStroke();p.rect(0,h-(fx+eps)*h/3.5,w,2*eps*h/3.5);
 p.fill('#f78166');p.noStroke();p.circle(px0,h-fx*h/3.5,8);
-p.fill('#8b949e');p.textSize(14);p.text('|x−x₀| < δ  ⇒  |f(x)−f(x₀)| < ε',20,25);
+p.fill('#8f8c84');p.textSize(14);p.text('|x−x₀| < δ  ⇒  |f(x)−f(x₀)| < ε',20,25);
 info.set(`f(x) = ${fl()}    ε = ${eps.toFixed(2)}    δ = ${(eps/2).toFixed(2)}    x₀ = ${x0.toFixed(2)}    · 拖动鼠标移动 x₀，滑块调 ε`);
 };
 p.mouseDragged=()=>{x0=p.constrain(p.map(p.mouseX-40,0,p.width-80,0,4),0,4);};

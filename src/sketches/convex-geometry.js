@@ -23,12 +23,12 @@ const s = (p) => {
     sl.style.cssText = 'margin: 6px 8px; vertical-align: middle; width: 120px;';
     const lbl = document.createElement('span');
     lbl.textContent = ' Ball radius: 20';
-    lbl.style.cssText = 'color: #8b949e; font-size: 12px;';
+    lbl.style.cssText = 'color: #8f8c84; font-size: 12px;';
     sl.oninput = () => { ballR = parseInt(sl.value); lbl.textContent = ' Ball radius: ' + ballR; };
 
     const rst = document.createElement('button');
     rst.textContent = '重置';
-    rst.style.cssText = 'margin: 6px 8px; padding: 4px 12px; background: #21262d; color: #58a6ff; border: 1px solid #30363d; border-radius: 4px; cursor: pointer; font-size: 12px;';
+    rst.style.cssText = 'margin: 6px 8px; padding: 4px 12px; background: #2e2e37; color: #58a6ff; border: 1px solid #3a3a45; border-radius: 4px; cursor: pointer; font-size: 12px;';
     rst.onclick = () => { verts = [{ x: -80, y: -60 }, { x: 80, y: -40 }, { x: 60, y: 70 }, { x: -60, y: 50 }]; };
 
     const div = document.createElement('div');
@@ -93,7 +93,7 @@ const s = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     p.stroke('#1a1f2b'); p.strokeWeight(0.5);
@@ -125,7 +125,7 @@ const s = (p) => {
       p.circle(v.x, v.y, 12);
     }
 
-    p.fill('#8b949e'); p.textSize(11);
+    p.fill('#8f8c84'); p.textSize(11);
     p.text('Brunn-Minkowski: vol(A+B)\u00B9\u207F \u2265 vol(A)\u00B9\u207F + vol(B)\u00B9\u207F', -240, -190);
     // 数值读数移到画布上方的信息条（Brunn-Minkowski 公式本身保留在画布上）
     info.set(

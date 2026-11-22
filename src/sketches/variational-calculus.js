@@ -22,23 +22,23 @@ const sketch = (p) => {
     const autoBtn = document.createElement('button');
     autoBtn.textContent = 'Auto: ON';
     autoBtn.style.cssText =
-      'background:#161b22;color:#7ee787;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
+      'background:#1f1f25;color:#7ee787;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
     autoBtn.addEventListener('click', () => {
       autoPlay = !autoPlay;
       autoBtn.textContent = autoPlay ? 'Auto: ON' : 'Auto: OFF';
-      autoBtn.style.color = autoPlay ? '#7ee787' : '#8b949e';
+      autoBtn.style.color = autoPlay ? '#7ee787' : '#8f8c84';
     });
     btnRow.appendChild(autoBtn);
 
     const hint = document.createElement('span');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin-left:4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin-left:4px';
     hint.textContent = 'Drag the orange ball | Cycloid = fastest descent';
     btnRow.appendChild(hint);
     document.querySelector('.sketch-col')?.appendChild(btnRow);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     // Origin at top-left area, curve goes right and down
     const ox = 70, oy = 55;
@@ -61,12 +61,12 @@ const sketch = (p) => {
     const endY = cycloidY(maxTh); // R * 2
 
     // Straight line from origin to endpoint for comparison
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(2);
     p.drawingContext.setLineDash([5, 6]);
     p.line(0, 0, endX, endY);
     p.drawingContext.setLineDash([]);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10);
     p.text('straight line', endX * 0.55, endY * 0.6);
 
@@ -86,7 +86,7 @@ const sketch = (p) => {
     p.circle(0, 0, 8); // start
     p.circle(endX, endY, 8); // end
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('A', -16, -8);
     p.text('B', endX + 10, endY + 4);
@@ -122,7 +122,7 @@ const sketch = (p) => {
     p.circle(bx, by, 24);
 
     // Info text
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Brachistochrone — Fastest Descent Problem', 0, -40);
@@ -131,7 +131,7 @@ const sketch = (p) => {
     p.textSize(13);
     p.text('Cycloid = path of a point on a rolling circle', 0, -20);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text(
       'Cycloid: x = R(θ − sin θ), y = R(1 − cos θ)',

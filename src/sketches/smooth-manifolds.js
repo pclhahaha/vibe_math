@@ -47,7 +47,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.style.cssText =
-        'background:#161b22;color:' + colr + ';border:1px solid #30363d;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:3px';
+        'background:#1f1f25;color:' + colr + ';border:1px solid #3a3a45;padding:4px 12px;border-radius:6px;cursor:pointer;font-size:0.78em;margin:3px';
       b.addEventListener('click', () => fn(b));
       document.querySelector('.sketch-col')?.appendChild(b);
       return b;
@@ -71,7 +71,7 @@ const sketch = (p) => {
       span.style.cssText = 'color:#58a6ff;min-width:34px;display:inline-block;text-align:right';
       span.textContent = val.toFixed(2);
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:inline-flex;align-items:center;gap:4px;font-size:0.76em;color:#8b949e;margin:4px 6px 0 0';
+      wrap.style.cssText = 'display:inline-flex;align-items:center;gap:4px;font-size:0.76em;color:#8f8c84;margin:4px 6px 0 0';
       wrap.append(label + ' ', span);
       document.querySelector('.sketch-col')?.appendChild(wrap);
       sl.elt.parentNode.insertBefore(wrap, sl.elt);
@@ -85,14 +85,14 @@ const sketch = (p) => {
     mkSlider('φ', 0, p.TWO_PI, phi, 0.01, (v) => { phi = v; });
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:4px;line-height:1.5';
     hint.textContent =
       '拖动画布旋转视角；滑块移动球面上的点 P。北图卡在北极失效、南图卡在南极失效——两幅图卡合起来覆盖整个 S²，重叠区的坐标满足 v = 1/u。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.rotateX(rotX);
     p.rotateY(rotY);
 
@@ -117,9 +117,9 @@ const sketch = (p) => {
 
     // poles
     p.noStroke();
-    p.fill(chart === 'N' ? '#f78166' : '#30363d');
+    p.fill(chart === 'N' ? '#f78166' : '#3a3a45');
     p.push(); p.translate(0, 0, R); p.sphere(5); p.pop();
-    p.fill(chart === 'S' ? '#f78166' : '#30363d');
+    p.fill(chart === 'S' ? '#f78166' : '#3a3a45');
     p.push(); p.translate(0, 0, -R); p.sphere(5); p.pop();
 
     // stereographic ray: active pole -> P -> plane
@@ -149,7 +149,7 @@ const sketch = (p) => {
       p.endShape(p.CLOSE);
 
       // radius (normal direction)
-      p.stroke('#484f58');
+      p.stroke('#5c5952');
       p.strokeWeight(1);
       p.line(0, 0, 0, P.x, P.y, P.z);
 
@@ -187,7 +187,7 @@ const sketch = (p) => {
     p.fill(13, 17, 23, 220);
     p.rect(x0, y0, 268, 132, 6);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12.5);
     p.text('S² 的图卡（球极投影）', x0 + 10, y0 + 8);
     p.fill(chart === 'N' ? '#58a6ff' : '#ffd33d');
@@ -198,7 +198,7 @@ const sketch = (p) => {
       `图卡坐标 (u, v) = (${uv.u.toFixed(2)}, ${uv.v.toFixed(2)})　　` +
       `切向量 p·v = ${Math.abs(dot) < 1e-9 ? '0' : dot.toFixed(4)}（T_pS² = {p·v = 0}）`
     );
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(10.5);
     p.text('绿/黄箭头张成切平面 T_pS² · 粉点 = 投影坐标', x0 + 10, y0 + 110);
     p.pop();

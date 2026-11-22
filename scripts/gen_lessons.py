@@ -15,7 +15,7 @@ lesson_ids = [l['id'] for l in lessons]
 
 sidebar_html = f'''<div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open')"></div>
 <nav class="sidebar">
-  <div class="sidebar-header"><a href="{BASE}" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="{BASE}learn.html" style="color:#58a6ff">&#127760; 路径</a> · <a href="{BASE}graph.html" style="color:#58a6ff">&#129504; 图谱</a> · <a href="{BASE}quals.html" style="color:#58a6ff">&#127961; 考试</a> · <a href="{BASE}" style="color:#58a6ff">首页</a></p></div>
+  <div class="sidebar-header"><a href="{BASE}" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="{BASE}learn.html" style="color:#a78bfa">&#127760; 路径</a> · <a href="{BASE}graph.html" style="color:#a78bfa">&#129504; 图谱</a> · <a href="{BASE}quals.html" style="color:#a78bfa">&#127961; 考试</a> · <a href="{BASE}" style="color:#a78bfa">首页</a></p></div>
 </nav>
 <button class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">&#9776;</button>
 '''
@@ -24,14 +24,14 @@ sidebar_html = f'''<div class="sidebar-overlay" onclick="document.querySelector(
 # so its JS braces never clash with str.format.
 PROG_HTML = (
     '<div style="margin:6px 0">'
-    '<button id="doneBtn" style="background:#161b22;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button>'
+    '<button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button>'
     '<span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span>'
     '</div>'
     '<script>'
     "(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='__ID__',"
     "b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');"
     "function paint(){b.textContent=s[id]?'\\u2713 已完成':'标记完成';"
-    "b.style.borderColor=s[id]?'#3fb950':'#30363d';b.style.color=s[id]?'#3fb950':'#8b949e';"
+    "b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';"
     "st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/__TOTAL__ 已完成';}"
     "b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});"
     'paint();}catch(e){}})();'
@@ -76,8 +76,8 @@ PAGE = '''<!DOCTYPE html>
 
 NAV_HTML = '''
 <div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
-  <a href="{prev_url}" id="prev-lesson" style="visibility:{prev_vis};background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; {prev_title}</a>
-  <a href="{next_url}" id="next-lesson" style="visibility:{next_vis};background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">{next_title} &rarr;</a>
+  <a href="{prev_url}" id="prev-lesson" style="visibility:{prev_vis};background:#1f1f25;color:#a78bfa;border:1px solid #3a3a45;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; {prev_title}</a>
+  <a href="{next_url}" id="next-lesson" style="visibility:{next_vis};background:#1f1f25;color:#a78bfa;border:1px solid #3a3a45;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">{next_title} &rarr;</a>
 </div>'''
 
 deep_count = 0

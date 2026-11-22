@@ -19,18 +19,18 @@ const s = (p) => {
     const col = document.querySelector('.sketch-col');
     const btn = document.createElement('button');
     btn.textContent = '显示灵魂';
-    btn.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    btn.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     btn.addEventListener('click', () => { showSoul = !showSoul; btn.textContent = showSoul ? 'Hide Soul' : '显示灵魂'; });
     col?.appendChild(btn);
     const btn2 = document.createElement('button');
     btn2.textContent = '收缩到灵魂';
-    btn2.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    btn2.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     btn2.addEventListener('click', () => { shrinkTarget = shrinkTarget === 0 ? 1 : 0; });
     col?.appendChild(btn2);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     if (!dragging) { rotY += 0.008; if (rotY > p.TWO_PI) rotY -= p.TWO_PI; }
     rotX += (rotXtar - rotX) * 0.1; rotY += (rotYtar - rotY) * 0.1;
     rotXtar = rotX; rotYtar = rotY;
@@ -47,7 +47,7 @@ const s = (p) => {
     }
 
     // Geodesic rays (like the soul conjecture proof)
-    p.stroke('#21262d'); p.strokeWeight(0.3);
+    p.stroke('#2e2e37'); p.strokeWeight(0.3);
     for (let i = 0; i < 16; i++) {
       const phi = i * p.TWO_PI / 16;
       const theta = 0;
@@ -102,7 +102,7 @@ const s = (p) => {
     p.resetMatrix();
     p.translate(-p.width / 2, -p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#8b949e'); p.textSize(13);
+    p.fill('#8f8c84'); p.textSize(13);
     p.text('Soul Conjecture (Perelman 1994) \u2014 7 pages', 12, 12);
     p.text('M = S \u00d7 R\u1d37. If sec > 0 at one point \u2192 S = point', 12, 32);
     if (shrinkAnim > 0.01) {

@@ -37,7 +37,7 @@ const s = (p) => {
 
     const lb = document.createElement('span');
     lb.id = 'measure-eps';
-    lb.style.cssText = 'color:#8b949e;font-size:0.85em;margin-left:6px';
+    lb.style.cssText = 'color:#8f8c84;font-size:0.85em;margin-left:6px';
     lb.textContent = 'ε=' + epsilon.toFixed(2);
     document.querySelector('.sketch-col')?.appendChild(lb);
     sl.addEventListener('input', () => {
@@ -48,7 +48,7 @@ const s = (p) => {
     // Button to change set
     const btn = document.createElement('button');
     btn.textContent = 'Change Set [parabola]';
-    btn.style.cssText = 'margin:4px 6px;background:#21262d;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    btn.style.cssText = 'margin:4px 6px;background:#2e2e37;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     btn.addEventListener('click', () => {
       currentSet = (currentSet + 1) % 3;
       const names = ['parabola y=x²', 'Cantor dust', 'rational Q∩[0,1]'];
@@ -60,12 +60,12 @@ const s = (p) => {
     // Clear intervals button
     const clr = document.createElement('button');
     clr.textContent = '清除';
-    clr.style.cssText = 'margin:4px 4px;background:#21262d;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    clr.style.cssText = 'margin:4px 4px;background:#2e2e37;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     clr.addEventListener('click', () => { intervals = []; hoveredInterval = -1; });
     document.querySelector('.sketch-col')?.appendChild(clr);
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Drag on canvas → add covering interval | Click existing interval → remove | Adjust ε for precision';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -129,7 +129,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const w = p.width - 60;
     const h = p.height - 110;
 
@@ -182,7 +182,7 @@ const s = (p) => {
 
     // Draw epsilon grid
     const epsX = Math.max(2, Math.floor(w * epsilon));
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(0.5);
     for (let x = 30; x <= 30 + w; x += epsX) {
       p.line(x, 40, x, 40 + h);
@@ -234,13 +234,13 @@ const s = (p) => {
     }
     const normalizedMeasure = totalMeasure;
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     // 外测度读数移到画布上方的信息条
     info.set(`外测度 m*(S) = ${normalizedMeasure.toFixed(0)}　（ε = ${epsilon.toFixed(2)}）　· 拖动覆盖集合，点区间可删除`);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('m*(S) = inf Σ|Iᵢ| over countable covers   |   Drag to cover the set', 30, 25);
 
@@ -248,7 +248,7 @@ const s = (p) => {
     p.push();
     p.translate(30, h + 50);
     p.textSize(10);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     const names = ['y=x² (area=1/3)', 'Cantor dust (m=0)', 'Q∩[0,1] (m=0)'];
     p.text('Set: ' + names[currentSet] + '    |    Click interval → remove    |    Interval count: ' + intervals.length, 0, 0);
     p.pop();

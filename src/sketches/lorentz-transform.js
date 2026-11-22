@@ -17,7 +17,7 @@ const sketch = (p) => {
     const slRow = document.createElement('div');
     slRow.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const label = document.createElement('span');
-    label.style.cssText = 'font-size:0.8em;color:#8b949e';
+    label.style.cssText = 'font-size:0.8em;color:#8f8c84';
     label.textContent = 'v/c:';
     slRow.appendChild(label);
     const sl = document.createElement('input');
@@ -41,7 +41,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
     const g = 1 / Math.sqrt(1 - v * v);
 
@@ -110,7 +110,7 @@ const sketch = (p) => {
     p.text('drag me', handleX, handleY + 14);
 
     // Info panel
-    p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
+    p.fill('#8f8c84'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
     p.text('v=' + v.toFixed(3) + 'c  γ=' + g.toFixed(3), -220, -190);
 
     p.fill('#58a6ff');
@@ -126,7 +126,7 @@ const sketch = (p) => {
 
     p.fill('#ffd33d', 200);
     p.text('Yellow curves = invariant hyperbolas  x² − (ct)² = const', -220, -64);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('Drag yellow handle to change velocity', -220, -43);
   };
 };

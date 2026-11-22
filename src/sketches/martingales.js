@@ -105,7 +105,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -123,7 +123,7 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -148,7 +148,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       '① 3000 条随机游走终点的直方图 → 钟形（CLT）。② 破产频率 vs 理论 (N−i)/N。③ 加倍策略（本金 M、翻倍即收）：观察"清零"如何周期性抹掉小赢——期望恒 0。滑块松手后重新模拟。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -167,7 +167,7 @@ const sketch = (p) => {
   }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
 
     if (mode === 'walk') {
@@ -201,7 +201,7 @@ const sketch = (p) => {
       p.endShape();
       // stats
       p.noStroke();
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(13);
       let s = 0;
       let s2 = 0;
@@ -216,7 +216,7 @@ const sketch = (p) => {
       p.text('CLT：分布 ≈ N(0, n)，标准差 √n = ' + Math.sqrt(nSteps).toFixed(1), px, py + ph + 42);
       // small path on the right
       const sxp = p.width - 170;
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11);
       p.text('一条路径', sxp, 60);
       p.stroke('#f7c948');
@@ -233,7 +233,7 @@ const sketch = (p) => {
       const px = 90;
       const py = 80;
       const ph = 260;
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(15);
       p.text('赌徒破产：本金 ' + ruinStart + '，目标 ' + ruinTarget, px, py - 40);
       // bars
@@ -244,12 +244,12 @@ const sketch = (p) => {
       p.fill('#58a6ff');
       const bh2 = (1 - theory) * ph;
       p.rect(px + 120, py + ph - bh2, 90, bh2);
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(13);
       p.text('理论破产 ' + (theory * 100).toFixed(1) + '%', px - 10, py + ph - bh1 - 12);
       p.text('理论到目标 ' + ((1 - theory) * 100).toFixed(1) + '%', px + 110, py + ph - bh2 - 12);
       p.text('蒙特卡洛破产 ' + (ruinFreq * 100).toFixed(1) + '%', px + 240, py + 40);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('目标 N 越大，破产越接近必然：一维随机游走常返。', px, py + ph + 30);
       p.text('画布：把 N 拉到 100、本金 1 → 破产 ≈99%。', px, py + ph + 52);
@@ -257,7 +257,7 @@ const sketch = (p) => {
       // doubling
       const px = 80;
       const py = 80;
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(15);
       p.text('加倍策略（资本 M=' + cap + '，翻倍即收手）', px, py - 40);
       if (doubleStats) {
@@ -268,7 +268,7 @@ const sketch = (p) => {
         p.text('清零（破产）频率：' + (br * 100).toFixed(1) + '%', px, py);
         p.fill('#3fb950');
         p.text('成功翻倍频率：' + (db * 100).toFixed(1) + '%', px, py + 28);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(12);
         p.text('破产损失 ≈ M，成功收益 = M（翻倍）；频率加权后期望 ≈ 0。', px, py + 60);
         // bar
@@ -278,12 +278,12 @@ const sketch = (p) => {
         p.rect(px, py + 92, Math.max(2, bw1), 26);
         p.fill('#3fb950');
         p.rect(px + 320, py + 92, Math.max(2, db * 300), 26);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(11);
         p.text('破产  →', px, py + 128);
         p.text('翻倍 →', px + 320, py + 128);
       }
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(11.5);
       p.text('若资本无限："几乎必然赢 1 元"（无界停时破坏公平）；', px, py + 170);
       p.text('资本有限 = 下注上限：小赢高频、清零罕见但巨亏——总期望 0。', px, py + 192);

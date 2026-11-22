@@ -27,7 +27,7 @@ const sketch = (p) => {
     const modeBtn = document.createElement('button');
     modeBtn.textContent = 'Besicovitch 技巧';
     modeBtn.style.cssText =
-      'background:#161b22;color:#f78166;border:1px solid #30363d;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
+      'background:#1f1f25;color:#f78166;border:1px solid #3a3a45;padding:5px 14px;border-radius:6px;cursor:pointer;font-size:0.82em';
     modeBtn.addEventListener('click', () => {
       mode = mode === 'naive' ? 'besicovitch' : 'naive';
       modeBtn.textContent = mode === 'naive' ? 'Besicovitch 技巧' : 'Naive Rotation';
@@ -48,7 +48,7 @@ const sketch = (p) => {
     ctrlRow.appendChild(sl);
 
     const slLabel = document.createElement('span');
-    slLabel.style.cssText = 'color:#8b949e;font-size:0.75em';
+    slLabel.style.cssText = 'color:#8f8c84;font-size:0.75em';
     slLabel.textContent = 'Sub: ' + level;
     sl.addEventListener('input', () => { slLabel.textContent = 'Sub: ' + level; });
     ctrlRow.appendChild(slLabel);
@@ -56,13 +56,13 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrlRow);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin:2px 0 0 4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin:2px 0 0 4px';
     hint.textContent = '拖动橙色圆点旋转针';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     // Light grid
@@ -87,7 +87,7 @@ const sketch = (p) => {
       p.endShape(p.CLOSE);
 
       // Boundary circle
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(0.6);
       p.noFill();
       p.circle(0, 0, needleLen * 2);
@@ -177,7 +177,7 @@ const sketch = (p) => {
       p.circle(ex, ey, 16);
       p.fill(255, 221, 61, 30);
       p.circle(ex, ey, 28);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(10);
       p.textAlign(p.CENTER, p.CENTER);
       p.text('drag', ex, ey);
@@ -188,7 +188,7 @@ const sketch = (p) => {
     }
 
     // Info panel
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     p.text(

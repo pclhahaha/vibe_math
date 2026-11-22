@@ -34,7 +34,7 @@ const sketch = (p) => {
     ].forEach(([name, na, nb, nc, nd]) => {
       const btn = document.createElement('button');
       btn.textContent = name;
-      btn.style.cssText = 'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:4px 11px;border-radius:6px;cursor:pointer;font-size:.78em;margin:2px';
+      btn.style.cssText = 'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:4px 11px;border-radius:6px;cursor:pointer;font-size:.78em;margin:2px';
       btn.addEventListener('click', () => {
         a = na; b = nb; c = nc; d = nd;
         ['a', 'b', 'c', 'd'].forEach((k, i) => {
@@ -84,19 +84,19 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.push();
     p.translate(p.width / 2, p.height / 2);
     p.scale(1, -1);   // y points up
 
     // grid
-    p.stroke('#161b22'); p.strokeWeight(1);
+    p.stroke('#1f1f25'); p.strokeWeight(1);
     for (let i = -3; i <= 3; i++) {
       p.line(i * UNIT, -3 * UNIT, i * UNIT, 3 * UNIT);
       p.line(-3 * UNIT, i * UNIT, 3 * UNIT, i * UNIT);
     }
     // axes
-    p.stroke('#30363d'); p.strokeWeight(1.3);
+    p.stroke('#3a3a45'); p.strokeWeight(1.3);
     p.line(-3 * UNIT, 0, 3 * UNIT, 0);
     p.line(0, -3 * UNIT, 0, 3 * UNIT);
 

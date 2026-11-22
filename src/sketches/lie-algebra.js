@@ -17,7 +17,7 @@ const s = (p) => {
     info = sketchInfo();
     const col = document.querySelector('.sketch-col');
 
-    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
+    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8f8c84;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
     const mkSl = (min, max, step, val, accent, cb) => {
       const sl = document.createElement('input'); sl.type = 'range'; sl.min = min; sl.max = max; sl.step = step; sl.value = val;
       sl.style.cssText = `width:100px;accent-color:${accent};margin:2px`;
@@ -30,7 +30,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.orbitControl();
 
     p.noFill(); p.stroke('#1a1f2b'); p.strokeWeight(0.5); p.sphere(140, 24, 16);
@@ -61,7 +61,7 @@ const s = (p) => {
     p.resetMatrix();
     p.translate(-p.width / 2, -p.height / 2);
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     p.text('[Jx,Jy]=iJz — so(3) Lie algebra (angular momentum)', 12, 12);
     // 结构常数与根系读数移到画布上方的信息条
   info.set(`结构常数 λ = ${strucConst.toFixed(2)}　　根系 {+α, −α}　　· 对应 Poincaré 群的不可约表示`);

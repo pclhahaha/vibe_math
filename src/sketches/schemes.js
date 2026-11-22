@@ -34,7 +34,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.74em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -47,7 +47,7 @@ const sketch = (p) => {
     row.style.cssText = 'display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:4px 2px';
     const mkSl = (lab, mn, mx, val, cb) => {
       const wrap = document.createElement('span');
-      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8b949e';
+      wrap.style.cssText = 'display:flex;align-items:center;gap:4px;font-size:0.74em;color:#8f8c84';
       wrap.textContent = lab;
       const sl = document.createElement('input');
       sl.type = 'range';
@@ -65,14 +65,14 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(row);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       'Spec ℤ：点 = 素数 (p)（闭点，剩余域 F_p）+ 一般点 (0)。Spec ℂ[t]：点 = (t−a)（a∈ℂ）连续排成一条线。胖点：Spec k[x]/(xⁿ) 的点集只有一个，但幂零阶 n 给出"厚度"——重数在结构层不在拓扑里。';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     p.noStroke();
 
@@ -80,11 +80,11 @@ const sketch = (p) => {
       const y0 = 150;
       const x0 = 60;
       const W = p.width - 120;
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(16);
       p.text(mode === 'specZ' ? 'Spec ℤ：一维算术曲线（点 = 素理想）' : 'Spec ℂ[t]：仿射直线（点 = (t−a)，a∈ℂ）', x0, 60);
       // axis
-      p.stroke('#30363d');
+      p.stroke('#3a3a45');
       p.strokeWeight(1.6);
       p.line(x0, y0, x0 + W, y0);
       if (mode === 'specZ') {
@@ -95,7 +95,7 @@ const sketch = (p) => {
           p.noStroke();
           p.fill('#58a6ff');
           p.circle(x, y0, 9);
-          p.fill('#8b949e');
+          p.fill('#8f8c84');
           p.textSize(10.5);
           p.textAlign(p.CENTER, p.TOP);
           p.text('(' + primes[i] + ')', x, y0 + 10);
@@ -104,10 +104,10 @@ const sketch = (p) => {
         // generic point far at the end marker
         p.fill('#f7c948');
         p.circle(x0 + W, y0, 12);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('一般点 (0)（稠密）', x0 + W - 30, y0 + 16);
         p.textSize(12);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('闭点 (p)：剩余域 F_p——"模 p 约化" = 在该点取纤维。维数 = 1。', x0, y0 + 44);
       } else {
         // continuum of closed points
@@ -122,9 +122,9 @@ const sketch = (p) => {
         const xa = x0 + ((a2 + 2) / 4) * W;
         p.fill('#f7c948');
         p.circle(xa, y0, 12);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.text('当前点 (t−' + a2.toFixed(2) + ')（闭点），一般点 (0) 稠密', xa - 90, y0 + 18);
-        p.fill('#8b949e');
+        p.fill('#8f8c84');
         p.textSize(12);
         p.text('Spec ℂ[t] 与 Spec ℤ 平行：a ∈ ℂ ↔ 素数 p。', x0, y0 + 44);
       }
@@ -132,7 +132,7 @@ const sketch = (p) => {
       // fat point mode
       const cx = p.width / 2;
       const cy = 220;
-      p.fill('#c9d1d9');
+      p.fill('#d8d5cf');
       p.textSize(16);
       p.textAlign(p.CENTER, p.TOP);
       p.text('胖点 Spec k[x]/(xⁿ)，n=' + n, cx, 70);
@@ -143,13 +143,13 @@ const sketch = (p) => {
         p.fill(col, 166, 255, 60 + (i / n) * 120);
         p.circle(cx, cy, 30 + i * 22);
       }
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(14);
       p.text('x=0 的单点', cx, cy - 4);
       p.textAlign(p.LEFT, p.TOP);
       // arrows for tangent directions (n>=2)
       p.noStroke();
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(12);
       p.text('点集：只有 1 个闭点（拓扑相同！）——', 60, cy + 150);
       p.text('n 只改变结构层：xⁿ = 0（幂零阶 n）。', 60, cy + 172);

@@ -29,7 +29,7 @@ const sketch = (p) => {
     const mk = (label, fn, col) => {
       const b = document.createElement('button');
       b.textContent = label;
-      b.style.cssText = 'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
+      b.style.cssText = 'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.76em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -38,7 +38,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const hint = document.createElement('p');
-    hint.style.cssText = 'color:#484f58;font-size:0.72em;margin:2px 4px;line-height:1.5';
+    hint.style.cssText = 'color:#5c5952;font-size:0.72em;margin:2px 4px;line-height:1.5';
     hint.textContent =
       'Hopf 纤维化 S¹→S³→S² 的 Leray–Serre 谱序列。E₂ 有四个 ℤ（青格点）；唯一差分 d₂ 把 (0,1) 打到 (2,0)（橙箭头），两格同归于尽。翻到 E₃：只剩 (0,0) 与 (2,1)——即 H⁰ 与 H³(S³)。';
     document.querySelector('.sketch-col')?.appendChild(hint);
@@ -50,7 +50,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.textAlign(p.LEFT, p.TOP);
     const x0 = 120;
     const y0 = 90;
@@ -61,7 +61,7 @@ const sketch = (p) => {
 
     // axes labels
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     for (let pp = 0; pp <= 3; pp++) p.text('p=' + pp, x0 + pp * cw + 24, y0 - 24);
     for (let qq = 0; qq <= 2; qq++) p.text('q=' + qq, x0 - 56, y0 + qq * ch + 24);
@@ -72,18 +72,18 @@ const sketch = (p) => {
       const y = y0 + cell.q * ch;
       const on = aliveSet.has(cell.id);
       p.noStroke();
-      p.fill(on ? '#14324a' : '#161b22');
-      p.stroke(on ? '#58a6ff' : '#30363d');
+      p.fill(on ? '#14324a' : '#1f1f25');
+      p.stroke(on ? '#58a6ff' : '#3a3a45');
       p.strokeWeight(on ? 1.6 : 1);
       p.rect(x, y, cw - 4, ch - 4, 8);
       p.noStroke();
-      p.fill(on ? '#58a6ff' : '#484f58');
+      p.fill(on ? '#58a6ff' : '#5c5952');
       p.textSize(16);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(on ? 'ℤ' : '0', x + (cw - 4) / 2, y + (ch - 4) / 2);
       p.textAlign(p.LEFT, p.TOP);
       // degree corner label
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(10.5);
       p.text(cell.id + '(总度' + (cell.p + cell.q) + ')', x + 6, y + 4);
     }
@@ -114,13 +114,13 @@ const sketch = (p) => {
 
     // header
     p.noStroke();
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(16);
     p.text('Hopf：E' + (page === 2 ? '₂' : '₃ = E_∞') + '（Leray–Serre：E₂ = H*(S²; H*(S¹))）', x0 - 40, 22);
 
     // right column conclusions
     const rx = x0 + 3 * cw + 46;
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13.5);
     p.text('结论', rx, 60);
     const lines = [];
@@ -138,7 +138,7 @@ const sketch = (p) => {
       lines.push('• E_∞ 只给 graded；无扩张问题 ✓');
     }
     let y = 92;
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12.5);
     for (const l of lines) {
       p.text(l, rx, y);
@@ -146,10 +146,10 @@ const sketch = (p) => {
     }
 
     // footer
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.text('公式：E_{r+1}=H(E_r, d_r)；d_r 从 (p,q) 到 (p+r,q−r+1)。', x0 - 40, 480);
-    p.fill('#484f58');
+    p.fill('#5c5952');
     p.textSize(11.5);
     p.text('真正的功夫在算 d₂：本例由 H¹(S³)=0 逼迫。extension problem 仍在"最后一公里"等你。', x0 - 40, 504);
   };

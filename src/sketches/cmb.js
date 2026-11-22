@@ -16,7 +16,7 @@ const s = (p) => {
     for (let i = 0; i < 500; i++) tempMap.push((Math.random() - 0.5) * 2e-5);
     const col = document.querySelector('.sketch-col');
 
-    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
+    const mkLbl = (t) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8f8c84;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
     const mkSl = (min, max, step, val, accent, cb) => {
       const sl = document.createElement('input'); sl.type = 'range'; sl.min = min; sl.max = max; sl.step = step; sl.value = val;
       sl.style.cssText = `width:100px;accent-color:${accent};margin:2px`;
@@ -29,7 +29,7 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(50, 30); const w = p.width - 100, h = 200;
     p.stroke('#1a1f2b'); p.strokeWeight(0.5); p.line(0, h, w, h);
     for (let i = 0; i <= 10; i++) p.line(i * w / 10, 0, i * w / 10, h);
@@ -54,7 +54,7 @@ const s = (p) => {
     if (selX > 0 && selX < w) { p.stroke('#7ee787'); p.strokeWeight(1.5); p.line(selX, 0, selX, h); }
 
     const my2 = h + 30;
-    p.textSize(10); p.fill('#8b949e'); p.text('ΔT/T map (hover):', 0, my2 - 2);
+    p.textSize(10); p.fill('#8f8c84'); p.text('ΔT/T map (hover):', 0, my2 - 2);
     for (let i = 0; i < 500 && i < w - 20; i += 2) {
       const v = tempMap[(i + p.frameCount) % tempMap.length];
       const r = v > 0 ? p.map(v, 0, 2e-5, 0, 120) : 0;
@@ -68,7 +68,7 @@ const s = (p) => {
 
     p.fill('#f78166'); p.noStroke(); p.textSize(11);
     p.text('1st peak → flat universe (Ωk=0)', 60, 95); p.text('2nd → baryon density', 170, 140); p.text('3rd → dark matter', 300, 165);
-    p.fill('#8b949e'); p.textSize(12);
+    p.fill('#8f8c84'); p.textSize(12);
     p.text('CMB Power Spectrum — T=2.725K, ΔT/T ~ 10⁻⁵ (Planck 2018)', 20, 25);
     p.text(`Angular scale: ×${scaleL.toFixed(1)}  Selected: ℓ=${selL}`, 20, 48);
   };

@@ -66,7 +66,7 @@ const sketch = (p) => {
     row1.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const dl = document.createElement('span');
     dl.textContent = 'Distribution:';
-    dl.style.cssText = 'font-size:0.75em;color:#8b949e';
+    dl.style.cssText = 'font-size:0.75em;color:#8f8c84';
     row1.appendChild(dl);
     const sel = document.createElement('select');
     Object.keys(DISTS).forEach(k => {
@@ -74,7 +74,7 @@ const sketch = (p) => {
       o.value = k; o.textContent = DISTS[k].label;
       sel.appendChild(o);
     });
-    sel.style.cssText = 'background:#0d1117;color:#c9d1d9;border:1px solid #30363d;border-radius:4px;padding:2px 6px;font-size:0.75em';
+    sel.style.cssText = 'background:#16161a;color:#d8d5cf;border:1px solid #3a3a45;border-radius:4px;padding:2px 6px;font-size:0.75em';
     sel.addEventListener('change', () => { distKey = sel.value; regenerate(); });
     row1.appendChild(sel);
     col?.appendChild(row1);
@@ -83,7 +83,7 @@ const sketch = (p) => {
     row2.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const nl = document.createElement('span');
     nl.textContent = 'Sample size n:';
-    nl.style.cssText = 'font-size:0.75em;color:#8b949e';
+    nl.style.cssText = 'font-size:0.75em;color:#8f8c84';
     row2.appendChild(nl);
     const sl = document.createElement('input');
     sl.type = 'range'; sl.min = '1'; sl.max = String(maxN); sl.step = '1'; sl.value = '25';
@@ -100,12 +100,12 @@ const sketch = (p) => {
     row3.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 0';
     const add = document.createElement('button');
     add.textContent = '＋ Add 5000 samples';
-    add.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
+    add.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
     add.addEventListener('click', () => addSamples(5000));
     row3.appendChild(add);
     const rst = document.createElement('button');
     rst.textContent = '重置样本';
-    rst.style.cssText = 'background:#21262d;color:#f78166;border:1px solid #30363d;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
+    rst.style.cssText = 'background:#2e2e37;color:#f78166;border:1px solid #3a3a45;border-radius:4px;padding:3px 10px;cursor:pointer;font-size:0.75em';
     rst.addEventListener('click', () => regenerate());
     row3.appendChild(rst);
     col?.appendChild(row3);
@@ -114,7 +114,7 @@ const sketch = (p) => {
   function normalPdf(x) { return Math.exp(-x * x / 2) / Math.sqrt(2 * Math.PI); }
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const d = DISTS[distKey];
     const mu = d.mu, sigma = d.sigma;
     const sqrtn = Math.sqrt(n);
@@ -140,12 +140,12 @@ const sketch = (p) => {
     }
     const scaleY = (plotH - 8) / Math.max(maxD, normalPdf(0));
 
-    p.stroke('#30363d'); p.strokeWeight(1);
+    p.stroke('#3a3a45'); p.strokeWeight(1);
     p.line(plotX0, baseY, plotX0 + plotW, baseY);
     for (let xv = -4; xv <= 4; xv += 1) {
       const px = p.map(xv, xMin, xMax, plotX0, plotX0 + plotW);
       p.line(px, baseY, px, baseY + 5);
-      p.fill('#8b949e'); p.noStroke(); p.textSize(11); p.textAlign(p.CENTER, p.TOP);
+      p.fill('#8f8c84'); p.noStroke(); p.textSize(11); p.textAlign(p.CENTER, p.TOP);
       p.text(xv, px, baseY + 6);
     }
     p.textAlign(p.RIGHT, p.TOP);
@@ -173,7 +173,7 @@ const sketch = (p) => {
     p.text('N(0,1)', plotX0 + plotW, baseY - normalPdf(0) * scaleY - 4);
 
     p.textAlign(p.LEFT, p.TOP); p.textSize(13);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     // 标题行与统计读数都已合并进信息条
     // 统计读数移到画布上方的信息条
     info.set(

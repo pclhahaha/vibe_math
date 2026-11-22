@@ -27,7 +27,7 @@ const sketch = (p) => {
     const gnsBtn = document.createElement('button');
     gnsBtn.textContent = 'GNS 图';
     gnsBtn.style.cssText =
-      'background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
+      'background:#1f1f25;color:#58a6ff;border:1px solid #3a3a45;padding:5px 12px;border-radius:6px;cursor:pointer;font-size:0.8em';
     gnsBtn.addEventListener('click', () => {
       activeEval = activeEval === 'gns' ? null : 'gns';
       gnsBtn.style.color = activeEval === 'gns' ? '#7ee787' : '#58a6ff';
@@ -35,7 +35,7 @@ const sketch = (p) => {
     btnRow.appendChild(gnsBtn);
 
     const hint = document.createElement('span');
-    hint.style.cssText = 'color:#484f58;font-size:0.7em;margin-left:4px';
+    hint.style.cssText = 'color:#5c5952;font-size:0.7em;margin-left:4px';
     hint.textContent = '点击谱线上的点求值';
     btnRow.appendChild(hint);
 
@@ -43,14 +43,14 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     const ox = 35, oy = 30;
     p.translate(ox, oy);
     const w = p.width - ox * 2;
     const h = p.height - oy - 20;
 
     // Title
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(15);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Gelfand Spectrum of C([0,1])', 0, 0);
@@ -59,12 +59,12 @@ const sketch = (p) => {
     const ySpec = h - 120;
     if (activeEval === 'gns') { /* less space for GNS */ }
 
-    p.stroke('#484f58');
+    p.stroke('#5c5952');
     p.strokeWeight(2);
     p.line(0, ySpec, w, ySpec);
 
     // Endpoint labels
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     p.text('0', -2, ySpec + 5);
@@ -94,8 +94,8 @@ const sketch = (p) => {
         const graphH = 80;
 
         // Graph box
-        p.fill('#0d1117');
-        p.stroke('#30363d');
+        p.fill('#16161a');
+        p.stroke('#3a3a45');
         p.strokeWeight(1);
         p.rect(0, graphY, w, graphH, 5);
 
@@ -136,8 +136,8 @@ const sketch = (p) => {
     // GNS diagram
     if (activeEval === 'gns') {
       const dy = ySpec + 45;
-      p.fill('#0d1117');
-      p.stroke('#30363d');
+      p.fill('#16161a');
+      p.stroke('#3a3a45');
       p.strokeWeight(1);
       p.rect(0, dy - 10, w, 75, 5);
 
@@ -147,7 +147,7 @@ const sketch = (p) => {
       p.text('GNS Construction', 10, dy);
 
       p.textSize(11);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.text('State ω → cyclic rep π_ω: A → B(H_ω) with Ω (cyclic vector)', 10, dy + 20);
       p.text('ω(T) = ⟨TΩ, Ω⟩  |  H_ω = completion of A/N_ω', 10, dy + 40);
     }
@@ -161,7 +161,7 @@ const sketch = (p) => {
     }
 
     // Bottom caption
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text(

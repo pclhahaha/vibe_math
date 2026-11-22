@@ -46,14 +46,14 @@ const sketch = (p) => {
 
     const lbl = document.createElement('span');
     lbl.id = 'rn-label';
-    lbl.style.cssText = 'color:#8b949e;font-size:0.85em;margin-left:6px';
+    lbl.style.cssText = 'color:#8f8c84;font-size:0.85em;margin-left:6px';
     lbl.textContent = 'partitions=' + n;
     document.querySelector('.sketch-col')?.appendChild(lbl);
 
     // Function selector button
     const btn = document.createElement('button');
     btn.textContent = 'Function: ' + funcs[0].name;
-    btn.style.cssText = 'margin:4px 6px;background:#21262d;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    btn.style.cssText = 'margin:4px 6px;background:#2e2e37;color:#58a6ff;border:1px solid #58a6ff;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     btn.addEventListener('click', () => {
       funcIdx = (funcIdx + 1) % funcs.length;
       btn.textContent = 'Function: ' + funcs[funcIdx].name;
@@ -63,7 +63,7 @@ const sketch = (p) => {
     // Reset bounds button
     const rst = document.createElement('button');
     rst.textContent = '重置边界';
-    rst.style.cssText = 'margin:4px 4px;background:#21262d;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
+    rst.style.cssText = 'margin:4px 4px;background:#2e2e37;color:#f78166;border:1px solid #f78166;border-radius:4px;padding:3px 10px;font-size:0.8em;cursor:pointer';
     rst.addEventListener('click', () => {
       lowerX = 0;
       upperX = 2 * Math.PI;
@@ -71,7 +71,7 @@ const sketch = (p) => {
     document.querySelector('.sketch-col')?.appendChild(rst);
 
     const hint = document.createElement('div');
-    hint.style.cssText = 'color:#8b949e;font-size:0.72em;margin:2px 0';
+    hint.style.cssText = 'color:#8f8c84;font-size:0.72em;margin:2px 0';
     hint.textContent = 'Click function button → cycle functions | Drag blue/orange handles → change integration bounds | Slider → partitions';
     document.querySelector('.sketch-col')?.appendChild(hint);
   };
@@ -106,7 +106,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.push();
     p.translate(40, 30);
     const w = p.width - 80;
@@ -115,7 +115,7 @@ const sketch = (p) => {
     const baseline = p.height * 0.55;
 
     // Draw axes
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(0, baseline, w, baseline);
     p.line(0, 30, 0, baseline + 60);
@@ -214,7 +214,7 @@ const sketch = (p) => {
     p.text('R', rpx, baseline + 1);
 
     // Annotation text
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
 

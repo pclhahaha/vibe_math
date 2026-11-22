@@ -22,7 +22,7 @@ const s = (p) => {
       sl.type = 'range'; sl.min = '0.5'; sl.max = '3'; sl.step = '0.1'; sl.value = v;
       sl.style.cssText = 'width:100px;accent-color:#58a6ff;margin:4px';
       const lbl = document.createElement('span');
-      lbl.style.cssText = 'color:#8b949e;font-size:0.75em;margin:0 8px 0 2px';
+      lbl.style.cssText = 'color:#8f8c84;font-size:0.75em;margin:0 8px 0 2px';
       lbl.textContent = n + '=' + v;
       sl.addEventListener('input', () => {
         if (n === 'Th') Th = parseFloat(sl.value);
@@ -34,15 +34,15 @@ const s = (p) => {
     });
     const toggle = document.createElement('button');
     toggle.textContent = '切换工作区';
-    toggle.style.cssText = 'background:#21262d;color:#c9d1d9;border:1px solid #30363d;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
+    toggle.style.cssText = 'background:#2e2e37;color:#d8d5cf;border:1px solid #3a3a45;padding:4px 10px;border-radius:4px;cursor:pointer;margin:4px;font-size:12px';
     toggle.addEventListener('click', () => { showWork = !showWork; });
     col?.appendChild(toggle);
   };
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(40, p.height - 40); p.scale(1, -1);
     const w = p.width - 80, h = p.height - 70;
-    p.stroke('#30363d'); p.strokeWeight(0.5);
+    p.stroke('#3a3a45'); p.strokeWeight(0.5);
     for (let i = 0; i <= 6; i++) { p.line(i * w / 6, 0, i * w / 6, h); p.line(0, i * h / 6, w, i * h / 6); }
     const V1 = 0.8, V2 = 1.6, V3 = 1.3, V4 = 0.65;
     const P1 = Th, P2 = Th * V1 / V2, P3 = Tc, P4 = Tc * V4 / V1;
@@ -99,7 +99,7 @@ const s = (p) => {
     p.pop();
 
     p.scale(1, -1);
-    p.fill('#8b949e'); p.textSize(14);
+    p.fill('#8f8c84'); p.textSize(14);
     info.set(`卡诺效率 η = 1 − Tc/Th = ${eta.toFixed(3)}　循环做功 W = ${work.toFixed(3)}　· 拖动状态点 ● 沿循环移动`);
     p.text('Drag the state point ● along the cycle', 220, -h - 5);
   };

@@ -79,7 +79,7 @@ const sketch = (p) => {
       const b = document.createElement('button');
       b.textContent = label;
       b.style.cssText =
-        'background:#161b22;color:' + col + ';border:1px solid #30363d;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
+        'background:#1f1f25;color:' + col + ';border:1px solid #3a3a45;padding:3px 10px;border-radius:6px;cursor:pointer;font-size:0.75em;margin:2px';
       b.addEventListener('click', fn);
       return b;
     };
@@ -93,14 +93,14 @@ const sketch = (p) => {
       ['1/3（有理）', 1 / 3],
       ['1/2（有理）', 0.5],
     ].forEach(([lab, v]) => {
-      ctrl.appendChild(mkBtn(lab, () => { alpha = v; }, '#8b949e'));
+      ctrl.appendChild(mkBtn(lab, () => { alpha = v; }, '#8f8c84'));
     });
     document.querySelector('.sketch-col')?.appendChild(ctrl);
 
     const row = document.createElement('div');
     row.style.cssText = 'display:flex;gap:8px;align-items:center;margin:4px 2px';
     const lab = document.createElement('span');
-    lab.style.cssText = 'color:#8b949e;font-size:0.75em';
+    lab.style.cssText = 'color:#8f8c84;font-size:0.75em';
     lab.textContent = '步数 N：';
     row.appendChild(lab);
     const sl = document.createElement('input');
@@ -126,7 +126,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
 
     if (mode === 'rotate') {
       drawRotation();
@@ -145,7 +145,7 @@ const sketch = (p) => {
     const R = 155;
 
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(2);
     p.circle(cx, cy, R * 2);
     // orbit dots (fade)
@@ -163,7 +163,7 @@ const sketch = (p) => {
     p.fill('#f78166');
     p.noStroke();
     p.circle(cx + R * p.cos(ca), cy + R * p.sin(ca), 12);
-    p.fill('#0d1117');
+    p.fill('#16161a');
     p.textSize(11);
     p.textAlign(p.CENTER, p.CENTER);
     p.text('x', cx + R * p.cos(ca), cy + R * p.sin(ca) + 1);
@@ -176,10 +176,10 @@ const sketch = (p) => {
     const irr = !Number.isInteger(alpha * 1e12) && Math.abs(alpha - Math.round(alpha)) > 1e-9 && Math.abs(alpha * 3 - Math.round(alpha * 3)) > 1e-9;
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text(`圆周旋转 R_α，α = ${alpha.toFixed(6)}`, 18, 8);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(12);
     info.set(`圆周旋转 α = ${alpha.toFixed(6)}　落在 x<0.5 的频率 = ${f.toFixed(4)}（区间长 0.5，等分布时趋近 0.5）`);
     const periodic = Math.abs(alpha - 1 / 2) < 1e-9 || Math.abs(alpha - 1 / 3) < 1e-9;
@@ -205,7 +205,7 @@ const sketch = (p) => {
       p.rect(hx0 + i * hb, 60 + (hH - 20) - bh2, hb - 2, bh2);
     }
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('直方图：落点分布（N=' + N + '）', hx0 - 4, 22);
@@ -243,10 +243,10 @@ const sketch = (p) => {
     const w = 300;
     const y = 130;
     p.noFill();
-    p.stroke('#30363d');
+    p.stroke('#3a3a45');
     p.strokeWeight(1);
     p.line(x0, y, x0 + w, y);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('x₀ = 0.0010000101…（二进制），轨道 x_{n+1} = {2x_n}', x0, y - 30);
@@ -259,7 +259,7 @@ const sketch = (p) => {
     const last = pts.length ? pts[pts.length - 1] : 0;
     p.fill('#f78166');
     p.circle(x0 + last * w, y, 11);
-    p.fill('#0d1117');
+    p.fill('#16161a');
     p.textSize(10);
     p.text('x', x0 + last * w, y + 1);
 
@@ -268,7 +268,7 @@ const sketch = (p) => {
     let a = 0.13;
     let b = (0.13 + eps) % 1;
     p.textSize(12);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.text('误差放大演示：x 与 x+2⁻¹⁴ 的距离（每步 ×2）', x0, y + 40);
     let vals = [];
     for (let i = 0; i < 16; i++) {
@@ -280,10 +280,10 @@ const sketch = (p) => {
     }
     p.textSize(10.5);
     for (let i = 0; i < vals.length; i++) {
-      p.fill(vals[i] > 0.4 ? '#f85149' : '#8b949e');
+      p.fill(vals[i] > 0.4 ? '#f85149' : '#8f8c84');
       p.text('步' + (i + 1) + ': ' + vals[i].toFixed(3), x0 + (i % 8) * 76, y + 58 + Math.floor(i / 8) * 18);
     }
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('倍角映射 = 二进制左移：每步丢 1 bit，熵 = ln 2', x0, y + 96);
   }
@@ -292,7 +292,7 @@ const sketch = (p) => {
   function drawMixing() {
     p.noStroke();
     p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(13);
     p.text('相关性 |μ(A ∩ T⁻ⁿB) − μ(A)μ(B)|，A=B=[0,0.2]', 20, 10);
     const plotX = 60;
@@ -305,7 +305,7 @@ const sketch = (p) => {
     p.line(plotX, plotY, plotX, plotY + plotH);
     // axes labels
     p.noStroke();
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('n', plotX + plotW + 4, plotY + plotH);
     p.text('0', plotX - 16, plotY + plotH + 3);
@@ -335,7 +335,7 @@ const sketch = (p) => {
     p.text('倍角映射（混合 ⟹ 衰减到 0）', plotX, plotY + plotH + 24);
     p.fill('#58a6ff');
     p.text('无理旋转（遍历但不混合 ⟹ 不衰减）', plotX, plotY + plotH + 44);
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11.5);
     p.text('旋转把 A 整块搬走再搬回来，相关性"赖着不走"；揉面式映射才真正搅拌。', plotX, plotY + plotH + 70);
   }

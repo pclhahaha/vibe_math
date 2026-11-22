@@ -23,8 +23,8 @@ const sketch = (p) => {
     names.forEach((n, i) => {
       const btn = document.createElement('button');
       btn.textContent = n;
-      btn.style.cssText = 'background:#161b22;color:' + (i === 0 ? '#58a6ff' : '#8b949e') +
-        ';border:1px solid #30363d;padding:4px 8px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.72em';
+      btn.style.cssText = 'background:#1f1f25;color:' + (i === 0 ? '#58a6ff' : '#8f8c84') +
+        ';border:1px solid #3a3a45;padding:4px 8px;border-radius:6px;cursor:pointer;margin:2px;font-size:0.72em';
       btn.addEventListener('click', () => { step = i; selectedEl = -1; composed = false; });
       document.querySelector('.sketch-col')?.appendChild(btn);
     });
@@ -57,7 +57,7 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(p.width / 2, p.height / 2);
 
     const elements = [
@@ -74,7 +74,7 @@ const sketch = (p) => {
       p.fill(isSel ? '#ffd33d' : '#58a6ff');
       p.noStroke();
       p.circle(el.x, el.y, isSel ? 18 : 14);
-      p.fill('#0d1117');
+      p.fill('#16161a');
       p.textSize(11);
       p.textAlign(p.CENTER, p.CENTER);
       p.text(el.name, el.x, el.y);
@@ -99,7 +99,7 @@ const sketch = (p) => {
       p.textSize(12);
       p.textAlign(p.CENTER, p.TOP);
       info.set(`项代数：把 ${sel.name} 与所有元素复合`);
-      p.fill('#8b949e');
+      p.fill('#8f8c84');
       p.textSize(10);
       p.text('Free algebra on generators: all well-formed terms', 0, 93);
     }
@@ -110,7 +110,7 @@ const sketch = (p) => {
         p.fill('#f78166');
         p.noStroke();
         p.circle(el.x + 80, el.y - 20, 10);
-        p.fill('#0d1117');
+        p.fill('#16161a');
         p.textSize(11);
         p.textAlign(p.CENTER, p.CENTER);
         p.text('h(' + el.name + ')', el.x + 80, el.y - 22);
@@ -156,12 +156,12 @@ const sketch = (p) => {
     }
 
     const labels = ['V (a set of algebras)', '+ H(V) — all quotients', '+ S(V) — all subalgebras', '+ P(V) — all products', 'HSP(V) = Variety'];
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(14);
     p.textAlign(p.CENTER, p.TOP);
     p.text(labels[step], 0, 90);
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text('Birkhoff HSP Theorem (1935): V is an equational variety ⇔ V = HSP(V)', 0, 114);
     p.text('Groups, Rings, Vector Spaces — all varieties. Fields — NOT a variety.', 0, 134);

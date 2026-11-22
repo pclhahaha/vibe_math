@@ -32,7 +32,7 @@ const sketch = (p) => {
     regen();
     const col = document.querySelector('.sketch-col');
 
-    const mkLbl = (t, c) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8b949e;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
+    const mkLbl = (t, c) => { const s = document.createElement('span'); s.textContent = t; s.style.cssText = 'color:#8f8c84;font-size:10px;margin:0 2px 0 8px'; col.appendChild(s); };
     const mkSl = (min, max, step, val, accent, cb) => {
       const sl = document.createElement('input'); sl.type = 'range'; sl.min = min; sl.max = max; sl.step = step; sl.value = val;
       sl.style.cssText = `width:100px;accent-color:${accent};margin:2px`;
@@ -47,14 +47,14 @@ const sketch = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     t = Math.min(t + speed, maxSteps);
     const ti = Math.floor(t);
     for (let i = 0; i < paths.length; i++) {
       p.noFill(); p.stroke(i === 0 ? '#58a6ff' : '#1a1f2b'); p.strokeWeight(i === 0 ? 3 : 0.5);
       p.beginShape(); for (let s = 0; s <= ti && s < paths[i].length; s++) p.vertex(paths[i][s].x, paths[i][s].y); p.endShape();
     }
-    p.fill('#8b949e'); p.textSize(11);
+    p.fill('#8f8c84'); p.textSize(11);
     p.text(`Brownian Motion — T=${temp.toFixed(1)}  <x²>=2Dt  Click canvas to add particles`, 20, 22);
     info.set(`粒子数 ${paths.length}　步数 ${ti}/${maxSteps}　速度 ×${speed}　· 点击画布添加粒子，T = ${temp.toFixed(1)}`);
   };

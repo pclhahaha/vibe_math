@@ -26,14 +26,14 @@ const s = (p) => {
   };
 
   p.draw = () => {
-    p.background('#0d1117');
+    p.background('#16161a');
     p.translate(30, 20);
     const w = p.width - 60, h = 140;
 
     for (let i = 0; i < tiers.length; i++) {
       const t = tiers[i];
-      p.fill(i === hl ? '#1a2332' : '#161b22');
-      p.stroke(i === hl ? '#58a6ff' : '#30363d');
+      p.fill(i === hl ? '#26262e' : '#1f1f25');
+      p.stroke(i === hl ? '#58a6ff' : '#3a3a45');
       p.strokeWeight(i === hl ? 2 : 1);
       p.rect(0, t.y * h, w, 26, 6);
       p.fill(t.c);
@@ -43,7 +43,7 @@ const s = (p) => {
       p.text(t.n, 15, t.y * h + 13);
     }
 
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(13);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Cantor: |P(X)| > |X| — infinitely many infinities', 20, h + 8);
@@ -68,7 +68,7 @@ const s = (p) => {
     p.fill(selSet === 4 ? tiers[4].venC.replace('202020') : 'rgba(88,166,255,40)');
     p.circle(cx + 35, cy + 15, R * 2);
 
-    p.fill('#c9d1d9');
+    p.fill('#d8d5cf');
     p.textSize(12);
     p.textAlign(p.CENTER, p.CENTER);
     p.text('P(N)', cx, cy - 25);
@@ -99,7 +99,7 @@ const s = (p) => {
       relations[0] = 'P(N) contains all subsets of N (continuum many)';
       relations[1] = 'All other sets ⊂ P(N) by encoding';
     }
-    p.fill('#8b949e');
+    p.fill('#8f8c84');
     p.textSize(11);
     p.text(relations[0], 10, startY + 168);
     p.text(relations[1], 10, startY + 186);
