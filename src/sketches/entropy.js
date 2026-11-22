@@ -14,4 +14,4 @@ const btn=document.createElement('button');btn.textContent='Reset: All Left';btn
 p.draw=()=>{p.background('#0d1117');let L=0,R=0;
 for(const pt of pts){pt.x+=pt.vx;pt.y+=pt.vy;if(pt.x<0||pt.x>480)pt.vx*=-1;if(pt.y<0||pt.y>380)pt.vy*=-1;if(pt.x<240)L++;else R++;p.noStroke();p.fill('#58a6ff',150);p.circle(pt.x,pt.y,4);}
 p.stroke('#f78166');p.strokeWeight(2);p.line(240,0,240,380);const tot=L+R,pl=L/tot,pr=R/tot;const S=-(pl*Math.log2(Math.max(pl,0.0001))+pr*Math.log2(Math.max(pr,0.0001)));
-p.fill('#8b949e');p.textSize(14);p.text(`Left: ${L}  Right: ${R}  S=${S.toFixed(2)} bits`,20,25);p.text('S=k log W — 2nd Law: entropy never decreases',20,48);p.text('Click Reset -> S=0 (all left). Then watch S increase!',20,70);};};new p5(sketch);
+p.fill('#8b949e');p.textSize(14);p.text('S = k log W —— 第二定律：熵不减',20,25);info.set(`左 ${L}　右 ${R}　S = ${S.toFixed(2)} bits　· 点 Reset 让 S=0（全在左），然后看熵自发上升`);};};new p5(sketch);

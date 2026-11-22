@@ -56,7 +56,7 @@ const sketch = (p) => {
     }
     p.fill('#8b949e'); p.textSize(11);
     p.text(`Brownian Motion — T=${temp.toFixed(1)}  <x²>=2Dt  Click canvas to add particles`, 20, 22);
-    p.text(`Paths: ${paths.length}  Step: ${ti}/${maxSteps}  Speed: ×${speed}`, 20, 40);
+    info.set(`粒子数 ${paths.length}　步数 ${ti}/${maxSteps}　速度 ×${speed}　· 点击画布添加粒子，T = ${temp.toFixed(1)}`);
   };
 };
 new p5(sketch);

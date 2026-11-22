@@ -32,7 +32,7 @@ p.background('#0d1117');
 for(let i=0;i<src.length;i++){p.stroke('#30363d');p.strokeWeight(0.5);p.line(src[i].x,src[i].y,dst[i].x,dst[i].y);const dx=dst[i].x-src[i].x,dy=dst[i].y-src[i].y;const d=Math.sqrt(dx*dx+dy*dy);if(d>5){const mx=src[i].x+dx*0.5,my=src[i].y+dy*0.5;const ang=Math.atan2(dy,dx);p.fill('#484f58');p.noStroke();p.triangle(mx+Math.cos(ang)*6,my+Math.sin(ang)*6,mx+Math.cos(ang+2.5)*5,my+Math.sin(ang+2.5)*5,mx+Math.cos(ang-2.5)*5,my+Math.sin(ang-2.5)*5);}}
 for(const pt of src){p.fill('#58a6ff');p.noStroke();p.circle(pt.x,pt.y,10);}for(const pt of dst){p.fill('#f78166');p.noStroke();p.circle(pt.x,pt.y,10);}
 p.fill('#8b949e');p.textSize(14);p.text('Optimal Transport: Monge-Kantorovich — Drag blue points!',20,25);
-const tn=distType===0?'Random':distType===1?'Circle':'Clusters';p.text('Target: '+tn+' | Wasserstein dist = min cost matching',20,48);
+const tn=distType===0?'随机':distType===1?'圆':'聚簇';info.set(`目标分布：${tn}　· Wasserstein 距离 = 最小代价匹配，拖动蓝点改变源分布`);
 };
 
 p.mouseDragged=()=>{for(let i=0;i<src.length;i++){if(p.dist(p.mouseX,p.mouseY,src[i].x,src[i].y)<15){src[i].x=p.mouseX;src[i].y=p.mouseY;break;}}};

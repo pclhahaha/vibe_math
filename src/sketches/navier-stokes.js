@@ -91,10 +91,10 @@ const sketch = (p) => {
     }
 
     p.fill('#8b949e'); p.textSize(13);
-    p.text('Re = ' + Re + '  (' + (Re < 2000 ? 'Laminar' : 'Turbulent') + ')', 20, 25);
+    // Re 读数已合并进信息条（见下方）
     p.text('Click: add vortex  |  Drag: move particle', 20, 48);
     p.fill('#ffd33d'); p.textSize(11);
-    p.text('Vortices: ' + vorticies.length, 20, 68);
+    info.set(`雷诺数 Re = ${Re}（${Re < 2000 ? '层流' : '湍流'}）　涡旋数 ${vorticies.length}　· 点击加涡旋，拖动粒子`);
   };
   p.mousePressed = () => {
     for (const pt of particles) {

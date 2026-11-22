@@ -100,7 +100,7 @@ const s = (p) => {
 
     p.scale(1, -1);
     p.fill('#8b949e'); p.textSize(14);
-    p.text('η = 1−Tc/Th = ' + eta.toFixed(3), 20, -h - 5);
+    info.set(`卡诺效率 η = 1 − Tc/Th = ${eta.toFixed(3)}　循环做功 W = ${work.toFixed(3)}　· 拖动状态点 ● 沿循环移动`);
     p.text('Drag the state point ● along the cycle', 220, -h - 5);
   };
   p.mousePressed = () => {

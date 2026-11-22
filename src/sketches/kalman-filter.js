@@ -30,8 +30,8 @@ const drawLine=(arr,col)=>{if(arr.length<2)return;p.stroke(col);p.strokeWeight(2
 drawLine(truth,'#555');drawLine(meas,'#f78166');drawLine(est,'#58a6ff');
 // Covariance ellipse band
 if(est.length>0&&Pvals.length>0){const lastP=Pvals[Pvals.length-1];const sigma=Math.sqrt(lastP);const lastEst=est[est.length-1];const px=p.map(est.length-1,0,Math.max(est.length-1,1),0,w);const bandH=sigma*20;p.fill(88,166,255,15);p.noStroke();p.rect(px-30,h/2-lastEst*20-bandH,60,2*bandH,4);p.stroke('#58a6ff');p.strokeWeight(1);p.drawingContext.setLineDash([3,3]);p.line(px-20,h/2-lastEst*20-bandH,px+20,h/2-lastEst*20-bandH);p.line(px-20,h/2-lastEst*20+bandH,px+20,h/2-lastEst*20+bandH);p.drawingContext.setLineDash([]);}
-p.fill('#8b949e');p.textSize(13);p.text('Gray=true Red=noisy Blue=Kalman Q='+Q.toFixed(2),20,25);
-if(est.length>0){const lastP=Pvals[Pvals.length-1];p.text('Est uncertainty σ='+Math.sqrt(lastP).toFixed(3)+' | Cov ellipse shown',20,42);}
+p.fill('#8b949e');p.textSize(13);p.text('灰=真值　红=噪声　蓝=Kalman',20,25);
+if(est.length>0){const lastP=Pvals[Pvals.length-1];info.set(`过程噪声 Q = ${Q.toFixed(2)}　估计不确定度 σ = ${Math.sqrt(lastP).toFixed(3)}　· 协方差椭圆已显示`);}
 };
 };
 new p5(s);
