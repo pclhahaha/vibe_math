@@ -211,10 +211,11 @@ const s = (p) => {
 
     // Stats at bottom
     const g = getPrimes(even);
-    p.fill('#8b949e');
-    p.textSize(11);
-    p.textAlign(p.LEFT, p.TOP);
-    p.text('Primes up to ' + even + ': ' + g.length + '    Pairs: ' + pairs.length + '    ' + (checkGoldbach(even, primes) ? '✓ Goldbach holds' : '✗'), 5, p.height - 65);
+    // 底部统计移到画布上方的信息条
+    info.set(
+      `偶数 ${even}　primes 列表长度 ${g.length}　Goldbach 分解对数 ${pairs.length}　` +
+      `${checkGoldbach(even, primes) ? '✓ Goldbach 成立' : '✗ 出现反例！'}`
+    );
 
     p.pop();
   };

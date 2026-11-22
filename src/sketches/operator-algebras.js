@@ -157,7 +157,7 @@ const sketch = (p) => {
       p.fill('#ffd33d');
       p.textSize(10);
       p.textAlign(p.CENTER, p.BOTTOM);
-      p.text('t=' + (hoverPt / nPoints).toFixed(2), (hoverPt / nPoints) * w, ySpec - 10);
+      info.set(`谱参数 t = ${(hoverPt / nPoints).toFixed(2)}　· 沿 [0,1] 移动，展示 Gelfand 变换对应的求值点`);
     }
 
     // Bottom caption

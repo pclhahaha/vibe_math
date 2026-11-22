@@ -92,7 +92,7 @@ const sketch = (p) => {
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
     const y0 = p.height - 30;
-    p.text(`N=${N}  Primes: ${primes.length}  Twin pairs: ${twinPairs.length}`, 20, y0);
+    info.set(`N = ${N}　素数 ${primes.length} 个　孪生素数对 ${twinPairs.length} 对`);
     p.text(
       'Zhang(2013) gap≤70M → Polymath gap≤246 → Conjecture: gap=2',
       20,

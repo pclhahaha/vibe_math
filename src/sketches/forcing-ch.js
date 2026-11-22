@@ -81,7 +81,7 @@ const sketch = (p) => {
     p.noStroke();
     p.fill('#c9d1d9');
     p.textSize(15);
-    p.text('Cohen 实数 r = 0.' + (bits.slice(0, 24).join('') || '?') + '…（已长 ' + bits.length + ' 位）', x0, 10);
+    info.set(`Cohen 实数 r = 0.${bits.slice(0, 24).join('') || '?'}…（已生成 ${bits.length} 位）`);
 
     // draw tree recent window: rows: level k shows bit at index
     const cols = 16;

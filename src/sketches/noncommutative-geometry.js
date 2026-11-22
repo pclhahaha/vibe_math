@@ -121,8 +121,8 @@ const sketch = (p) => {
     p.text('Noncommutative Torus A_\u03b8', 0, R / 2 + 10);
     p.fill('#ffd33d'); p.textSize(11);
     p.text('UV = e^{2\u03c0i\u03b8} VU', 0, R / 2 + 30);
-    p.fill('#8b949e');
-    p.text('\u03b8 = ' + theta.toFixed(2) + (theta > 0.01 ? ' (points do not exist!)' : ' (\u2248 classical)'), 0, R / 2 + 48);
+    // θ 读数移到画布上方的信息条
+    info.set(`变形参数 θ = ${theta.toFixed(2)}${theta > 0.01 ? '（点不存在！）' : '（≈ 经典情形）'}　· 关系 UV = e^{2πiθ} VU`);
     p.pop();
 
     // Hover tooltip on NC torus

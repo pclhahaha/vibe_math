@@ -181,7 +181,7 @@ const sketch = (p) => {
     p.text(`圆周旋转 R_α，α = ${alpha.toFixed(6)}`, 18, 8);
     p.fill('#8b949e');
     p.textSize(12);
-    p.text(`频率（x<0.5）= ${f.toFixed(4)}   （区间长 0.5 → 等分布时趋近）`, 18, 26);
+    info.set(`圆周旋转 α = ${alpha.toFixed(6)}　落在 x<0.5 的频率 = ${f.toFixed(4)}（区间长 0.5，等分布时趋近 0.5）`);
     const periodic = Math.abs(alpha - 1 / 2) < 1e-9 || Math.abs(alpha - 1 / 3) < 1e-9;
     p.fill(periodic ? '#f85149' : '#3fb950');
     p.text(periodic ? '有理旋转：轨道是周期点，直方图只亮几根柱子' : '无理旋转：轨道稠密且等分布（Birkhoff/Weyl）', 18, p.height - 96);

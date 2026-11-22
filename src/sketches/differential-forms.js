@@ -255,25 +255,22 @@ const sketch = (p) => {
 
     const rx = 14;
     const ry = p.height - 118;
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text('∮ω = ' + (path.length >= 2 && closed ? I.toFixed(4) : (path.length >= 2 ? '（未闭合）' : '画一条路径…')), rx, ry);
+    // ∮ω 与各分支的结论移到画布上方的信息条
+    const integralTxt = (path.length >= 2 && closed) ? I.toFixed(4)
+      : (path.length >= 2 ? '（未闭合）' : '画一条路径…');
+    let detail = '';
     if (closed && path.length >= 2) {
       if (field === 'exact') {
-        p.fill('#3fb950');
-        p.text('恰当形式：闭合积分 ≈ 0（路径无关）', rx, ry + 22);
+        detail = '　恰当形式：闭合积分 ≈ 0（路径无关）';
       } else if (field === 'vortex') {
         const w = winding();
-        p.fill('#f778ba');
-        p.text('winding = ' + w.toFixed(2) + '，2π·w = ' + (2 * Math.PI * w).toFixed(3), rx, ry + 22);
-        p.text('dω = 0 但 ω ≠ dα：闭合≠恰当！', rx, ry + 44);
+        detail = `　winding = ${w.toFixed(2)}，2π·w = ${(2 * Math.PI * w).toFixed(3)}　dω = 0 但 ω ≠ dα：闭合 ≠ 恰当！`;
       } else {
         const A = polyArea();
-        p.fill('#ffd33d');
-        p.text('∮y dx = ' + I.toFixed(3) + '  格林预测 −面积 = ' + (-A).toFixed(3), rx, ry + 22);
-        p.text('d(y dx) = −dx∧dy ⟹ Stokes/Green 吻合', rx, ry + 44);
+        detail = `　∮y dx = ${I.toFixed(3)}，格林预测 −面积 = ${(-A).toFixed(3)}　d(y dx) = −dx∧dy ⟹ Stokes/Green 吻合`;
       }
     }
+    info.set(`∮ω = ${integralTxt}${detail}`);
     p.fill('#484f58');
     p.textSize(10.5);
     p.text('左键点击加点 · 示例按钮自动闭合', rx, ry + 64);
