@@ -14,6 +14,20 @@
     "entry": true
   },
   {
+    "id": "proof-intro",
+    "title": "证明是什么",
+    "emoji": "🧩",
+    "category": "基础",
+    "desc": "从 √2 不是分数，到多米诺骨牌式的归纳法",
+    "tier": "★",
+    "part": "Part 0: 预备",
+    "depth": 0,
+    "level": 1,
+    "track": "math",
+    "prereqs": [],
+    "entry": true
+  },
+  {
     "id": "linear-transform",
     "title": "线性变换",
     "emoji": "📐",

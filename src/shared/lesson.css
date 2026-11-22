@@ -126,6 +126,10 @@ html,body{touch-action:manipulation}
 #p5canvas{width:100%}
 #p5canvas canvas{width:100%!important;height:auto!important;display:block}
 
+/* ===== 证明步骤块 ===== */
+.proof-step{margin:8px 0;padding:9px 14px;background:#161b22;border-left:3px solid #58a6ff;border-radius:0 7px 7px 0;font-size:.89em;color:#c9d1d9;line-height:1.75}
+.proof-step b{color:#7ee787;font-weight:600}
+
 /* ===== 画布读数条（从 canvas 里挪出来的数字信息） ===== */
 .sketch-info{margin:0 0 7px;padding:7px 12px;background:#0d1117;border:1px solid #21262d;border-radius:7px;font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:.76em;color:#8b949e;line-height:1.7;overflow-wrap:anywhere}
 .sketch-info:empty{display:none}
