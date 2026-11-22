@@ -161,8 +161,16 @@ html,body{touch-action:manipulation}
 /* ===== Width fit on phones (P: hardening 2) ===== */
 html,body{overflow-x:hidden}
 @media (max-width:768px){
+  /* 手机上是纵向单列：画布在上、正文在下。
+     之前缺了 flex-direction:column，导致画布与正文并排、正文被挤出视口。 */
+  .lesson-layout{flex-direction:column;padding-left:10px;padding-right:10px;gap:18px}
+  /* align-self 原来是 flex-start，在 column 布局里不会横向拉伸，
+     宽度会被 canvas 内容撑到 460px —— 必须改回 stretch 才能贴合屏幕 */
+  .sketch-col{position:static;align-self:stretch;width:100%!important;max-width:none!important;min-width:0!important;overflow:visible}
+  #p5canvas{width:100%}
+  #p5canvas canvas{width:100%!important;height:auto!important}
+  .prereq-bar{margin:8px 10px 0;font-size:.76em}
   .content-col,.content-col.deep{min-width:0!important;width:100%}
   .formula.display{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:2px 0}
   .katex-display{max-width:100%}
-  .lesson-layout{padding-left:10px;padding-right:10px}
 }
