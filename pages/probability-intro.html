@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="抛硬币的频率为什么会稳定在 1/2" />
+  <meta property="og:title" content="概率是什么 — Vibe Math" />
+  <meta property="og:description" content="抛硬币的频率为什么会稳定在 1/2" />
+  <title>概率是什么 — Vibe Math</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/shared/lesson.css" />
+  <link rel="stylesheet" href="/src/shared/mobile.css" />
+</head>
+<body>
+<div class="progress-bar" id="progress-bar"></div>
+<div class="toc-toggle" id="toc-toggle" title="目录">☰</div>
+<div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open')"></div>
+<nav class="sidebar">
+  <div class="sidebar-header"><a href="/vibe_math/" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="/vibe_math/learn.html" style="color:#58a6ff">&#127760; 路径</a> · <a href="/vibe_math/graph.html" style="color:#58a6ff">&#129504; 图谱</a> · <a href="/vibe_math/quals.html" style="color:#58a6ff">&#127961; 考试</a> · <a href="/vibe_math/" style="color:#58a6ff">首页</a></p></div>
+</nav>
+<button class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">&#9776;</button>
+
+<div class="prereq-bar"><span class="pb-label">开始前先会</span><span class="pb-links"><a href="/vibe_math/pages/limit-intro.html">♾️ 极限是什么</a></span></div>
+<div class="lesson-layout">
+  <div class="sketch-col">
+    <h2>🎲 概率是什么 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★</span></h2>
+    <p class="subtitle">抛硬币的频率为什么会稳定在 1/2</p>
+    <span class="cat-tag">Part 0: 预备</span>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#161b22;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='probability-intro',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#30363d';b.style.color=s[id]?'#3fb950':'#8b949e';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div id="p5canvas"></div>
+    <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
+    
+<div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
+  <a href="/vibe_math/pages/symbols-intro.html" id="prev-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; 🔣 数学符号怎么读</a>
+  <a href="/vibe_math/pages/function-intro.html" id="next-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">📈 函数是什么 &rarr;</a>
+</div>
+  </div>
+  <div class="content-col deep">
+<section>
+<h3>〇、先看一个问题：硬币"公平"到底是什么意思？</h3>
+<p>我们说一枚硬币是公平的，指正面朝上的概率是 1/2。但如果你真的抛 10 次，很可能得到 6 正 4 反——这和 1/2 差得不少。</p>
+<p>那"概率是 1/2"到底在说什么？</p>
+<p>答案是：<strong>它描述的是"抛很多次之后，正面出现的比例会稳定在 1/2 附近"</strong>。抛 10 次可能偏，抛 1000 次会明显更接近，抛 10000 次更接近。这种"长期比例趋于稳定"的现象，叫<strong>频率稳定性</strong>。</p>
+<p>这是人类对概率最原始、也最可靠的理解。整门概率论就是从这个直觉出发的。</p>
+<div class="key-insight">核心洞察：概率不是"这一次会怎样"，而是<strong>"重复很多次之后，比例会稳定到哪"</strong>。单次结果不可预测，长期比例却高度可预测——这正是概率论能用的原因。</div>
+</section>
+
+<section>
+<h3>一、用"频率"定义概率</h3>
+<p>设一个试验可以重复无数次。记 n 为总次数，n(A) 为事件 A 发生的次数。那么 A 的<strong>频率</strong>是</p>
+<div class="formula display" data-tex="f_n(A)=\frac{n(A)}{n}"></div>
+<p>频率是"实打实数出来的"，抛 1000 次硬币，数出 508 次正面，频率就是 0.508。</p>
+<p>而概率可以看成频率的极限：</p>
+<div class="formula display" data-tex="P(A)=\lim_{n\to\infty} f_n(A)"></div>
+<p>这里用到了你刚学的<a href="/pages/limit-intro.html">极限</a>——<strong>概率是"次数趋于无穷时频率的极限"</strong>。</p>
+<p>这个定义很直观，但有个麻烦：<strong>你永远做不完无限次试验</strong>。所以数学上不能靠"做实验"来定义概率，必须换一种方式。</p>
+</section>
+
+<section>
+<h3>二、数学家怎么绕开"无限次试验"</h3>
+<p>20 世纪 30 年代，柯尔莫哥洛夫做了一件漂亮的事：<strong>不再问"概率是什么"，而是规定"概率必须满足哪几条规则"</strong>。就像几何不定义"点是什么"，只规定点和线要满足哪些公理。</p>
+<p>他要求概率 P 满足三条：</p>
+<ol>
+<li><strong>非负</strong>：任何事件的概率 ≥ 0。</li>
+<li><strong>归一</strong>：所有可能结果的概率之和 = 1。</li>
+<li><strong>可加</strong>：如果两个事件不可能同时发生，那么"其中一个发生"的概率等于两者概率相加。</li>
+</ol>
+<p>只要满足这三条，不管 P 具体怎么算，它就是概率。这个转变把概率从"做实验的经验"变成了"严格的数学对象"。</p>
+<div class="key-insight">这一步为什么重要？因为它把概率接到了<strong>测度论</strong>上——"概率"其实就是一种特殊的"测度"（衡量集合大小的方式）。这就是 <a href="/pages/probability.html">概率论基础</a> 那门课为什么要求先学测度论。你不需要现在就懂测度，只要知道：<strong>"概率"的严格身份是"测度"</strong>。</div>
+</section>
+
+<section>
+<h3>三、动手试试：看频率怎么收敛</h3>
+<p>下面是模拟抛硬币。横轴是抛掷次数，纵轴是正面出现的比例。蓝色曲线是实际的累计比例，橙色虚线是理论值 0.5。</p>
+<p>拖动滑块调整抛掷次数，观察：</p>
+<ul>
+<li>次数很少时，蓝色曲线上下晃得厉害（抛 5 次可能是 3 正 2 反）。</li>
+<li>次数增大，曲线明显往 0.5 靠拢，晃动变小。</li>
+<li>但它<strong>永远只是"靠近"，不会严格等于</strong> 0.5——和上一课的极限一个道理。</li>
+</ul>
+<p>这就是"频率稳定性"的可视化。大数定律说的正是这件事：<strong>样本越多，频率越接近概率。</strong></p>
+</section>
+
+<section>
+<h3>四、这一课学完，你手里有什么</h3>
+<ol>
+<li>你知道<strong>概率描述的是长期比例</strong>，不是单次结果。</li>
+<li>你知道<strong>频率</strong>（数出来的比例）和<strong>概率</strong>（频率的极限）的关系。</li>
+<li>你知道严格的概率论用<strong>三条公理</strong>绕开了"无限次实验"的难题，也因此需要测度论做地基。</li>
+</ol>
+<p>下一步：想继续深入，可以看 <a href="/pages/probability.html">概率论基础</a>（需要测度论）或 <a href="/pages/clt.html">大数定律与中心极限定理</a>（本课的直接延伸）。</p>
+</section>
+
+<section><h3>前置知识</h3>
+<p>需要：分数、极限的直觉（看过<a href="/pages/limit-intro.html">极限是什么</a>更好）。不需要测度论，不需要学过概率论。</p>
+</section>
+
+<section><h3>关联课程</h3>
+<p>&rarr; <strong>极限是什么</strong>：概率是频率的极限，本课直接用到它。</p>
+<p>&rarr; <strong>大数定律与中心极限定理</strong>：本课的严格版本，"频率趋于概率"的定量刻画。</p>
+<p>&rarr; <strong>概率论基础</strong>：本课的门票指向它，而它需要测度论。</p>
+<p>&rarr; <strong>测度论</strong>：概率的公理化最终建立在测度之上。</p>
+</section>
+  </div>
+</div>
+<button class="back-top" id="back-top" title="回到顶部">&uarr;</button>
+<script type="module" src="/src/sketches/probability-intro.js"></script>
+<script type="module" src="/src/shared/base-patch.js"></script>
+<script type="module" src="/src/shared/lesson-init.js"></script>
+</body>
+</html>

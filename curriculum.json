@@ -56,6 +56,36 @@
     "entry": true
   },
   {
+    "id": "probability-intro",
+    "title": "概率是什么",
+    "emoji": "🎲",
+    "category": "概率论",
+    "desc": "抛硬币的频率为什么会稳定在 1/2",
+    "tier": "★",
+    "part": "Part 0: 预备",
+    "depth": 1,
+    "level": 1,
+    "track": "bridge",
+    "prereqs": [
+      "limit-intro"
+    ],
+    "entry": true
+  },
+  {
+    "id": "function-intro",
+    "title": "函数是什么",
+    "emoji": "📈",
+    "category": "基础",
+    "desc": "为什么一个输入只能有一个输出",
+    "tier": "★",
+    "part": "Part 0: 预备",
+    "depth": 0,
+    "level": 1,
+    "track": "math",
+    "prereqs": [],
+    "entry": true
+  },
+  {
     "id": "linear-transform",
     "title": "线性变换",
     "emoji": "📐",
@@ -171,7 +201,8 @@
     "level": 1,
     "track": "math",
     "prereqs": [
-      "epsilon-delta"
+      "epsilon-delta",
+      "function-intro"
     ],
     "entry": true
   },
@@ -187,7 +218,8 @@
     "level": 2,
     "track": "math",
     "prereqs": [
-      "derivative"
+      "derivative",
+      "function-intro"
     ],
     "entry": false
   },
@@ -204,7 +236,8 @@
     "track": "math",
     "prereqs": [
       "derivative",
-      "epsilon-delta"
+      "epsilon-delta",
+      "function-intro"
     ],
     "entry": false
   },
@@ -1205,7 +1238,8 @@
     "level": 2,
     "track": "bridge",
     "prereqs": [
-      "measure-theory"
+      "measure-theory",
+      "probability-intro"
     ],
     "entry": true
   },
@@ -1222,7 +1256,8 @@
     "track": "bridge",
     "prereqs": [
       "measure-theory",
-      "probability"
+      "probability",
+      "probability-intro"
     ],
     "entry": false
   },

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="为什么一个输入只能有一个输出" />
+  <meta property="og:title" content="函数是什么 — Vibe Math" />
+  <meta property="og:description" content="为什么一个输入只能有一个输出" />
+  <title>函数是什么 — Vibe Math</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/shared/lesson.css" />
+  <link rel="stylesheet" href="/src/shared/mobile.css" />
+</head>
+<body>
+<div class="progress-bar" id="progress-bar"></div>
+<div class="toc-toggle" id="toc-toggle" title="目录">☰</div>
+<div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open')"></div>
+<nav class="sidebar">
+  <div class="sidebar-header"><a href="/vibe_math/" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="/vibe_math/learn.html" style="color:#58a6ff">&#127760; 路径</a> · <a href="/vibe_math/graph.html" style="color:#58a6ff">&#129504; 图谱</a> · <a href="/vibe_math/quals.html" style="color:#58a6ff">&#127961; 考试</a> · <a href="/vibe_math/" style="color:#58a6ff">首页</a></p></div>
+</nav>
+<button class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">&#9776;</button>
+
+<div class="prereq-bar pb-start"><span class="pb-label">起点课</span><span class="pb-links">本课没有任何前置要求，可以直接开始。</span></div>
+<div class="lesson-layout">
+  <div class="sketch-col">
+    <h2>📈 函数是什么 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★</span></h2>
+    <p class="subtitle">为什么一个输入只能有一个输出</p>
+    <span class="cat-tag">Part 0: 预备</span>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#161b22;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='function-intro',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#30363d';b.style.color=s[id]?'#3fb950':'#8b949e';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div id="p5canvas"></div>
+    <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
+    
+<div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
+  <a href="/vibe_math/pages/probability-intro.html" id="prev-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; 🎲 概率是什么</a>
+  <a href="/vibe_math/pages/linear-transform.html" id="next-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">📐 线性变换 &rarr;</a>
+</div>
+  </div>
+  <div class="content-col deep">
+<section>
+<h3>〇、先看一个问题：什么"规则"不算函数？</h3>
+<p>你在初中就学过函数：输入一个 x，得到唯一的 y。但"唯一"这两个字，很多人没真正想过它意味着什么。</p>
+<p>看两个规则：</p>
+<ul>
+<li>规则 A：<strong>输入一个数，返回它的平方</strong>。输入 3 得 9，输入 −3 也得 9。</li>
+<li>规则 B：<strong>输入一个数，返回"平方等于它的那些数"</strong>。输入 9，返回什么？3 和 −3 都满足。</li>
+</ul>
+<p>规则 A 是函数，规则 B <strong>不是</strong>。区别不在"有没有多个结果"——而在<strong>一个输入是否对应了多个输出</strong>。</p>
+<p>规则 A 里，输入 3 只得到一个输出 9（虽然 9 也能由 −3 得到，但那不影响）；规则 B 里，输入 9 同时得到 3 和 −3，这就违反了函数的定义。</p>
+<div class="key-insight">核心洞察：函数的关键不是"能算出一个数"，而是<strong>"每个输入只对应一个输出"</strong>。这个要求看似苛刻，却让函数成为整个数学最可靠的工具——因为只要知道输入，输出就完全确定，没有歧义。</div>
+</section>
+
+<section>
+<h3>一、函数到底是什么</h3>
+<p>用集合的语言说：函数 f 是从集合 A 到集合 B 的一条规则，满足——</p>
+<div class="proof-step"><b>对 A 里的每一个元素 x，都恰好有一个 B 里的元素 y 与它对应，记作 y = f(x)。</b></div>
+<p>这里有两个"每一个"要分开看：</p>
+<ul>
+<li><strong>A 里每个元素都要有输出</strong>——不能有"输入了却没结果"的情况。</li>
+<li><strong>每个输入的输出必须唯一</strong>——不能"输入 9，返回 3 和 −3 两个值"。</li>
+</ul>
+<p>A 叫<strong>定义域</strong>（能输入的东西），B 叫<strong>陪域</strong>，实际被取到的那部分叫<strong>值域</strong>。</p>
+<p>注意：<strong>不同的输入可以有相同的输出</strong>（f(3)=f(−3)=9 完全合法），这并不违反函数定义。违反定义的只有一种情况：<strong>同一个输入对应多个输出</strong>。</p>
+</section>
+
+<section>
+<h3>二、竖线检验：一个动作就能判断</h3>
+<p>把函数的图像画在坐标系里：所有 (x, f(x)) 这样的点构成一条曲线。</p>
+<p>那么"一个输入只有一个输出"翻译成图像语言就是：<strong>任意一条竖线，和曲线最多只交于一个点</strong>。</p>
+<p>为什么？因为竖线就是"固定输入 x，看有哪些输出 y"。如果交了两个点，说明同一个 x 对应两个 y——那就不是函数了。</p>
+<p>这个判断方法叫<strong>竖线检验</strong>。它比背定义快得多：拿到一条曲线，竖着扫一遍，只要有一处交了两个点，它就不是函数。</p>
+<div class="key-insight">竖线检验是"定义的可视化翻译"。数学里很多定义都能这样翻译成一个动作——这也是为什么"画图"在理解数学时这么好用。</div>
+</section>
+
+<section>
+<h3>三、动手试试：扫一遍看交点</h3>
+<p>下面是两条曲线，用竖线扫一遍看它们的区别：</p>
+<ul>
+<li><strong>蓝色</strong>：y = x² − 2 —— 一条抛物线。任意竖线都只交一个点，<strong>是函数</strong>。</li>
+<li><strong>橙色</strong>：圆 x² + y² = 4 —— 在 −2 到 2 之间，一条竖线会交<strong>两个</strong>点，所以它<strong>不是函数</strong>（但可以拆成上下两个函数）。</li>
+</ul>
+<p>拖动下方滑块移动竖线，观察交点数量。橙色曲线在圆的最左、最右会变成一个交点，中间变成两个——这就是"不是函数"的具体样子。</p>
+</section>
+
+<section>
+<h3>四、为什么后面所有课都离不开函数</h3>
+<p>"每个输入对应唯一输出"这个要求，是做后续一切事情的基础：</p>
+<ul>
+<li><strong>求极限</strong>：要问"x 趋近 a 时 f(x) 趋近什么"——前提是每个 x 只有一个 f(x)，否则"趋近什么"根本没法定义。</li>
+<li><strong>求导数</strong>：导数是"输入 x，输出斜率"的规则，它本身又是一个函数。</li>
+<li><strong>线性变换</strong>：就是一类特别的函数——输入一个向量，输出另一个向量，而且保持加法与数乘。</li>
+<li><strong>连续</strong>：本质是"输入接近时输出也接近"，用函数语言说才严谨。</li>
+</ul>
+<p>所以函数不是一章的内容，而是<strong>整座大学数学的建筑材料</strong>。你看懂了"输入唯一输出"这条要求，后面所有"映射""变换""算子"都是同一件事换了个名字。</p>
+</section>
+
+<section>
+<h3>五、这一课学完，你手里有什么</h3>
+<ol>
+<li>你知道函数的严格定义：<strong>每个输入恰好一个输出</strong>。</li>
+<li>你知道<strong>不同输入可以有相同输出</strong>，那不违反定义；违反的只有"一个输入多个输出"。</li>
+<li>你会用<strong>竖线检验</strong>快速判断一条曲线是不是函数。</li>
+<li>你知道<strong>极限、导数、线性变换都是函数</strong>，只是换了名字。</li>
+</ol>
+<p>下一步：<a href="/pages/derivative.html">导数与切线</a>（函数的变化率）、<a href="/pages/limit-intro.html">极限是什么</a>（函数接近某点时的行为）、<a href="/pages/linear-transform.html">线性变换</a>（保持结构的特殊函数）。</p>
+</section>
+
+<section><h3>前置知识</h3>
+<p>需要：平面直角坐标系、会代入计算。不需要学过极限或微积分。</p>
+</section>
+
+<section><h3>关联课程</h3>
+<p>&rarr; <strong>极限是什么</strong>：极限讨论的是函数在一点附近的行为，本课是它的前提。</p>
+<p>&rarr; <strong>导数与切线</strong>：导数是"输入 x 输出斜率"的新函数。</p>
+<p>&rarr; <strong>线性变换</strong>：向量空间之间的特殊函数，保持加法与数乘。</p>
+<p>&rarr; <strong>数学符号怎么读</strong>：本课用到的 ∈、⊆ 等符号在那里有对照表。</p>
+</section>
+  </div>
+</div>
+<button class="back-top" id="back-top" title="回到顶部">&uarr;</button>
+<script type="module" src="/src/sketches/function-intro.js"></script>
+<script type="module" src="/src/shared/base-patch.js"></script>
+<script type="module" src="/src/shared/lesson-init.js"></script>
+</body>
+</html>
