@@ -131,7 +131,7 @@ const LEVELS = [
 const STAGES = [
   {
     key: 's0', emoji: '🌱', name: '预备', grade: '高中数学 + 一点延伸', rungs: [],
-    desc: '连矩阵、函数、极限都不熟？先从这几门短课开始，它们只补概念、不推公式。',
+    desc: '连矩阵、证明、极限都不熟？这四门短课只补概念、不推公式，读完就能进入下面任何一条线。',
     prep: true,
   },
   {
@@ -172,16 +172,27 @@ function renderLadder(lessons) {
   if (!host) return;
   const byDepth = {};
   lessons.forEach(l => {
+    // 预备课（Part 0）单独归入「预备」阶段，不参与 depth 分组，
+    // 否则它们的 depth=0 会同时出现在「基础语言」里，造成重复计数。
+    if (l.part === 'Part 0: 预备') return;
     const d = l.depth != null ? l.depth : 0;
     (byDepth[d] = byDepth[d] || []).push(l);
   });
 
   host.innerHTML = STAGES.map(st => {
-    const items = st.rungs.reduce((acc, r) => acc.concat(byDepth[r] || []), []);
+    // 预备阶段按 part 归类（这些课的 depth 都是 0，但用 part 更明确）
+    const items = st.prep
+      ? lessons.filter(l => l.part === 'Part 0: 预备')
+      : st.rungs.reduce((acc, r) => acc.concat(byDepth[r] || []), []);
     const count = items.length;
     let body;
     if (st.prep) {
-      body = '<div class="rung"><div class="prep-note">这 4–6 门短课正在编写：<b>矩阵是什么</b>、<b>函数是什么</b>、<b>极限是什么</b>（不讲 ε-δ）、<b>概率是什么</b>（不讲测度）、<b>导数是什么</b>。目标：让只有高中数学基础的人也能走进下面任何一条线。</div></div>';
+      body = count
+        ? '<div class="rung"><div class="rung-lessons">' +
+          items.map(l => '<a class="lc2 entry" href="' + BASE + 'pages/' + l.id + '.html">' +
+            (l.emoji || '') + ' ' + escapeHtml(l.title) + '</a>').join('') +
+          '</div></div>'
+        : '<div class="rung"><div class="prep-note">这 4–6 门短课正在编写中。</div></div>';
     } else {
       body = st.rungs.map(r => {
         const rl = (byDepth[r] || []).slice().sort((a, b) => a.title.localeCompare(b.title, 'zh'));

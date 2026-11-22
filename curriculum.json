@@ -42,6 +42,20 @@
     "entry": true
   },
   {
+    "id": "symbols-intro",
+    "title": "数学符号怎么读",
+    "emoji": "🔣",
+    "category": "基础",
+    "desc": "∀ ∃ ∈ ⟹ —— 十来个符号，读懂所有数学书",
+    "tier": "★",
+    "part": "Part 0: 预备",
+    "depth": 0,
+    "level": 1,
+    "track": "math",
+    "prereqs": [],
+    "entry": true
+  },
+  {
     "id": "linear-transform",
     "title": "线性变换",
     "emoji": "📐",

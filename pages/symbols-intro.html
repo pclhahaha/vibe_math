@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="∀ ∃ ∈ ⟹ —— 十来个符号，读懂所有数学书" />
+  <meta property="og:title" content="数学符号怎么读 — Vibe Math" />
+  <meta property="og:description" content="∀ ∃ ∈ ⟹ —— 十来个符号，读懂所有数学书" />
+  <title>数学符号怎么读 — Vibe Math</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/shared/lesson.css" />
+  <link rel="stylesheet" href="/src/shared/mobile.css" />
+</head>
+<body>
+<div class="progress-bar" id="progress-bar"></div>
+<div class="toc-toggle" id="toc-toggle" title="目录">☰</div>
+<div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open')"></div>
+<nav class="sidebar">
+  <div class="sidebar-header"><a href="/vibe_math/" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="/vibe_math/learn.html" style="color:#58a6ff">&#127760; 路径</a> · <a href="/vibe_math/graph.html" style="color:#58a6ff">&#129504; 图谱</a> · <a href="/vibe_math/quals.html" style="color:#58a6ff">&#127961; 考试</a> · <a href="/vibe_math/" style="color:#58a6ff">首页</a></p></div>
+</nav>
+<button class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">&#9776;</button>
+
+<div class="lesson-layout">
+  <div class="sketch-col">
+    <h2>🔣 数学符号怎么读 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★</span></h2>
+    <p class="subtitle">∀ ∃ ∈ ⟹ —— 十来个符号，读懂所有数学书</p>
+    <span class="cat-tag">Part 0: 预备</span>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#161b22;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='symbols-intro',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#30363d';b.style.color=s[id]?'#3fb950':'#8b949e';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/127 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div id="p5canvas"></div>
+    <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
+    
+<div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
+  <a href="/vibe_math/pages/limit-intro.html" id="prev-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; ♾️ 极限是什么</a>
+  <a href="/vibe_math/pages/linear-transform.html" id="next-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">📐 线性变换 &rarr;</a>
+</div>
+  </div>
+  <div class="content-col deep">
+<section>
+<h3>〇、为什么数学书看起来像天书？</h3>
+<p>翻开任何一本大学数学书，你会立刻撞见这种东西：</p>
+<div class="formula display" data-tex="\forall \varepsilon>0,\ \exists \delta>0:\ |x-a|<\delta \implies |f(x)-f(a)|<\varepsilon"></div>
+<p>每一个字你也许都认识，连起来完全不知道在说什么。这不是你笨——<strong>是符号系统没有教过你</strong>。</p>
+<p>好消息是：这套符号其实只有十来个，而且每个都能用一句大白话翻译。学会它们，你就能读懂大部分数学教材的<strong>骨架</strong>。这一课就是那本"翻译手册"。</p>
+<div class="key-insight">核心洞察：数学符号不是故意让人看不懂，恰恰相反——它是为了<strong>消除歧义</strong>。日常语言"差不多""接近于"太模糊，符号把每一句话都钉死成一个确定的意思。</div>
+</section>
+
+<section>
+<h3>一、最重要的两个符号：∀ 和 ∃</h3>
+<p><strong>∀ 读作"对所有"</strong>（英文 for all，倒过来的 A）。<br>
+写 <span class="mono">∀x∈ℝ, x² ≥ 0</span>，读作"对所有的实数 x，x 的平方都大于等于 0"。</p>
+<p><strong>∃ 读作"存在"</strong>（英文 exists，反过来的 E）。<br>
+写 <span class="mono">∃x, x² = 2</span>，读作"存在一个数，它的平方等于 2"——这个数就是 √2。</p>
+<p>这两个符号经常一起出现，而且<strong>顺序非常要命</strong>：</p>
+<ul>
+<li><span class="mono">∀ε ∃δ</span>：你先随便给一个 ε，我总能找到对应的 δ。（这是"连续"）</li>
+<li><span class="mono">∃δ ∀ε</span>：我先找到一个固定的 δ，它对所有 ε 都管用。（这是"一致"）</li>
+</ul>
+<p>两句话只换了顺序，意思完全不同。这就是符号的价值——<strong>它让顺序变得不可含糊</strong>。</p>
+</section>
+
+<section>
+<h3>二、集合的语言：∈ ∉ ⊆ ∪ ∩</h3>
+<p>集合就是"一堆东西"。描述元素和集合的关系，用这几个符号：</p>
+<ul>
+<li><strong>∈ 属于</strong>：<span class="mono">3 ∈ {1,2,3}</span> —— 3 是这个集合的成员。</li>
+<li><strong>∉ 不属于</strong>：<span class="mono">4 ∉ {1,2,3}</span> —— 4 不在里面。</li>
+<li><strong>⊆ 包含于</strong>：<span class="mono">{1,2} ⊆ {1,2,3}</span> —— 左边的每个元素都在右边里。</li>
+<li><strong>∪ 并集</strong>：<span class="mono">{1,2} ∪ {2,3} = {1,2,3}</span> —— 合在一起、去掉重复。</li>
+<li><strong>∩ 交集</strong>：<span class="mono">{1,2} ∩ {2,3} = {2}</span> —— 两边都有的元素。</li>
+</ul>
+<p>这些符号在后面的课程里会反复出现。看到 <span class="mono">x ∈ S</span>，你只要在心里读成"x 是 S 里的一个东西"就够了。</p>
+</section>
+
+<section>
+<h3>三、推理的箭头：⟹ 和 ⟺</h3>
+<p><strong>⟹ 读作"推出"</strong>：左边成立，右边必然成立。<br>
+例：<span class="mono">n 是偶数 ⟹ n² 是偶数</span>。</p>
+<p><strong>⟺ 读作"等价"</strong>：两边同真同假，可以互相推。<br>
+例：<span class="mono">n 是偶数 ⟺ n+1 是奇数</span>。</p>
+<p>注意 <strong>⟹ 和 ⟺ 的区别</strong>：<span class="mono">下雨 ⟹ 地湿</span> 成立，但 <span class="mono">地湿 ⟹ 下雨</span> 不成立（可能是洒水车）。所以"下雨"和"地湿"<strong>不等价</strong>。</p>
+<p>这个区别在证明里极其重要——很多错误的证明，就是把"⟹"当成了"⟺"来用。</p>
+</section>
+
+<section>
+<h3>四、动手试试：点一下符号，看它怎么读</h3>
+<p>下面是一面符号墙。点任何一个格子，下方会显示它的读法和一个具体例子。</p>
+<p>建议做法：<strong>挨个点一遍</strong>，每个只花十秒，然后回到上面那段"天书"，试着逐字翻译。你会发现它突然变得能读了。</p>
+</section>
+
+<section>
+<h3>五、这一课学完，你手里有什么</h3>
+<ol>
+<li>你能读懂 <strong>∀（对所有）、∃（存在）</strong>，并知道它们<strong>顺序不能随便换</strong>。</li>
+<li>你能读懂集合符号 <strong>∈ ∉ ⊆ ∪ ∩</strong>。</li>
+<li>你能分清 <strong>⟹（推出）和 ⟺（等价）</strong>——这是证明不出错的关键。</li>
+</ol>
+<p>下一步：带着这套符号去看 <a href="/pages/set-theory.html">集合论</a> 和 <a href="/pages/epsilon-delta.html">ε-δ 语言</a>。它们难，不是因为思想深，而是因为<strong>符号密度高</strong>——现在你已经有权读它们了。</p>
+</section>
+
+<section><h3>前置知识</h3>
+<p>无。只要你会读中文和基本的加减乘除。这一课就是为"看不懂符号"的人写的。</p>
+</section>
+
+<section><h3>关联课程</h3>
+<p>&rarr; <strong>集合论</strong>：本课的 ∈ ⊆ ∪ ∩ 在那里会变成正式的公理系统。</p>
+<p>&rarr; <strong>ε-δ 语言</strong>：∀ε ∃δ 的经典应用，本课直接为它铺路。</p>
+<p>&rarr; <strong>证明是什么</strong>：⟹ 和 ⟺ 是写证明的基本工具。</p>
+</section>
+  </div>
+</div>
+<button class="back-top" id="back-top" title="回到顶部">&uarr;</button>
+<script type="module" src="/src/sketches/symbols-intro.js"></script>
+<script type="module" src="/src/shared/base-patch.js"></script>
+<script type="module" src="/src/shared/lesson-init.js"></script>
+</body>
+</html>
