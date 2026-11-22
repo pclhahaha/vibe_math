@@ -210,11 +210,11 @@ const sketch = (p) => {
     p.textSize(13);
     const sGd = stepsTo(fHist, 1e-6);
     const sMo = stepsTo(mHist, 1e-6);
-    p.text('κ = L/μ = ' + (L() / mu()).toFixed(1), ix, iy + ih + 14);
-    p.fill('#8b949e');
-    p.text('纯梯度到 f−f*<10⁻⁶：' + (sGd > 0 ? sGd + ' 步' : '600+'), ix, iy + ih + 36);
-    p.fill('#f7c948');
-    p.text(useMomentum ? '动量到 10⁻⁶：' + (sMo > 0 ? sMo + ' 步' : '600+') : '（开启动量对比步数）', ix, iy + ih + 56);
+    // κ 与两种方法的步数移到画布上方的信息条
+    info.set(
+      `条件数 κ = L/μ = ${(L() / mu()).toFixed(1)}　　纯梯度到 f−f* &lt; 10⁻⁶：${sGd > 0 ? sGd + ' 步' : '600+'}` +
+      (useMomentum ? `　　动量法：${sMo > 0 ? sMo + ' 步' : '600+'}` : '　（开启动量可对比）')
+    );
     p.fill('#8b949e');
     p.textSize(11.5);
     p.text('理论：纯梯度几何率 (1−1/κ)^k；强凸下动量也线性但更优；' , ix, iy + ih + 82);

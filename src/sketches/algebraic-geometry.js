@@ -100,9 +100,10 @@ const s = (p) => {
     p.fill('#8b949e'); p.textSize(13);
     p.text('Spec(Z) — Zariski Topology', 10, 22);
     p.textSize(11);
-    p.text('n = ' + targetInteger, 10, 44);
+    // n 与 V((n)) 读数移到画布上方的信息条（见下）
+
     const divArr = [...divs].sort((a, b) => a - b);
-    p.text('V((' + targetInteger + ')) = {primes dividing ' + targetInteger + '} = {' + divArr.join(', ') + '}', 10, 60);
+    info.set(`当前 n = ${targetInteger}　　V((${targetInteger})) = {n 的素因子} = {${divArr.join(', ')}}　· 拖动滑块改 n，点素理想看闭包`);
 
     if (showNSS) {
       p.fill('#58a6ff'); p.textSize(11);

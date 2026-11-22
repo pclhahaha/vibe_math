@@ -199,9 +199,13 @@ const sketch = (p) => {
     p.fill('#c9d1d9');
     p.textSize(15);
     p.text('6 的不可约分解（到单位、次序）', ix, 60);
-    p.text('链条数：' + chains.length, ix, 86);
+    // 链条数与类数移到画布上方的信息条
+    info.set(
+      `6 的不可约分解链条数：${chains.length}　　类数 h = ${field.h}` +
+      (field.h === 1 ? '（UFD ⟹ 唯一分解）' : '（非 UFD ⟹ 存在多条互不关联的分解）')
+    );
     p.fill(chains.length === 1 ? '#3fb950' : '#f78166');
-    p.text('类数 h=' + field.h + (field.h === 1 ? '（UFD ⟹ 唯一分解）' : '（非 UFD ⟹ 多条分解）'), ix, 110);
+    // 类数读数已合并进信息条
     let y = 148;
     for (let i = 0; i < Math.min(chains.length, 6); i++) {
       const ch = chains[i];
