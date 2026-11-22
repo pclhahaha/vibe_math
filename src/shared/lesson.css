@@ -126,6 +126,16 @@ html,body{touch-action:manipulation}
 #p5canvas{width:100%}
 #p5canvas canvas{width:100%!important;height:auto!important;display:block}
 
+/* ===== 开始前先会（前置知识条） ===== */
+.prereq-bar{max-width:1180px;margin:10px auto 0;padding:8px 16px;display:flex;align-items:center;gap:11px;flex-wrap:wrap;background:#161b22;border:1px solid #21262d;border-radius:8px;font-size:.8em;color:#8b949e}
+.prereq-bar.pb-start{border-left:3px solid #3fb950}
+.pb-label{flex:0 0 auto;font-size:.85em;font-weight:700;color:#58a6ff;background:rgba(88,166,255,.12);padding:2px 9px;border-radius:5px;letter-spacing:.4px}
+.pb-start .pb-label{color:#3fb950;background:rgba(63,185,80,.12)}
+.pb-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;line-height:1.9}
+.pb-links a{color:#58a6ff;text-decoration:none;padding:1px 4px;border-radius:4px}
+.pb-links a:hover{background:#1a2332;text-decoration:underline}
+.pb-more{color:#6e7681}
+
 /* ===== 行内符号 ===== */
 .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:.92em;background:#161b22;padding:1px 6px;border-radius:4px;color:#79c0ff;white-space:nowrap;border:1px solid #21262d}
 

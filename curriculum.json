@@ -67,6 +67,7 @@
     "level": 1,
     "track": "math",
     "prereqs": [
+      "matrix-intro",
       "set-theory"
     ],
     "entry": true
@@ -83,7 +84,8 @@
     "level": 1,
     "track": "math",
     "prereqs": [
-      "linear-transform"
+      "linear-transform",
+      "matrix-intro"
     ],
     "entry": false
   },
@@ -100,7 +102,8 @@
     "track": "math",
     "prereqs": [
       "eigenvectors",
-      "linear-transform"
+      "linear-transform",
+      "matrix-intro"
     ],
     "entry": false
   },
@@ -134,7 +137,8 @@
     "level": 1,
     "track": "math",
     "prereqs": [
-      "linear-transform"
+      "linear-transform",
+      "matrix-intro"
     ],
     "entry": false
   },
@@ -216,6 +220,7 @@
     "level": 1,
     "track": "math",
     "prereqs": [
+      "limit-intro",
       "set-theory"
     ],
     "entry": false
@@ -945,6 +950,7 @@
     "level": 1,
     "track": "math",
     "prereqs": [
+      "proof-intro",
       "set-theory",
       "turing-machine"
     ],
@@ -1029,6 +1035,7 @@
     "level": 1,
     "track": "math",
     "prereqs": [
+      "proof-intro",
       "set-theory"
     ],
     "entry": false
@@ -1338,6 +1345,7 @@
     "track": "math",
     "prereqs": [
       "epsilon-delta",
+      "proof-intro",
       "set-theory"
     ],
     "entry": false
@@ -1609,6 +1617,7 @@
     "level": 1,
     "track": "math",
     "prereqs": [
+      "proof-intro",
       "set-theory"
     ],
     "entry": false
@@ -1675,7 +1684,10 @@
     "depth": 0,
     "level": 1,
     "track": "math",
-    "prereqs": [],
+    "prereqs": [
+      "proof-intro",
+      "symbols-intro"
+    ],
     "entry": true
   },
   {

@@ -55,6 +55,7 @@ PAGE = '''<!DOCTYPE html>
 <div class="progress-bar" id="progress-bar"></div>
 <div class="toc-toggle" id="toc-toggle" title="目录">☰</div>
 ''' + sidebar_html.format(total=len(lessons)) + '''
+{prereq_bar}
 <div class="lesson-layout">
   <div class="sketch-col">
     <h2>{emoji} {title} <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">{tier}</span></h2>
@@ -113,10 +114,29 @@ for i, lesson in enumerate(lessons):
 
     nav_row = NAV_HTML.format(**prev_data, **next_data)
 
+    # ---- 「开始前先会」条：把 prereqs 从课名变人话 ----
+    by_id = {l['id']: l for l in lessons}
+    prereqs = [p for p in lesson.get('prereqs', []) if p in by_id]
+    MAX_SHOW = 4
+    if prereqs:
+        shown = prereqs[:MAX_SHOW]
+        links = ' &middot; '.join(
+            f'<a href="{BASE}pages/{pid}.html">{by_id[pid]["emoji"]} {by_id[pid]["title"]}</a>'
+            for pid in shown
+        )
+        extra = len(prereqs) - len(shown)
+        if extra > 0:
+            links += f' <span class="pb-more">等 {len(prereqs)} 门</span>'
+        prereq_bar = (f'<div class="prereq-bar"><span class="pb-label">开始前先会</span>'
+                      f'<span class="pb-links">{links}</span></div>')
+    else:
+        prereq_bar = ('<div class="prereq-bar pb-start"><span class="pb-label">起点课</span>'
+                      '<span class="pb-links">本课没有任何前置要求，可以直接开始。</span></div>')
+
     html = PAGE.format(
         title=lesson['title'], emoji=lesson['emoji'], tier=lesson.get('tier', '★★'),
         subtitle=lesson['desc'], category=lesson.get('part', lesson['category']),
-        sid=sid, content_col=content_col, nav_row=nav_row
+        sid=sid, content_col=content_col, nav_row=nav_row, prereq_bar=prereq_bar
     )
     html = html.replace('__PROGRESS_MARKER__', PROG_HTML.replace('__ID__', sid).replace('__TOTAL__', str(len(lessons))))
     with open(f'pages/{sid}.html', 'w', encoding='utf-8') as f:
