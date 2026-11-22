@@ -173,8 +173,8 @@ const sketch = (p) => {
     const energy = -13.6 / (o.n * o.n);
     p.fill('#8b949e');
     p.textSize(14);
-    p.text(o.name + ' orbital (n=' + o.n + ', l=' + o.l + ') — probability cloud', 10, 20);
-    p.text('E_n = -13.6 / ' + (o.n * o.n) + ' = ' + energy.toFixed(2) + ' eV', 10, 40);
+    // 轨道参数与能级移到画布上方的信息条
+    info.set(`${o.name} 轨道（n = ${o.n}, l = ${o.l}）—— 概率云　　E_n = −13.6/${o.n}² = ${energy.toFixed(2)} eV`);
     p.text('Drag to rotate | Drag radial graph | Points: ' + numPoints, 10, 60);
     p.pop();
   };

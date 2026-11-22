@@ -73,9 +73,11 @@ const sketch = (p) => {
 
       const properTau = Math.sqrt(Math.max(0, wy * wy - wx * wx));
       const propLabel = properTau / p.max(wy, 1);
-      p.fill('#ffd33d');
-      p.text('Proper time τ = ' + properTau.toFixed(1) + '  (coordinate t = ' + Math.abs(wy).toFixed(0) + ')', -220, 140);
-      p.text('Invariant: ds² = -c²t² + x² = ' + ((-wy * wy + wx * wx) / 100).toFixed(0) + '  (same in all frames!)', -220, 160);
+      // 固有时与不变量移到画布上方的信息条
+      info.set(
+        `固有时 τ = ${properTau.toFixed(1)}（坐标时 t = ${Math.abs(wy).toFixed(0)}）　　` +
+        `不变量 ds² = −c²t² + x² = ${((-wy * wy + wx * wx) / 100).toFixed(0)}（所有参考系相同）`
+      );
     }
 
     // Invariant hyperbola

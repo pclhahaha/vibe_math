@@ -155,7 +155,8 @@ const sketch = (p) => {
 
       p.noStroke(); p.fill('#8b949e'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
       p.text('Quantum harmonic oscillator — wavefunction |ψ_n|² shown', margin, margin - 6);
-      p.text('Energy = ħω(' + n + ' + ½) = ' + (n + 0.5).toFixed(1) + 'ħω  |  ' + (n + 1) + ' nodes', margin + 120, margin + 14);
+      // 能级读数移到画布上方的信息条
+  info.set(`谐振子能级 n = ${n}　　E = ħω(n + ½) = ${(n + 0.5).toFixed(1)} ħω　　波函数节点数 = ${n + 1}`);
       p.text('Blue = potential  |  Red = |ψ|²  |  Green dots = nodes', margin, margin + 34);
       p.text('Click Toggle button to switch back to Classical view', margin, margin + 54);
     }

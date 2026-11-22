@@ -195,8 +195,11 @@ const sketch = (p) => {
     p.textSize(11);
     p.textAlign(p.LEFT, p.TOP);
     p.text('Bell test: CHSH ≤ 2 (local realism) | QM: CHSH = 2√2 ≈ 2.828', sx, p.height - 34);
-    p.fill(chshCol);
-    p.text('Live CHSH: ' + chsh.toFixed(3) + ' (corr=' + corrStrength.toFixed(2) + ') ' + (chsh > 2 ? '— violates!' : '— classical'), sx, p.height - 22);
+    // 实测 CHSH 值移到画布上方的信息条
+    info.set(
+      `实测 CHSH = ${chsh.toFixed(3)}（关联强度 ${corrStrength.toFixed(2)}）—— ` +
+      `${chsh > 2 ? '违反 Bell 不等式！' : '未违反（经典）'}`
+    );
     p.fill('#8b949e');
     p.text('2022 Nobel: Aspect, Clauser, Zeilinger — entanglement experiments', sx, p.height - 10);
   };

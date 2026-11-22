@@ -98,7 +98,11 @@ const sketch = (p) => {
     p.textSize(12);
     p.textAlign(p.CENTER, p.TOP);
     p.text('Young Double Slit — Δx = λL/d', 0, h + 8);
-    p.text('d=' + slitSep + ' λ=' + lambda + ' spacing=' + ((lambda * L) / slitSep).toFixed(0) + 'px', 0, h + 28);
+    // 双缝参数与角度读数移到画布上方的信息条
+  info.set(
+    `d = ${slitSep}　λ = ${lambda}　条纹间距 = ${((lambda * L) / slitSep).toFixed(0)} px　　` +
+    `θ₁ = ${((theta1 * 180) / Math.PI).toFixed(0)}°　θ₂ = ${((theta2 * 180) / Math.PI).toFixed(0)}°`
+  );
   }
 
   function drawRefraction() {
@@ -159,10 +163,7 @@ const sketch = (p) => {
     p.arc(0, 0, 55, 55, -p.HALF_PI - theta1, -p.HALF_PI);
     p.arc(0, 0, 65, 65, -p.HALF_PI, -p.HALF_PI + theta2);
 
-    p.fill('#ffd33d');
-    p.textSize(11);
-    p.text('θ₁=' + ((theta1 * 180) / Math.PI).toFixed(0) + '°', -70, -30);
-    p.text('θ₂=' + ((theta2 * 180) / Math.PI).toFixed(0) + '°', 30, 45);
+    // θ₁/θ₂ 读数已合并进画布上方的信息条
 
     // Drag handle on incident ray tip
     const tipR = 14;

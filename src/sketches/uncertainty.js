@@ -106,18 +106,12 @@ const sketch = (p) => {
     p.line(cxMom - sigmaP, baseY + 8, cxMom - sigmaP, baseY + 16);
     p.line(cxMom + sigmaP, baseY + 8, cxMom + sigmaP, baseY + 16);
 
-    // Δx·Δp product — large display
+    // 位置/动量不确定度与乘积移到画布上方的信息条
     const passes = prod >= 0.5;
-    p.fill(passes ? '#7ee787' : '#f78166'); p.noStroke(); p.textSize(16); p.textAlign(p.LEFT, p.TOP);
-    const prodText = 'Δx·Δp = ' + prod.toFixed(3) + (passes ? ' ≥ ħ/2 ✓' : ' < ħ/2 (impossible!)');
-    p.text(prodText, 20, h - 20);
-
-    // Info panel
-    p.fill('#58a6ff'); p.textSize(14); p.textAlign(p.LEFT, p.TOP);
-    p.text('Position: σₓ = ' + sigmaX.toFixed(1) + '  |  Δx = ' + sigmaX.toFixed(1), 20, 28);
-
-    p.fill('#f78166');
-    p.text('Momentum: σₚ = ' + sigmaP.toFixed(1) + '  |  Δp = ' + sigmaP.toFixed(1), 20, 46);
+    info.set(
+      `σₓ = Δx = ${sigmaX.toFixed(1)}　　σₚ = Δp = ${sigmaP.toFixed(1)}　　` +
+      `Δx·Δp = ${prod.toFixed(3)}${passes ? ' ≥ ħ/2 ✓' : ' < ħ/2（不可能！）'}`
+    );
 
     p.fill('#8b949e');
     p.text('Fourier transform: narrower position ⇔ wider momentum', 20, 64);
