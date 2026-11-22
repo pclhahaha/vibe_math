@@ -104,16 +104,16 @@
 </section>
 
 <section>
-<h3>八、工作题（带解答）</h3>
-<p><strong>题 1（字度量再算）。</strong>在 F₂ = ⟨a, b⟩ 里求 d(a³b, b⁻¹a²)。</p>
+<h3>八、工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（字度量再算）。</strong>在 F₂ = ⟨a, b⟩ 里求 d(a³b, b⁻¹a²)。</p>
 <details><summary>显示解答</summary><p>d(a³b, b⁻¹a²) = ℓ((a³b)⁻¹·b⁻¹a²) = ℓ(b⁻¹a⁻³b⁻¹a²)。无相邻互逆可消（b⁻¹ 与 a⁻³ 之间没有逆对），化简字长为 5。∎</p></details>
-<p><strong>题 2（拟等距直觉）。</strong>说明为什么 ℝ 与 ℤ 拟等距（用带常数 C 的映射）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（拟等距直觉）。</strong>说明为什么 ℝ 与 ℤ 拟等距（用带常数 C 的映射）。</p>
 <details><summary>显示解答</summary><p>取 f: ℤ → ℝ 为包含映射，每个实数 x 都在某个整数 n 的 1 邻域内（取最近的整数），且对 n, m ∈ ℤ 有 |n−m| ≤ |f(n)−f(m)| ≤ |n−m|。取 C = 1，条件满足，ℤ 与 ℝ 拟等距。直觉：整数点排满整条实线，"大尺度"下就是同一条线。∎</p></details>
-<p><strong>题 3（增长估算）。</strong>对 ℤ²（生成元 ±e₁, ±e₂），证明 |B(n)| 是二次多项式增长，并给出精确公式。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（增长估算）。</strong>对 ℤ²（生成元 ±e₁, ±e₂），证明 |B(n)| 是二次多项式增长，并给出精确公式。</p>
 <details><summary>显示解答</summary><p>B(n) = {(a,b) : |a|+|b| ≤ n}。逐层数：坐标和为 k 的点有 4k 个（k ≥ 1，四个象限各 k），加原点：|B(n)| = 1 + Σ_{k=1}^{n} 4k = 1 + 4·n(n+1)/2 = 2n²+2n+1。主导项 2n²，二次增长。∎</p></details>
-<p><strong>题 4（双曲性的拟等距不变）。</strong>用"树是 δ-薄"直接验证：F₂ 的 Cayley 图里，任意三点 a、b、c 的测地三角形 δ = 0 薄。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（双曲性的拟等距不变）。</strong>用"树是 δ-薄"直接验证：F₂ 的 Cayley 图里，任意三点 a、b、c 的测地三角形 δ = 0 薄。</p>
 <details><summary>显示解答</summary><p>树里任意两点的唯一最短路径连接；三点 a、b、c 的三条路径在唯一"中心"交汇（就是三对路径两两交叠的公共点）。任取三角形一边，其上任一点到该边的另一端、再沿第三点所在路径，都落在另外两条边之一上，距离 ≤ 0。故每条边包含在另两条边的 0-邻域内，δ = 0。∎</p></details>
-<p><strong>题 5（Švarc-Milnor 的应用）。</strong>说明为什么环面 T² 的基本群拟等距于 ℝ²（利用 Švarc-Milnor）。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5（Švarc-Milnor 的应用）。</strong>说明为什么环面 T² 的基本群拟等距于 ℝ²（利用 Švarc-Milnor）。</p>
 <details><summary>显示解答</summary><p>T² = ℝ²/ℤ²，万有覆盖 ℝ²，π₁(T²) = ℤ² 以平移作用在 ℝ² 上。作用适当（点附近轨道点有限）且紧致（基本区域单位正方形是紧的）。由 Švarc-Milnor，ℤ²（字度量）拟等距于 ℝ²。而 ℤ² 的 Cayley 图本就是方格纸，与 ℝ² 大尺度同形。∎</p></details>
 </section>
 

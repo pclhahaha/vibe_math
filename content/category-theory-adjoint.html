@@ -120,14 +120,14 @@
 </section>
 
 <section>
-<h3>十、工作题——用伴随算到底</h3>
-<p><strong>工作题 1（列全配对）。</strong> 写出 Hom_Set({a,b}, U(ℤ/3ℤ)) 的全部 9 个元素，并逐一配到 Hom_Grp(F({a,b}), ℤ/3ℤ) 的 9 个同态。</p>
+<h3>十、工作题——用伴随算到底</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1（列全配对）。</strong> 写出 Hom_Set({a,b}, U(ℤ/3ℤ)) 的全部 9 个元素，并逐一配到 Hom_Grp(F({a,b}), ℤ/3ℤ) 的 9 个同态。</p>
 <details><summary>显示解答</summary>
 <p>集合函数 {a,b}→ℤ/3 共 3² = 9 个（a、b 各自由取值 0,1,2）。同态 F({a,b})→ℤ/3 由 a、b 的像 (u, v) ∈ ℤ/3² 唯一决定（自由群无更多关系），也是 9 个。配对：函数 (f(a), f(b)) = (u, v) 对应同态 (a ↦ u, b ↦ v)。这正是 φ 的方向：限制到生成元。∎</p></details>
-<p><strong>工作题 2（离散拓扑伴随）。</strong> 对离散空间函子 D: Set→Top ⊣ U: Top→Set，写出 η_X 与 ε_Y，并验证三角恒等式 Gε∘ηG = id_G。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2（离散拓扑伴随）。</strong> 对离散空间函子 D: Set→Top ⊣ U: Top→Set，写出 η_X 与 ε_Y，并验证三角恒等式 Gε∘ηG = id_G。</p>
 <details><summary>显示解答</summary>
 <p>η_X: X → U(D(X)) 是集合层面的恒等（X 的每个点带上离散拓扑不变）；ε_Y: D(U(Y)) → Y 在集合层面是恒等、连续因离散拓扑最细。对空间 Y：U(Y) →^{η} U(D(U(Y))) →^{Uε} U(Y)，元素 y ↦ y ↦ y，合成恒等。∎</p></details>
-<p><strong>工作题 3（Hom 的极限保持）。</strong> 固定对象 M，函子 Hom(M, −): 𝒞→Set 是右伴随吗？用它证明 Hom(M, ∏Y_i) ≅ ∏ Hom(M, Y_i)，并解释这为什么是 §五 定理的推论。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 3（Hom 的极限保持）。</strong> 固定对象 M，函子 Hom(M, −): 𝒞→Set 是右伴随吗？用它证明 Hom(M, ∏Y_i) ≅ ∏ Hom(M, Y_i)，并解释这为什么是 §五 定理的推论。</p>
 <details><summary>显示解答</summary>
 <p>是：Hom(M, −) 是"常数函子把 M 送到常值 M"的右伴随（伴随的 Yoneda 形式）。于是由 §五 定理保极限：Hom(M, ∏Y_i) ≅ ∏Hom(M, Y_i)——每个态射由各分量决定。∎</p></details>
 </section>

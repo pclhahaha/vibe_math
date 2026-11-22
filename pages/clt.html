@@ -167,16 +167,16 @@
 </section>
 
 <section>
-<h3>工作题——不等式、特征函数与反例</h3>
-<p><strong>题 1（特征函数一步）。</strong> 计算均匀分布 U[−1/2,1/2] 的特征函数，并写出其泰勒展开的前两项，验证"二阶项含 −σ²t²/2"。<strong>提示：</strong>φ(t)=∫_{−1/2}^{1/2}e^{itx}dx = sin(t/2)/(t/2)；展开 sin u/u = 1−u²/6+…，u=t/2 ⟹ 1−t²/24 = 1−σ²t²/2（σ²=1/12 ✓）。</p>
-<p><strong>题 2（Berry–Esseen 的工程用法）。</strong> 一个偏斜分布 σ=1、ρ=2。要 sup 误差 ≤0.01，n 大约要多大（取 C=0.5）？<strong>提示：</strong>Cρ/(σ³√n)≤0.01 ⟹ √n ≥ 0.5·2/0.01=100 ⟹ n ≥ 10⁴。</p>
-<p><strong>题 3（柯西反例验证）。</strong> 证明标准柯西（特征函数 e^{−|t|}）的样本均值 X̄_n 的特征函数仍是 e^{−|t|}，从而分布不随 n 变窄。<strong>提示：</strong>X̄_n 的特征函数 = [φ(t/n)]ⁿ = [e^{−|t|/n}]ⁿ = e^{−|t|}——稳定分布 α=1 的自相似性。</p>
-<p><strong>题 4（Erdős–Kac 直觉）。</strong> 说明为什么"取随机数、数它的素因子个数"能牵涉到 CLT。<strong>提示：</strong>用随机变量指示"p 整除 n"近似独立（Mertens 型估计），素因子个数 ≈ 独立伯努利之和 ⟹ 正态（ln ln N 尺度）；标准化的 ω(n) 收敛 N(0,1)。</p>
+<h3>工作题——不等式、特征函数与反例</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（特征函数一步）。</strong> 计算均匀分布 U[−1/2,1/2] 的特征函数，并写出其泰勒展开的前两项，验证"二阶项含 −σ²t²/2"。<strong>提示：</strong>φ(t)=∫_{−1/2}^{1/2}e^{itx}dx = sin(t/2)/(t/2)；展开 sin u/u = 1−u²/6+…，u=t/2 ⟹ 1−t²/24 = 1−σ²t²/2（σ²=1/12 ✓）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（Berry–Esseen 的工程用法）。</strong> 一个偏斜分布 σ=1、ρ=2。要 sup 误差 ≤0.01，n 大约要多大（取 C=0.5）？<strong>提示：</strong>Cρ/(σ³√n)≤0.01 ⟹ √n ≥ 0.5·2/0.01=100 ⟹ n ≥ 10⁴。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（柯西反例验证）。</strong> 证明标准柯西（特征函数 e^{−|t|}）的样本均值 X̄_n 的特征函数仍是 e^{−|t|}，从而分布不随 n 变窄。<strong>提示：</strong>X̄_n 的特征函数 = [φ(t/n)]ⁿ = [e^{−|t|/n}]ⁿ = e^{−|t|}——稳定分布 α=1 的自相似性。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（Erdős–Kac 直觉）。</strong> 说明为什么"取随机数、数它的素因子个数"能牵涉到 CLT。<strong>提示：</strong>用随机变量指示"p 整除 n"近似独立（Mertens 型估计），素因子个数 ≈ 独立伯努利之和 ⟹ 正态（ln ln N 尺度）；标准化的 ω(n) 收敛 N(0,1)。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：见提示：φ(t)=sin(t/2)/(t/2)，展开验证二阶项 −t²/24。∎</p>
-<p><strong>题 2</strong>：n ≥ 10⁴（若 C=0.5）。收敛速度 O(1/√n) 意味着"高精度要天文样本"。∎</p>
-<p><strong>题 3</strong>：见提示：均值仍是柯西（尺度不变），标准化后也非正态。∎</p>
-<p><strong>题 4</strong>：ω(n) 的方差 ~ ln ln N 发散但慢；Erdős–Kac：(ω(n)−ln ln N)/√(ln ln N) ⇝ N(0,1)。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：见提示：φ(t)=sin(t/2)/(t/2)，展开验证二阶项 −t²/24。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：n ≥ 10⁴（若 C=0.5）。收敛速度 O(1/√n) 意味着"高精度要天文样本"。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：见提示：均值仍是柯西（尺度不变），标准化后也非正态。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4</strong>：ω(n) 的方差 ~ ln ln N 发散但慢；Erdős–Kac：(ω(n)−ln ln N)/√(ln ln N) ⇝ N(0,1)。∎</p>
 </details>
 </section>
 

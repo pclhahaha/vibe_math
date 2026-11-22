@@ -193,8 +193,8 @@
 </section>
 
 <section>
-<h3>十一、工作题</h3>
-<p><strong>工作题 1：用 Euler–Lagrange 方程求谐振子运动。</strong>设拉格朗日量 L = ½mẋ² − ½kx²，写出 EL 方程并求满足 x(0)=A、ẋ(0)=0 的运动学方程 x(t)。</p>
+<h3>十一、工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1：用 Euler–Lagrange 方程求谐振子运动。</strong>设拉格朗日量 L = ½mẋ² − ½kx²，写出 EL 方程并求满足 x(0)=A、ẋ(0)=0 的运动学方程 x(t)。</p>
 <details><summary>显示解答</summary>
 <p>计算偏导：∂L/∂ẋ = mẋ，故 d/dt(∂L/∂ẋ) = mẍ；∂L/∂x = −kx。代入 EL 方程 d/dt(∂L/∂ẋ) − ∂L/∂x = 0：</p>
 <div class="formula display" data-tex="m\ddot{x}+kx=0\ \Rightarrow\ \ddot{x}+\omega^2 x=0,\qquad \omega=\sqrt{k/m}"></div>
@@ -203,7 +203,7 @@
 <p>这正好对应牛顿第二定律 mẍ = −kx 的解——EL 方程与牛顿定律对谐振子给出完全一致的动力学。</p>
 </details>
 
-<p><strong>工作题 2：从最小作用量原理推导 F = ma。</strong>设单粒子在势 V(x) 中运动，L = ½mẋ² − V(x)，由 δS=0 推导牛顿第二定律。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2：从最小作用量原理推导 F = ma。</strong>设单粒子在势 V(x) 中运动，L = ½mẋ² − V(x)，由 δS=0 推导牛顿第二定律。</p>
 <details><summary>显示解答</summary>
 <p>变分 δS = ∫(∂L/∂x·η + ∂L/∂ẋ·η̇)dt，对第二项分部积分，利用端点条件 η(t₁)=η(t₂)=0 消去边界项：</p>
 <div class="formula display" data-tex="\delta S=\int_{t_1}^{t_2}\left[\frac{\partial L}{\partial x}-\frac{d}{dt}\frac{\partial L}{\partial \dot{x}}\right]\eta\,dt=0"></div>
@@ -212,14 +212,14 @@
 <p>故牛顿第二定律 F = ma 是最小作用量原理在势场中的直接推论——F = −∇V 与 mẍ 由 δS=0 唯一联系。</p>
 </details>
 
-<p><strong>工作题 3：计算 Noether 守恒量。</strong>对自由粒子 L = ½m|q̇|²，(a) 沿 x 方向空间平移 (δq = n̂ε, δt=0, K=0)；(b) 时间平移 (δq=0, δt=ε, K=0)，分别求守恒荷并指出其物理含义。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 3：计算 Noether 守恒量。</strong>对自由粒子 L = ½m|q̇|²，(a) 沿 x 方向空间平移 (δq = n̂ε, δt=0, K=0)；(b) 时间平移 (δq=0, δt=ε, K=0)，分别求守恒荷并指出其物理含义。</p>
 <details><summary>显示解答</summary>
 <p>广义动量 pᵢ = ∂L/∂q̇ᵢ = mq̇ᵢ。(a) 空间平移：Q = Σ pᵢδqᵢ = m q̇·n̂ = p·n̂，即动量在 n̂ 方向的分量守恒——空间平移不变性 → 动量守恒。(b) 时间平移（δq=0，δt=1，K=0）：由 Noether 荷公式 Q = Σpᵢδqᵢ − Hδt − K 得 Q = −H，其中 H = Σpᵢq̇ᵢ − L：</p>
 <div class="formula display" data-tex="Q=-H=-(m\dot{q}\cdot\dot{q}-L)=-(m\dot{q}\cdot\dot{q}-\tfrac12 m\dot{q}\cdot\dot{q})=-\tfrac12 m|\dot{q}|^2"></div>
 <p>负号来自 ε 的约定，取 −Q = ½m|q̇|² = T = E 即动能（能量）守恒——时间平移不变性 → 能量守恒。两种情形验证了 Noether 定理：对称性直接给出守恒荷。</p>
 </details>
 
-<p><strong>工作题 4：写出双摆的拉格朗日量。</strong>两质点 m₁、m₂ 由长度 l₁、l₂ 的无质量杆铰接，在竖直平面内运动（摆角 θ₁、θ₂，势能取最低点为零）。求动能 T = T₁+T₂ 并写出拉格朗日量 L = T − V。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 4：写出双摆的拉格朗日量。</strong>两质点 m₁、m₂ 由长度 l₁、l₂ 的无质量杆铰接，在竖直平面内运动（摆角 θ₁、θ₂，势能取最低点为零）。求动能 T = T₁+T₂ 并写出拉格朗日量 L = T − V。</p>
 <details><summary>显示解答</summary>
 <p>质点 1：x₁=l₁sin θ₁, y₁=−l₁cos θ₁，故 v₁² = l₁²θ̇₁²。质点 2 的位置由 θ₁、θ₂ 叠加：</p>
 <div class="formula display" data-tex="x_2=l_1\sin\theta_1+l_2\sin\theta_2,\qquad y_2=-l_1\cos\theta_1-l_2\cos\theta_2"></div>

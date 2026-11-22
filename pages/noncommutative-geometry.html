@@ -228,14 +228,14 @@ Z. Ji, A. Natarajan, T. Vidick, J. Wright &amp; H. Yuen, "MIP* = RE", <em>Comm. 
 </section>
 
 <section>
-<h3>十六、附：工作题——A_θ 的计算与谱三元组验证</h3>
-<p><strong>工作题 1（A_θ 的迹）。</strong> 用定义验证 τ(U⁻¹) = 0、τ(U²V³) = 0，并解释为何任何迹都满足 τ(U^m) = 0（m ≠ 0）。</p>
+<h3>十六、附：工作题——A_θ 的计算与谱三元组验证</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1（A_θ 的迹）。</strong> 用定义验证 τ(U⁻¹) = 0、τ(U²V³) = 0，并解释为何任何迹都满足 τ(U^m) = 0（m ≠ 0）。</p>
 <details><summary>显示解答</summary><p>
 τ(U⁻¹)：m = −1 ≠ 0 ⟹ τ(U⁻¹V⁰) = 0。τ(U²V³)：m = 2 ≠ 0 ⟹ 0。一般地 τ(U^m) = e^{2πimθ}τ(U^m)，θ 无理时 e^{2πimθ} ≠ 1（m ≠ 0），故 τ = 0。</p></details>
-<p><strong>工作题 2（Connes 距离）。</strong> 在 S¹ 上取 x = e^{iα}、y = e^{iβ}（|α − β| &lt; π），写出达到 sup 的函数 f₀，并算出 d_Connes(x,y)。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2（Connes 距离）。</strong> 在 S¹ 上取 x = e^{iα}、y = e^{iβ}（|α − β| &lt; π），写出达到 sup 的函数 f₀，并算出 d_Connes(x,y)。</p>
 <details><summary>显示解答</summary><p>
 取 f₀(t) = 到 y 的测地距离 d_geo(t, y)。则 Lip f₀ = 1，f₀(x) − f₀(y) = |α − β|，且对任何 1-Lipschitz f，|f(x) − f(y)| ≤ |α − β|。故 d_Connes = |α − β|（短弧长）。</p></details>
-<p><strong>工作题 3（PV 正合列）。</strong> 对 A = C₀(ℝ) 与平移作用 α_t（t ∈ ℤ），写出 PV 正合列并说明各项（用 K₀(C₀(ℝ)) = 0、K₁(C₀(ℝ)) = ℤ）。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 3（PV 正合列）。</strong> 对 A = C₀(ℝ) 与平移作用 α_t（t ∈ ℤ），写出 PV 正合列并说明各项（用 K₀(C₀(ℝ)) = 0、K₁(C₀(ℝ)) = ℤ）。</p>
 <details><summary>显示解答</summary><p>
 K₀(C₀(ℝ)) = 0 → K₀(C₀(ℝ) ⋊ ℤ) → K₁(C₀(ℝ)) = ℤ →⁰→ ℤ → K₁(C₀(ℝ) ⋊ ℤ) → K₀(C₀(ℝ)) = 0。平移同伦于恒等，1 − α_* = 0。于是 K₀(C₀(ℝ)⋊ℤ) ≅ ℤ、K₁(C₀(ℝ)⋊ℤ) ≅ ℤ——C₀(ℝ) ⋊ ℤ ≅ 单位化 C₀(ℝ) ⋊ … 事实上 C₀(ℝ)⋊ℤ ≅ C(S¹)（由 Bott：C(S¹) 的 K₀ = K₁ = ℤ 复核）。</p></details>
 </section>

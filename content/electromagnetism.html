@@ -132,15 +132,15 @@
 </section>
 
 <section>
-<h3>十二、工作题</h3>
-<p><strong>工作题 1：从库仑定律验证 Gauss 定理。</strong>点电荷 q 位于球心，由库仑定律 E(r) = (q/4πε₀)r̂/r² 出发，计算 E 通过半径 R 的球面的通量，验证 ∮E·dS = q/ε₀。</p>
+<h3>十二、工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1：从库仑定律验证 Gauss 定理。</strong>点电荷 q 位于球心，由库仑定律 E(r) = (q/4πε₀)r̂/r² 出发，计算 E 通过半径 R 的球面的通量，验证 ∮E·dS = q/ε₀。</p>
 <details><summary>显示解答</summary>
 <p>球面上 E ∥ dS（均沿径向 r̂），|E| = q/4πε₀R² 为常数：</p>
 <div class="formula display" data-tex="\oint\mathbf{E}\cdot d\mathbf{S}=\oint \frac{q}{4\pi\varepsilon_0 R^2}\hat{r}\cdot\hat{r}\,dS=\frac{q}{4\pi\varepsilon_0 R^2}\oint dS=\frac{q}{4\pi\varepsilon_0 R^2}\cdot 4\pi R^2=\frac{q}{\varepsilon_0}"></div>
 <p>通量与 R 无关，仅由包围电荷决定。由散度定理 ∮E·dS = ∫∇·E dV 及电荷密度 ρ 的任意分布（点电荷为 ρ=qδ³(r)），即得 Gauss 定律的微分形式 ∇·E = ρ/ε₀。Gauss 定理是库仑定律平方反比律的直接积分表述。</p>
 </details>
 
-<p><strong>工作题 2：计算平行板电容器电场。</strong>面积为 A 的两平行导体板相距 d，带电荷 ±Q。用 Gauss 定理求板间电场 E 与电压 V，并给出电容 C = Q/V。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2：计算平行板电容器电场。</strong>面积为 A 的两平行导体板相距 d，带电荷 ±Q。用 Gauss 定理求板间电场 E 与电压 V，并给出电容 C = Q/V。</p>
 <details><summary>显示解答</summary>
 <p>取跨过正极板的小 Gauss 盒（两底面平行于板面、面积为 S），盒内电荷 Q_enc = σS，σ = Q/A。板间电场垂直于板面且只穿出远离板的一侧底面：</p>
 <div class="formula display" data-tex="\oint\mathbf{E}\cdot d\mathbf{S}=E S=\frac{Q_{enc}}{\varepsilon_0}=\frac{\sigma S}{\varepsilon_0}\ \Rightarrow\ E=\frac{\sigma}{\varepsilon_0}=\frac{Q}{\varepsilon_0 A}"></div>
@@ -149,7 +149,7 @@
 <p>这是平行板电容器电容的经典公式——Gauss 定理把表面电荷直接转化为均匀场 E = σ/ε₀。</p>
 </details>
 
-<p><strong>工作题 3：验证 Maxwell 位移电流。</strong>半径为 R、间距 d 的圆板电容器以恒定电流 I 充电，板间为真空。用 Ampère–Maxwell 定律求板间半径 r 处的磁场 B(r)（取环路在板间、平行于板面），并与传导电流给出的结果对照。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 3：验证 Maxwell 位移电流。</strong>半径为 R、间距 d 的圆板电容器以恒定电流 I 充电，板间为真空。用 Ampère–Maxwell 定律求板间半径 r 处的磁场 B(r)（取环路在板间、平行于板面），并与传导电流给出的结果对照。</p>
 <details><summary>显示解答</summary>
 <p>对 Ampère–Maxwell 定律 ∮B·dl = μ₀(I_enc + ε₀ dΦ_E/dt) 取圆形环路（半径 r < R）。板间无传导电流，I_enc=0，但电场均匀 E=σ/ε₀、随时间增大，通量变化率为</p>
 <div class="formula display" data-tex="\frac{d\Phi_E}{dt}=\frac{d}{dt}(E\cdot\pi r^2)=\pi r^2\frac{dE}{dt},\qquad \frac{dE}{dt}=\frac{1}{\varepsilon_0}\frac{d\sigma}{dt}=\frac{I}{\varepsilon_0 A},\ A=\pi R^2"></div>
@@ -158,7 +158,7 @@
 <p>与均匀载流导体内磁场 B = μ₀I r/2πR² 同形——位移电流 ε₀∂E/∂t 与传导电流在产生磁场上完全等价。若无位移电流项，板间磁场为零而实测非零，故该项是必需而非假设。</p>
 </details>
 
-<p><strong>工作题 4：平面电磁波验证波动方程。</strong>真空中的平面波 E = E₀ e^{i(kz−ωt)}x̂（E₀ 为复常数）。验证 E 满足波动方程 ∇²E = μ₀ε₀∂²E/∂t²，并由 ω 与 k 的关系求出相速 v。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 4：平面电磁波验证波动方程。</strong>真空中的平面波 E = E₀ e^{i(kz−ωt)}x̂（E₀ 为复常数）。验证 E 满足波动方程 ∇²E = μ₀ε₀∂²E/∂t²，并由 ω 与 k 的关系求出相速 v。</p>
 <details><summary>显示解答</summary>
 <p>对 E = E₀x̂e^{i(kz−ωt)}：二阶空间导数为 ∂²E/∂z² = −k²E（其余方向为零），二阶时间导数为 ∂²E/∂t² = −ω²E。代入波动方程：</p>
 <div class="formula display" data-tex="-k^2\mathbf{E}=-\mu_0\varepsilon_0\,\omega^2\mathbf{E}\ \Rightarrow\ \omega^2=\mu_0\varepsilon_0 k^2\ \Rightarrow\ \omega=ck,\quad c=\frac{\omega}{k}=\frac{1}{\sqrt{\mu_0\varepsilon_0}}"></div>

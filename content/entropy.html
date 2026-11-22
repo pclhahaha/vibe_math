@@ -102,14 +102,14 @@
 </section>
 
 <section>
-<h3>工作题（带解答）</h3>
-<p><strong>题 1（离散熵）。</strong>计算下列分布的熵（以 bit 计）：(a) 公平硬币；(b) p = (½, ¼, ⅛, ⅛)；(c) 六面骰子的均匀分布；(d) 退化分布 p=(1,0,0)。</p>
+<h3>工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（离散熵）。</strong>计算下列分布的熵（以 bit 计）：(a) 公平硬币；(b) p = (½, ¼, ⅛, ⅛)；(c) 六面骰子的均匀分布；(d) 退化分布 p=(1,0,0)。</p>
 <details><summary>显示解答</summary><p>(a) H = −½log₂½ − ½log₂½ = 1 bit。(b) H = −½(−1) − ¼(−2) − ⅛(−3) − ⅛(−3) = ½ + ½ + ⅜ + ⅜ = 1.75 bit。(c) H = log₂6 ≈ 2.585 bit（均匀分布熵 = log n）。(d) H = −1·log₂1 = 0 bit（确定事件无信息）。</p></details>
-<p><strong>题 2（互信息）。</strong>X、Y 联合分布：p(0,0)=p(1,1)=3/8，p(0,1)=p(1,0)=1/8。求 H(X)、H(Y)、H(X,Y)、H(X|Y)、I(X;Y)。（条件熵 H(X|Y)=知道 Y 后 X 还剩多少不确定；互信息 I(X;Y)=H(X)−H(X|Y)，衡量两变量共享的信息量。）</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（互信息）。</strong>X、Y 联合分布：p(0,0)=p(1,1)=3/8，p(0,1)=p(1,0)=1/8。求 H(X)、H(Y)、H(X,Y)、H(X|Y)、I(X;Y)。（条件熵 H(X|Y)=知道 Y 后 X 还剩多少不确定；互信息 I(X;Y)=H(X)−H(X|Y)，衡量两变量共享的信息量。）</p>
 <details><summary>显示解答</summary><p>边缘：p(X=0)=p(X=1)=1/2，Y 同，故 H(X)=H(Y)=1 bit。H(X,Y) = −2·(3/8)log₂(3/8) − 2·(1/8)log₂(1/8) = −0.75·(−1.415) − 0.25·(−3) = 1.8113 bit。条件熵 H(X|Y) = H(X,Y) − H(Y) = 0.8113。互信息 I(X;Y) = H(X) − H(X|Y) = 1 − 0.8113 ≈ 0.1887 bit。检查：I = H(X)+H(Y)−H(X,Y) = 2 − 1.8113 = 0.1887 ✓。直观：知道 X 能消除约 19% 的关于 Y 的不确定性。</p></details>
-<p><strong>题 3（数据处理不等式验证）。</strong>设 X、Y 如题 2，Z 由 Y 通过翻转概率 ε 的二元对称信道得到（Z = Y ⊕ N，N~Bernoulli(ε) 与 Y 独立）。验证 I(X;Z) ≤ I(X;Y)，并分别计算 ε=0 与 ε=1/2 时的 I(X;Z)。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（数据处理不等式验证）。</strong>设 X、Y 如题 2，Z 由 Y 通过翻转概率 ε 的二元对称信道得到（Z = Y ⊕ N，N~Bernoulli(ε) 与 Y 独立）。验证 I(X;Z) ≤ I(X;Y)，并分别计算 ε=0 与 ε=1/2 时的 I(X;Z)。</p>
 <details><summary>显示解答</summary><p>X→Y→Z 构成马尔可夫链，由 DPI 立得 I(X;Z) ≤ I(X;Y) = 0.1887。ε=0：Z=Y，I(X;Z) = I(X;Y) = 0.1887（等号，无损信道）。ε=1/2：Z 与 Y（进而是 X）独立，I(X;Z) = 0（信息全被噪声淹没）。一般地，I 随 ε 从 0.1887 单调下降到 0——处理链越长或噪声越大，关于源的信息越少。</p></details>
-<p><strong>题 4（最大熵）。</strong>在 {1,2,3,4} 上求熵最大的分布及最大熵；若再加约束均值 E[X]=3，最大熵分布的形式是什么？</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4（最大熵）。</strong>在 {1,2,3,4} 上求熵最大的分布及最大熵；若再加约束均值 E[X]=3，最大熵分布的形式是什么？</p>
 <details><summary>显示解答</summary><p>无约束：均匀 p=(¼,¼,¼,¼)，H_max = log₂4 = 2 bit（Gibbs 不等式取 q 均匀：H(p) ≤ −Σp log q = log 4，等号当且仅当 p=q）。加均值约束后，用拉格朗日乘子法最大化 H 得指数族 p_i ∝ e^{λi}（即 p_i = (1/Z)e^{λi}，Z 归一化），λ 由均值方程 Σip_i = 3 唯一确定：分布向 3、4 倾斜（λ&gt;0）。这就是"带矩约束的最大熵（Gibbs）分布族"——统计力学正则分布 p ∝ e^{−βE}（β=1/kT）的离散原型。</p></details>
 </section>
 

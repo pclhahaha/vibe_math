@@ -135,16 +135,16 @@
 </section>
 
 <section>
-<h3>九、工作题（带解答）</h3>
-<p><strong>题 1（自然演绎：交换律）。</strong>证明 A∧B → B∧A，写完整的证明树。</p>
+<h3>九、工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（自然演绎：交换律）。</strong>证明 A∧B → B∧A，写完整的证明树。</p>
 <details><summary>显示解答</summary><p>假设 H：A∧B。用 ∧E₁ 从 H 得 A，用 ∧E₂ 从 H 得 B，用 ∧I 拼出 B∧A，最后 →I 卸下 H：<br><code>([A∧B]¹ → ∧E₁: A, ∧E₂: B) → ∧I: B∧A → →I₁: A∧B → B∧A</code>。∎</p></details>
-<p><strong>题 2（Hilbert 系统一步检查）。</strong>在例题 2 中，第 3 行（(A→(A→A))→(A→A)）为什么可以由第 1、2 行用 MP 得到？</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（Hilbert 系统一步检查）。</strong>在例题 2 中，第 3 行（(A→(A→A))→(A→A)）为什么可以由第 1、2 行用 MP 得到？</p>
 <details><summary>显示解答</summary><p>第 1 行是 A→((A→A)→A) 作为前件的蕴含，形如 P → Q 其中 P = A→((A→A)→A)、Q = (A→(A→A))→(A→A)。第 2 行恰好就是 P。MP 从 P → Q 和 P 推出 Q，故得第 3 行。∎</p></details>
-<p><strong>题 3（Goodstein 第二步）。</strong>从 4 出发的 Goodstein 序列，算第 2、3 步的具体数字，并写下对应序数标签的下降。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（Goodstein 第二步）。</strong>从 4 出发的 Goodstein 序列，算第 2、3 步的具体数字，并写下对应序数标签的下降。</p>
 <details><summary>显示解答</summary><p>第 1 步后是 26 = 2·3²+2·3+2，标签 ω 版 = 2·ω²+2·ω+2。第 2 步换基 3→4 得 2·4²+2·4+2=42，减 1 得 41 = 2·4²+2·4+1，标签 2·ω²+2·ω+1（已下降）。第 3 步换基 4→5 得 2·5²+2·5+1=61，减 1 得 60 = 2·5²+2·5+0，标签 2·ω²+2·ω（再降）。标签逐项严格下降，最终归零。∎</p></details>
-<p><strong>题 4（cut 的具体含义）。</strong>在序列演算里，用 cut 证"⊢ C"需要哪两个前提？若 C 是 A→A，写出一对合法前提。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（cut 的具体含义）。</strong>在序列演算里，用 cut 证"⊢ C"需要哪两个前提？若 C 是 A→A，写出一对合法前提。</p>
 <details><summary>显示解答</summary><p>需要 ⊢ B 与 B ⊢ C（取 Γ=Γ′=Δ′=∅）。对 C = A→A，取 B = A→A：前提一是 ⊢ A→A（可直接证），前提二是 (A→A) ⊢ (A→A)（公理，恒成立）。cut 把它们拼成 ⊢ A→A。注意这里 cut 完全多余——这正是切消定理要消除的那种"绕圈"。∎</p></details>
-<p><strong>题 5（Dialectica 的小例子）。</strong>用 Dialectica 精神写出公式 ∀x∃y (y &gt; x)（自然数上）的一个实现泛函 f。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5（Dialectica 的小例子）。</strong>用 Dialectica 精神写出公式 ∀x∃y (y &gt; x)（自然数上）的一个实现泛函 f。</p>
 <details><summary>显示解答</summary><p>取 f(x) = x+1，则对每个 x，f(x) = x+1 &gt; x，故 ∀x (f(x) &gt; x) 成立。f 就是该公式的"实现者"——Dialectica 解释要找的正是这样的 f（这里用后继函数即可）。∎</p></details>
 </section>
 

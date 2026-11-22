@@ -305,12 +305,12 @@
 </section>
 
 <section>
-<h3>二十、附：工作题</h3>
-<p><strong>题 1</strong>：计算 𝔰𝔲(2) 的结构常数并验证 Jacobi 恒等式。</p>
+<h3>二十、附：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：计算 𝔰𝔲(2) 的结构常数并验证 Jacobi 恒等式。</p>
 <details><summary>显示解答</summary><p>取基 X=iσ₁/2, Y=iσ₂/2, Z=iσ₃/2，由第六节有 [X,Y]=−Z, [Y,Z]=−X, [Z,X]=−Y（注意整体负号，这是反厄米约定的正确形式）。验证 Jacobi：[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]] = [X,−X]+[Y,−Y]+[Z,−Z]=0。✓</p></details>
-<p><strong>题 2</strong>：求 e^{iθσₓ}（沿 x 轴旋转的指数映射）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：求 e^{iθσₓ}（沿 x 轴旋转的指数映射）。</p>
 <details><summary>显示解答</summary><p>σₓ²=I，所以 e^{iθσₓ}=cosθ·I + i sinθ·σₓ = [[cosθ, i sinθ],[i sinθ, cosθ]]。这是绕 x 轴转 2θ 的 SU(2) 元。</p></details>
-<p><strong>题 3</strong>：证明 SU(2) 的中心是 {±I}，从而 SU(2)→SO(3) 是 2 对 1。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：证明 SU(2) 的中心是 {±I}，从而 SU(2)→SO(3) 是 2 对 1。</p>
 <details><summary>显示解答</summary><p>若 g∈Z(SU(2))，则 g 与所有 e^{iθσᵢ} 交换，故 g 与 σ₁,σ₂,σ₃ 交换。与三个 Pauli 都交换的 2×2 矩阵只能是标量 λI，又 det(λI)=λ²=1 ⟹ λ=±1。故 Z(SU(2))={±I}，覆盖映射的核的大小为 2。</p></details>
 </section>
 

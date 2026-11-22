@@ -184,14 +184,14 @@
 </section>
 
 <section>
-<h3>十六、工作题</h3>
-<p><strong>题 1</strong>：设 G = S¹ 通过 ψ_t(z) = (e^{it}z₁, e^{−it}z₂) 作用在 (ℂ², ω₀ = (i/2)Σ dzⱼ∧dz̄ⱼ = Σ dxⱼ∧dyⱼ) 上。求矩映射 μ: ℂ² → ℝ，并确定 μ^{-1}(0) 与商 μ^{-1}(0)/S¹。（完整计算见例题 3。）</p>
-<p><strong>题 2</strong>：G = S¹ 通过 ψ_t(z) = e^{it}z 作用在 (ℂⁿ, ω₀) 上。求矩映射；对 n=1 做辛约化 μ^{-1}(0)/S¹，验证维数公式 dim(M//G) = dim M − 2 dim G。</p>
-<p><strong>题 3</strong>：证明在自由辛约化中，M//G = μ^{-1}(0)/G 携带唯一辛形式 ω_red 满足 π*ω_red = ι*ω（ι: μ^{-1}(0) → M 含入，π 商投影）。</p>
+<h3>十六、工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：设 G = S¹ 通过 ψ_t(z) = (e^{it}z₁, e^{−it}z₂) 作用在 (ℂ², ω₀ = (i/2)Σ dzⱼ∧dz̄ⱼ = Σ dxⱼ∧dyⱼ) 上。求矩映射 μ: ℂ² → ℝ，并确定 μ^{-1}(0) 与商 μ^{-1}(0)/S¹。（完整计算见例题 3。）</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：G = S¹ 通过 ψ_t(z) = e^{it}z 作用在 (ℂⁿ, ω₀) 上。求矩映射；对 n=1 做辛约化 μ^{-1}(0)/S¹，验证维数公式 dim(M//G) = dim M − 2 dim G。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：证明在自由辛约化中，M//G = μ^{-1}(0)/G 携带唯一辛形式 ω_red 满足 π*ω_red = ι*ω（ι: μ^{-1}(0) → M 含入，π 商投影）。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：ξ = 1 ∈ ℝ 的基本向量场 X_ξ(z) = dz/dt|₀ = (iz₁, −iz₂)。矩映射满足 ⟨dμ, v⟩ = ω(X_ξ, v)。取 μ(z) = −(|z₁|² − |z₂|²)/2 验证：dμ = −(z̄₁dz₁ + z₁dz̄₁)/2 + (z̄₂dz₂ + z₂dz̄₂)/2 = ι_{X_ξ}ω。故 μ(z) = −(|z₁|²−|z₂|²)/2。μ^{-1}(0) = {|z₁| = |z₂|}；商 e^{it}·(z₁,z₂) = (e^{it}z₁, e^{−it}z₂) 把轨道识别——商 μ^{-1}(0)/S¹ ≅ ℂ（光滑，复一维），与 GIT 商 ℂ²//ℂ*_{(1,−1)} = Spec ℂ[z₁z₂] ≅ 𝔸¹ 一致（Kempf-Ness）。∎</p>
-<p><strong>题 2</strong>：X_ξ(z) = iz，μ(z) = −|z|²/2。n=1：μ^{-1}(0) = {0}，商为单点，dim(M//G) = 0 = 2·1 − 2·1 ✓。几何含义：旋转对称性被约化后只剩不动点。∎</p>
-<p><strong>题 3</strong>：三步。① <strong>轨道方向退化</strong>：对 p ∈ μ^{-1}(0)，ι*ω 在 G 轨道方向为零（ι_{X_ξ}ω = d⟨μ,ξ⟩ = 0 于 μ=0 层）。② <strong>下降</strong>：定义 ω_red([v],[w]) = ω_p(v,w)，其中 v,w 为垂直于轨道的代表元；良定义由①保证。③ <strong>闭与非退化</strong>：闭性来自 ω 闭（拉回与商保持），非退化来自"垂直方向限制是辛形式"，维数 dim μ^{-1}(0) − dim G = dim M − 2 dim G。唯一性：π*ω_red = ι*ω 且 π 满射、核恰为轨道方向 ⟹ 唯一。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：ξ = 1 ∈ ℝ 的基本向量场 X_ξ(z) = dz/dt|₀ = (iz₁, −iz₂)。矩映射满足 ⟨dμ, v⟩ = ω(X_ξ, v)。取 μ(z) = −(|z₁|² − |z₂|²)/2 验证：dμ = −(z̄₁dz₁ + z₁dz̄₁)/2 + (z̄₂dz₂ + z₂dz̄₂)/2 = ι_{X_ξ}ω。故 μ(z) = −(|z₁|²−|z₂|²)/2。μ^{-1}(0) = {|z₁| = |z₂|}；商 e^{it}·(z₁,z₂) = (e^{it}z₁, e^{−it}z₂) 把轨道识别——商 μ^{-1}(0)/S¹ ≅ ℂ（光滑，复一维），与 GIT 商 ℂ²//ℂ*_{(1,−1)} = Spec ℂ[z₁z₂] ≅ 𝔸¹ 一致（Kempf-Ness）。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：X_ξ(z) = iz，μ(z) = −|z|²/2。n=1：μ^{-1}(0) = {0}，商为单点，dim(M//G) = 0 = 2·1 − 2·1 ✓。几何含义：旋转对称性被约化后只剩不动点。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：三步。① <strong>轨道方向退化</strong>：对 p ∈ μ^{-1}(0)，ι*ω 在 G 轨道方向为零（ι_{X_ξ}ω = d⟨μ,ξ⟩ = 0 于 μ=0 层）。② <strong>下降</strong>：定义 ω_red([v],[w]) = ω_p(v,w)，其中 v,w 为垂直于轨道的代表元；良定义由①保证。③ <strong>闭与非退化</strong>：闭性来自 ω 闭（拉回与商保持），非退化来自"垂直方向限制是辛形式"，维数 dim μ^{-1}(0) − dim G = dim M − 2 dim G。唯一性：π*ω_red = ι*ω 且 π 满射、核恰为轨道方向 ⟹ 唯一。∎</p>
 </details>
 </section>
 

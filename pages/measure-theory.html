@@ -248,16 +248,16 @@
 </section>
 
 <section>
-<h3>附：工作题（带解答）</h3>
-<p><strong>题 1（判断可测性）。</strong>设 V 是 [0,1] 中的 Vitali 集，C 是 Cantor 集。判断下列集合是否 Lebesgue 可测；可测的求测度：(a) V；(b) V∪{π}；(c) ℚ∩[0,1]；(d) C；(e) V∩C。</p>
+<h3>附：工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（判断可测性）。</strong>设 V 是 [0,1] 中的 Vitali 集，C 是 Cantor 集。判断下列集合是否 Lebesgue 可测；可测的求测度：(a) V；(b) V∪{π}；(c) ℚ∩[0,1]；(d) C；(e) V∩C。</p>
 <details><summary>显示解答</summary><p>(a) 不可测——由构造，若可测则 1 ≤ Σλ(V) ≤ 3 矛盾。(b) 不可测：若 V∪{π} 可测，则 V = (V∪{π})∖{π} 是可测集之差，可测，矛盾。(c) 可测，测度 0——可数集。(d) 可测，测度 0——Cantor 集是紧致完备不可数集且 λ(C)=0（删除区间总长 1）。(e) V∩C 是 Cantor 集（零测集）的子集；Lebesgue 测度完备，故可测，测度 0。注：零测集的所有子集都可测——这正是 Lebesgue σ-代数大于 Borel σ-代数之处。</p></details>
-<p><strong>题 2（MCT）。</strong>用单调收敛定理计算 lim∫₀^∞ x·e⁻ˣ·1_{[0,n]}(x) dx，并说明为何可用 MCT。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（MCT）。</strong>用单调收敛定理计算 lim∫₀^∞ x·e⁻ˣ·1_{[0,n]}(x) dx，并说明为何可用 MCT。</p>
 <details><summary>显示解答</summary><p>fₙ(x) = x·e⁻ˣ·1_{[0,n]}(x) 非负且 fₙ ↗ x·e⁻ˣ，故 MCT 适用。分部积分：∫₀^∞ x·e⁻ˣ dx = [−xe⁻ˣ]₀^∞ + ∫₀^∞ e⁻ˣ dx = 0 + 1 = 1。因此极限 = 1。</p></details>
-<p><strong>题 3（Fatou 严格性）。</strong>设 fₙ = n·1_{(0,1/n)}(x)（μ 为 Lebesgue 测度）。计算 ∫liminf fₙ 与 liminf ∫fₙ，说明 Fatou 引理为何取不到等号。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（Fatou 严格性）。</strong>设 fₙ = n·1_{(0,1/n)}(x)（μ 为 Lebesgue 测度）。计算 ∫liminf fₙ 与 liminf ∫fₙ，说明 Fatou 引理为何取不到等号。</p>
 <details><summary>显示解答</summary><p>对任意 x&gt;0，当 n&gt;1/x 时 fₙ(x)=0，故 fₙ→0 逐点，∫liminf fₙ = 0。但 ∫fₙ = n·(1/n) = 1，liminf ∫fₙ = 1。严格不等号 0 &lt; 1——Fatou 的下极限性质不能加强为等式，除非附加条件（单调性 MCT 或受控性 DCT）。</p></details>
-<p><strong>题 4（DCT）。</strong>计算 lim∫₀¹ (1 − x/n)ⁿ dx，并验证控制条件。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（DCT）。</strong>计算 lim∫₀¹ (1 − x/n)ⁿ dx，并验证控制条件。</p>
 <details><summary>显示解答</summary><p>由 (1−x/n)ⁿ ≤ e⁻ˣ ≤ 1，被积函数被常函数 1∈L¹[0,1] 控制，DCT 适用。逐点极限 (1−x/n)ⁿ → e⁻ˣ。故原式 = ∫₀¹ e⁻ˣ dx = 1 − e⁻¹。</p></details>
-<p><strong>题 5（极限与积分交换）。</strong>设 fₙ(x) = n²·1_{[0,1/n]}(x) 在 (0,1] 上。判断 ∫lim fₙ 与 lim ∫fₙ 是否相等。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5（极限与积分交换）。</strong>设 fₙ(x) = n²·1_{[0,1/n]}(x) 在 (0,1] 上。判断 ∫lim fₙ 与 lim ∫fₙ 是否相等。</p>
 <details><summary>显示解答</summary><p>对任意 x&gt;0，当 n &gt; 1/x 时 x ∉ (0,1/n]，fₙ(x)=0，故 fₙ→0 逐点，∫lim fₙ = 0。但 ∫fₙ = n²·(1/n) = n → ∞。故 lim∫fₙ = ∞ ≠ 0：没有 L¹ 控制函数（supₙ fₙ 无上界），DCT 前提被破坏，极限与积分不可交换。这正是 Fatou 不等号（0 ≤ ∞）的来源。</p></details>
 </section>
 

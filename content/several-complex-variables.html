@@ -178,16 +178,16 @@
 </section>
 
 <section>
-<h3>十四、附：工作题——Hartogs 条件、∂̄ 解与 Hodge 数</h3>
-<p><strong>工作题 1（Hartogs 条件检查）。</strong> 对下列 (Ω, K) 判断 Hartogs 定理是否适用：(a) Ω = ℂ²，K = 闭球 {|z| ≤ 1}；(b) Ω = ℂ²，K = 直线 {z₁ = 0}∩{|z|≤1} 的并；(c) Ω = ℂ，K = {0}。</p>
+<h3>十四、附：工作题——Hartogs 条件、∂̄ 解与 Hodge 数</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1（Hartogs 条件检查）。</strong> 对下列 (Ω, K) 判断 Hartogs 定理是否适用：(a) Ω = ℂ²，K = 闭球 {|z| ≤ 1}；(b) Ω = ℂ²，K = 直线 {z₁ = 0}∩{|z|≤1} 的并；(c) Ω = ℂ，K = {0}。</p>
 <details><summary>显示解答</summary><p>
 (a) 适用：n=2≥2，K 紧，Ω∖K = {|z|>1} 连通，故 𝒪(Ω∖K) → 𝒪(ℂ²) 满射。<br>
 (b) 不适用：K = {z₁=0}∩{|z|≤1} 不是闭球的一部分而是"帽片"——它紧致，但要注意 Ω∖K 是否连通：{z₁=0}∩{|z|≤1} 挖掉后 Ω∖K 仍连通（绕行可行），所以其实适用！真正的障碍是紧致性，这里 K 紧致，故仍适用。<br>
 (c) 不适用：n=1，1/z 是反例。</p></details>
-<p><strong>工作题 2（显式解 ∂̄）。</strong> 在 Δ² 上解 ∂̄u = 3 z̄₁² dz̄₁ − 2 z̄₂ dz̄₂（先检查相容性）。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2（显式解 ∂̄）。</strong> 在 Δ² 上解 ∂̄u = 3 z̄₁² dz̄₁ − 2 z̄₂ dz̄₂（先检查相容性）。</p>
 <details><summary>显示解答</summary><p>
 相容性：∂g₂/∂z̄₁ − ∂g₁/∂z̄₂ = 0 − 0 = 0 ✓。猜测 u = z̄₁³ + (−z̄₂²·…)：需 ∂u/∂z̄₁ = 3z̄₁²、∂u/∂z̄₂ = −2z̄₂。取 u = z̄₁³ − z̄₂²。检验：∂u/∂z̄₁ = 3z̄₁² ✓，∂u/∂z̄₂ = −2z̄₂ ✓。全部解：u = z̄₁³ − z̄₂² + h，h 全纯。</p></details>
-<p><strong>工作题 3（Hodge 数计算）。</strong> 求 CP¹ = S² 的 Hodge 数（这是 n = 1 的情形，先写出菱形）。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 3（Hodge 数计算）。</strong> 求 CP¹ = S² 的 Hodge 数（这是 n = 1 的情形，先写出菱形）。</p>
 <details><summary>显示解答</summary><p>
 b₀ = b₂ = 1，b₁ = 0。Hodge 分解 H¹ = H^{1,0} ⊕ H^{0,1} = 0，故 h^{1,0} = h^{0,1} = 0。H² = H^{1,1}（复维 1 时 p,q ≤ 1），故 h^{1,1} = 1。菱形：h^{0,0} = 1、h^{1,0} = h^{0,1} = 0、h^{1,1} = 1。CP¹ 是唯一的紧致紧 Riemann 面（黎曼球），其 Hodge 菱形正是 1；0 0；1。</p></details>
 </section>

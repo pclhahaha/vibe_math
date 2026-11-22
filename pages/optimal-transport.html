@@ -206,14 +206,14 @@
 </section>
 
 <section>
-<h3>十六、工作题</h3>
-<p><strong>题 1</strong>：μ = δ_a，ν = δ_b 为 Dirac 质量。计算 W_p(μ,ν)。</p>
-<p><strong>题 2</strong>：μ = U([0,1])，ν = U([0,2])。用一维最优耦合公式 T = F_ν^{-1}∘F_μ（F 为分布函数）计算 W₂(μ,ν)。</p>
-<p><strong>题 3</strong>：μ = U([0,1])，ν = U([1,2])（平移一个单位）。证明 W₁(μ,ν) = 1 且最优 1-Lipschitz 势可取 f(x) = x（用 Kantorovich-Rubinstein 对偶）。</p>
+<h3>十六、工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：μ = δ_a，ν = δ_b 为 Dirac 质量。计算 W_p(μ,ν)。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：μ = U([0,1])，ν = U([0,2])。用一维最优耦合公式 T = F_ν^{-1}∘F_μ（F 为分布函数）计算 W₂(μ,ν)。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：μ = U([0,1])，ν = U([1,2])（平移一个单位）。证明 W₁(μ,ν) = 1 且最优 1-Lipschitz 势可取 f(x) = x（用 Kantorovich-Rubinstein 对偶）。</p>
 <details><summary>显示解答</summary><p>
 <strong>题 1</strong>：唯一耦合是 δ_{(a,b)}，故 W_p(μ,ν) = (∫|x−y|^p dδ_{(a,b)})^{1/p} = |a−b|。结论：Dirac 质量之间的 W_p 距离就是两点间距（与 p 无关）。∎</p>
-<p><strong>题 2</strong>：F_μ(x) = x（x∈[0,1]），F_ν^{-1}(t) = 2t。故 T(x) = 2x，把 [0,1] 铺到 [0,2]。位移 |T(x)−x| = x。于是 W₂² = ∫₀¹ x² dx = 1/3，W₂ = 1/√3。（完整计算见例题 2。）∎</p>
-<p><strong>题 3</strong>：取 f(x) = x（1-Lipschitz）：∫f d(μ−ν) = 1/2 − 3/2 = −1；改取 f = −x 得 ∫(−x)dμ − ∫(−x)dν = −1/2 − (−3/2) = 1。故 W₁ ≥ 1。反过来平移耦合 π = (id+1)#μ ∈ Π(μ,ν) 给出 ∫|x−y| dπ = 1 ⟹ W₁ ≤ 1。合起来 W₁ = 1。（完整计算见例题 3。）一般结论：平移 t 的均匀分布，W₁ = W₂ = |t|。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：F_μ(x) = x（x∈[0,1]），F_ν^{-1}(t) = 2t。故 T(x) = 2x，把 [0,1] 铺到 [0,2]。位移 |T(x)−x| = x。于是 W₂² = ∫₀¹ x² dx = 1/3，W₂ = 1/√3。（完整计算见例题 2。）∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：取 f(x) = x（1-Lipschitz）：∫f d(μ−ν) = 1/2 − 3/2 = −1；改取 f = −x 得 ∫(−x)dμ − ∫(−x)dν = −1/2 − (−3/2) = 1。故 W₁ ≥ 1。反过来平移耦合 π = (id+1)#μ ∈ Π(μ,ν) 给出 ∫|x−y| dπ = 1 ⟹ W₁ ≤ 1。合起来 W₁ = 1。（完整计算见例题 3。）一般结论：平移 t 的均匀分布，W₁ = W₂ = |t|。∎</p>
 </p></details>
 </section>
 

@@ -129,16 +129,16 @@
 </section>
 
 <section>
-<h3>工作题——验证器、归约与方向感</h3>
-<p><strong>题 1（验证器练习）。</strong> 用"证书 + 多项式验证"的语言，说明下列问题 ∈ NP：图着色（k 色）、最长路径、子集和、合数判定。<strong>提示：</strong>证书分别是：k-着色方案本身（验相邻异色）、路径本身（验简单且长 ≥ k）、子集本身（验和 = 目标）、真因子（验整除）。</p>
-<p><strong>题 2（归约方向辨析）。</strong> 下面两句话哪句能证明 A 是 NP 难的？(a) A ≤_p 3SAT；(b) 3SAT ≤_p A。<strong>提示：</strong>(b)。(a) 只说明 A 不比 3SAT 难。</p>
-<p><strong>题 3（补一个归约）。</strong> 独立集 ≤ 团：证明 G 有大小 k 的独立集 ⟺ 补图 Ḡ 有大小 k 的团。<strong>提示：</strong>独立集 = 两两无边；团 = 两两有边。同一顶点集在 G 中两两不相邻 ⟺ 在 Ḡ 中两两相邻。归约本身一行。</p>
-<p><strong>题 4（Cook 编码的规模直觉）。</strong> 若机器 T = n⁵ 步内停机，编码 SAT 实例大约多大（用 n 的多项式表示）？<strong>提示：</strong>变量 O(T²) = O(n¹⁰)，子句同阶——规模 ~ n¹⁰，仍是多项式。这就是"多项式归约"的宽容度：允许把运行表整个展开。</p>
+<h3>工作题——验证器、归约与方向感</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（验证器练习）。</strong> 用"证书 + 多项式验证"的语言，说明下列问题 ∈ NP：图着色（k 色）、最长路径、子集和、合数判定。<strong>提示：</strong>证书分别是：k-着色方案本身（验相邻异色）、路径本身（验简单且长 ≥ k）、子集本身（验和 = 目标）、真因子（验整除）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（归约方向辨析）。</strong> 下面两句话哪句能证明 A 是 NP 难的？(a) A ≤_p 3SAT；(b) 3SAT ≤_p A。<strong>提示：</strong>(b)。(a) 只说明 A 不比 3SAT 难。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（补一个归约）。</strong> 独立集 ≤ 团：证明 G 有大小 k 的独立集 ⟺ 补图 Ḡ 有大小 k 的团。<strong>提示：</strong>独立集 = 两两无边；团 = 两两有边。同一顶点集在 G 中两两不相邻 ⟺ 在 Ḡ 中两两相邻。归约本身一行。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（Cook 编码的规模直觉）。</strong> 若机器 T = n⁵ 步内停机，编码 SAT 实例大约多大（用 n 的多项式表示）？<strong>提示：</strong>变量 O(T²) = O(n¹⁰)，子句同阶——规模 ~ n¹⁰，仍是多项式。这就是"多项式归约"的宽容度：允许把运行表整个展开。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：均见提示。注意"合数"的证书是因子，验证即一次除法——证明合数性容易；素性则是另一回事（2002 年 AKS 证明素性 ∈ P 之前，素性已知 ∈ NP∩coNP）。∎</p>
-<p><strong>题 2</strong>：(b)。NP 难的"翻译方向"是把已知难问题映射到 A。∎</p>
-<p><strong>题 3</strong>：对任意顶点集 S：S 在 G 中独立 ⟺ 无边跨 S ⟺ S 在补图中全连接 = 团。双向成立，归约是恒等映射。∎</p>
-<p><strong>题 4</strong>：格局表 T×T 需要 O(T²) 个布尔变量与 O(T²) 个子句；T=poly(n) ⟹ 规模 poly(n)。归约的"多项式膨胀"是 Cook 证明能成立的余量所在。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：均见提示。注意"合数"的证书是因子，验证即一次除法——证明合数性容易；素性则是另一回事（2002 年 AKS 证明素性 ∈ P 之前，素性已知 ∈ NP∩coNP）。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：(b)。NP 难的"翻译方向"是把已知难问题映射到 A。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：对任意顶点集 S：S 在 G 中独立 ⟺ 无边跨 S ⟺ S 在补图中全连接 = 团。双向成立，归约是恒等映射。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4</strong>：格局表 T×T 需要 O(T²) 个布尔变量与 O(T²) 个子句；T=poly(n) ⟹ 规模 poly(n)。归约的"多项式膨胀"是 Cook 证明能成立的余量所在。∎</p>
 </details>
 </section>
 

@@ -250,8 +250,8 @@
 </section>
 
 <section>
-<h3>十一、工作题</h3>
-<p><strong>工作题 1：用 Chebyshev 证明弱大数定律。</strong>设 {Xᵢ} i.i.d.，E[X₁]=μ，Var(X₁)=σ²&lt;∞，S_n = X₁+…+Xₙ。用 Chebyshev 不等式证明对任意 ε&gt;0 有 P(|S_n/n − μ| ≥ ε) → 0。</p>
+<h3>十一、工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1：用 Chebyshev 证明弱大数定律。</strong>设 {Xᵢ} i.i.d.，E[X₁]=μ，Var(X₁)=σ²&lt;∞，S_n = X₁+…+Xₙ。用 Chebyshev 不等式证明对任意 ε&gt;0 有 P(|S_n/n − μ| ≥ ε) → 0。</p>
 <details><summary>显示解答</summary>
 <p>先算样本均值的期望与方差（独立性使方差线性叠加）：</p>
 <div class="formula display" data-tex="\mathbb{E}\left[\frac{S_n}{n}\right]=\frac{n\mu}{n}=\mu,\qquad \mathrm{Var}\left(\frac{S_n}{n}\right)=\frac{1}{n^2}\sum_{i=1}^n\sigma^2=\frac{\sigma^2}{n}"></div>
@@ -260,7 +260,7 @@
 <p>故 S_n/n 依概率收敛到 μ——这就是弱大数定律。证明的关键是独立性和有限方差保证 Var(S_n/n)=σ²/n 收缩到 0，Chebyshev 再把概率界与方差直接挂钩。</p>
 </details>
 
-<p><strong>工作题 2：抛硬币的 CLT 应用。</strong>公平硬币抛 n=100 次，设 S 为正面数，S ~ Binomial(100, 1/2)。用中心极限定理近似求 P(40 ≤ S ≤ 60)，并给出你使用的标准化形式。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2：抛硬币的 CLT 应用。</strong>公平硬币抛 n=100 次，设 S 为正面数，S ~ Binomial(100, 1/2)。用中心极限定理近似求 P(40 ≤ S ≤ 60)，并给出你使用的标准化形式。</p>
 <details><summary>显示解答</summary>
 <p>μ = np = 50，σ² = np(1−p) = 25，σ = 5。由 Lindeberg–Lévy CLT，标准化变量 (S−50)/5 渐近服从 N(0,1)：</p>
 <div class="formula display" data-tex="P(40\le S\le 60)=P\left(\frac{40-50}{5}\le\frac{S-50}{5}\le\frac{60-50}{5}\right)\approx\Phi(2)-\Phi(-2)"></div>
@@ -269,14 +269,14 @@
 <p>与 68–95–99.7 法则一致（±2σ 区间含约 95% 概率）。若用连续性修正（±0.5）会得到更精确的近似。注意 CLT 给出的是近似而非常数——它说明大量独立伯努利扰动的总和"忘掉"了单次抛掷的形状，只记住 μ=50 与 σ=5。</p>
 </details>
 
-<p><strong>工作题 3：证明 Markov 不等式。</strong>设 X ≥ 0 为几乎必然非负的随机变量，E[X]&lt;∞。证明对任意 a&gt;0 有 P(X ≥ a) ≤ E[X]/a。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 3：证明 Markov 不等式。</strong>设 X ≥ 0 为几乎必然非负的随机变量，E[X]&lt;∞。证明对任意 a&gt;0 有 P(X ≥ a) ≤ E[X]/a。</p>
 <details><summary>显示解答</summary>
 <p>在事件 {X ≥ a} 上 X/a ≥ 1，故 X ≥ a·1_{X≥a}。取期望（积分保序性）：</p>
 <div class="formula display" data-tex="\mathbb{E}[X]\ge a\,\mathbb{E}[1_{\{X\ge a\}}]=a\,P(X\ge a)"></div>
 <p>除以 a&gt;0 即得 P(X ≥ a) ≤ E[X]/a。这是用一阶矩控制"重尾概率"的万能工具。特别地，取 X=(Y−μ)² 代入即得 Chebyshev 不等式：P(|Y−μ|≥a) = P((Y−μ)²≥a²) ≤ E[(Y−μ)²]/a² = Var(Y)/a²。证明只用到了期望的保序性与示性函数——Markov 是一切尾部不等式的种子。</p>
 </details>
 
-<p><strong>工作题 4：计算期望与方差。</strong>设 X 在 [a,b] 上均匀分布，即密度 f(x)=1/(b−a)。求 E[X] 与 Var(X)。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 4：计算期望与方差。</strong>设 X 在 [a,b] 上均匀分布，即密度 f(x)=1/(b−a)。求 E[X] 与 Var(X)。</p>
 <details><summary>显示解答</summary>
 <p>期望为 Lebesgue 积分 E[X] = ∫x f(x) dx：</p>
 <div class="formula display" data-tex="\mathbb{E}[X]=\int_a^b x\cdot\frac{1}{b-a}\,dx=\frac{1}{b-a}\cdot\frac{b^2-a^2}{2}=\frac{a+b}{2}"></div>
@@ -285,17 +285,17 @@
 <p>故均匀分布 U[a,b] 的均值是区间中点，方差随区间长度平方增长。例如 U[0,1]：E[X]=1/2，Var(X)=1/12——后者常用于蒙特卡洛积分的方差估计。</p>
 </details>
 
-<p><strong>工作题 5：条件概率——疾病检测（对应 〇·三 例题 1）。</strong>患病率 1%，检测对患病者阳性率 99%、对健康者阳性率 5%。某人检测为阳性，求他真正患病的概率；若他再复查一次仍阳性（两次检测独立），概率变成多少？</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 5：条件概率——疾病检测（对应 〇·三 例题 1）。</strong>患病率 1%，检测对患病者阳性率 99%、对健康者阳性率 5%。某人检测为阳性，求他真正患病的概率；若他再复查一次仍阳性（两次检测独立），概率变成多少？</p>
 <details><summary>显示解答</summary>
 <p>第一次：P(患病|阳性) = 0.99×0.01 / (0.99×0.01 + 0.05×0.99) ≈ 0.167。第二次：把第一次的后验 0.167 当作新的"先验"，再用同样公式 P = (0.99×0.167)/(0.99×0.167 + 0.05×0.833) ≈ 0.1653/0.2069 ≈ 0.799。两次阳性几乎坐实了患病——贝叶斯公式可以"滚动更新"，这正是序贯推断的原理。</p>
 </details>
 
-<p><strong>工作题 6：贝叶斯——两个盒子（对应 〇·三 例题 2）。</strong>盒子 A：2 红 3 蓝；盒子 B：4 红 2 蓝。随机选盒后抽一球为红，求来自 A 的概率；若抽出的球放回并再抽一次，第二次仍为红，求两次都来自 A 的概率（两次抽样独立）。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 6：贝叶斯——两个盒子（对应 〇·三 例题 2）。</strong>盒子 A：2 红 3 蓝；盒子 B：4 红 2 蓝。随机选盒后抽一球为红，求来自 A 的概率；若抽出的球放回并再抽一次，第二次仍为红，求两次都来自 A 的概率（两次抽样独立）。</p>
 <details><summary>显示解答</summary>
 <p>P(A|红) = (1/2)(2/5)/(8/15) = 3/8 = 0.375。两次独立抽样同为红的条件概率 P(红红|A) = (2/5)² = 4/25，P(红红|B) = (2/3)² = 4/9。总概率 P(红红) = (1/2)(4/25) + (1/2)(4/9) = 2/25 + 2/9 = 68/225。于是 P(A|红红) = (1/2)(4/25)/(68/225) = (2/25)×(225/68) = 18/68 = 9/34 ≈ 0.265。证据更"支持"盒子 B（红球比例高），故后验进一步偏向 B。</p>
 </details>
 
-<p><strong>工作题 7：期望——保险定价（对应 〇·四 例题 4）。</strong>某保单：出险概率 p=0.01，一旦出险赔付 10000 元。求"纯保费"（使保险公司期望利润为 0 的保费）；若还要覆盖 20% 的运营成本，保费应定多少？</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 7：期望——保险定价（对应 〇·四 例题 4）。</strong>某保单：出险概率 p=0.01，一旦出险赔付 10000 元。求"纯保费"（使保险公司期望利润为 0 的保费）；若还要覆盖 20% 的运营成本，保费应定多少？</p>
 <details><summary>显示解答</summary>
 <p>赔付额 X 满足 P(X=10000)=0.01、P(X=0)=0.99，故 E[X] = 10000×0.01 + 0 = 100 元——纯保费 100 元。设实收保费 c，则利润期望 E[c−X] = c − 100；要利润为 0 取 c=100；覆盖 20% 运营成本即 E[X] = 0.8c，得 c = 100/0.8 = 125 元。这展示了大数定律与期望在金融定价中的角色：个体出险不可预测，但大量保单让平均赔付稳定在 E[X]。</p>
 </details>

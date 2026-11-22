@@ -169,16 +169,16 @@
 <p><strong>为什么孤子课里出现规范理论？</strong> AGT 把"4 维规范理论的配分函数"与"2 维共形场论的关联函数"等同起来，而其中的瞬时子求和本质上是可积系统的 τ-函数求和（第十节！）。换句话说：孤子方程在 1970 年代发展的 τ-函数语言，四十年后成了高能物理精确计算的工具——这是"可积性放之四海"最出人意料的一次胜利。</p></section>
 
 <section>
-<h3>工作题——孤子解的核对与守恒量</h3>
-<p><strong>题 1（孤子参数核对）。</strong> 对孤波 u=(c/2)sech²(√c/2 x)，取 c=1 与 c=4：分别写出振幅、速度、宽度，并比较谁更快更窄。<strong>提示：</strong>振幅 c/2，速度 c，宽度 ~2/√c；c=4 时振幅 2、速度 4、宽度 ~1；c=1 时振幅 1/2、速度 1、宽度 ~2。</p>
-<p><strong>题 2（线性化色散关系）。</strong> 对 u_t+u_{xxx}=0 代入 u=e^{i(kx−ωt)}，求 ω、v_ph、v_g。<strong>提示：</strong>ω=−k³，v_ph=−k²，v_g=−3k²；群速度随 |k| 增大而增大，所以短波跑得快。</p>
-<p><strong>题 3（守恒量 M₃）。</strong> 证明 M₃=∫(u_x²−2u³)dx 在 KdV 流下守恒。<strong>提示：</strong>对时间求导后用分部积分与 u_t=−u_xxx−6uu_x 替换，所有边界项都消失；这是 KdV 的第三个守恒量（Zabusky–Kruskal 发现）。</p>
-<p><strong>题 4（单孤子 M₃ 的数值）。</strong> 对 c=4 的单孤子 u=2sech²x，计算 M₃。<strong>提示：</strong>M₃=−(2/5)c^{5/2}=−(2/5)·32=−12.8；积分 ∫sech⁶x dx=16/15、∫(u_x²) 用分部积分可归并。</p>
+<h3>工作题——孤子解的核对与守恒量</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（孤子参数核对）。</strong> 对孤波 u=(c/2)sech²(√c/2 x)，取 c=1 与 c=4：分别写出振幅、速度、宽度，并比较谁更快更窄。<strong>提示：</strong>振幅 c/2，速度 c，宽度 ~2/√c；c=4 时振幅 2、速度 4、宽度 ~1；c=1 时振幅 1/2、速度 1、宽度 ~2。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（线性化色散关系）。</strong> 对 u_t+u_{xxx}=0 代入 u=e^{i(kx−ωt)}，求 ω、v_ph、v_g。<strong>提示：</strong>ω=−k³，v_ph=−k²，v_g=−3k²；群速度随 |k| 增大而增大，所以短波跑得快。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（守恒量 M₃）。</strong> 证明 M₃=∫(u_x²−2u³)dx 在 KdV 流下守恒。<strong>提示：</strong>对时间求导后用分部积分与 u_t=−u_xxx−6uu_x 替换，所有边界项都消失；这是 KdV 的第三个守恒量（Zabusky–Kruskal 发现）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（单孤子 M₃ 的数值）。</strong> 对 c=4 的单孤子 u=2sech²x，计算 M₃。<strong>提示：</strong>M₃=−(2/5)c^{5/2}=−(2/5)·32=−12.8；积分 ∫sech⁶x dx=16/15、∫(u_x²) 用分部积分可归并。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：c=1：振幅 1/2、速度 1、宽度≈2；c=4：振幅 2、速度 4、宽度≈1。高孤子又高又快又窄——非线性"越高越快"的指纹。∎</p>
-<p><strong>题 2</strong>：ω=−k³、v_ph=−k²、v_g=−3k²。k=2 时 v_g=−12 是 k=1（v_g=−3）的 4 倍。∎</p>
-<p><strong>题 3</strong>：d/dt∫(u_x²−2u³)dx=2∫u_x u_xt dx−6∫u²u_t dx；用 u_t=−u_xxx−6uu_x 代入，分部积分反复使用 u 及其导数在 ±∞ 趋于 0，最终各项抵消为 0。∎</p>
-<p><strong>题 4</strong>：M₃=−(2/5)c^{5/2}=−12.8。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：c=1：振幅 1/2、速度 1、宽度≈2；c=4：振幅 2、速度 4、宽度≈1。高孤子又高又快又窄——非线性"越高越快"的指纹。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：ω=−k³、v_ph=−k²、v_g=−3k²。k=2 时 v_g=−12 是 k=1（v_g=−3）的 4 倍。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：d/dt∫(u_x²−2u³)dx=2∫u_x u_xt dx−6∫u²u_t dx；用 u_t=−u_xxx−6uu_x 代入，分部积分反复使用 u 及其导数在 ±∞ 趋于 0，最终各项抵消为 0。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4</strong>：M₃=−(2/5)c^{5/2}=−12.8。∎</p>
 </details>
 </section>
 

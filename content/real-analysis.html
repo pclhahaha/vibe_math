@@ -212,24 +212,24 @@
 </section>
 
 <section>
-<h3>附：工作题</h3>
-<p><strong>题 1</strong>：为什么"单调有界序列收敛"在 Q 中不成立？给一个反例。</p>
+<h3>附：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：为什么"单调有界序列收敛"在 Q 中不成立？给一个反例。</p>
 <details><summary>显示解答</summary><p>
 √2 的逐位展开 aₙ=1, 1.4, 1.41, …：单调递增（多取一位只会更大）、有上界（都小于 2）、每一项都是有理数，但它不收敛于任何有理数：若收敛于 r∈ℚ，则 r²=2（取极限），与 √2∉ℚ 矛盾。缺的正是上确界公理（sup 应为 √2∉ℚ）。
 </p></details>
-<p><strong>题 2</strong>：f(x)=1/x 在 (0,1) 上连续但不一致连续——用 ε-δ 语言解释。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：f(x)=1/x 在 (0,1) 上连续但不一致连续——用 ε-δ 语言解释。</p>
 <details><summary>显示解答</summary><p>
 连续：在每点 c 处 |1/x−1/c|=|x−c|/(cx)。把 c 固定，当 |x−c|&lt;c/2 时 cx&gt;c²/2，故 |1/x−1/c|≤(2/c²)|x−c|，取 δ=min(c/2, εc²/2) 即可——δ 依赖 c。不一致连续：反设统一 δ 存在，取 ε=1。取 y=x=δ/2（或更靠近 0 的点，比如 x=δ²、y=δ），则 |x−y|&lt;δ 但 |1/x−1/y|=|y−x|/(xy) 可超过任意数（令 x→0 即可）。同一个 δ 罩不住所有点。
 </p></details>
-<p><strong>题 3</strong>：fₙ(x)=xⁿ 在 [0,1] 上逐点收敛但不一致收敛。为什么？极限函数连续吗？</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：fₙ(x)=xⁿ 在 [0,1] 上逐点收敛但不一致收敛。为什么？极限函数连续吗？</p>
 <details><summary>显示解答</summary><p>
 逐点收敛：对 x&lt;1，xⁿ→0；对 x=1，1ⁿ=1。极限 f 在 x=1 处等于 1、别处为 0，故 f 在 1 处不连续。不一致收敛：若一致收敛到 f，则 f 应连续（一致收敛的连续函数列极限连续），矛盾；也可直接算 sup_{x∈[0,1]}|xⁿ−0|=1（在 x=1 处取到），永远不趋于 0，达不到"从某 N 起整条曲线都落进 ε 管道"。
 </p></details>
-<p><strong>题 4</strong>：各给一个"有上确界但没有最大值"和"既有上确界又有最大值"的例子，并说明差别。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4</strong>：各给一个"有上确界但没有最大值"和"既有上确界又有最大值"的例子，并说明差别。</p>
 <details><summary>显示解答</summary><p>
 没有最大值：{1−1/n}（sup=1∉集合）。既有：{0,1/2,2/3,…,0.99} 这种闭区间 [0,1]（max=1=sup）。差别：最大值属于集合；上确界是"集合能逼近到任意近的最小上界"，可以不属于集合。当且仅当最大值存在时二者相等。
 </p></details>
-<p><strong>题 5</strong>：用第六节二分法证明 sup{a ∈ ℚ : a²&lt;2} 在 R 中存在。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5</strong>：用第六节二分法证明 sup{a ∈ ℚ : a²&lt;2} 在 R 中存在。</p>
 <details><summary>显示解答</summary><p>
 取 a₁=1∈B、b₁=2（上界）。二分：中点 m=(aₙ+bₙ)/2，若 m²≥2 则 b_{n+1}=m、a_{n+1}=aₙ，否则 a_{n+1}=m、b_{n+1}=bₙ。得 aₙ↑、bₙ↓、bₙ−aₙ=2⁻ⁿ→0，故两列柯西、收敛到同一 L。由 bₙ²≥2、aₙ²&lt;2 取极限得 L²=2，故 L=√2 存在且为 sup。
 </p></details>

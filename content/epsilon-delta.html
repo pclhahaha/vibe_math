@@ -160,12 +160,12 @@
 </section>
 
 <section>
-<h3>附：工作题</h3>
-<p><strong>题 1</strong>：用 ε-δ 定义严格证明 lim<sub>x→3</sub> x²=9，给出 δ 关于 ε 的显式选择（先限制 |x−3|&lt;1）。</p>
-<p><strong>题 2</strong>：判断下列极限是否存在并说明理由：(a) lim<sub>x→0</sub> sin(1/x)；(b) lim<sub>x→2</sub> (x²−4)/(x−2)；(c) lim<sub>x→0</sub> |x|/x。</p>
+<h3>附：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：用 ε-δ 定义严格证明 lim<sub>x→3</sub> x²=9，给出 δ 关于 ε 的显式选择（先限制 |x−3|&lt;1）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：判断下列极限是否存在并说明理由：(a) lim<sub>x→0</sub> sin(1/x)；(b) lim<sub>x→2</sub> (x²−4)/(x−2)；(c) lim<sub>x→0</sub> |x|/x。</p>
 <details><summary>显示解答</summary><p>
 <strong>题 1</strong>：先设 |x−3|&lt;1 ⟹ 2&lt;x&lt;4 ⟹ |x+3|&lt;7。于是 |x²−9|=|x−3||x+3|&lt;7|x−3|。给定 ε&gt;0，取 δ=min(1, ε/7)，则 |x−3|&lt;δ ⟹ |x²−9|&lt;7δ≤ε。∎ 关键套路：先用一个粗界（≤1）把 |x+3| 压住，再做线性估计——多项式极限的标准方法（同第四节例 2、例 3）。</p>
-<p><strong>题 2</strong>：(a) 不存在。取 xₙ=1/(nπ)（sin=0）与 yₙ=1/(π/2+2nπ)（sin=1），两个趋于 0 的序列给出不同极限，故极限不存在（海涅原则）。(b) 存在：对 x≠2，(x²−4)/(x−2)=x+2，lim=4。(c) 不存在：x→0⁺ 时为 1，x→0⁻ 时为 −1，左右极限不等。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 2</strong>：(a) 不存在。取 xₙ=1/(nπ)（sin=0）与 yₙ=1/(π/2+2nπ)（sin=1），两个趋于 0 的序列给出不同极限，故极限不存在（海涅原则）。(b) 存在：对 x≠2，(x²−4)/(x−2)=x+2，lim=4。(c) 不存在：x→0⁺ 时为 1，x→0⁻ 时为 −1，左右极限不等。</p>
 </p></details>
 </section>
 

@@ -159,14 +159,14 @@
 </section>
 
 <section>
-<h3>十四、工作题：Spec(ℤ) 与 Nullstellensatz 应用</h3>
-<p><strong>题 1</strong>：列出 Spec(ℤ) 的所有点（素理想），指出哪些是闭点、哪个是一般点；解释 12 = 2²·3 的分解如何在 Spec(ℤ) 上体现为"纤维的重数"。</p>
-<p><strong>题 2</strong>：k 代数闭。求理想 I = (x²+y²−1, x−y) ⊂ k[x,y] 的零点集 V(I)，并用强 Nullstellensatz 求出 I(V(I))。</p>
-<p><strong>题 3</strong>：设 f ∈ k[x₁,…,xₙ] 在 V(Π(xᵢ−aᵢ))（n 个超平面的并）上恒为零。用 Nullstellensatz 证明 f 被 Π(xᵢ−aᵢ) 整除，并说明为何这里"整除"（而非"某次幂"）——精确刻画 √(Π(xᵢ−aᵢ))。</p>
+<h3>十四、工作题：Spec(ℤ) 与 Nullstellensatz 应用</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：列出 Spec(ℤ) 的所有点（素理想），指出哪些是闭点、哪个是一般点；解释 12 = 2²·3 的分解如何在 Spec(ℤ) 上体现为"纤维的重数"。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：k 代数闭。求理想 I = (x²+y²−1, x−y) ⊂ k[x,y] 的零点集 V(I)，并用强 Nullstellensatz 求出 I(V(I))。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：设 f ∈ k[x₁,…,xₙ] 在 V(Π(xᵢ−aᵢ))（n 个超平面的并）上恒为零。用 Nullstellensatz 证明 f 被 Π(xᵢ−aᵢ) 整除，并说明为何这里"整除"（而非"某次幂"）——精确刻画 √(Π(xᵢ−aᵢ))。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：ℤ 是 PID，素理想只有 (0) 与 (p)（p 素数）。Spec(ℤ) = {(0)} ∪ {(p): p 素数}。闭点 = 极大理想 = (p)；一般点 = (0)（其闭包是整个 Spec(ℤ)，因 (0) ⊂ (p)）。分解 12 = 2²·3 对应纤维 Spec(ℤ/12ℤ)：在 (2) 处重数 2、在 (3) 处重数 1——"分歧"概念的几何雏形。∎</p>
-<p><strong>题 2</strong>：V(I)：y = x 且 x²+y²=1 ⟹ 2x²=1 ⟹ x = ±1/√2，两个点 a = (1/√2, 1/√2)、b = (−1/√2, −1/√2)。强 Nullstellensatz：I(V(I)) = √I = I(a) ∩ I(b) = (x−1/√2, y−1/√2) ∩ (x+1/√2, y+1/√2)。∎</p>
-<p><strong>题 3</strong>：J = (Π(xᵢ−aᵢ)) 是主理想且因子互素 ⟹ 平方自由 ⟹ √J = J。若 f 在 V(J) 上恒为零，f ∈ I(V(J)) = √J = J = (Π(xᵢ−aᵢ)) ⟹ 整除成立，无需"某次幂"。这正是"平方自由理想下 √I = I"带来的精确化。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：ℤ 是 PID，素理想只有 (0) 与 (p)（p 素数）。Spec(ℤ) = {(0)} ∪ {(p): p 素数}。闭点 = 极大理想 = (p)；一般点 = (0)（其闭包是整个 Spec(ℤ)，因 (0) ⊂ (p)）。分解 12 = 2²·3 对应纤维 Spec(ℤ/12ℤ)：在 (2) 处重数 2、在 (3) 处重数 1——"分歧"概念的几何雏形。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：V(I)：y = x 且 x²+y²=1 ⟹ 2x²=1 ⟹ x = ±1/√2，两个点 a = (1/√2, 1/√2)、b = (−1/√2, −1/√2)。强 Nullstellensatz：I(V(I)) = √I = I(a) ∩ I(b) = (x−1/√2, y−1/√2) ∩ (x+1/√2, y+1/√2)。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：J = (Π(xᵢ−aᵢ)) 是主理想且因子互素 ⟹ 平方自由 ⟹ √J = J。若 f 在 V(J) 上恒为零，f ∈ I(V(J)) = √J = J = (Π(xᵢ−aᵢ)) ⟹ 整除成立，无需"某次幂"。这正是"平方自由理想下 √I = I"带来的精确化。∎</p>
 </details>
 <div class="key-insight" style="border-left-color:#f78166"><strong>试试看 H.</strong> 在题 2 的答案中，为什么 √I = I(a) ∩ I(b) 而不是别的？请把 I(a) ∩ I(b) 重新写成单个理想（Hint：消去 y，用 (x−1/√2, x+1/√2) 与"两个点差别的平方"——答案里含 x²−1/2）。<br><em>提示：</em>利用 (x−1/√2)(x+1/√2) = x²−1/2 ∈ I(a)∩I(b)，且 y−x 也属于它；反过来可证包含。这给出 I(V(I)) = (y−x, x²−1/2)。</div>
 </section>

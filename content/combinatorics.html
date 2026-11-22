@@ -175,18 +175,18 @@
 </section>
 
 <section>
-<h3>十七、附：工作题——用生成函数解递推；容斥计数</h3>
-<p><strong>工作题 1（生成函数解递推）。</strong> 用生成函数解 Fibonacci 递推 aₙ = a_{n−1} + a_{n−2}（a₀ = 0，a₁ = 1），求通项。</p>
+<h3>十七、附：工作题——用生成函数解递推；容斥计数</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1（生成函数解递推）。</strong> 用生成函数解 Fibonacci 递推 aₙ = a_{n−1} + a_{n−2}（a₀ = 0，a₁ = 1），求通项。</p>
 <details><summary>显示解答</summary><p>
 F(x) = Σaₙxⁿ。由 aₙ = a_{n−1} + a_{n−2}（n ≥ 2）得 F(x) = x + F(x)x + F(x)x²，故 F(x) = x/(1−x−x²)。<br>
 分母 1−x−x² = (1−φx)(1−ψx)，φ = (1+√5)/2，ψ = (1−√5)/2。部分分式：F(x) = A/(1−φx) + B/(1−ψx)，得 A = 1/√5，B = −1/√5。<br>
 展开得 <strong>Binet 公式</strong>：aₙ = (φⁿ − ψⁿ)/√5。验证 a₀ = 0，a₁ = 1，且满足递推。∎</p></details>
-<p><strong>工作题 2（容斥计数）。</strong> 求 1 到 100 中既不被 2 整除、也不被 3 整除、也不被 5 整除的整数个数。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2（容斥计数）。</strong> 求 1 到 100 中既不被 2 整除、也不被 3 整除、也不被 5 整除的整数个数。</p>
 <details><summary>显示解答</summary><p>
 设 A₂, A₃, A₅ 为分别被 2, 3, 5 整除的集合。|A₂| = 50，|A₃| = 33，|A₅| = 20。<br>
 两两交：|A₂∩A₃| = ⌊100/6⌋ = 16，|A₂∩A₅| = 10，|A₃∩A₅| = 6。三交：|A₂∩A₃∩A₅| = ⌊100/30⌋ = 3。<br>
 并：50 + 33 + 20 − 16 − 10 − 6 + 3 = 74。所求 = 100 − 74 = <strong>26</strong> 个（第五节已完整演算）。</p></details>
-<p><strong>工作题 3（双重计数证明恒等式）。</strong> 用两种方法计数"含代表子集对 (S,x)（x ∈ S ⊆ [n]）"以证明 Σ_k k·C(n,k) = n·2^{n−1}。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 3（双重计数证明恒等式）。</strong> 用两种方法计数"含代表子集对 (S,x)（x ∈ S ⊆ [n]）"以证明 Σ_k k·C(n,k) = n·2^{n−1}。</p>
 <details><summary>显示解答</summary><p>
 方法一（按子集）：对每个 k 元子集 S，有 k 个代表可选，故总数 = Σ_k k·C(n,k)。<br>
 方法二（按代表元素）：固定 x ∈ [n]，x 属于 2^{n−1} 个子集，每个都贡献一次，故总数 = n·2^{n−1}。<br>

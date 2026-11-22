@@ -216,17 +216,17 @@
 </section>
 
 <section>
-<h3>工作题：Darboux 上下和与可积性判断</h3>
-<p><strong>题1。</strong> 用 Darboux 上下和计算 ∫<sub>0</sub><sup>1</sup> x dx。</p>
+<h3>工作题：Darboux 上下和与可积性判断</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题1。</strong> 用 Darboux 上下和计算 ∫<sub>0</sub><sup>1</sup> x dx。</p>
 <details><summary>显示解答</summary><p>f(x) = x 单调递增，故每个子区间上 Mᵢ = 右端点值、mᵢ = 左端点值。取均匀分划 Δx = 1/n，xᵢ = i/n：U = Σᵢ₌₁ⁿ (i/n)(1/n) = (n+1)/(2n)，L = Σᵢ₌₀ⁿ⁻¹ (i/n)(1/n) = (n−1)/(2n)。n → ∞ 时 U → 1/2、L → 1/2，且 U − L = 1/n → 0，故积分存在且 ∫₀¹ x dx = 1/2。</p></details>
 
-<p><strong>题2。</strong> 用黎曼和计算 ∫<sub>0</sub><sup>2</sup> x² dx。</p>
+<p><span class="difficulty mid">进阶</span><strong>题2。</strong> 用黎曼和计算 ∫<sub>0</sub><sup>2</sup> x² dx。</p>
 <details><summary>显示解答</summary><p>取均匀分划 xᵢ = 2i/n、Δx = 2/n，样本取右端点 f(xᵢ) = (2i/n)²。黎曼和 = Σᵢ₌₁ⁿ (4i²/n²)(2/n) = (8/n³)Σᵢ₌₁ⁿ i² = (8/n³)·n(n+1)(2n+1)/6 = (8/6)(1+1/n)(2+1/n) → 8/3。故 ∫₀² x² dx = 8/3。核对原函数法：x³/3 在 0 到 2 上取值 8/3。✓</p></details>
 
-<p><strong>题3。</strong> 判断下列函数在 [0,1] 上是否黎曼可积：(a) f(x) = sin(1/x)（x &gt; 0），f(0) = 0；(b) f(x) = 1/x（x &gt; 0），f(0) = 0；(c) f(x) = 1 若 x 属于 Cantor 集，否则 0。</p>
+<p><span class="difficulty mid">进阶</span><strong>题3。</strong> 判断下列函数在 [0,1] 上是否黎曼可积：(a) f(x) = sin(1/x)（x &gt; 0），f(0) = 0；(b) f(x) = 1/x（x &gt; 0），f(0) = 0；(c) f(x) = 1 若 x 属于 Cantor 集，否则 0。</p>
 <details><summary>显示解答</summary><p>(a) 可积。f 有界（|f| ≤ 1），不连续点只有 x = 0（单点集，测度为零），由 Lebesgue 判据可积。(b) 不可积：f 在 [0,1] 上无界，任何分划中靠近 0 的子区间上 f 无上界，上 Darboux 和 = ∞。作为广义积分 ∫₀¹(1/x)dx 也发散；有界截断则不属于经典黎曼可积范畴。(c) 可积：f 的间断点集 ⊆ Cantor 集，测度为零，由 Lebesgue 判据可积，且 ∫ = 0（在稠密的补集上 f = 0）。</p></details>
 
-<p><strong>题4。</strong> 证明：单调函数在 [a,b] 上黎曼可积。</p>
+<p><span class="difficulty hard">挑战</span><strong>题4。</strong> 证明：单调函数在 [a,b] 上黎曼可积。</p>
 <details><summary>显示解答</summary><p>设 f 单调递增（递减同理）。给定 ε &gt; 0，取均匀分划 Δx = (b−a)/n，n 足够大使 Δx &lt; ε/(f(b)−f(a)+1)（若 f 为常数则 trivially 可积）。因单调，Mᵢ = f(xᵢ)、mᵢ = f(xᵢ₋₁)。于是 U − L = Σ[f(xᵢ) − f(xᵢ₋₁)]Δxᵢ = Δx·(f(b) − f(a)) &lt; ε。由 Darboux 判据可积。注意：单调函数可有稠密分布的跳跃点（如跳跃函数 Σ2⁻ⁿ），仍可积——比"连续"或"有限个间断点"宽得多。</p></details>
 </section>
 <section><h3>教科书与进一步阅读</h3>

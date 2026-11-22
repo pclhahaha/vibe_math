@@ -184,16 +184,16 @@
 <section><h3>现代应用</h3><p>JPEG 压缩 = 图像的离散余弦变换→保留低频→丢弃高频。MP3 = 音频的傅里叶变换→心理声学模型→丢弃听不到的频率。MRI = 梯度磁场 + 傅里叶变换重建体内图像。地震勘探 = 反射波的傅里叶分析确定地下结构。</p></section>
 <section><h3>前沿：压缩感知与稀疏傅里叶变换</h3><p>Candes–Tao（2006）的压缩感知证明：如果信号是 k-稀疏的，可以用远少于 Nyquist 率的采样完美重建。稀疏傅里叶变换（SFT，Hassanieh 等 2012）对频谱稀疏的信号做 O(k log n) 而非 O(n log n)。仍开放：噪声鲁棒的稀疏变换和量子压缩感知。</p></section>
 <section>
-<h3>九、工作题（带解答）</h3>
-<p><strong>题 1（方波系数）。</strong>设 f(x)=1 (0&lt;x&lt;π)，−1 (−π&lt;x&lt;0)，周期 2π。求 aₙ、bₙ。</p>
+<h3>九、工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（方波系数）。</strong>设 f(x)=1 (0&lt;x&lt;π)，−1 (−π&lt;x&lt;0)，周期 2π。求 aₙ、bₙ。</p>
 <details><summary>显示解答</summary><p>f 是奇函数 ⇒ aₙ = 0（含 a₀）。bₙ = (1/π)∫_{−π}^π f(x)sin(nx)dx = (2/π)∫₀^π sin(nx)dx = (2/nπ)(1−(−1)ⁿ)。故 bₙ = 4/(nπ) 当 n 奇，bₙ = 0 当 n 偶。于是 f(x) = (4/π)Σ_{n odd}(sin nx)/n。</p></details>
-<p><strong>题 2（三角波系数）。</strong>设 g(x)=|x|，−π≤x≤π，周期延拓。求 a₀、aₙ、bₙ。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（三角波系数）。</strong>设 g(x)=|x|，−π≤x≤π，周期延拓。求 a₀、aₙ、bₙ。</p>
 <details><summary>显示解答</summary><p>g 是偶函数 ⇒ bₙ = 0。a₀ = (1/π)∫_{−π}^π|x|dx = (2/π)∫₀^π x dx = π。aₙ = (2/π)∫₀^π x cos(nx)dx = (2/π)[x sin(nx)/n + cos(nx)/n²]₀^π = (2/πn²)(cos(nπ)−1) = 2((−1)ⁿ−1)/(πn²)。故 aₙ = −4/(πn²) 当 n 奇，0 当 n 偶。即 |x| = π/2 − (4/π)Σ_{n odd} cos(nx)/n²。这与正文第四节完全一致。</p></details>
-<p><strong>题 3（Parseval 求和）。</strong>用 Parseval 等式求 (a) Σ_{n=1}^∞ 1/n²；(b) Σ_{n=1}^∞ 1/n⁴。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（Parseval 求和）。</strong>用 Parseval 等式求 (a) Σ_{n=1}^∞ 1/n²；(b) Σ_{n=1}^∞ 1/n⁴。</p>
 <details><summary>显示解答</summary><p>(a) 对方波 f（题 1）：‖f‖²₂ = (1/2π)∫_{−π}^π|f|²dx = (1/2π)·2π = 1。Parseval：1 = a₀²/4 + ½Σ(aₙ²+bₙ²) = ½·Σ_{n odd}(4/nπ)² = ½·(16/π²)·Σ_{n odd}1/n²。故 Σ_{n odd}1/n² = π²/8。又 Σ_{n even}1/n² = ¼Σ1/n²，两式相加得 Σ1/n² = π²/6。</p><p>(b) 对三角波 g=|x|（题 2）：‖g‖²₂ = (1/2π)∫x²dx = π²/3。Parseval：π²/3 = a₀²/4 + ½Σaₙ² = π²/4 + (8/π²)·Σ_{n odd}1/n⁴。故 Σ_{n odd}1/n⁴ = (π²/3−π²/4)·(π²/8) = π⁴/96。又 Σ_{n even}1/n⁴ = (1/16)Σ1/n⁴，得 Σ1/n⁴ = π⁴/90。</p></details>
-<p><strong>题 4（收敛定理）。</strong>对题 2 的三角波，用 Dirichlet 定理说明傅里叶级数每点的取值，并解释为何无 Gibbs 现象。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（收敛定理）。</strong>对题 2 的三角波，用 Dirichlet 定理说明傅里叶级数每点的取值，并解释为何无 Gibbs 现象。</p>
 <details><summary>显示解答</summary><p>三角波 g(x)=|x| 在 [−π,π] 上连续，周期延拓后仍连续（|π|=|−π|=π 处衔接），但在 x=0 与 x=±π 处导数有跳变（g′ 于 0 处从 −1 跳到 +1）。Dirichlet 定理保证级数处处收敛到 g(x)（连续点收敛到 g(x)）；导数间断使系数按 1/n² 衰减（比跳变函数的 1/n 快），且函数本身无跳变，故无 Gibbs 过冲。代入 x=0 得 0 = π/2 − (4/π)Σ_{odd}1/n²，即 Σ_{odd}1/n² = π²/8，与题 3 互相印证。</p></details>
-<p><strong>题 5（锯齿波系数——左右端点不等的周期函数）。</strong>设 h(x)=x，0&lt;x&lt;2π，周期 2π（在 x=0 从 0 跳到 2π）。求 a₀、aₙ、bₙ。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5（锯齿波系数——左右端点不等的周期函数）。</strong>设 h(x)=x，0&lt;x&lt;2π，周期 2π（在 x=0 从 0 跳到 2π）。求 a₀、aₙ、bₙ。</p>
 <details><summary>显示解答</summary><p>这不是奇函数也不是偶函数，所有系数都要算。a₀ = (1/π)∫₀^{2π}x dx = (1/π)·(4π²/2) = 2π。aₙ = (1/π)∫₀^{2π}x cos(nx)dx = (1/π)[x sin(nx)/n + cos(nx)/n²]₀^{2π} = (1/π)(1/n² − 1/n²) = 0。bₙ = (1/π)∫₀^{2π}x sin(nx)dx = (1/π)[−x cos(nx)/n + sin(nx)/n²]₀^{2π} = (1/π)(−2π cos(2πn)/n) = −2/n。故 h(x) = π − 2Σ(sin nx)/n。注意常数项是 π（端点跳变平均值 (0+2π)/2 = π 的体现）。</p></details>
 </section>
 <section>

@@ -229,22 +229,22 @@
 </section>
 
 <section>
-<h3>十八、附：工作题</h3>
-<p><strong>工作题 1：计算矩阵条件数。</strong>设 A = diag(1, 10⁻³)。求 A 的 2-范数条件数 κ(A) = σ_max/σ_min，并讨论对求解 Ax=b 的精度影响。</p>
+<h3>十八、附：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1：计算矩阵条件数。</strong>设 A = diag(1, 10⁻³)。求 A 的 2-范数条件数 κ(A) = σ_max/σ_min，并讨论对求解 Ax=b 的精度影响。</p>
 <details><summary>显示解答</summary>
 <p>对角阵的奇异值即对角线元素绝对值，σ_max = 1，σ_min = 10⁻³：</p>
 <div class="formula display" data-tex="\kappa(A)=\frac{\sigma_{max}}{\sigma_{min}}=\frac{1}{10^{-3}}=10^3"></div>
 <p>条件数 κ=10³ 说明该问题是病态的：数据 b 的相对误差将被放大至多 10³ 倍，解的相对误差满足 ‖δx‖/‖x‖ ≤ κ(A)·‖δb‖/‖b‖。例如 b 的相对误差 10⁻¹⁶（机器精度量级）会导致解出现约 10⁻¹³ 量级的不确定性；若数据误差为 10⁻⁶，则解的相对误差可能达 10⁻³。改进方向：换基使矩阵良态、用预条件、或用正则化（Tikhonov/SVD 截断）牺牲微小残差换取稳定性。</p>
 </details>
 
-<p><strong>工作题 2：Euler 法误差分析。</strong>对初值问题 x' = −x，x(0)=1（精确解 x(t)=e⁻ᵗ），用显式 Euler 法 x_{n+1} = x_n + h·f(x_n) 在 t=n h 处估计全局误差，并解释为何它是 O(h)。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2：Euler 法误差分析。</strong>对初值问题 x' = −x，x(0)=1（精确解 x(t)=e⁻ᵗ），用显式 Euler 法 x_{n+1} = x_n + h·f(x_n) 在 t=n h 处估计全局误差，并解释为何它是 O(h)。</p>
 <details><summary>显示解答</summary>
 <p>Euler 法的局部截断误差（单步）为 O(h²)：由 Taylor 展开 x(t+h) = x(t) + h x'(t) + ½h²x″(ξ)，格式丢弃了 ½h²x″ 项。对 x'=−x：x_{n+1} = (1−h)x_n，故 x_N = (1−h)ᴺ x₀ = (1−h)^{t_N/h}。</p>
 <div class="formula display" data-tex="(1-h)^{1/h}\to e^{-1}\ (h\to0),\quad \text{故 } x_N\approx e^{-t_N},\ \text{误差}\approx |(1-h)^{t/h}-e^{-t}|"></div>
 <p>全局误差 ≤ (步数 N=t/h) × (局部误差 O(h²)) = O(h)。数值例：h=0.1 时 (1−0.1)¹⁰ ≈ 0.3487 vs e⁻¹ ≈ 0.3679，误差 ≈ 0.019；h=0.01 时误差降到 ≈ 0.0018——步长减半则全局误差减半，正是一阶格式的特征（〇节误差表）。结论：Euler 法全局一阶，稳定条件 |1+λh|≤1（此处 λ=−1，h&lt;2）。</p>
 </details>
 
-<p><strong>工作题 3：实现一次 Jacobi 迭代。</strong>对方程组 4x − y = 1，−x + 4y = 2（矩阵 A = [[4,−1],[−1,4]], b=(1,2)ᵀ），从初值 x₀=(0,0) 出发，写出 Jacobi 迭代公式并手算一步得到 x₁。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 3：实现一次 Jacobi 迭代。</strong>对方程组 4x − y = 1，−x + 4y = 2（矩阵 A = [[4,−1],[−1,4]], b=(1,2)ᵀ），从初值 x₀=(0,0) 出发，写出 Jacobi 迭代公式并手算一步得到 x₁。</p>
 <details><summary>显示解答</summary>
 <p>Jacobi 迭代 x_{k+1} = D⁻¹(b − (L+U)x_k)。按分量形式：</p>
 <div class="formula display" data-tex="x_{k+1}=\frac{1}{4}(1+y_k),\qquad y_{k+1}=\frac{1}{4}(2+x_k)"></div>
@@ -253,7 +253,7 @@
 <p>再迭代一步 x₂=(1+0.5)/4=0.375，y₂=(2+0.25)/4=0.5625；x₃=(1+0.5625)/4≈0.3906，y₃=(2+0.375)/4=0.59375。精确解为 x=y=0.6（解 4x−y=1, −x+4y=2 ⟹ x=6/10）。可见迭代逐步逼近精确解。收敛性：迭代矩阵 B = D⁻¹(L+U) 的谱半径 ρ = 1/4 &lt; 1，故收敛且每步误差约缩为 1/4，且对角占优（|4|&gt;|−1|）保证 Jacobi 收敛。</p>
 </details>
 
-<p><strong>工作题 4：判断 RK4 稳定性。</strong>对测试方程 x' = λx，λ = −25，取步长 h = 0.1，判断显式 Euler 法与经典 RK4 法哪个稳定。RK4 的稳定函数为 R(z) = 1 + z + z²/2 + z³/6 + z⁴/24，z = λh。</p>
+<p><span class="difficulty hard">挑战</span><strong>工作题 4：判断 RK4 稳定性。</strong>对测试方程 x' = λx，λ = −25，取步长 h = 0.1，判断显式 Euler 法与经典 RK4 法哪个稳定。RK4 的稳定函数为 R(z) = 1 + z + z²/2 + z³/6 + z⁴/24，z = λh。</p>
 <details><summary>显示解答</summary>
 <p>z = λh = −2.5。Euler 法的放大因子 R_E = 1 + z = 1 − 2.5 = −1.5，其模 |R_E| = 1.5 &gt; 1，故不稳定——误差每步放大 1.5 倍。RK4 的放大因子：</p>
 <div class="formula display" data-tex="R(-2.5)=1-2.5+\frac{6.25}{2}-\frac{15.625}{6}+\frac{39.0625}{24}\approx1-2.5+3.125-2.604+1.628\approx0.65"></div>

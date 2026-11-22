@@ -81,16 +81,16 @@
 <p>5. T 门作用在 |ψ⟩=(|0⟩+i|1⟩)/√2 上，Bloch 矢量怎么变？<br>提示：T 绕 z 轴转 π/4，所以 r<sub>z</sub> 不变、相对相位 φ 增加 π/4：原态在赤道 φ=π/2，变到 φ=π/2+π/4=3π/4。</p>
 </section>
 <section>
-<h3>八、工作题（带解答）</h3>
-<p><strong>题 1（幺正性检验）。</strong>对 H、X、Z、T 分别写出 U†U 并验证等于 I。</p>
+<h3>八、工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（幺正性检验）。</strong>对 H、X、Z、T 分别写出 U†U 并验证等于 I。</p>
 <details><summary>显示解答</summary><p>四个矩阵都满足 U†U=I：X、Z、H 是 Hermitian 且自逆（U²=I，故 U†U=I）；T=diag(1,e^{iπ/4})，T†=diag(1,e^{−iπ/4})，T†T=diag(1,1)=I。它们都是合法的量子门。</p></details>
-<p><strong>题 2（复合门手算）。</strong>计算 H T H 对 |0⟩ 的作用，给出测量概率的数值。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（复合门手算）。</strong>计算 H T H 对 |0⟩ 的作用，给出测量概率的数值。</p>
 <details><summary>显示解答</summary><p>H|0⟩=|+⟩=(|0⟩+|1⟩)/√2；T|+⟩=(|0⟩+e^{iπ/4}|1⟩)/√2；再作用 H：HT|+⟩ = (1/2)[(1+e^{iπ/4})|0⟩+(1−e^{iπ/4})|1⟩]。振幅 |1+e^{iπ/4}|²=2+√2≈3.414，|1−e^{iπ/4}|²=2−√2≈0.586。概率 P(0)=(2+√2)/4≈0.854，P(1)=(2−√2)/4≈0.146，和为 1 ✓。注意：如果没有 T 门的相位，两个 |1⟩ 振幅会相消成 0——相位不是"白加的"，它改变干涉结果。</p></details>
-<p><strong>题 3（CNOT 矩阵）。</strong>在基 |00⟩,|01⟩,|10⟩,|11⟩ 下写出 CNOT 的 4×4 矩阵，并验证 CNOT²=I。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（CNOT 矩阵）。</strong>在基 |00⟩,|01⟩,|10⟩,|11⟩ 下写出 CNOT 的 4×4 矩阵，并验证 CNOT²=I。</p>
 <details><summary>显示解答</summary><p>由第四节的效果表，矩阵为 diag 的"交换变形"：CNOT = [[1,0,0,0],[0,1,0,0],[0,0,0,1],[0,0,1,0]]（|10⟩→|11⟩、|11⟩→|10⟩）。CNOT² = [[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]]=I，自逆 ✓。也验证了幺正性 CNOT†CNOT=I。</p></details>
-<p><strong>题 4（H⊗H 作用）。</strong>计算 H⊗H 作用在 |Φ⁺⟩ 上，验证结果仍是 |Φ⁺⟩。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（H⊗H 作用）。</strong>计算 H⊗H 作用在 |Φ⁺⟩ 上，验证结果仍是 |Φ⁺⟩。</p>
 <details><summary>显示解答</summary><p>(H⊗H)|Φ⁺⟩ = (H⊗H)(|00⟩+|11⟩)/√2 = (|+⟩|+⟩+|−⟩|−⟩)/√2。而 |++⟩+|−−⟩ = ½(|00⟩+|01⟩+|10⟩+|11⟩)+½(|00⟩−|01⟩−|10⟩+|11⟩) = |00⟩+|11⟩。故 (H⊗H)|Φ⁺⟩=(|00⟩+|11⟩)/√2=|Φ⁺⟩ ✓。H⊗H 是 |Φ⁺⟩ 的稳定子。</p></details>
-<p><strong>题 5（对易性）。</strong>计算 XZ 与 ZX 的矩阵，说明二者不同。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5（对易性）。</strong>计算 XZ 与 ZX 的矩阵，说明二者不同。</p>
 <details><summary>显示解答</summary><p>XZ = [[0,−1],[1,0]]，ZX = [[0,1],[−1,0]] = −XZ。两门不交换（XZ≠ZX）——这正是不确定性原理（不对易算符）在量子门层面的体现：<strong>按的顺序不同，结果不同</strong>。</p></details>
 </section>
 <section><h3>前沿：量子纠错与逻辑qubit的突破</h3><p>Google Willow(2024):105qubit表面码——错误率随码距指数下降,首次实现"below threshold"。Quantinuum(2024):用离子阱+颜色码实现了12个逻辑qubit。竞赛仍在进行——超导、离子阱、中性原子三条路线。仍开放:百万qubit的工程可行性和拓扑纠错——大白话：拓扑研究"整体怎么连通、有没有洞"这类结构，拓扑纠错就是把信息藏在不被局部小毛病破坏的整体几何里——的物理实现。</p></section>

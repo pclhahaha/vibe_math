@@ -157,12 +157,12 @@
 </section>
 
 <section>
-<h3>附：工作题（带解答）</h3>
-<p><strong>题 1（对偶空间）。</strong>确定下列空间的对偶并给出配对公式：(a) (c₀)*；(b) (ℓ¹)*；(c) (ℓ²)*（用 Riesz 表示定理）。</p>
+<h3>附：工作题（带解答）</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（对偶空间）。</strong>确定下列空间的对偶并给出配对公式：(a) (c₀)*；(b) (ℓ¹)*；(c) (ℓ²)*（用 Riesz 表示定理）。</p>
 <details><summary>显示解答</summary><p>(a) (c₀)* ≅ ℓ¹：任意 x*∈(c₀)* 对应 a=(aₙ)∈ℓ¹，⟨x*,x⟩ = Σaₙxₙ，且 ‖x*‖=‖a‖₁。要点：取测试元 x = (sign(aₙ) 前 N 项) ∈ c₀ 得 ‖x*‖ ≤ ‖a‖₁。(b) (ℓ¹)* ≅ ℓ^∞：⟨x*,x⟩ = Σaₙxₙ，a∈ℓ^∞，‖x*‖=‖a‖_∞（取基向量 x=eₙ）。注意 (c₀)* = ℓ¹ 但 ℓ^∞ 自身的对偶 ⊋ ℓ¹（需推广的有限可加积分——大白话：积分就是把无穷多小份贡献加总起来，是求和的连续版）。(c) Riesz 表示定理——大白话：表示就是把抽象的泛函具体翻译成能算的配对公式，这里就是把每个泛函对应成一个序列用内积配对：(ℓ²)* ≅ ℓ²，对每个 x* 存在唯一 a∈ℓ² 使 ⟨x*,x⟩ = Σaₙxₙ（内积），映射 x*↦a 是共轭线性等距同构。</p></details>
-<p><strong>题 2（算子有界性）。</strong>判断下列线性算子的有界性并求范数（若存在）：(a) T:ℓ¹→ℓ¹, (Tx)ₙ = xₙ/n；(b) S:ℓ²→ℓ², (Sx)ₙ = Σ_{k=1}^n x_k；(c) D:C¹[0,1]→C[0,1], Df = f′（C¹ 取 sup 范数）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（算子有界性）。</strong>判断下列线性算子的有界性并求范数（若存在）：(a) T:ℓ¹→ℓ¹, (Tx)ₙ = xₙ/n；(b) S:ℓ²→ℓ², (Sx)ₙ = Σ_{k=1}^n x_k；(c) D:C¹[0,1]→C[0,1], Df = f′（C¹ 取 sup 范数）。</p>
 <details><summary>显示解答</summary><p>(a) 有界：‖Tx‖₁ = Σ|xₙ|/n ≤ Σ|xₙ| = ‖x‖₁，且 ‖T‖ = 1（取 x=e₁）。(b) <strong>无界</strong>：取 xₙ = (−1)ⁿ⁺¹/n ∈ ℓ²，则 (Sx)ₙ = 交替调和部分和 Hₙ = O(1)（收敛于 ln 2），但 ‖Sx‖₂² = Σ|Hₙ|² = ∞，故 sup{‖Sx‖/‖x‖} = ∞。(c) 无界：fₙ(x) = sin(2πnx)，‖fₙ‖_∞ = 1 但 ‖Dfₙ‖_∞ = 2πn → ∞。与有限维矩阵"总有界"的本质区别：无穷维线性映射不一定连续。</p></details>
-<p><strong>题 3（Hahn-Banach 应用）。</strong>设 X 是赋范空间，x₀≠0。证明存在 x*∈X* 使 x*(x₀) = ‖x₀‖ 且 ‖x*‖ = 1（支撑泛函）。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3（Hahn-Banach 应用）。</strong>设 X 是赋范空间，x₀≠0。证明存在 x*∈X* 使 x*(x₀) = ‖x₀‖ 且 ‖x*‖ = 1（支撑泛函）。</p>
 <details><summary>显示解答</summary><p>取 Y = ℝx₀，定义 f(tx₀) = t‖x₀‖，则 f 有界、‖f‖ = 1（|f(tx₀)| = |t|‖x₀‖，等号取 t=1）。由 Hahn-Banach 保范延拓得 F:X→ℝ 满足 F|_Y = f、‖F‖ = 1。故 F(x₀) = ‖x₀‖。推论：X* 分离点，由此可证"X 等距嵌入 X**"等自反性结果。</p></details>
 </section>
 

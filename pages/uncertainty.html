@@ -174,23 +174,23 @@
 </section>
 
 <section>
-<h3>十四、工作题与试试看</h3>
-<p><strong>题 1（对易子计算）。</strong>利用 [x̂,p̂]=iħ 计算：(a) [x̂, p̂²]；(b) [x̂², p̂]；(c) [x̂, p̂ⁿ]。</p>
+<h3>十四、工作题与试试看</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（对易子计算）。</strong>利用 [x̂,p̂]=iħ 计算：(a) [x̂, p̂²]；(b) [x̂², p̂]；(c) [x̂, p̂ⁿ]。</p>
 <details><summary>提示</summary>
 <p>反复使用 Leibniz 型法则 [A,BC]=[A,B]C+B[A,C]，第 (c) 小题先算 (a) 再归纳。</p>
 </details>
 <details><summary>显示解答</summary><p>(a) 用 Leibniz 型法则 [A,BC]=[A,B]C+B[A,C]：</p><p>[x̂,p̂²] = [x̂,p̂]p̂ + p̂[x̂,p̂] = 2iħp̂。</p><p>(b) [x̂²,p̂] = x̂[x̂,p̂] + [x̂,p̂]x̂ = 2iħx̂。</p><p>(c) 归纳得 [x̂,p̂ⁿ] = n·iħ·p̂ⁿ⁻¹（n≥1）。这是算符微积分的基本恒等式——经典 Poisson 括号 {x,p²}=2p 的量子对应。</p></details>
-<p><strong>题 2（饱和态计算）。</strong>考虑波函数 ψ(x) = (πa²)^{−1/4} e^{−x²/(2a²)}（a&gt;0）。求 Δx、Δp、Δx·Δp，并解释结果为何与 a 无关。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（饱和态计算）。</strong>考虑波函数 ψ(x) = (πa²)^{−1/4} e^{−x²/(2a²)}（a&gt;0）。求 Δx、Δp、Δx·Δp，并解释结果为何与 a 无关。</p>
 <details><summary>提示</summary>
 <p>⟨x²⟩ 用高斯积分 ∫x²e^{−βx²}dx=√π/(2β^{3/2})；p̂ψ 是 iħxψ/a² 形式。</p>
 </details>
 <details><summary>显示解答</summary><p>⟨x⟩ = 0（被积函数为奇函数），⟨x²⟩ = (1/√(πa²))∫x²e^{−x²/a²}dx = a²/2，故 Δx = a/√2。p̂ψ = −iħψ′ = iħxψ/a²，⟨p⟩=0，⟨p²⟩ = ħ²⟨x²⟩/a⁴ = ħ²/(2a²)，Δp = ħ/(√2a)。乘积 Δx·Δp = ħ/2——与 a 无关，因为 x 的延展与 p 的延展互为反比（Fourier 对偶）：波包越宽（a 大）动量越确定。这是"高斯函数经 Fourier 变换仍是高斯且面积最小"的量子表述。</p></details>
-<p><strong>题 3（等号条件验证）。</strong>对题 2 的高斯态，验证 Robertson-Schrödinger 不等式的等号条件：存在复数 λ 使 (p̂−⟨p⟩)ψ = λ(x̂−⟨x⟩)ψ。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（等号条件验证）。</strong>对题 2 的高斯态，验证 Robertson-Schrödinger 不等式的等号条件：存在复数 λ 使 (p̂−⟨p⟩)ψ = λ(x̂−⟨x⟩)ψ。</p>
 <details><summary>提示</summary>
 <p>把 p̂ψ=iħxψ/a² 与 x̂ψ=xψ 对照，找一个纯虚的 λ。</p>
 </details>
 <details><summary>显示解答</summary><p>⟨x⟩=⟨p⟩=0。p̂ψ = iħxψ/a²，x̂ψ = xψ。取 λ = iħ/a²：则 p̂ψ = (iħ/a²)·xψ = λx̂ψ，即 (p̂−⟨p⟩)ψ = λ(x̂−⟨x⟩)ψ 成立。由推导知 |λ|² = (Δp/Δx)² 且 λ 纯虚（⟨[x̂,p̂]⟩ 纯虚），Cauchy-Schwarz 与虚部估计同时取等——故确实饱和。若 λ 非纯虚，则只饱和 Robertson-Schrödinger 而非其 Heisenberg 简化版。</p></details>
-<p><strong>题 4（最小不确定态构造）。</strong>写出使 Δx·Δp = ħ/2 的一族态，并说明为何它们在位置表象中必须是高斯族。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4（最小不确定态构造）。</strong>写出使 Δx·Δp = ħ/2 的一族态，并说明为何它们在位置表象中必须是高斯族。</p>
 <details><summary>提示</summary>
 <p>在坐标轴上平移并展宽高斯；"为何必须高斯"看等号条件，它是一阶线性 ODE。</p>
 </details>

@@ -288,17 +288,17 @@
 </section>
 
 <section>
-<h3>工作题：全纯性判断与 CR 方程验证</h3>
-<p><strong>题1。</strong> 验证 f(z) = e<sup>z</sup> 满足 CR 方程并求 f'(z)。</p>
+<h3>工作题：全纯性判断与 CR 方程验证</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题1。</strong> 验证 f(z) = e<sup>z</sup> 满足 CR 方程并求 f'(z)。</p>
 <details><summary>显示解答</summary><p>e<sup>z</sup> = e<sup>x</sup>(cos y + i sin y)，故 u = eˣcos y，v = eˣsin y。偏导：uₓ = eˣcos y，u_y = −eˣsin y，vₓ = eˣsin y，v_y = eˣcos y。CR：uₓ = v_y ✓，u_y = −vₓ ✓。偏导连续，故 e<sup>z</sup> 在 ℂ 上全纯，f'(z) = uₓ + ivₓ = eˣcos y + ieˣsin y = e<sup>z</sup>——导数仍是自身。</p></details>
 
-<p><strong>题2。</strong> 判断 f(z) = z̄² 在哪些点全纯。</p>
+<p><span class="difficulty mid">进阶</span><strong>题2。</strong> 判断 f(z) = z̄² 在哪些点全纯。</p>
 <details><summary>显示解答</summary><p>z̄² = (x−iy)² = (x²−y²) − 2ixy，故 u = x²−y²，v = −2xy。偏导：uₓ = 2x，u_y = −2y，vₓ = −2y，v_y = −2x。CR：uₓ = v_y ⟹ 2x = −2x ⟹ x = 0；u_y = −vₓ ⟹ −2y = 2y ⟹ y = 0。故 CR 只在原点成立，f 只在 z = 0 可导，在任何非空开集上不全纯。结论：f 不是全纯函数。</p></details>
 
-<p><strong>题3。</strong> 验证 f(z) = 1/z 在 ℂ∖{0} 上全纯并求其导数。</p>
+<p><span class="difficulty mid">进阶</span><strong>题3。</strong> 验证 f(z) = 1/z 在 ℂ∖{0} 上全纯并求其导数。</p>
 <details><summary>显示解答</summary><p>1/z = z̄/|z|² = x/(x²+y²) − i y/(x²+y²)（z ≠ 0）。用商法则求偏导：uₓ = (y²−x²)/(x²+y²)²，u_y = −2xy/(x²+y²)²，vₓ = 2xy/(x²+y²)²，v_y = (y²−x²)/(x²+y²)²。CR：uₓ = v_y ✓，u_y = −vₓ ✓。故 1/z 在挖掉原点的平面上全纯，f'(z) = uₓ + ivₓ = (y²−x² − 2ixy)/(x²+y²)² = −(x−iy)²/(x²+y²)² = −1/z²。与幂法则一致——全纯函数的求导法则在形式上与实变一致。</p></details>
 
-<p><strong>题4。</strong> 设 f(z) = u(x,y) + iv(x,y) 全纯且 u = x² − y² + x。求 f 的表达式。</p>
+<p><span class="difficulty hard">挑战</span><strong>题4。</strong> 设 f(z) = u(x,y) + iv(x,y) 全纯且 u = x² − y² + x。求 f 的表达式。</p>
 <details><summary>显示解答</summary><p>由 CR：uₓ = 2x + 1 = v_y ⟹ v = 2xy + y + φ(x)。再由 u_y = −2y = −vₓ = −(2y + φ'(x)) ⟹ φ'(x) = 0，φ 为常数（取 0）。故 v = 2xy + y，f = (x²−y²+x) + i(2xy+y) = z² + z。核验：z² + z = (x+iy)² + (x+iy) = (x²−y²+x) + i(2xy + y) ✓。此题型展示：已知实部（或虚部），可由 CR 方程唯一重构全纯函数——这是调和函数理论的核心技巧。</p></details>
 </section>
 <section><h3>教科书与进一步阅读</h3>

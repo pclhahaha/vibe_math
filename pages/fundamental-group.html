@@ -110,12 +110,12 @@
 <section><h3>前沿：Grothendieck 的远阿贝尔几何(Anabelian Geometry)</h3>
 <p><strong>Grothendieck 猜想</strong>：某些"anabelian"代数簇完全由它们的 étale 基本群（带 Galois 作用）决定。Mochizuki (1996–2004) 证明了双曲曲线的绝对 anabelian 几何。仍开放：高维簇的 anabelian 几何，以及 IUT（宇宙际 Teichmüller 理论）和 ABC 猜想的争议。</p></section>
 
-<section><h3>工作题</h3>
-<p><strong>题 1（环面基本群，独立再证一遍）</strong>：不用乘积公式，仅用 van Kampen 证明 π₁(T²) ≅ ℤ×ℤ。</p>
+<section><h3>工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（环面基本群，独立再证一遍）</strong>：不用乘积公式，仅用 van Kampen 证明 π₁(T²) ≅ ℤ×ℤ。</p>
 <details><summary>显示解答</summary><p>在 T² 上挖去开圆盘 D，余下部分 X₀=T²∖D 同伦等价于 S¹∨S¹，故 π₁(X₀)=F₂=⟨a,b⟩，a 为 meridian、b 为 longitude。取 U 为 X₀ 的略放大开邻域、V 为 D 的略放大开邻域，则 U∩V 是环带 ≃ S¹。环带中的生成回路在 U 中代表交换子 [a,b]，在 V 中平凡(圆盘可缩)，故 N=⟨[a,b]⟩，π₁(T²)=F₂/⟨[a,b]⟩ ≅ ℤ⊕ℤ。∎</p></details>
-<p><strong>题 2（Klein 瓶）</strong>：计算 Klein 瓶 K 的基本群。<strong>提示：</strong>K = 四边形按 abab⁻¹ 粘合；挖去圆盘后形变收缩到 8 字形，van Kampen 给 ⟨a,b | abab⁻¹⟩。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（Klein 瓶）</strong>：计算 Klein 瓶 K 的基本群。<strong>提示：</strong>K = 四边形按 abab⁻¹ 粘合；挖去圆盘后形变收缩到 8 字形，van Kampen 给 ⟨a,b | abab⁻¹⟩。</p>
 <details><summary>显示解答</summary><p>同环面但交换子换成"反交换"。挖去圆盘，π₁(K∖D) = F₂ = ⟨a,b⟩；环带的回路在 U 中代表 abab⁻¹（一条方向要反着走），商去它得 π₁(K) = ⟨a,b | abab⁻¹⟩。这是无穷非交换群，且不 ≅ ℤ×ℤ——Klein 瓶与环面的洞不同，基本群立刻区分它们。</p></details>
-<p><strong>题 3（投影平面）</strong>：计算 π₁(RP²)。<strong>提示：</strong>RP² 由 S² 对径点商得到；用覆盖空间理论（或 van Kampen：RP² = 圆盘边界折半粘合）。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3（投影平面）</strong>：计算 π₁(RP²)。<strong>提示：</strong>RP² 由 S² 对径点商得到；用覆盖空间理论（或 van Kampen：RP² = 圆盘边界折半粘合）。</p>
 <details><summary>显示解答</summary><p>RP² = D²/（边界对径点粘合）。挖去一个开圆盘后余下部分是 Möbius 带，其基本群 ≅ ℤ；van Kampen 给 π₁(RP²) ≅ ℤ/⟨2⟩ ≅ ℤ/2。也即覆盖 p: S² → RP² 给出正合列 1 → π₁(S²) → π₁(RP²) → ℤ/2，得 π₁(RP²) ≅ ℤ/2。</p></details>
 </section>
 

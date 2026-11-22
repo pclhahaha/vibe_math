@@ -154,16 +154,16 @@
 </section>
 
 <section>
-<h3>工作题——小参数手算与概念辨析</h3>
-<p><strong>题 1（RSA 全套）。</strong> p=7、q=13：算 n、φ(n)；取 e=5，求 d。<strong>提示：</strong>n=91、φ=72；5d≡1 (mod 72) ⟹ d=29（5·29=145≡1）。</p>
-<p><strong>题 2（加密一步）。</strong> 用上题的 (e,n)=(5,91) 加密 m=10。<strong>提示：</strong>c=10⁵ mod 91：10²=100≡9、10⁴=81、10⁵=810≡82。c=82。</p>
-<p><strong>题 3（为什么 e 要互素）。</strong> 若 gcd(e,φ(n))≠1，为什么解密必然失败？<strong>提示：</strong>需要 ed≡1 (mod φ(n))；e 不互素时模 φ 无逆元，幂映射 m↦m^e 不再可逆（欧拉定理的指数运算要求 e 在模 φ 的单位群里）。</p>
-<p><strong>题 4（欧拉定理验证）。</strong> 验证 2^{φ(35)}≡1 (mod 35)（φ(35)=24）。<strong>提示：</strong>2⁴=16、2⁸=256≡11、2¹⁶=121≡16、2²⁴=2¹⁶·2⁸=16·11=176≡1。✓</p>
+<h3>工作题——小参数手算与概念辨析</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（RSA 全套）。</strong> p=7、q=13：算 n、φ(n)；取 e=5，求 d。<strong>提示：</strong>n=91、φ=72；5d≡1 (mod 72) ⟹ d=29（5·29=145≡1）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（加密一步）。</strong> 用上题的 (e,n)=(5,91) 加密 m=10。<strong>提示：</strong>c=10⁵ mod 91：10²=100≡9、10⁴=81、10⁵=810≡82。c=82。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（为什么 e 要互素）。</strong> 若 gcd(e,φ(n))≠1，为什么解密必然失败？<strong>提示：</strong>需要 ed≡1 (mod φ(n))；e 不互素时模 φ 无逆元，幂映射 m↦m^e 不再可逆（欧拉定理的指数运算要求 e 在模 φ 的单位群里）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（欧拉定理验证）。</strong> 验证 2^{φ(35)}≡1 (mod 35)（φ(35)=24）。<strong>提示：</strong>2⁴=16、2⁸=256≡11、2¹⁶=121≡16、2²⁴=2¹⁶·2⁸=16·11=176≡1。✓</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：n=91、φ=72、d=29。∎</p>
-<p><strong>题 2</strong>：c=82。∎</p>
-<p><strong>题 3</strong>：e 不在单位群 ⟹ 无逆 ⟹ 解密指数不存在；RSA 的加解密互为逆映射的前提崩塌。∎</p>
-<p><strong>题 4</strong>：176 mod 35 = 1 ✓。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：n=91、φ=72、d=29。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：c=82。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：e 不在单位群 ⟹ 无逆 ⟹ 解密指数不存在；RSA 的加解密互为逆映射的前提崩塌。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4</strong>：176 mod 35 = 1 ✓。∎</p>
 </details>
 </section>
 

@@ -230,12 +230,12 @@
 </section>
 
 <section>
-<h3>附：工作题</h3>
-<p><strong>题 1</strong>：计算 A=[[3,1],[1,3]] 的 SVD。提示：先求 AᵀA 的特征值与特征向量确定 V、σ；因 A 对称且半正定，可取 U=V。</p>
-<p><strong>题 2</strong>：用 SVD 求 A=[[1,1],[1,1]] 的 Moore–Penrose 伪逆 A⁺。提示：A⁺=VΣ⁺Uᵀ，Σ⁺ 将非零奇异值取倒数、零奇异值保持为 0。</p>
+<h3>附：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：计算 A=[[3,1],[1,3]] 的 SVD。提示：先求 AᵀA 的特征值与特征向量确定 V、σ；因 A 对称且半正定，可取 U=V。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：用 SVD 求 A=[[1,1],[1,1]] 的 Moore–Penrose 伪逆 A⁺。提示：A⁺=VΣ⁺Uᵀ，Σ⁺ 将非零奇异值取倒数、零奇异值保持为 0。</p>
 <details><summary>显示解答</summary><p>
 <strong>题 1</strong>：AᵀA=A²=[[10,6],[6,10]]，特征方程 (10−λ)²−36=0 ⟹ λ=16,4。故 σ₁=4、σ₂=2。v₁=(1,1)ᵀ/√2（λ=16），v₂=(1,−1)ᵀ/√2（λ=4）。A 对称且特征值非负，取 U=V，则 A=U diag(4,2) Vᵀ。验证：UΣVᵀ=(1/2)[[1,1],[1,−1]]·[[4,0],[0,2]]·(1/2)[[1,1],[1,−1]]ᵀ=[[3,1],[1,3]] ✓。</p>
-<p><strong>题 2</strong>：AᵀA=[[2,2],[2,2]] 的特征值为 4,0 ⟹ σ₁=2、σ₂=0；v₁=(1,1)ᵀ/√2、v₂=(1,−1)ᵀ/√2；A 对称取 U=V。Σ⁺=diag(1/2,0)，故 A⁺=V diag(1/2,0) Vᵀ=(1/4)[[1,1],[1,1]]。验证四条 Moore–Penrose 条件：AA⁺A=(1/2)[[1,1],[1,1]]·A=A ✓，A⁺AA⁺=A⁺ ✓，AA⁺ 与 A⁺A 均对称 ✓。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 2</strong>：AᵀA=[[2,2],[2,2]] 的特征值为 4,0 ⟹ σ₁=2、σ₂=0；v₁=(1,1)ᵀ/√2、v₂=(1,−1)ᵀ/√2；A 对称取 U=V。Σ⁺=diag(1/2,0)，故 A⁺=V diag(1/2,0) Vᵀ=(1/4)[[1,1],[1,1]]。验证四条 Moore–Penrose 条件：AA⁺A=(1/2)[[1,1],[1,1]]·A=A ✓，A⁺AA⁺=A⁺ ✓，AA⁺ 与 A⁺A 均对称 ✓。</p>
 </p></details>
 </section>
 <section><h3>教科书与进一步阅读</h3>

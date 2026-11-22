@@ -129,18 +129,18 @@
 </section>
 
 <section>
-<h3>工作题——图卡与切空间的手感</h3>
-<p><strong>题 1（图卡逆映射）。</strong> 从 (u,v)=(x/(1−z), y/(1−z)) 出发，利用 x²+y²=(1−z)(1+z) 推出 φ_N⁻¹ 的公式。</p>
-<p><strong>题 2（转移映射）。</strong> 证明 φ_S∘φ_N⁻¹(u,v)=(u,v)/(u²+v²)，并直接验证它两次复合等于恒等。</p>
-<p><strong>题 3（切空间）。</strong> 对 P=(0,0,1)（北极）求 T_P S²。注意北极不在 φ_N 的定义域内——这说明切空间的定义不依赖某一张特定图卡。</p>
-<p><strong>题 4（正则值）。</strong> 证明 f(x,y,z)=x²+y²−z² 的 0 是正则值当且仅当去掉原点；并描述 f⁻¹(0)∖{0} 是几维流形。</p>
-<p><strong>题 5（S¹ 版本）。</strong> 对单位圆重复例题 1，写出两张图卡与转移映射，并说明它是 1 维流形。</p>
+<h3>工作题——图卡与切空间的手感</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（图卡逆映射）。</strong> 从 (u,v)=(x/(1−z), y/(1−z)) 出发，利用 x²+y²=(1−z)(1+z) 推出 φ_N⁻¹ 的公式。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（转移映射）。</strong> 证明 φ_S∘φ_N⁻¹(u,v)=(u,v)/(u²+v²)，并直接验证它两次复合等于恒等。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（切空间）。</strong> 对 P=(0,0,1)（北极）求 T_P S²。注意北极不在 φ_N 的定义域内——这说明切空间的定义不依赖某一张特定图卡。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（正则值）。</strong> 证明 f(x,y,z)=x²+y²−z² 的 0 是正则值当且仅当去掉原点；并描述 f⁻¹(0)∖{0} 是几维流形。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 5（S¹ 版本）。</strong> 对单位圆重复例题 1，写出两张图卡与转移映射，并说明它是 1 维流形。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：由 x=u(1−z)、y=v(1−z)，代入 x²+y²=(1+z)(1−z)：r²(1−z)²=(1+z)(1−z)，因 1−z≠0 得 r²(1−z)=1+z，解出 z=(r²−1)/(r²+1)；代回得 x=2u/(r²+1)、y=2v/(r²+1)。∎</p>
-<p><strong>题 2</strong>：在重叠区 1+z=2r²/(r²+1)，故 x/(1+z)=[2u/(r²+1)]·[(r²+1)/(2r²)]=u/r²，y 同理。两次复合：u↦u/r²↦(u/r²)/(r²/r⁴)=u。∎</p>
-<p><strong>题 3</strong>：P=(0,0,1)，df_P(v)=2P·v=2v_z，故 T_P S²={v_z=0}=xy 平面。北极处 φ_N 不可用，但 φ_S 可用（P≠S），算出的切空间相同——切空间是流形的内在对象。∎</p>
-<p><strong>题 4</strong>：df=(2x,2y,−2z)，在原点全为零（不满射）；其余点至少一个分量非零，满射。故 f⁻¹(0)∖{0} 是 3−1=2 维流形——它是锥面去顶点，含两个连通分支（z&gt;0 与 z&lt;0），每支都微分同胚于 ℝ²∖{0}。∎</p>
-<p><strong>题 5</strong>：S¹={(x,y):x²+y²=1}，N=(0,1)，φ_N(x,y)=x/(1−y)∈ℝ，逆 u↦(2u/(1+u²),(u²−1)/(1+u²))；φ_S(x,y)=x/(1+y)；转移 v=1/u，光滑自逆。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：由 x=u(1−z)、y=v(1−z)，代入 x²+y²=(1+z)(1−z)：r²(1−z)²=(1+z)(1−z)，因 1−z≠0 得 r²(1−z)=1+z，解出 z=(r²−1)/(r²+1)；代回得 x=2u/(r²+1)、y=2v/(r²+1)。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：在重叠区 1+z=2r²/(r²+1)，故 x/(1+z)=[2u/(r²+1)]·[(r²+1)/(2r²)]=u/r²，y 同理。两次复合：u↦u/r²↦(u/r²)/(r²/r⁴)=u。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：P=(0,0,1)，df_P(v)=2P·v=2v_z，故 T_P S²={v_z=0}=xy 平面。北极处 φ_N 不可用，但 φ_S 可用（P≠S），算出的切空间相同——切空间是流形的内在对象。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4</strong>：df=(2x,2y,−2z)，在原点全为零（不满射）；其余点至少一个分量非零，满射。故 f⁻¹(0)∖{0} 是 3−1=2 维流形——它是锥面去顶点，含两个连通分支（z&gt;0 与 z&lt;0），每支都微分同胚于 ℝ²∖{0}。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 5</strong>：S¹={(x,y):x²+y²=1}，N=(0,1)，φ_N(x,y)=x/(1−y)∈ℝ，逆 u↦(2u/(1+u²),(u²−1)/(1+u²))；φ_S(x,y)=x/(1+y)；转移 v=1/u，光滑自逆。∎</p>
 </details>
 </section>
 

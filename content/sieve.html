@@ -137,14 +137,14 @@
 </section>
 
 <section>
-<h3>十一、工作题：用筛法估计素数个数</h3>
-<p><strong>题 1</strong>：用 Legendre 公式精确计算 π(30)（手枚举所有 d|P(√30) 的贡献），验证答案。</p>
-<p><strong>题 2</strong>：用 Mertens 定理估计 π(10<sup>8</sup>)。已知 ln(10<sup>8</sup>) ≈ 18.42，e<sup>−γ</sup> ≈ 0.5615，真实值 π(10<sup>8</sup>) = 5761455。比较 Legendre 主项与真实值并说明相对误差。</p>
-<p><strong>题 3</strong>：证明 Möbius 恒等式 Σ<sub>d|n</sub> μ(d) = 1 若 n=1，否则为 0，并说明它为何使指标函数 1<sub>(n,P)=1</sub> = Σ<sub>d|(n,P)</sub> μ(d) 成立（这是 Legendre 公式成立的根基）。</p>
+<h3>十一、工作题：用筛法估计素数个数</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：用 Legendre 公式精确计算 π(30)（手枚举所有 d|P(√30) 的贡献），验证答案。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：用 Mertens 定理估计 π(10<sup>8</sup>)。已知 ln(10<sup>8</sup>) ≈ 18.42，e<sup>−γ</sup> ≈ 0.5615，真实值 π(10<sup>8</sup>) = 5761455。比较 Legendre 主项与真实值并说明相对误差。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：证明 Möbius 恒等式 Σ<sub>d|n</sub> μ(d) = 1 若 n=1，否则为 0，并说明它为何使指标函数 1<sub>(n,P)=1</sub> = Σ<sub>d|(n,P)</sub> μ(d) 成立（这是 Legendre 公式成立的根基）。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：√30 ≈ 5.48，P = 2·3·5 = 30。π(30) = Σ<sub>n=1</sub><sup>30</sup> 1<sub>(n,30)=1</sub> + π(5) − 1。与 30 互素的数：1,7,11,13,17,19,23,29 共 8 个；π(5)=3。故 π(30) = 8 + 3 − 1 = 10，对应 {2,3,5,7,11,13,17,19,23,29}。∎</p>
-<p><strong>题 2</strong>：Legendre 主项 ≈ x·e<sup>−γ</sup>/ln x = 10<sup>8</sup>·0.5615/18.42 ≈ 3.05×10<sup>6</sup>。真实值 5761455。相对误差 = (5761455 − 3048000)/5761455 ≈ 0.471——验证结构性常数差 1−e<sup>−γ</sup> ≈ 0.4385（差异来自高阶项与 ln 的精细常数）。∎</p>
-<p><strong>题 3</strong>：对 n = ∏p<sup>a</sup>，Σ<sub>d|n</sub> μ(d) = Σ<sub>S⊆{素因子}</sub> μ(∏<sub>p∈S</sub> p) = Σ<sub>k=0</sub><sup>r</sup> (−1)^k C(r,k) = (1−1)^r。n=1（r=0）时为 1，n&gt;1 时为 0。于是 1<sub>(n,P)=1</sub> = Σ<sub>d|(n,P)</sub> μ(d)，代入求和并交换次序即得 Legendre 公式——包含-排除原理的解析化身。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：√30 ≈ 5.48，P = 2·3·5 = 30。π(30) = Σ<sub>n=1</sub><sup>30</sup> 1<sub>(n,30)=1</sub> + π(5) − 1。与 30 互素的数：1,7,11,13,17,19,23,29 共 8 个；π(5)=3。故 π(30) = 8 + 3 − 1 = 10，对应 {2,3,5,7,11,13,17,19,23,29}。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：Legendre 主项 ≈ x·e<sup>−γ</sup>/ln x = 10<sup>8</sup>·0.5615/18.42 ≈ 3.05×10<sup>6</sup>。真实值 5761455。相对误差 = (5761455 − 3048000)/5761455 ≈ 0.471——验证结构性常数差 1−e<sup>−γ</sup> ≈ 0.4385（差异来自高阶项与 ln 的精细常数）。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：对 n = ∏p<sup>a</sup>，Σ<sub>d|n</sub> μ(d) = Σ<sub>S⊆{素因子}</sub> μ(∏<sub>p∈S</sub> p) = Σ<sub>k=0</sub><sup>r</sup> (−1)^k C(r,k) = (1−1)^r。n=1（r=0）时为 1，n&gt;1 时为 0。于是 1<sub>(n,P)=1</sub> = Σ<sub>d|(n,P)</sub> μ(d)，代入求和并交换次序即得 Legendre 公式——包含-排除原理的解析化身。∎</p>
 </details>
 </section>
 

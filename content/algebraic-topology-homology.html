@@ -122,18 +122,18 @@
 <p><strong>为什么代数几何需要"同伦论"？</strong> 代数簇上点太少、拓扑太差，直接搬奇异同调会失灵。Voevodsky 的妙招是仿照拓扑学的标准套路：把区间 [0,1] 换成仿射线 A¹，用 A¹ 同伦论重造一遍链复形与同调，得到 motivic 上同调——它在代数几何里扮演着"奇异上同调"在拓扑里的角色。代价：计算难度陡增（motivic 稳定同伦群至今算不出几个），这正是一个学科"年轻"的证明。</p></section>
 
 <section>
-<h3>工作题——计算圆、球、环面的同调群</h3>
-<p><strong>工作题 1（圆）。</strong> 计算 S¹ 的奇异同调群 H_n(S¹)。<strong>提示：</strong>S¹ 道路连通 ⟹ H₀≅ℤ；基本圈 [γ] 生成 H₁≅ℤ；S¹ 无 2-维单形故 H_n=0(n≥2)。</p>
-<p><strong>工作题 2（球面）。</strong> 计算 S² 的同调群。<strong>提示：</strong>用 Mayer-Vietoris，U,V 取南北开半球（各 ≃ 点），U∩V ≃ S¹；在 n=2 处得 H₂(S²)≅ℤ，在 n=1 处由正合性得 H₁=0。</p>
-<p><strong>工作题 3（环面）。</strong> 计算 T²=S¹×S¹ 的同调群并指出 H₁ 的生成元。<strong>提示：</strong>Künneth 公式对自由 ℤ 模无扭，H_n(T²)=⊕_{i+j=n}H_i(S¹)⊗H_j(S¹)；H₁ 的两个生成元是"水平圈"与"垂直圈"。</p>
+<h3>工作题——计算圆、球、环面的同调群</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>工作题 1（圆）。</strong> 计算 S¹ 的奇异同调群 H_n(S¹)。<strong>提示：</strong>S¹ 道路连通 ⟹ H₀≅ℤ；基本圈 [γ] 生成 H₁≅ℤ；S¹ 无 2-维单形故 H_n=0(n≥2)。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2（球面）。</strong> 计算 S² 的同调群。<strong>提示：</strong>用 Mayer-Vietoris，U,V 取南北开半球（各 ≃ 点），U∩V ≃ S¹；在 n=2 处得 H₂(S²)≅ℤ，在 n=1 处由正合性得 H₁=0。</p>
+<p><span class="difficulty mid">进阶</span><strong>工作题 3（环面）。</strong> 计算 T²=S¹×S¹ 的同调群并指出 H₁ 的生成元。<strong>提示：</strong>Künneth 公式对自由 ℤ 模无扭，H_n(T²)=⊕_{i+j=n}H_i(S¹)⊗H_j(S¹)；H₁ 的两个生成元是"水平圈"与"垂直圈"。</p>
 <details><summary>显示解答</summary><p>
 <strong>工作题 1：</strong> S¹ 道路连通 ⟹ H₀(S¹)≅ℤ。基本圈 [γ]（Δ¹→S¹ 绕一圈）生成 H₁(S¹)≅ℤ。S¹ 无 2-维单形，∂₂=0，故 H_n(S¹)=0（n≥2）。<br>
 用约化同调：\tilde H₀=0（S¹ 连通），\tilde H₁=ℤ，其余 0。也可用 Mayer-Vietoris（U,V 为两段开弧，U∩V 两个点）得到同一结果。</p>
-<p><strong>工作题 2：</strong> H₀=ℤ（连通）。用 Mayer-Vietoris：U,V 为南北开半球（U,V≃点，U∩V≃S¹）。<br>
+<p><span class="difficulty mid">进阶</span><strong>工作题 2：</strong> H₀=ℤ（连通）。用 Mayer-Vietoris：U,V 为南北开半球（U,V≃点，U∩V≃S¹）。<br>
 n=2：0=H₂(U)⊕H₂(V)→H₂(S²)→H₁(U∩V)=ℤ→H₁(U)⊕H₁(V)=0，故 H₂(S²)≅ℤ。<br>
 n=1：H₁(U∩V)=ℤ→H₁(U)⊕H₁(V)=0→H₁(S²)→H₀(U∩V)=ℤ→H₀(U)⊕H₀(V)=ℤ⊕ℤ→H₀(S²)=ℤ→0，由正合性 H₁(S²)=0。<br>
 结论：H₀=H₂=ℤ, H₁=0。一般地，对 m≥1：H_n(S^m)=ℤ 若 n∈{0,m}，否则 0。</p>
-<p><strong>工作题 3：</strong> S¹ 的 H_* 是自由 ℤ 模（无 Tor 项），故 Künneth 无扭：H_n(T²)=⊕_{i+j=n}H_i(S¹)⊗H_j(S¹)。<br>
+<p><span class="difficulty hard">挑战</span><strong>工作题 3：</strong> S¹ 的 H_* 是自由 ℤ 模（无 Tor 项），故 Künneth 无扭：H_n(T²)=⊕_{i+j=n}H_i(S¹)⊗H_j(S¹)。<br>
 n=0：H₀⊗H₀=ℤ。n=1：H₁⊗H₀⊕H₀⊗H₁=ℤ⊕ℤ。n=2：H₁⊗H₁=ℤ。其余 0。<br>
 生成元 a=[S¹×{pt}]（水平圈）与 b=[{pt}×S¹]（垂直圈）给出 H₁(T²)=ℤ⊕ℤ——环面上两个独立的洞方向。</p>
 </details>

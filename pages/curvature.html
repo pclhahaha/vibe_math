@@ -214,18 +214,18 @@
 <section><h3>前沿：Ricci流与几何化猜想的后续</h3><p>Perelman用Ricci流证明了几何化猜想。Bamler(2023)给出了Ricci流的弱紧致性理论——即使流退化了,极限仍有意义。仍开放:Ricci流在4维以上的一般奇点结构——手术在4D无法像3D那样分类奇点。</p></section>
 
 <section>
-<h3>工作题——计算 K、H 与 Gauss-Bonnet 应用</h3>
-<p><strong>题 1（显式计算 K、H）：</strong>对旋转面 z = f(u)，参数化 x(u,v) = (u cos v, u sin v, f(u))。求 E, F, G 与 L, M, N，推出</p>
+<h3>工作题——计算 K、H 与 Gauss-Bonnet 应用</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（显式计算 K、H）：</strong>对旋转面 z = f(u)，参数化 x(u,v) = (u cos v, u sin v, f(u))。求 E, F, G 与 L, M, N，推出</p>
 <div class="formula display" data-tex="K = \frac{f'f''}{u(1+f'^2)^2},\qquad H = \frac{f'' + f'(1+f'^2)/u}{2(1+f'^2)^{3/2}}"></div>
 <p>并验证：抛物面 z = ar² 在原点 K = 4a² &gt; 0；悬链面（x = (u cos v, u sin v, arcosh u)）是极小曲面 H = 0。</p>
-<p><strong>题 2（Gauss-Bonnet 应用）：</strong>设 M 为紧致无边界可定向曲面，且处处 K &gt; 0。证明 M 必同胚于球面，并给出 ∫_M K dA 的具体值。</p>
-<p><strong>题 3（测地三角的角盈）：</strong>球面上取三条大圆劣弧围成的测地三角，顶角 α, β, γ，面积 A。用局部 Gauss-Bonnet 证明 α + β + γ = π + A/R²。再由此推出球面测地三角内角和的上界。</p>
-<p><strong>题 4（K = 0 与可展性）：</strong>证明：若连通曲面 M ⊂ R³ 的高斯曲率恒为零且主曲率不全为零，则 M 可展（等距于平面区域）。提示：K = 0 ⟹ 存在曲率为零的方向（渐近方向/直母线），结合 K = 0 的直纹面必为可展。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（Gauss-Bonnet 应用）：</strong>设 M 为紧致无边界可定向曲面，且处处 K &gt; 0。证明 M 必同胚于球面，并给出 ∫_M K dA 的具体值。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（测地三角的角盈）：</strong>球面上取三条大圆劣弧围成的测地三角，顶角 α, β, γ，面积 A。用局部 Gauss-Bonnet 证明 α + β + γ = π + A/R²。再由此推出球面测地三角内角和的上界。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（K = 0 与可展性）：</strong>证明：若连通曲面 M ⊂ R³ 的高斯曲率恒为零且主曲率不全为零，则 M 可展（等距于平面区域）。提示：K = 0 ⟹ 存在曲率为零的方向（渐近方向/直母线），结合 K = 0 的直纹面必为可展。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1：</strong>x_u = (cos v, sin v, f')，x_v = (−u sin v, u cos v, 0)。E = ⟨x_u,x_u⟩ = 1 + f'²，F = 0，G = u²。x_uu = (0,0,f'')，x_uv = (−sin v, cos v, 0)，x_vv = (−u cos v, −u sin v, 0)。x_u×x_v = (−u f'cos v, −u f'sin v, u)，模 = u√(1+f'²)，n = (−f'cos v, −f'sin v, 1)/√(1+f'²)。于是 L = f''/√(1+f'²)，M = 0，N = u f'/√(1+f'²)。代入公式：K = (LN−M²)/(EG−F²) = [f''/√(1+f'²)·u f'/√(1+f'²)]/[u²(1+f'²)] = f'f''/[u(1+f'²)²] ✓。H = (EN−2FM+GL)/(2(EG−F²)) = [(1+f'²)·u f'/√(1+f'²) + u²f''/√(1+f'²)]/[2u²(1+f'²)] = [f'' + f'(1+f'²)/u]/[2(1+f'²)^{3/2}] ✓。验证 z = ar²（f = ar²，f' = 2ar，f'' = 2a）：K = (2ar·2a)/[r(1+4a²r²)²] = 4a²/(1+4a²r²)² ⟹ 原点 K = 4a² &gt; 0 ✓。悬链面 f = arcosh u：f' = 1/√(u²−1)，f'' = −u/(u²−1)^{3/2}；H 分子 = −u/(u²−1)^{3/2} + [1/√(u²−1)]·(1 + 1/(u²−1))/u = −u/(u²−1)^{3/2} + u/(u²−1)^{3/2} = 0 ⟹ H = 0，悬链面是极小曲面 ✓。</p>
-<p><strong>题 2：</strong>Gauss-Bonnet：2πχ(M) = ∫_M K dA &gt; 0（K &gt; 0，面积为正），故 χ(M) &gt; 0。紧致可定向曲面 χ = 2 − 2g ∈ {2, 0, −2, ...}，χ &gt; 0 ⟹ χ = 2 ⟹ g = 0 ⟹ M ≅ S²。且 ∫_M K dA = 2πχ = 4π。□（注意结论只给拓扑型，不给具体度量。）</p>
-<p><strong>题 3：</strong>对测地三角 T，局部 Gauss-Bonnet：∫_T K dA + ∫_∂T k_g ds + Σ(π − θᵢ) = 2π。边界是测地线 ⟹ k_g = 0，θ₁ = α, θ₂ = β, θ₃ = γ，故 ∫_T K dA + (3π − α − β − γ) = 2π ⟹ α + β + γ = π + ∫_T K dA。球面 K = 1/R² 常数，∫_T K dA = A/R² ⟹ <strong>α + β + γ = π + A/R²</strong>（球面测地三角角盈公式）。上界：球面面积 ≤ 4πR² ⟹ α + β + γ ≤ π + 4π = 5π（三角形可取到接近整球）。</p>
-<p><strong>题 4：</strong>K = 0 且主曲率不全为零：在某点 κ₁ = 0 ≠ κ₂。第二基本形式行列式为零 ⟹ 存在<strong>渐近方向</strong>（该方向法曲率 = 0，即 κ = 0 的方向，称为直母线）。沿直母线，测地曲率与法曲率均为 0 ⟹ 该方向曲线曲率向量为零，是一段直线。让直线沿曲面扫动得到<strong>直纹面</strong>；再由定理"K = 0 的直纹面必为可展"（沿母线的切平面不变，故可展平）⟹ M 可展。□（标准证明见 do Carmo《微分几何》，"直纹面 K = 0 ⟹ 可展"。）</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1：</strong>x_u = (cos v, sin v, f')，x_v = (−u sin v, u cos v, 0)。E = ⟨x_u,x_u⟩ = 1 + f'²，F = 0，G = u²。x_uu = (0,0,f'')，x_uv = (−sin v, cos v, 0)，x_vv = (−u cos v, −u sin v, 0)。x_u×x_v = (−u f'cos v, −u f'sin v, u)，模 = u√(1+f'²)，n = (−f'cos v, −f'sin v, 1)/√(1+f'²)。于是 L = f''/√(1+f'²)，M = 0，N = u f'/√(1+f'²)。代入公式：K = (LN−M²)/(EG−F²) = [f''/√(1+f'²)·u f'/√(1+f'²)]/[u²(1+f'²)] = f'f''/[u(1+f'²)²] ✓。H = (EN−2FM+GL)/(2(EG−F²)) = [(1+f'²)·u f'/√(1+f'²) + u²f''/√(1+f'²)]/[2u²(1+f'²)] = [f'' + f'(1+f'²)/u]/[2(1+f'²)^{3/2}] ✓。验证 z = ar²（f = ar²，f' = 2ar，f'' = 2a）：K = (2ar·2a)/[r(1+4a²r²)²] = 4a²/(1+4a²r²)² ⟹ 原点 K = 4a² &gt; 0 ✓。悬链面 f = arcosh u：f' = 1/√(u²−1)，f'' = −u/(u²−1)^{3/2}；H 分子 = −u/(u²−1)^{3/2} + [1/√(u²−1)]·(1 + 1/(u²−1))/u = −u/(u²−1)^{3/2} + u/(u²−1)^{3/2} = 0 ⟹ H = 0，悬链面是极小曲面 ✓。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2：</strong>Gauss-Bonnet：2πχ(M) = ∫_M K dA &gt; 0（K &gt; 0，面积为正），故 χ(M) &gt; 0。紧致可定向曲面 χ = 2 − 2g ∈ {2, 0, −2, ...}，χ &gt; 0 ⟹ χ = 2 ⟹ g = 0 ⟹ M ≅ S²。且 ∫_M K dA = 2πχ = 4π。□（注意结论只给拓扑型，不给具体度量。）</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3：</strong>对测地三角 T，局部 Gauss-Bonnet：∫_T K dA + ∫_∂T k_g ds + Σ(π − θᵢ) = 2π。边界是测地线 ⟹ k_g = 0，θ₁ = α, θ₂ = β, θ₃ = γ，故 ∫_T K dA + (3π − α − β − γ) = 2π ⟹ α + β + γ = π + ∫_T K dA。球面 K = 1/R² 常数，∫_T K dA = A/R² ⟹ <strong>α + β + γ = π + A/R²</strong>（球面测地三角角盈公式）。上界：球面面积 ≤ 4πR² ⟹ α + β + γ ≤ π + 4π = 5π（三角形可取到接近整球）。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4：</strong>K = 0 且主曲率不全为零：在某点 κ₁ = 0 ≠ κ₂。第二基本形式行列式为零 ⟹ 存在<strong>渐近方向</strong>（该方向法曲率 = 0，即 κ = 0 的方向，称为直母线）。沿直母线，测地曲率与法曲率均为 0 ⟹ 该方向曲线曲率向量为零，是一段直线。让直线沿曲面扫动得到<strong>直纹面</strong>；再由定理"K = 0 的直纹面必为可展"（沿母线的切平面不变，故可展平）⟹ M 可展。□（标准证明见 do Carmo《微分几何》，"直纹面 K = 0 ⟹ 可展"。）</p>
 </details>
 </section>
 

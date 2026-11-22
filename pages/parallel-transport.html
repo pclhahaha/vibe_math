@@ -203,19 +203,19 @@
 <section><h3>前沿：Aharonov-Bohm效应与拓扑量子场论</h3><p>AB效应证明联络A具有<strong>物理实在性</strong>——不仅是曲率F的辅助量。这启发了Chern-Simons理论(Schwarz 1978,Witten 1989)——纯拓扑作用量产生物理可观测量。Jones多项式=Chern-Simons的Wilson圈期望值。仍开放:CS理论在4D的推广(Donaldson理论)。</p></section>
 
 <section>
-<h3>工作题——球面上沿纬圈的平行移动</h3>
-<p><strong>题 1（直接 ODE 求解）：</strong>球面度规 ds² = R²(dθ² + sin²θ dφ²)。写出非零 Christoffel 符号；对纬圈 φ(t) = ωt（θ = θ₀ 常数）写出平行移动方程，解出向量 V(t)，并证明绕一整圈后向量相对初始方向旋转角 = 2π(1 − cosθ₀)（即等于球冠面积，K = 1/R²）。</p>
-<p><strong>题 2（两种理解）：</strong>用题 1 的解求：(a) 向量与经线单位切向 e_θ 的夹角随时间的变化率；(b) 解释为什么"沿赤道回到原点向量不变，而沿小纬圈有净旋转"。</p>
-<p><strong>题 3（Gauss-Bonnet 复核）：</strong>由"旋转角 = ∫_球冠 K dA"反推球冠面积 A = 2πR²(1 − cosθ₀)，并用直接积分 A = ∫₀^{θ₀}∫₀^{2π} R² sinθ dφ dθ 核对。</p>
-<p><strong>题 4（圆柱对照）：</strong>在圆柱 R²/2π 上沿水平圆 θ(t) = ωt（z 固定）平行移动向量 V = (V_θ, V_z)。求 V(t)，证明绕一圈后无旋转，并与题 1 对比说明"曲率为零 ⟹ 无 holonomy"。</p>
+<h3>工作题——球面上沿纬圈的平行移动</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（直接 ODE 求解）：</strong>球面度规 ds² = R²(dθ² + sin²θ dφ²)。写出非零 Christoffel 符号；对纬圈 φ(t) = ωt（θ = θ₀ 常数）写出平行移动方程，解出向量 V(t)，并证明绕一整圈后向量相对初始方向旋转角 = 2π(1 − cosθ₀)（即等于球冠面积，K = 1/R²）。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（两种理解）：</strong>用题 1 的解求：(a) 向量与经线单位切向 e_θ 的夹角随时间的变化率；(b) 解释为什么"沿赤道回到原点向量不变，而沿小纬圈有净旋转"。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（Gauss-Bonnet 复核）：</strong>由"旋转角 = ∫_球冠 K dA"反推球冠面积 A = 2πR²(1 − cosθ₀)，并用直接积分 A = ∫₀^{θ₀}∫₀^{2π} R² sinθ dφ dθ 核对。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 4（圆柱对照）：</strong>在圆柱 R²/2π 上沿水平圆 θ(t) = ωt（z 固定）平行移动向量 V = (V_θ, V_z)。求 V(t)，证明绕一圈后无旋转，并与题 1 对比说明"曲率为零 ⟹ 无 holonomy"。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1：</strong>非零 Christoffel：Γ^θ_{φφ} = −sinθcosθ，Γ^φ_{θφ} = Γ^φ_{φθ} = cotθ。沿纬圈 ẋ = (0, ω)（θ̇ = 0, φ̇ = ω），平行移动方程分量：<br>
+<p><span class="difficulty mid">进阶</span><strong>题 1：</strong>非零 Christoffel：Γ^θ_{φφ} = −sinθcosθ，Γ^φ_{θφ} = Γ^φ_{φθ} = cotθ。沿纬圈 ẋ = (0, ω)（θ̇ = 0, φ̇ = ω），平行移动方程分量：<br>
 θ 分量：dV^θ/dt − sinθ₀cosθ₀·ω·V^φ = 0 ⟹ dV^θ/dt = ω sinθ₀cosθ₀·V^φ；<br>
 φ 分量：dV^φ/dt + cotθ₀·ω·V^θ = 0 ⟹ dV^φ/dt = −ω cotθ₀·V^θ。<br>
 合并：d²V^θ/dt² = ω sinθ₀cosθ₀·(−ω cotθ₀ V^θ) = −ω²cos²θ₀·V^θ，故 V^θ(t) = A cos(ωt cosθ₀) + B sin(ωt cosθ₀)，V^φ = (dV^θ/dt)/(ω sinθ₀cosθ₀) = (−A sin(ωt cosθ₀) + B cos(ωt cosθ₀))/sinθ₀。初值 V(0) = (1, 0)：A = 1, B = 0 ⟹ V^θ(t) = cos(ωt cosθ₀)，V^φ(t) = −sin(ωt cosθ₀)/sinθ₀。物理向量 = V^θ e_θ + R sinθ₀·V^φ e_φ = (cos(ωt cosθ₀), −sin(ωt cosθ₀))。绕一圈 T = 2π/ω：向量相对初始方向旋转角 = 2πcosθ₀。由于旋转 mod 2π 意义下 2πcosθ₀ ≡ −(2π(1−cosθ₀))，即净旋转（按面积约定）为 <strong>2π(1 − cosθ₀)</strong> = K·(球冠面积) ✓。方向与环路取向相关（北半球取逆时针为正）。</p>
-<p><strong>题 2：</strong>(a) 向量与 e_θ 的夹角 = ωt cosθ₀（线性增长），即向量相对经线方向以角速度 ωcosθ₀ 旋转——每绕一圈相对经线转过 2πcosθ₀。(b) 赤道 θ₀ = π/2：cosθ₀ = 0 ⟹ 旋转角 0，向量恒为 (1, 0)（沿经线），回到起点完全不变 ✓；北极附近 θ₀ → 0：cosθ₀ → 1，向量相对经线每圈转过 2π——向量被"拖着"几乎随纬圈一起转动。这正是"纬度越高，旋转越明显"的几何直觉。</p>
-<p><strong>题 3：</strong>由题 1，旋转角 = 2π(1 − cosθ₀)；由公式旋转角 = ∫_球冠 K dA = (1/R²)·A，故 A = R²·2π(1 − cosθ₀) = 2πR²(1 − cosθ₀)。直接积分核对：A = ∫₀^{θ₀}∫₀^{2π} R² sinθ dφ dθ = 2πR²(1 − cosθ₀) ✓。两者自洽——"周游角 = K×面积"与球冠面积公式互相印证。</p>
-<p><strong>题 4：</strong>圆柱联络 Γ = 0，平行移动方程 dV/dt = 0 ⟹ V(t) = V(0) 恒为常数。绕一圈回到原处向量不变，旋转角 = 0。由公式旋转角 = K·A 且 K = 0，自然得 0。对比题 1：同一公式"旋转角 = K·A"在球面给非零、在圆柱给零——K 是唯一判据。这也解释了为何可展曲面（K = 0）上平行移动无 holonomy，而球面（K ≠ 0）上必有净旋转。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2：</strong>(a) 向量与 e_θ 的夹角 = ωt cosθ₀（线性增长），即向量相对经线方向以角速度 ωcosθ₀ 旋转——每绕一圈相对经线转过 2πcosθ₀。(b) 赤道 θ₀ = π/2：cosθ₀ = 0 ⟹ 旋转角 0，向量恒为 (1, 0)（沿经线），回到起点完全不变 ✓；北极附近 θ₀ → 0：cosθ₀ → 1，向量相对经线每圈转过 2π——向量被"拖着"几乎随纬圈一起转动。这正是"纬度越高，旋转越明显"的几何直觉。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3：</strong>由题 1，旋转角 = 2π(1 − cosθ₀)；由公式旋转角 = ∫_球冠 K dA = (1/R²)·A，故 A = R²·2π(1 − cosθ₀) = 2πR²(1 − cosθ₀)。直接积分核对：A = ∫₀^{θ₀}∫₀^{2π} R² sinθ dφ dθ = 2πR²(1 − cosθ₀) ✓。两者自洽——"周游角 = K×面积"与球冠面积公式互相印证。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4：</strong>圆柱联络 Γ = 0，平行移动方程 dV/dt = 0 ⟹ V(t) = V(0) 恒为常数。绕一圈回到原处向量不变，旋转角 = 0。由公式旋转角 = K·A 且 K = 0，自然得 0。对比题 1：同一公式"旋转角 = K·A"在球面给非零、在圆柱给零——K 是唯一判据。这也解释了为何可展曲面（K = 0）上平行移动无 holonomy，而球面（K ≠ 0）上必有净旋转。</p>
 </details>
 </section>
 

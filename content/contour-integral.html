@@ -265,24 +265,24 @@
 </section>
 
 <section>
-<h3>附七：工作题</h3>
-<p><strong>题 1</strong>：用留数定理计算实积分 I = ∫₋∞^∞ dx/(1+x²)。（上半平面半圆围道 + Jordan 引理。）</p>
-<p><strong>题 2</strong>：求 f(z) = 1/(z²+1)² 在 z = i（二阶极点）处的留数，并计算 ∮_{|z|=2} f(z) dz。</p>
+<h3>附七：工作题</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：用留数定理计算实积分 I = ∫₋∞^∞ dx/(1+x²)。（上半平面半圆围道 + Jordan 引理。）</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：求 f(z) = 1/(z²+1)² 在 z = i（二阶极点）处的留数，并计算 ∮_{|z|=2} f(z) dz。</p>
 <details><summary>显示解答</summary><p>
 <strong>题 1</strong>：取围道 Γ_R = [−R, R] + 上半圆弧 C_R。f(z) = 1/(z²+1) 在 Im z &gt; 0 内仅有极点 z = i（一阶），Res(f, i) = lim_{z→i} (z−i)/((z−i)(z+i)) = 1/(2i) = −i/2。留数定理：∮ f dz = 2πi·(−i/2) = π。圆弧估计（R &gt; 1）：|f| ≤ 1/(R²−1)，弧长 πR，故 |∫_{C_R} f dz| ≤ πR/(R²−1) → 0。令 R → ∞ 得 ∫₋∞^∞ dx/(1+x²) = π。∎</p>
-<p><strong>题 2</strong>：二阶极点留数公式：Res(f, i) = lim_{z→i} d/dz[(z−i)²·1/(z²+1)²] = lim_{z→i} d/dz[1/(z+i)²] = lim_{z→i} −2/(z+i)³ = −2/(2i)³ = −2/(−8i) = 1/(4i) = −i/4。圆 |z| = 2 内部含两个奇点 i 与 −i：Res(f, −i) = lim_{z→−i} −2/(z−i)³ = −2/(−2i)³ = −2/(8i) = −1/(4i) = i/4。两留数之和为 0 ⟹ ∮_{|z|=2} f dz = 2πi·0 = 0。（若只取上半平面计算实积分：∫₋∞^∞ dx/(x²+1)² = 2πi·Res(f, i) = 2πi·(−i/4) = π/2。）</p>
+<p><span class="difficulty hard">挑战</span><strong>题 2</strong>：二阶极点留数公式：Res(f, i) = lim_{z→i} d/dz[(z−i)²·1/(z²+1)²] = lim_{z→i} d/dz[1/(z+i)²] = lim_{z→i} −2/(z+i)³ = −2/(2i)³ = −2/(−8i) = 1/(4i) = −i/4。圆 |z| = 2 内部含两个奇点 i 与 −i：Res(f, −i) = lim_{z→−i} −2/(z−i)³ = −2/(−2i)³ = −2/(8i) = −1/(4i) = i/4。两留数之和为 0 ⟹ ∮_{|z|=2} f dz = 2πi·0 = 0。（若只取上半平面计算实积分：∫₋∞^∞ dx/(x²+1)² = 2πi·Res(f, i) = 2πi·(−i/4) = π/2。）</p>
 </p></details>
 </section>
 
 <section>
-<h3>附八：工作题——∫ sin x/x 与有理函数积分</h3>
-<p><strong>题 1</strong>：用留数方法计算 I = ∫₋∞^∞ sin x/x dx。给出完整围道构造（含绕 z = 0 的小圆弧处理）与每一步的依据。</p>
-<p><strong>题 2</strong>：计算 J = ∫₋∞^∞ dx/((x²+a²)(x²+b²))，其中 a, b &gt; 0 且 a ≠ b。</p>
-<p><strong>题 3</strong>：用锁孔（keyhole）围道证明 ∫₀^∞ x^{s−1}/(1+x) dx = π/sin(πs)，0 &lt; s &lt; 1（留数定理 + 割线）。</p>
+<h3>附八：工作题——∫ sin x/x 与有理函数积分</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：用留数方法计算 I = ∫₋∞^∞ sin x/x dx。给出完整围道构造（含绕 z = 0 的小圆弧处理）与每一步的依据。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：计算 J = ∫₋∞^∞ dx/((x²+a²)(x²+b²))，其中 a, b &gt; 0 且 a ≠ b。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：用锁孔（keyhole）围道证明 ∫₀^∞ x^{s−1}/(1+x) dx = π/sin(πs)，0 &lt; s &lt; 1（留数定理 + 割线）。</p>
 <details><summary>显示解答</summary><p>
 <strong>题 1</strong>：取 f(z) = e^{iz}/z。围道 Γ_{R,ε} = [−R, −ε] ∪ [ε, R]（实轴）+ 小半圆 C_ε（上半平面绕 0，顺时针）+ 大半圆 C_R（上半平面）。① 上半平面内 f 全纯（0 被绕开）⟹ ∮ = 0。② 小半圆：f = e^{iz}/z = 1/z + O(1)，C_ε 绕 0 半圈顺时针，∫_{C_ε} dz/z = −πi ⟹ ∫_{C_ε} f dz → −πi·Res(f, 0) = −πi（O(1) 项积分 → 0）。③ 大半圆：Jordan 引理（a = 1，|f| → 0）⟹ 贡献 → 0。④ 总方程：0 = P.V.∫ e^{ix}/x dx − πi ⟹ P.V.∫ e^{ix}/x dx = πi。取虚部：P.V.∫ sin x/x dx = π；因 sin x/x 在 0 可去，P.V. = 普通积分 ⟹ I = π。∎</p>
-<p><strong>题 2</strong>：上半平面极点为 ia, ib（一阶）。Res(f, ia) = 1/((2ia)(ia−ib)(ia+ib)) = 1/(2ia(b²−a²))；Res(f, ib) = 1/(2ib(a²−b²))。留数定理（上半平面半圆 + Jordan 引理，|f|·R → 0）：J = 2πi[Res(ia) + Res(ib)] = 2πi·[1/(2i(b²−a²))·(1/a − 1/b)] = π/(ab(a+b))。∎</p>
-<p><strong>题 3</strong>：取 f(z) = z^{s−1}/(1+z)，分支割线沿 [0, ∞)，arg z ∈ (0, 2π)。锁孔围道：大小圆弧 + 割线上、下边。① 大圆弧 |f| ≤ R^{s−1}/(R−1) → 0（s &lt; 1）；小圆弧 ~ ε^{s−1}·ε → 0（s &gt; 0）。② 上下边：上边（arg 0）贡献 ∫_ε^R t^{s−1}/(1+t) dt；下边（arg 2π）从 R 到 ε 贡献 −e^{i2π(s−1)}∫_ε^R t^{s−1}/(1+t) dt。③ 内部唯一极点 z = e^{iπ} = −1，Res(f, −1) = e^{iπ(s−1)}。④ 留数定理（ε→0, R→∞）：(1 − e^{i2π(s−1)})·I = 2πi·e^{iπ(s−1)}。因 e^{i2π(s−1)} = e^{i2πs}，左因子 = −2i·e^{iπs}·sin(πs)，右端 = −2πi·e^{iπs}，解得 I = π/sin(πs)。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：上半平面极点为 ia, ib（一阶）。Res(f, ia) = 1/((2ia)(ia−ib)(ia+ib)) = 1/(2ia(b²−a²))；Res(f, ib) = 1/(2ib(a²−b²))。留数定理（上半平面半圆 + Jordan 引理，|f|·R → 0）：J = 2πi[Res(ia) + Res(ib)] = 2πi·[1/(2i(b²−a²))·(1/a − 1/b)] = π/(ab(a+b))。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：取 f(z) = z^{s−1}/(1+z)，分支割线沿 [0, ∞)，arg z ∈ (0, 2π)。锁孔围道：大小圆弧 + 割线上、下边。① 大圆弧 |f| ≤ R^{s−1}/(R−1) → 0（s &lt; 1）；小圆弧 ~ ε^{s−1}·ε → 0（s &gt; 0）。② 上下边：上边（arg 0）贡献 ∫_ε^R t^{s−1}/(1+t) dt；下边（arg 2π）从 R 到 ε 贡献 −e^{i2π(s−1)}∫_ε^R t^{s−1}/(1+t) dt。③ 内部唯一极点 z = e^{iπ} = −1，Res(f, −1) = e^{iπ(s−1)}。④ 留数定理（ε→0, R→∞）：(1 − e^{i2π(s−1)})·I = 2πi·e^{iπ(s−1)}。因 e^{i2π(s−1)} = e^{i2πs}，左因子 = −2i·e^{iπs}·sin(πs)，右端 = −2πi·e^{iπs}，解得 I = π/sin(πs)。∎</p>
 </p></details>
 </section>
 

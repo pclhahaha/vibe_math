@@ -179,14 +179,14 @@
 <p><strong>为什么这值得一枚 Fields 奖？</strong> 模空间 M_g 的体积不是"为了算而算"：它一端连着双曲几何（每个亏格 g 曲面都有双曲度量），一端连着辛几何（Weil-Petersson 形式给出自然的体积测度），一端还通往弦论（Witten 猜想的生成函数满足 KdV 方程）。Mirzakhani 的递推公式（用双曲几何中的"活动曲线"切割曲面）第一次让这些体积可以被系统计算——同一个数，三种截然不同的学科给出了相互印证的算法。</p></section>
 
 <section>
-<h3>工作题：亏格计算与 Riemann-Roch 应用</h3>
-<p><strong>题 1</strong>：曲面上由 y² = x⁶ − 1 定义的紧黎曼面（超椭圆曲线）。用 Riemann-Hurwitz 公式计算其亏格。<strong>提示：</strong>投影 (x,y) ↦ x 是次数 2 的二重覆叠；分歧点恰是 x⁶−1=0 的 6 个根（各 e=2）；无穷远点检查 w=1/x 是否分歧；套公式 2g−2 = 2(−2) + 6。</p>
-<p><strong>题 2</strong>：设 X 为亏格 3 的紧黎曼面，D 为 deg D = 5 的除子。用 Riemann-Roch 定理证明存在非常值亚纯函数 f 使 (f) + D ≥ 0（即 ℓ(D) ≥ 2），并解释"为什么亏格越大越需要大的 deg D"。<strong>提示：</strong>ℓ(D) = deg D + 1 − g + ℓ(K−D) ≥ deg D + 1 − g = 3；门槛 deg D ≥ g+1 才保证 ℓ(D) ≥ 2。</p>
-<p><strong>题 3</strong>：三叶形覆叠 X → ℙ¹，次数 d=3，在 4 个点上各有指数 2 的分歧（且无其他分歧）。求 g(X)。<strong>提示：</strong>Σ(e_p−1)=4，代入 2g−2 = 3(−2)+4。</p>
+<h3>工作题：亏格计算与 Riemann-Roch 应用</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：曲面上由 y² = x⁶ − 1 定义的紧黎曼面（超椭圆曲线）。用 Riemann-Hurwitz 公式计算其亏格。<strong>提示：</strong>投影 (x,y) ↦ x 是次数 2 的二重覆叠；分歧点恰是 x⁶−1=0 的 6 个根（各 e=2）；无穷远点检查 w=1/x 是否分歧；套公式 2g−2 = 2(−2) + 6。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：设 X 为亏格 3 的紧黎曼面，D 为 deg D = 5 的除子。用 Riemann-Roch 定理证明存在非常值亚纯函数 f 使 (f) + D ≥ 0（即 ℓ(D) ≥ 2），并解释"为什么亏格越大越需要大的 deg D"。<strong>提示：</strong>ℓ(D) = deg D + 1 − g + ℓ(K−D) ≥ deg D + 1 − g = 3；门槛 deg D ≥ g+1 才保证 ℓ(D) ≥ 2。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：三叶形覆叠 X → ℙ¹，次数 d=3，在 4 个点上各有指数 2 的分歧（且无其他分歧）。求 g(X)。<strong>提示：</strong>Σ(e_p−1)=4，代入 2g−2 = 3(−2)+4。</p>
 <details><summary>显示解答</summary>
-<p><strong>题 1</strong>：f: X → ℙ¹，(x,y) ↦ x 是次数 d=2 的二重覆叠。分歧点：x⁶−1=0 的 6 个根（各 e=2）；x=∞ 处换坐标 w=1/x 得 (y/x³)²=1 无分歧。于是 Σ(e_p−1)=6·1=6。Riemann-Hurwitz：2g−2 = 2·(−2)+6 = 2 ⟹ g=2。∎</p>
-<p><strong>题 2</strong>：Riemann-Roch：ℓ(D) − ℓ(K−D) = deg D + 1 − g = 5+1−3 = 3，而 ℓ(K−D) ≥ 0，故 ℓ(D) = 3 + ℓ(K−D) ≥ 3 ≥ 2。存在非平凡的 f（否则 ℓ(D)=1）使得 (f) ≥ −D。几何直觉：D 携带 deg D 个自由度，每个洞消耗一个约束，剩余 ≥ 2 才产生非常值函数——"deg D + 1 − g ≥ 2"。∎</p>
-<p><strong>题 3</strong>：4 个点各 e=2，Σ(e_p−1)=4。2g−2 = 3·(−2)+4 = −2 ⟹ g=0 ⟹ X ≅ ℙ¹。反直觉结论：<strong>分歧次数过小不足以提高亏格</strong>。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 1</strong>：f: X → ℙ¹，(x,y) ↦ x 是次数 d=2 的二重覆叠。分歧点：x⁶−1=0 的 6 个根（各 e=2）；x=∞ 处换坐标 w=1/x 得 (y/x³)²=1 无分歧。于是 Σ(e_p−1)=6·1=6。Riemann-Hurwitz：2g−2 = 2·(−2)+6 = 2 ⟹ g=2。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：Riemann-Roch：ℓ(D) − ℓ(K−D) = deg D + 1 − g = 5+1−3 = 3，而 ℓ(K−D) ≥ 0，故 ℓ(D) = 3 + ℓ(K−D) ≥ 3 ≥ 2。存在非平凡的 f（否则 ℓ(D)=1）使得 (f) ≥ −D。几何直觉：D 携带 deg D 个自由度，每个洞消耗一个约束，剩余 ≥ 2 才产生非常值函数——"deg D + 1 − g ≥ 2"。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 3</strong>：4 个点各 e=2，Σ(e_p−1)=4。2g−2 = 3·(−2)+4 = −2 ⟹ g=0 ⟹ X ≅ ℙ¹。反直觉结论：<strong>分歧次数过小不足以提高亏格</strong>。∎</p>
 </details>
 </section>
 
