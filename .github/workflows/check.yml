@@ -19,7 +19,15 @@ jobs:
       - run: npm ci
       - run: npm run check
       - name: Ensure generated outputs are committed & fresh
+        env:
+          # Must match deploy.yml, otherwise the regenerated sitemap uses a
+          # different origin/base and the diff check fails forever.
+          VITE_BASE: ${{ vars.VITE_BASE || format('/{0}/', github.event.repository.name) }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN || format('https://{0}.github.io', github.repository_owner) }}
+          # Pin lastmod to the commit date so mtime differences on CI
+          # checkouts don't make sitemap.xml appear "changed".
+          SITEMAP_LASTMOD: ${{ vars.SITEMAP_LASTMOD }}
         run: |
           npm run gen
           git diff --exit-code -- pages public curriculum.json content learn.html quals.html README.md index.html src/sketches scripts || \
-            (echo "::error:: generated outputs changed — run npm run gen and commit"; exit 1)
+            (echo "::error:: generated outputs changed — run npm run gen with VITE_BASE/SITE_ORIGIN set, then commit"; exit 1)

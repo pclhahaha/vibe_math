@@ -11,6 +11,7 @@
 //
 // Output goes to public/ so `vite build` copies it into dist/.
 import { readdirSync, statSync, writeFileSync, mkdirSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { resolve, join } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
@@ -37,12 +38,26 @@ if (!base.endsWith('/')) base += '/';
 // Full URL prefix for the site root, e.g. https://host/vibe_math/
 const rootUrl = origin + (base === '/' ? '/' : base);
 
-function isoDate(p) {
+// lastmod must be reproducible: file mtimes change on every CI checkout,
+// which would make the generated sitemap differ from the committed one and
+// fail the "generated outputs are fresh" QA check. Use the date of the last
+// commit that touched curriculum.json instead — it only moves when lessons
+// actually change.
+function resolveLastmod() {
+  if (process.env.SITEMAP_LASTMOD) return process.env.SITEMAP_LASTMOD;
   try {
-    return statSync(p).mtime.toISOString().slice(0, 10);
-  } catch {
-    return new Date().toISOString().slice(0, 10);
-  }
+    const d = execSync('git log -1 --format=%cs -- curriculum.json', {
+      cwd: root, encoding: 'utf8',
+    }).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) return d;
+  } catch { /* git unavailable */ }
+  return '2026-11-22';
+}
+
+const LASTMOD = resolveLastmod();
+
+function isoDate(_p) {
+  return LASTMOD;
 }
 
 const urls = [];
