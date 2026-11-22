@@ -1,8 +1,10 @@
 // P vs NP — SAT: verify one row vs brute-force scan 2^n rows
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -112,6 +114,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(580, p.windowWidth - 40), 560).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -237,8 +240,8 @@ const sketch = (p) => {
     p.text('暴力搜索（求解需面对）', px, by - 16);
     p.fill('#c9d1d9');
     p.textSize(11.5);
-    p.text(scanMsg || `最坏情形：查满 2^${n} = ${rows} 行。`, px, by);
-    p.text('本公式满足赋值：' + satRows.length + ' / ' + rows, px, by + 20);
+    // 搜索进度与满足赋值数移到画布上方的信息条
+    info.set(`${scanMsg || `最坏情形：查满 2^${n} = ${rows} 行。`}    本公式满足赋值：${satRows.length} / ${rows}`);
 
     // scaling lesson
     const sy = by + 86;

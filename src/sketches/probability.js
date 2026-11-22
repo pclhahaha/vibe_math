@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -55,6 +57,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(500, 420).parent('p5canvas');
+    info = sketchInfo();
     regenerate();
 
     const col = document.querySelector('.sketch-col');
@@ -171,16 +174,14 @@ const sketch = (p) => {
 
     p.textAlign(p.LEFT, p.TOP); p.textSize(13);
     p.fill('#8b949e');
-    p.text('Histogram of (Sₙ − nμ)/(σ√n)   —   R = ' + R + ' replicas, n = ' + n, plotX0, baseY + 22);
-    p.fill('#c9d1d9');
-    p.text('empirical mean = ' + sMean.toFixed(4) + '   (theoretical 0)', plotX0, baseY + 40);
-    p.text('empirical std  = ' + sStd.toFixed(4) + '   (theoretical 1)', plotX0, baseY + 58);
-    p.fill('#8b949e');
-    p.text('Sₙ: empirical mean ' + (sMean * sigma * sqrtn + n * mu).toFixed(2) +
-      ' ≈ nμ = ' + (n * mu).toFixed(2) + '   |  std ' + (sStd * sigma * sqrtn).toFixed(2) +
-      ' ≈ σ√n = ' + (sigma * sqrtn).toFixed(2), plotX0, baseY + 76);
-    p.fill('#f78166');
-    p.text('outside [−4,4]: ' + (100 * outside / R).toFixed(1) + '%  (as n grows, histogram → N(0,1))', plotX0, baseY + 94);
+    // 标题行与统计读数都已合并进信息条
+    // 统计读数移到画布上方的信息条
+    info.set(
+      `R = ${R} 次重复，n = ${n}    经验均值 ${sMean.toFixed(4)}（理论 0）    经验标准差 ${sStd.toFixed(4)}（理论 1）    ` +
+      `Sₙ 均值 ${(sMean * sigma * sqrtn + n * mu).toFixed(2)} ≈ nμ = ${(n * mu).toFixed(2)}    ` +
+      `std ${(sStd * sigma * sqrtn).toFixed(2)} ≈ σ√n = ${(sigma * sqrtn).toFixed(2)}    ` +
+      `落在 [−4,4] 外占 ${(100 * outside / R).toFixed(1)}%`
+    );
   };
 };
 new p5(sketch);

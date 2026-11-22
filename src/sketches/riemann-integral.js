@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -26,6 +28,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(540, 460).parent('p5canvas');
+    info = sketchInfo();
 
     // Slider for partition count
     const sl = document.createElement('input');
@@ -214,18 +217,13 @@ const sketch = (p) => {
     p.fill('#c9d1d9');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
-    p.text('f(x) = ' + funcs[funcIdx].name + '    [' + lowerX.toFixed(1) + ', ' + upperX.toFixed(1) + ']', 0, -18);
 
-    p.fill('#58a6ff');
-    p.textSize(11);
-    p.text('Lower sum L(f,n) = ' + actualLower.toFixed(3) + '   (blue rects)', 0, h + 15);
-
-    p.fill('#f78166');
-    p.text('Upper sum U(f,n) = ' + actualUpper.toFixed(3) + '   (orange rects)', 0, h + 32);
-
-    p.fill('#8b949e');
-    p.textSize(11);
-    p.text('Gap U-L = ' + (actualUpper - actualLower).toFixed(3) + '    n=' + n + '    → 0 as n→∞', 0, h + 49);
+    // 求和与区间读数移到画布上方的信息条
+    info.set(
+      `f(x) = ${funcs[funcIdx].name}    [${lowerX.toFixed(1)}, ${upperX.toFixed(1)}]，n = ${n}    ` +
+      `下和 L = ${actualLower.toFixed(3)}（蓝矩形）    上和 U = ${actualUpper.toFixed(3)}（橙矩形）    ` +
+      `间隙 U−L = ${(actualUpper - actualLower).toFixed(3)} → 0（n→∞）`
+    );
 
     // Convergence indicator
     const gap = actualUpper - actualLower;

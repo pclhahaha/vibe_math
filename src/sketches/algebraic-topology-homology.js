@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -23,6 +25,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(520, 480).parent('p5canvas');
+    info = sketchInfo();
 
     // Initialize with a triangle
     const cx = 200, cy = 180, r = 80;
@@ -345,11 +348,10 @@ const s = (p) => {
     const H1 = Math.max(0, z1 - b1);
     const H2 = Math.max(0, z2);
 
-    p.fill('#c9d1d9');
-    p.textSize(12);
-    p.text('H₀ = ' + H0 + ' (components)', chainX, 280);
-    p.text('H₁ = ' + (d1Rank > 0 ? H1 : '?') + ' (cycles)', chainX, 300);
-    p.text('H₂ = ' + (d2Rank > 0 ? H2 : '0') + ' (voids)', chainX, 320);
+    // 贝蒂数读数移到画布上方的信息条
+    info.set(
+      `H₀ = ${H0}（连通分量）    H₁ = ${d1Rank > 0 ? H1 : '?'}（环）    H₂ = ${d2Rank > 0 ? H2 : '0'}（空洞）`
+    );
 
     p.fill('#8b949e');
     p.textSize(10);

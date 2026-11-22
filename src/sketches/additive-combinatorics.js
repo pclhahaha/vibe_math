@@ -1,8 +1,10 @@
 // Additive Combinatorics — A + A size, energy, 3-AP detection on a clickable set
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -45,6 +47,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(620, p.windowWidth - 40), 520).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -142,21 +145,11 @@ const sketch = (p) => {
     const E = reps.reduce((a, v) => a + v * v, 0);
     const ap3 = has3AP();
     const statsY = yS + 150;
-    p.textAlign(p.LEFT, p.TOP);
-    p.fill('#c9d1d9');
-    p.textSize(14);
-    p.text(`|A| = ${k}`, x0, statsY);
-    p.text(`|A+A| = ${distinct}`, x0 + 130, statsY);
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text(`（最小 2|A|−1 = ${Math.max(0, 2 * k - 1)}，最大 k(k+1)/2 = ${Math.min(2 * N, (k * (k + 1)) / 2)}）`, x0, statsY + 24);
-
-    p.fill('#c9d1d9');
-    p.textSize(14);
-    p.text(`加性能量 E = ${E}`, x0, statsY + 56);
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.text(`E/|A|³ = ${k ? (E / Math.pow(k, 3)).toFixed(3) : '—'}（等差 ≈ 4/3≈1.333，随机 ≈ 1/|A|→0）`, x0, statsY + 80);
+    // 集合统计读数移到画布上方的信息条
+    info.set(
+      `|A| = ${k}    |A+A| = ${distinct}（最小 2|A|−1 = ${Math.max(0, 2 * k - 1)}，最大 k(k+1)/2 = ${Math.min(2 * N, (k * (k + 1)) / 2)}）    ` +
+      `加性能量 E = ${E}    E/|A|³ = ${k ? (E / Math.pow(k, 3)).toFixed(3) : '—'}（等差 ≈ 1.333，随机 → 0）`
+    );
 
     const apCol = ap3 ? '#f85149' : '#3fb950';
     p.fill(apCol);

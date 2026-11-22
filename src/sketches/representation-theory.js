@@ -1,8 +1,10 @@
 // Representation Theory — S3 acting on the triangle: matrices, traces, character table
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -76,6 +78,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(Math.min(560, p.windowWidth - 40), 520).parent('p5canvas');
+    info = sketchInfo();
 
     const ctrl = document.createElement('div');
     ctrl.style.cssText = 'display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin:6px 0';
@@ -171,7 +174,6 @@ const sketch = (p) => {
     p.fill('#8b949e');
     p.textSize(12);
     p.textAlign(p.LEFT, p.TOP);
-    p.text('元素 g = ' + sel.label, mx0, my0 - 22);
     p.text('标准表示 ρ₂(g)（2×2）', mx0, my0 + 82);
 
     const cell = 34;
@@ -199,8 +201,8 @@ const sketch = (p) => {
     p.text('(1 2 3) → (' + sel.perm.map((x) => x + 1).join(' ') + ')', mx0, my0 + 2 * cell + 48);
 
     // class
-    p.fill('#8b949e');
-    p.text('共轭类：' + CLASS_NAMES[sel.cls] + '（大小 ' + CLASS_SIZE[sel.cls] + '）', mx0, my0 + 2 * cell + 74);
+    // 元素与共轭类读数移到画布上方的信息条
+    info.set(`元素 g = ${sel.label}    共轭类 ${CLASS_NAMES[sel.cls]}（大小 ${CLASS_SIZE[sel.cls]}）`);
 
     // trace (character)
     p.fill('#8b949e');

@@ -1,7 +1,9 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -21,6 +23,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(520, 500).parent('p5canvas');
+    info = sketchInfo();
 
     const sl = document.createElement('input');
     sl.type = 'range';
@@ -264,13 +267,11 @@ const s = (p) => {
     }
     p.pop();
 
-    // Solvability status
-    p.fill('#8b949e');
-    p.textSize(12);
-    p.textAlign(p.LEFT, p.TOP);
+    // Solvability status 移到画布上方的信息条
     const solvable = n <= 4;
-    p.fill(solvable ? '#7ee787' : '#f78166');
-    p.text('S' + n + ' is ' + (solvable ? 'solvable ✓ radicals exist' : 'NOT solvable ✗ no radical formula'), 10, 475);
+    info.set(
+      `Galois 群 C${n - 1}    S${n} ${solvable ? '可解 ✓ 存在根式解' : '不可解 ✗ 无根式公式'}`
+    );
   };
 };
 

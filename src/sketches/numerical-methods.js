@@ -1,6 +1,8 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const sketch = (p) => {
   let __tx = -1e5, __ty = -1e5;
+  let info;
   p.__touch = false;
   const __sync = () => { if (p.touches && p.touches[0]) { __tx = p.touches[0].x; __ty = p.touches[0].y; } p.mouseX = __tx; p.mouseY = __ty; };
   p.touchStarted = () => { p.__touch = true; __sync(); if (typeof p.mousePressed === 'function') p.mousePressed(); return false; };
@@ -87,6 +89,7 @@ const sketch = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(500, 420).parent('p5canvas');
+    info = sketchInfo();
     recompute();
 
     const col = document.querySelector('.sketch-col');
@@ -229,19 +232,22 @@ const sketch = (p) => {
     }
     const slope = (cnt * sxy - sx * sy) / (cnt * sxx - sx * sx);
     p.noStroke(); p.fill('#c9d1d9'); p.textSize(12);
-    p.text('observed order ≈ ' + slope.toFixed(2), gx + 4, gy + gh - 24);
+    // 收敛阶与误差读数移到画布上方的信息条
 
     const tx = 320, ty = 285;
     p.textAlign(p.LEFT, p.TOP); p.textSize(12);
     p.fill('#8b949e');
     p.text('accumulated error = max |x_exact − x_num|', tx, ty);
-    p.fill('#f78166');
-    p.text('max error = ' + hist.maxErr.toExponential(2), tx, ty + 20);
-    p.fill(colr);
-    p.text('at t = ' + T.toFixed(1) + ': |exact−num| = ' + hist.es[hist.es.length - 1].toExponential(2), tx, ty + 40);
     p.fill('#8b949e');
-    p.text('Euler O(h) · Midpoint O(h²) · RK4 O(h⁴)', tx, ty + 62);
-    p.text('coarser h → larger accumulated error', tx, ty + 80);
+    p.text('Euler O(h) · Midpoint O(h²) · RK4 O(h⁴)', tx, ty + 22);
+    p.text('coarser h → larger accumulated error', tx, ty + 40);
+
+    // 误差读数移到画布上方的信息条
+    info.set(
+      `t ∈ [0, ${T}]    h = ${h.toFixed(3)}    steps = ${hist.ts.length}    ` +
+      `观测收敛阶 ≈ ${slope.toFixed(2)}    最大误差 = ${hist.maxErr.toExponential(2)}    ` +
+      `t = ${T.toFixed(1)} 处 |精确−数值| = ${hist.es[hist.es.length - 1].toExponential(2)}`
+    );
   };
 };
 new p5(sketch);
