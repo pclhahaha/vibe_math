@@ -1,0 +1,1246 @@
+[
+  {
+    "rung": 0,
+    "count": 2,
+    "lessons": [
+      {
+        "id": "fourier-series",
+        "title": "傅里叶级数",
+        "emoji": "🎵",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "set-theory",
+        "title": "集合论",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★"
+      }
+    ],
+    "need_ids": [],
+    "need_titles": [],
+    "unlocks_count": 21
+  },
+  {
+    "rung": 1,
+    "count": 6,
+    "lessons": [
+      {
+        "id": "epsilon-delta",
+        "title": "ε-δ 语言",
+        "emoji": "🔍",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "turing-machine",
+        "title": "图灵机",
+        "emoji": "📝",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "abstract-algebra",
+        "title": "抽象代数",
+        "emoji": "🧮",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "sieve",
+        "title": "素数筛",
+        "emoji": "🔢",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "linear-transform",
+        "title": "线性变换",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "combinatorics",
+        "title": "组合数学",
+        "emoji": "🎲",
+        "track": "math",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "set-theory"
+    ],
+    "need_titles": [
+      "集合论"
+    ],
+    "unlocks_count": 35
+  },
+  {
+    "rung": 2,
+    "count": 13,
+    "lessons": [
+      {
+        "id": "godel",
+        "title": "Gödel 不完备",
+        "emoji": "⚡",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "y combinator",
+        "title": "Y Combinator",
+        "emoji": "λ",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "commutative-algebra",
+        "title": "交换代数",
+        "emoji": "💍",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "category-theory-adjoint",
+        "title": "伴随函子",
+        "emoji": "🔀",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "convex-geometry",
+        "title": "凸几何",
+        "emoji": "⬡",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "graph-theory",
+        "title": "图论与网络",
+        "emoji": "🕸️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "real-analysis",
+        "title": "实分析",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "cryptography",
+        "title": "密码学：RSA 与公钥",
+        "emoji": "🔐",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "derivative",
+        "title": "导数与切线",
+        "emoji": "📈",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "universal-algebra",
+        "title": "泛代数",
+        "emoji": "🧱",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "eigenvectors",
+        "title": "特征值与特征向量",
+        "emoji": "🎯",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "group-action",
+        "title": "群作用",
+        "emoji": "🔺",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "determinant",
+        "title": "行列式",
+        "emoji": "📏",
+        "track": "math",
+        "tier": "★"
+      }
+    ],
+    "need_ids": [
+      "abstract-algebra",
+      "combinatorics",
+      "epsilon-delta",
+      "linear-transform",
+      "set-theory",
+      "sieve",
+      "turing-machine"
+    ],
+    "need_titles": [
+      "抽象代数",
+      "组合数学",
+      "ε-δ 语言",
+      "线性变换",
+      "集合论",
+      "素数筛",
+      "图灵机"
+    ],
+    "unlocks_count": 38
+  },
+  {
+    "rung": 3,
+    "count": 18,
+    "lessons": [
+      {
+        "id": "hilbert-problems",
+        "title": "Hilbert 23个问题",
+        "emoji": "📋",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "p-vs-np",
+        "title": "P vs NP 与 NP 完备性",
+        "emoji": "⏳",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "diophantine-approximation",
+        "title": "丢番图逼近与连分数",
+        "emoji": "🐚",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "galois-theory",
+        "title": "伽罗瓦理论",
+        "emoji": "🔗",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "geometric-group-theory",
+        "title": "几何群论",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "additive-combinatorics",
+        "title": "加性组合学",
+        "emoji": "➕",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "fundamental-group",
+        "title": "基本群",
+        "emoji": "🕳️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "complex-plane",
+        "title": "复平面与全纯函数",
+        "emoji": "🔄",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "svd",
+        "title": "奇异值分解 SVD",
+        "emoji": "🔀",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "lie-algebra",
+        "title": "李代数",
+        "emoji": "🔄",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "gradient",
+        "title": "梯度与方向导数",
+        "emoji": "🧭",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "geodesic",
+        "title": "测地线",
+        "emoji": "🌐",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "measure-theory",
+        "title": "测度论",
+        "emoji": "📏",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "representation-theory",
+        "title": "群表示论",
+        "emoji": "🎭",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "proof-theory",
+        "title": "证明论",
+        "emoji": "📝",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "spectral-theorem",
+        "title": "谱定理",
+        "emoji": "🌈",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "higher-category-theory",
+        "title": "高阶范畴论",
+        "emoji": "⬆️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "riemann-integral",
+        "title": "黎曼积分",
+        "emoji": "📊",
+        "track": "math",
+        "tier": "★"
+      }
+    ],
+    "need_ids": [
+      "abstract-algebra",
+      "category-theory-adjoint",
+      "combinatorics",
+      "derivative",
+      "eigenvectors",
+      "epsilon-delta",
+      "godel",
+      "graph-theory",
+      "group-action",
+      "linear-transform",
+      "real-analysis",
+      "set-theory",
+      "sieve",
+      "turing-machine"
+    ],
+    "need_titles": [
+      "抽象代数",
+      "伴随函子",
+      "组合数学",
+      "导数与切线",
+      "特征值与特征向量",
+      "ε-δ 语言",
+      "Gödel 不完备",
+      "图论与网络",
+      "群作用",
+      "线性变换",
+      "实分析",
+      "集合论",
+      "素数筛",
+      "图灵机"
+    ],
+    "unlocks_count": 44
+  },
+  {
+    "rung": 4,
+    "count": 21,
+    "lessons": [
+      {
+        "id": "pde",
+        "title": "偏微分方程：热与波",
+        "emoji": "🌡️",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "fourier-transform",
+        "title": "傅里叶变换与卷积",
+        "emoji": "🎚️",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "numerical-methods",
+        "title": "数值计算方法",
+        "emoji": "💻",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "probability",
+        "title": "概率论基础",
+        "emoji": "🎲",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "kakeya",
+        "title": "Kakeya猜想",
+        "emoji": "🪡",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "differential-topology-morse",
+        "title": "Morse理论",
+        "emoji": "⛰️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "smooth-manifolds",
+        "title": "光滑流形",
+        "emoji": "🗺️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "fractal",
+        "title": "分形",
+        "emoji": "❄️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "hyperbolic-geometry",
+        "title": "双曲几何与庞加莱圆盘",
+        "emoji": "🥏",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "variational-calculus",
+        "title": "变分法",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "algebraic-topology-homology",
+        "title": "同调论",
+        "emoji": "🕳️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "contour-integral",
+        "title": "围道积分与留数",
+        "emoji": "⭕",
+        "track": "math",
+        "tier": "★"
+      },
+      {
+        "id": "several-complex-variables",
+        "title": "多复变",
+        "emoji": "🪞",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "curvature",
+        "title": "曲率",
+        "emoji": "📐",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "model-theory",
+        "title": "模型论",
+        "emoji": "🧬",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "modular-forms",
+        "title": "模形式",
+        "emoji": "🎵",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "functional-analysis",
+        "title": "泛函分析",
+        "emoji": "📊",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "lie-group-representations",
+        "title": "紧李群表示与 Peter–Weyl",
+        "emoji": "🎻",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "knot-invariant",
+        "title": "纽结不变量",
+        "emoji": "🪢",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "zeta",
+        "title": "黎曼 ζ 函数",
+        "emoji": "〰️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "bloch-sphere",
+        "title": "Bloch 球",
+        "emoji": "🔮",
+        "track": "phys",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "complex-plane",
+      "derivative",
+      "fourier-series",
+      "fundamental-group",
+      "geodesic",
+      "godel",
+      "gradient",
+      "lie-algebra",
+      "linear-transform",
+      "measure-theory",
+      "proof-theory",
+      "real-analysis",
+      "representation-theory",
+      "riemann-integral",
+      "set-theory",
+      "svd"
+    ],
+    "need_titles": [
+      "复平面与全纯函数",
+      "导数与切线",
+      "傅里叶级数",
+      "基本群",
+      "测地线",
+      "Gödel 不完备",
+      "梯度与方向导数",
+      "李代数",
+      "线性变换",
+      "测度论",
+      "证明论",
+      "实分析",
+      "群表示论",
+      "黎曼积分",
+      "集合论",
+      "奇异值分解 SVD"
+    ],
+    "unlocks_count": 39
+  },
+  {
+    "rung": 5,
+    "count": 26,
+    "lessons": [
+      {
+        "id": "kalman-filter",
+        "title": "Kalman 滤波",
+        "emoji": "🎯",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "clt",
+        "title": "大数定律与中心极限定理",
+        "emoji": "🎰",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "laplace-eigenvalue",
+        "title": "拉普拉斯特征值与鼓的形状",
+        "emoji": "🥁",
+        "track": "bridge",
+        "tier": "★★★"
+      },
+      {
+        "id": "percolation",
+        "title": "渗流与相变",
+        "emoji": "🪝",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "qubit-gates",
+        "title": "量子门",
+        "emoji": "🚪",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "algebraic-K-theory",
+        "title": "代数K理论",
+        "emoji": "🔧",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "algebraic-number-theory",
+        "title": "代数数论：数域与理想类",
+        "emoji": "🏰",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "geometric-measure-theory",
+        "title": "几何测度论与 Hausdorff 维数",
+        "emoji": "✂️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "millennium-problems",
+        "title": "千禧年大奖问题",
+        "emoji": "🏆",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "homology",
+        "title": "同调代数",
+        "emoji": "⛓️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "goldbach",
+        "title": "哥德巴赫猜想",
+        "emoji": "👬",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "complex-dynamics",
+        "title": "复动力系统：Julia 集与 Mandelbrot 集",
+        "emoji": "🪸",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "twin-prime",
+        "title": "孪生素数猜想",
+        "emoji": "👯",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "parallel-transport",
+        "title": "平行移动",
+        "emoji": "↗️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "differential-forms",
+        "title": "微分形式与外微分",
+        "emoji": "🌀",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "surface-topology",
+        "title": "曲面拓扑：分类与覆盖",
+        "emoji": "🫓",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "optimal-transport",
+        "title": "最优传输",
+        "emoji": "🚚",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "elliptic-curves",
+        "title": "椭圆曲线与 Wiles 之路",
+        "emoji": "🗝️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "soul-conjecture",
+        "title": "灵魂猜想",
+        "emoji": "👻",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "operator-algebras",
+        "title": "算子代数",
+        "emoji": "🔮",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "forcing-ch",
+        "title": "集合论 II：力迫与连续统假设",
+        "emoji": "🌩️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "riemann-surface",
+        "title": "黎曼面",
+        "emoji": "🫧",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "uncertainty",
+        "title": "不确定性原理",
+        "emoji": "🎲",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "brownian-motion",
+        "title": "布朗运动",
+        "emoji": "🌊",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "classical-mechanics",
+        "title": "经典力学与最小作用量",
+        "emoji": "🎢",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "harmonic-oscillator",
+        "title": "谐振子",
+        "emoji": "🪩",
+        "track": "phys",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "abstract-algebra",
+      "algebraic-topology-homology",
+      "bloch-sphere",
+      "commutative-algebra",
+      "complex-plane",
+      "contour-integral",
+      "curvature",
+      "derivative",
+      "fourier-series",
+      "fractal",
+      "functional-analysis",
+      "fundamental-group",
+      "galois-theory",
+      "geodesic",
+      "godel",
+      "gradient",
+      "graph-theory",
+      "hyperbolic-geometry",
+      "kakeya",
+      "linear-transform",
+      "measure-theory",
+      "model-theory",
+      "modular-forms",
+      "pde",
+      "probability",
+      "representation-theory",
+      "riemann-integral",
+      "set-theory",
+      "sieve",
+      "spectral-theorem",
+      "variational-calculus",
+      "zeta"
+    ],
+    "need_titles": [
+      "抽象代数",
+      "同调论",
+      "Bloch 球",
+      "交换代数",
+      "复平面与全纯函数",
+      "围道积分与留数",
+      "曲率",
+      "导数与切线",
+      "傅里叶级数",
+      "分形",
+      "泛函分析",
+      "基本群",
+      "伽罗瓦理论",
+      "测地线",
+      "Gödel 不完备",
+      "梯度与方向导数",
+      "图论与网络",
+      "双曲几何与庞加莱圆盘",
+      "Kakeya猜想",
+      "线性变换",
+      "测度论",
+      "模型论",
+      "模形式",
+      "偏微分方程：热与波",
+      "概率论基础",
+      "群表示论",
+      "黎曼积分",
+      "集合论",
+      "素数筛",
+      "谱定理",
+      "变分法",
+      "黎曼 ζ 函数"
+    ],
+    "unlocks_count": 22
+  },
+  {
+    "rung": 6,
+    "count": 15,
+    "lessons": [
+      {
+        "id": "soliton",
+        "title": "孤子",
+        "emoji": "🌊",
+        "track": "bridge",
+        "tier": "★★★"
+      },
+      {
+        "id": "martingales",
+        "title": "鞅与随机游走",
+        "emoji": "♟️",
+        "track": "bridge",
+        "tier": "★★"
+      },
+      {
+        "id": "lorenz-attractor",
+        "title": "Lorenz 吸引子",
+        "emoji": "🦋",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "p-adic-numbers",
+        "title": "p-adic 数与局部域",
+        "emoji": "🥟",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "algebraic-geometry",
+        "title": "代数几何",
+        "emoji": "🔷",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "convex-optimization",
+        "title": "凸优化与梯度流",
+        "emoji": "⚖️",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "fiber-bundle",
+        "title": "纤维丛",
+        "emoji": "🧵",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "symplectic-geometry",
+        "title": "辛几何",
+        "emoji": "🌊",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "noncommutative-geometry",
+        "title": "非交换几何",
+        "emoji": "🌌",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "high-dim-geometry",
+        "title": "高维几何与测度集中",
+        "emoji": "📦",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "navier-stokes",
+        "title": "Navier-Stokes 流场",
+        "emoji": "🌪️",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "hydrogen-atom",
+        "title": "氢原子轨道",
+        "emoji": "⚛️",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "thermodynamics",
+        "title": "热力学与熵",
+        "emoji": "🔥",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "electromagnetism",
+        "title": "电磁学与 Maxwell 方程组",
+        "emoji": "⚡",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "entanglement",
+        "title": "量子纠缠",
+        "emoji": "🪢",
+        "track": "phys",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "abstract-algebra",
+      "algebraic-number-theory",
+      "bloch-sphere",
+      "brownian-motion",
+      "category-theory-adjoint",
+      "classical-mechanics",
+      "clt",
+      "commutative-algebra",
+      "complex-plane",
+      "derivative",
+      "functional-analysis",
+      "galois-theory",
+      "geodesic",
+      "gradient",
+      "harmonic-oscillator",
+      "homology",
+      "lie-algebra",
+      "linear-transform",
+      "operator-algebras",
+      "optimal-transport",
+      "parallel-transport",
+      "probability",
+      "real-analysis",
+      "uncertainty",
+      "variational-calculus"
+    ],
+    "need_titles": [
+      "抽象代数",
+      "代数数论：数域与理想类",
+      "Bloch 球",
+      "布朗运动",
+      "伴随函子",
+      "经典力学与最小作用量",
+      "大数定律与中心极限定理",
+      "交换代数",
+      "复平面与全纯函数",
+      "导数与切线",
+      "泛函分析",
+      "伽罗瓦理论",
+      "测地线",
+      "梯度与方向导数",
+      "谐振子",
+      "同调代数",
+      "李代数",
+      "线性变换",
+      "算子代数",
+      "最优传输",
+      "平行移动",
+      "概率论基础",
+      "实分析",
+      "不确定性原理",
+      "变分法"
+    ],
+    "unlocks_count": 14
+  },
+  {
+    "rung": 7,
+    "count": 13,
+    "lessons": [
+      {
+        "id": "random-matrix",
+        "title": "随机矩阵与半圆律",
+        "emoji": "🎱",
+        "track": "bridge",
+        "tier": "★★★"
+      },
+      {
+        "id": "bifurcation",
+        "title": "分岔与 Logistic 映射",
+        "emoji": "🌋",
+        "track": "math",
+        "tier": "★★"
+      },
+      {
+        "id": "poincare-conjecture",
+        "title": "庞加莱猜想",
+        "emoji": "🔮",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "lattice-crypto",
+        "title": "格与后量子密码",
+        "emoji": "🧊",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "schemes",
+        "title": "概形语言导论",
+        "emoji": "🌾",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "spectral-sequences",
+        "title": "谱序列与同伦论",
+        "emoji": "🛰️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "ergodic-theory",
+        "title": "遍历理论",
+        "emoji": "♻️",
+        "track": "math",
+        "tier": "★★★"
+      },
+      {
+        "id": "carnot-cycle",
+        "title": "Carnot 循环",
+        "emoji": "🔥",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "optics",
+        "title": "光学",
+        "emoji": "💡",
+        "track": "phys",
+        "tier": "★★★"
+      },
+      {
+        "id": "light-cone",
+        "title": "光锥与时空",
+        "emoji": "💫",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "entropy",
+        "title": "熵与信息",
+        "emoji": "📉",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "band-structure",
+        "title": "能带结构",
+        "emoji": "📶",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "feynman-diagram",
+        "title": "费曼图",
+        "emoji": "✴️",
+        "track": "phys",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "algebraic-geometry",
+      "algebraic-number-theory",
+      "algebraic-topology-homology",
+      "bloch-sphere",
+      "classical-mechanics",
+      "clt",
+      "commutative-algebra",
+      "contour-integral",
+      "cryptography",
+      "differential-topology-morse",
+      "eigenvectors",
+      "electromagnetism",
+      "entanglement",
+      "fiber-bundle",
+      "fourier-series",
+      "high-dim-geometry",
+      "homology",
+      "hydrogen-atom",
+      "lorenz-attractor",
+      "measure-theory",
+      "probability",
+      "real-analysis",
+      "thermodynamics"
+    ],
+    "need_titles": [
+      "代数几何",
+      "代数数论：数域与理想类",
+      "同调论",
+      "Bloch 球",
+      "经典力学与最小作用量",
+      "大数定律与中心极限定理",
+      "交换代数",
+      "围道积分与留数",
+      "密码学：RSA 与公钥",
+      "Morse理论",
+      "特征值与特征向量",
+      "电磁学与 Maxwell 方程组",
+      "量子纠缠",
+      "纤维丛",
+      "傅里叶级数",
+      "高维几何与测度集中",
+      "同调代数",
+      "氢原子轨道",
+      "Lorenz 吸引子",
+      "测度论",
+      "概率论基础",
+      "实分析",
+      "热力学与熵"
+    ],
+    "unlocks_count": 8
+  },
+  {
+    "rung": 8,
+    "count": 6,
+    "lessons": [
+      {
+        "id": "boltzmann",
+        "title": "Boltzmann方程",
+        "emoji": "💥",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "higgs-mechanism",
+        "title": "Higgs 机制",
+        "emoji": "💎",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "ising-model",
+        "title": "Ising 模型",
+        "emoji": "🧲",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "lorentz-transform",
+        "title": "Lorentz 变换",
+        "emoji": "🚀",
+        "track": "phys",
+        "tier": "★★"
+      },
+      {
+        "id": "yang-mills-mass-gap",
+        "title": "Yang–Mills 与质量缺口",
+        "emoji": "⚗️",
+        "track": "phys",
+        "tier": "★★★"
+      },
+      {
+        "id": "gravitational-lens",
+        "title": "引力透镜",
+        "emoji": "🔭",
+        "track": "phys",
+        "tier": "★★"
+      }
+    ],
+    "need_ids": [
+      "classical-mechanics",
+      "differential-forms",
+      "entropy",
+      "feynman-diagram",
+      "fiber-bundle",
+      "geodesic",
+      "lie-algebra",
+      "light-cone",
+      "probability"
+    ],
+    "need_titles": [
+      "经典力学与最小作用量",
+      "微分形式与外微分",
+      "熵与信息",
+      "费曼图",
+      "纤维丛",
+      "测地线",
+      "李代数",
+      "光锥与时空",
+      "概率论基础"
+    ],
+    "unlocks_count": 2
+  },
+  {
+    "rung": 9,
+    "count": 2,
+    "lessons": [
+      {
+        "id": "cmb",
+        "title": "宇宙微波背景",
+        "emoji": "🌌",
+        "track": "phys",
+        "tier": "★★★"
+      },
+      {
+        "id": "standard-model",
+        "title": "标准模型",
+        "emoji": "🧩",
+        "track": "phys",
+        "tier": "★★★"
+      }
+    ],
+    "need_ids": [
+      "feynman-diagram",
+      "gravitational-lens",
+      "higgs-mechanism",
+      "light-cone"
+    ],
+    "need_titles": [
+      "费曼图",
+      "引力透镜",
+      "Higgs 机制",
+      "光锥与时空"
+    ],
+    "unlocks_count": 1
+  },
+  {
+    "rung": 10,
+    "count": 1,
+    "lessons": [
+      {
+        "id": "nuclear-physics",
+        "title": "核物理",
+        "emoji": "⚛️",
+        "track": "phys",
+        "tier": "★★★"
+      }
+    ],
+    "need_ids": [
+      "standard-model"
+    ],
+    "need_titles": [
+      "标准模型"
+    ],
+    "unlocks_count": 0
+  }
+]

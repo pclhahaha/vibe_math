@@ -1,0 +1,124 @@
+id	title	level	track	tier	chars	formulas	sections	jargon	jargon_density
+abstract-algebra	抽象代数	1	math	★	4568	10	16	2	0.44
+category-theory-adjoint	伴随函子	1	math	★★★	5039	4	17	116	23.02
+combinatorics	组合数学	1	math	★★	4551	26	22	1	0.22
+commutative-algebra	交换代数	1	math	★★	4540	34	23	23	5.07
+convex-geometry	凸几何	1	math	★★★	3399	16	19	10	2.94
+cryptography	密码学：RSA 与公钥	1	math	★★	3525	10	16	14	3.97
+derivative	导数与切线	1	math	★	2361	7	16	2	0.85
+determinant	行列式	1	math	★	5558	32	24	0	0.0
+eigenvectors	特征值与特征向量	1	math	★	4250	27	26	2	0.47
+epsilon-delta	ε-δ 语言	1	math	★	4009	13	19	0	0.0
+fourier-series	傅里叶级数	1	bridge	★★	6208	27	23	3	0.48
+godel	Gödel 不完备	1	math	★	6430	24	18	6	0.93
+graph-theory	图论与网络	1	math	★★	5919	9	16	2	0.34
+group-action	群作用	1	math	★★	4159	10	20	7	1.68
+linear-transform	线性变换	1	math	★	4790	23	28	3	0.63
+real-analysis	实分析	1	math	★	6742	22	20	12	1.78
+set-theory	集合论	1	math	★	5271	6	14	34	6.45
+sieve	素数筛	1	math	★★	3717	30	19	11	2.96
+turing-machine	图灵机	1	math	★★★	6910	6	19	2	0.29
+universal-algebra	泛代数	1	math	★★★	4008	0	16	17	4.24
+y combinator	Y Combinator	1	math	★★★	5480	21	19	21	3.83
+additive-combinatorics	加性组合学	2	math	★★★	3246	8	16	5	1.54
+algebraic-topology-homology	同调论	2	math	★★★	3465	11	19	94	27.13
+bloch-sphere	Bloch 球	2	phys	★★	3992	15	21	1	0.25
+complex-plane	复平面与全纯函数	2	math	★	5811	67	26	8	1.38
+contour-integral	围道积分与留数	2	math	★	6136	51	27	10	1.63
+curvature	曲率	2	math	★★	4819	29	19	15	3.11
+differential-topology-morse	Morse理论	2	math	★★★	4498	9	22	58	12.89
+diophantine-approximation	丢番图逼近与连分数	2	math	★★	2911	9	16	13	4.47
+fourier-transform	傅里叶变换与卷积	2	bridge	★★	3451	12	16	8	2.32
+fractal	分形	2	math	★★★	3427	16	19	15	4.38
+functional-analysis	泛函分析	2	math	★★	4614	17	19	27	5.85
+fundamental-group	基本群	2	math	★★	2881	7	16	9	3.12
+galois-theory	伽罗瓦理论	2	math	★★	6886	22	23	133	19.31
+geodesic	测地线	2	math	★★	5756	19	17	20	3.47
+geometric-group-theory	几何群论	2	math	★★★	5109	6	17	20	3.91
+gradient	梯度与方向导数	2	math	★	4043	28	23	0	0.0
+higher-category-theory	高阶范畴论	2	math	★★★	5187	5	19	215	41.45
+hilbert-problems	Hilbert 23个问题	2	math	★★★	5050	8	15	12	2.38
+hyperbolic-geometry	双曲几何与庞加莱圆盘	2	math	★★	4259	11	16	30	7.04
+kakeya	Kakeya猜想	2	math	★★★	5584	11	19	15	2.69
+knot-invariant	纽结不变量	2	math	★★	2731	11	20	18	6.59
+lie-algebra	李代数	2	math	★★	6199	46	25	34	5.48
+lie-group-representations	紧李群表示与 Peter–Weyl	2	math	★★★	2927	7	16	28	9.57
+measure-theory	测度论	2	math	★★	6023	24	22	136	22.58
+model-theory	模型论	2	math	★★★	4145	6	16	6	1.45
+modular-forms	模形式	2	math	★★	4233	36	18	127	30.0
+numerical-methods	数值计算方法	2	bridge	★★	4423	32	21	0	0.0
+p-vs-np	P vs NP 与 NP 完备性	2	math	★★★	5466	8	16	7	1.28
+pde	偏微分方程：热与波	2	bridge	★★	4957	14	16	2	0.4
+probability	概率论基础	2	bridge	★★	6309	34	20	15	2.38
+proof-theory	证明论	2	math	★★★	6212	8	18	25	4.02
+representation-theory	群表示论	2	math	★★★	4852	11	16	35	7.21
+riemann-integral	黎曼积分	2	math	★	6879	36	26	26	3.78
+several-complex-variables	多复变	2	math	★★★	4528	29	19	27	5.96
+smooth-manifolds	光滑流形	2	math	★★	4059	14	16	82	20.2
+spectral-theorem	谱定理	2	math	★	4477	43	24	4	0.89
+svd	奇异值分解 SVD	2	math	★	4814	29	22	0	0.0
+variational-calculus	变分法	2	math	★★★	3030	23	19	21	6.93
+zeta	黎曼 ζ 函数	2	math	★★	5468	40	22	102	18.65
+algebraic-K-theory	代数K理论	3	math	★★★	4376	26	20	40	9.14
+algebraic-geometry	代数几何	3	math	★★★	4552	6	19	115	25.26
+algebraic-number-theory	代数数论：数域与理想类	3	math	★★★	3082	6	16	71	23.04
+band-structure	能带结构	3	phys	★★	4129	24	19	15	3.63
+bifurcation	分岔与 Logistic 映射	3	math	★★	3363	7	16	13	3.87
+brownian-motion	布朗运动	3	phys	★★	3097	17	13	7	2.26
+carnot-cycle	Carnot 循环	3	phys	★★	2491	10	18	0	0.0
+classical-mechanics	经典力学与最小作用量	3	phys	★★	5347	34	15	13	2.43
+clt	大数定律与中心极限定理	3	bridge	★★	3651	11	16	7	1.92
+complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	3	math	★★★	3573	8	16	13	3.64
+convex-optimization	凸优化与梯度流	3	math	★★	2694	9	16	1	0.37
+differential-forms	微分形式与外微分	3	math	★★	3850	13	16	46	11.95
+electromagnetism	电磁学与 Maxwell 方程组	3	phys	★★	4770	24	16	15	3.14
+elliptic-curves	椭圆曲线与 Wiles 之路	3	math	★★★	3922	10	16	82	20.91
+entanglement	量子纠缠	3	phys	★★	3667	24	18	2	0.55
+entropy	熵与信息	3	phys	★★	4959	12	19	4	0.81
+ergodic-theory	遍历理论	3	math	★★★	3937	7	16	38	9.65
+feynman-diagram	费曼图	3	phys	★★	5281	36	16	29	5.49
+fiber-bundle	纤维丛	3	math	★★	4675	6	20	56	11.98
+forcing-ch	集合论 II：力迫与连续统假设	3	math	★★★	3255	3	16	7	2.15
+geometric-measure-theory	几何测度论与 Hausdorff 维数	3	math	★★★	2947	6	16	63	21.38
+goldbach	哥德巴赫猜想	3	math	★★★	3358	24	16	9	2.68
+harmonic-oscillator	谐振子	3	phys	★★	3705	38	20	0	0.0
+high-dim-geometry	高维几何与测度集中	3	math	★★	3329	11	16	15	4.51
+homology	同调代数	3	math	★★★	4207	16	21	129	30.66
+hydrogen-atom	氢原子轨道	3	phys	★★	3545	24	21	0	0.0
+kalman-filter	Kalman 滤波	3	bridge	★★	4171	34	22	4	0.96
+laplace-eigenvalue	拉普拉斯特征值与鼓的形状	3	bridge	★★★	3394	9	16	13	3.83
+lattice-crypto	格与后量子密码	3	math	★★★	3303	6	16	13	3.94
+light-cone	光锥与时空	3	phys	★★	3195	13	17	2	0.63
+lorenz-attractor	Lorenz 吸引子	3	math	★★★	3876	19	18	9	2.32
+martingales	鞅与随机游走	3	bridge	★★	3337	6	16	5	1.5
+millennium-problems	千禧年大奖问题	3	math	★★★	3791	9	14	33	8.7
+navier-stokes	Navier-Stokes 流场	3	phys	★★	2598	15	16	11	4.23
+noncommutative-geometry	非交换几何	3	math	★★★	4875	26	20	49	10.05
+operator-algebras	算子代数	3	math	★★★	5561	32	22	44	7.91
+optics	光学	3	phys	★★★	5969	31	21	12	2.01
+optimal-transport	最优传输	3	math	★★★	4119	20	21	12	2.91
+p-adic-numbers	p-adic 数与局部域	3	math	★★★	2834	6	16	39	13.76
+parallel-transport	平行移动	3	math	★★	4962	23	17	13	2.62
+percolation	渗流与相变	3	bridge	★★	3404	8	16	47	13.81
+poincare-conjecture	庞加莱猜想	3	math	★★★	3063	10	14	36	11.75
+qubit-gates	量子门	3	bridge	★★	2642	14	15	3	1.14
+random-matrix	随机矩阵与半圆律	3	bridge	★★★	3261	9	16	27	8.28
+riemann-surface	黎曼面	3	math	★★★	5030	12	21	70	13.92
+schemes	概形语言导论	3	math	★★★	2975	3	16	128	43.03
+soliton	孤子	3	bridge	★★★	5145	20	20	15	2.92
+soul-conjecture	灵魂猜想	3	math	★★★	3177	10	15	31	9.76
+spectral-sequences	谱序列与同伦论	3	math	★★★	2463	8	16	152	61.71
+surface-topology	曲面拓扑：分类与覆盖	3	math	★★★	3193	5	16	40	12.53
+symplectic-geometry	辛几何	3	math	★★★	5184	18	21	127	24.5
+thermodynamics	热力学与熵	3	phys	★★	3566	19	19	1	0.28
+twin-prime	孪生素数猜想	3	math	★★★	3123	14	16	10	3.2
+uncertainty	不确定性原理	3	phys	★★	3463	22	19	3	0.87
+boltzmann	Boltzmann方程	4	phys	★★	5972	30	22	8	1.34
+cmb	宇宙微波背景	4	phys	★★★	6231	25	19	13	2.09
+gravitational-lens	引力透镜	4	phys	★★	2846	15	18	2	0.7
+higgs-mechanism	Higgs 机制	4	phys	★★	4342	20	17	5	1.15
+ising-model	Ising 模型	4	phys	★★	4343	20	19	12	2.76
+lorentz-transform	Lorentz 变换	4	phys	★★	2529	17	18	1	0.4
+nuclear-physics	核物理	4	phys	★★★	6325	28	22	31	4.9
+standard-model	标准模型	4	phys	★★★	6925	20	21	47	6.79
+yang-mills-mass-gap	Yang–Mills 与质量缺口	4	phys	★★★	3887	8	16	39	10.03

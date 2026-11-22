@@ -1,0 +1,124 @@
+id	title	level	tier	jargon_density	audience
+category-theory-adjoint	伴随函子	1	★★★	23.02	grad
+algebraic-topology-homology	同调论	2	★★★	27.13	grad
+differential-topology-morse	Morse理论	2	★★★	12.89	grad
+galois-theory	伽罗瓦理论	2	★★	19.31	grad
+higher-category-theory	高阶范畴论	2	★★★	41.45	grad
+measure-theory	测度论	2	★★	22.58	grad
+modular-forms	模形式	2	★★	30.0	grad
+smooth-manifolds	光滑流形	2	★★	20.2	grad
+zeta	黎曼 ζ 函数	2	★★	18.65	grad
+algebraic-K-theory	代数K理论	3	★★★	9.14	grad
+algebraic-geometry	代数几何	3	★★★	25.26	grad
+algebraic-number-theory	代数数论：数域与理想类	3	★★★	23.04	grad
+band-structure	能带结构	3	★★	3.63	grad
+bifurcation	分岔与 Logistic 映射	3	★★	3.87	grad
+brownian-motion	布朗运动	3	★★	2.26	grad
+carnot-cycle	Carnot 循环	3	★★	0.0	grad
+classical-mechanics	经典力学与最小作用量	3	★★	2.43	grad
+clt	大数定律与中心极限定理	3	★★	1.92	grad
+complex-dynamics	复动力系统：Julia 集与 Mandelbrot 集	3	★★★	3.64	grad
+convex-optimization	凸优化与梯度流	3	★★	0.37	grad
+differential-forms	微分形式与外微分	3	★★	11.95	grad
+electromagnetism	电磁学与 Maxwell 方程组	3	★★	3.14	grad
+elliptic-curves	椭圆曲线与 Wiles 之路	3	★★★	20.91	grad
+entanglement	量子纠缠	3	★★	0.55	grad
+entropy	熵与信息	3	★★	0.81	grad
+ergodic-theory	遍历理论	3	★★★	9.65	grad
+feynman-diagram	费曼图	3	★★	5.49	grad
+fiber-bundle	纤维丛	3	★★	11.98	grad
+forcing-ch	集合论 II：力迫与连续统假设	3	★★★	2.15	grad
+geometric-measure-theory	几何测度论与 Hausdorff 维数	3	★★★	21.38	grad
+goldbach	哥德巴赫猜想	3	★★★	2.68	grad
+harmonic-oscillator	谐振子	3	★★	0.0	grad
+high-dim-geometry	高维几何与测度集中	3	★★	4.51	grad
+homology	同调代数	3	★★★	30.66	grad
+hydrogen-atom	氢原子轨道	3	★★	0.0	grad
+kalman-filter	Kalman 滤波	3	★★	0.96	grad
+laplace-eigenvalue	拉普拉斯特征值与鼓的形状	3	★★★	3.83	grad
+lattice-crypto	格与后量子密码	3	★★★	3.94	grad
+light-cone	光锥与时空	3	★★	0.63	grad
+lorenz-attractor	Lorenz 吸引子	3	★★★	2.32	grad
+martingales	鞅与随机游走	3	★★	1.5	grad
+millennium-problems	千禧年大奖问题	3	★★★	8.7	grad
+navier-stokes	Navier-Stokes 流场	3	★★	4.23	grad
+noncommutative-geometry	非交换几何	3	★★★	10.05	grad
+operator-algebras	算子代数	3	★★★	7.91	grad
+optics	光学	3	★★★	2.01	grad
+optimal-transport	最优传输	3	★★★	2.91	grad
+p-adic-numbers	p-adic 数与局部域	3	★★★	13.76	grad
+parallel-transport	平行移动	3	★★	2.62	grad
+percolation	渗流与相变	3	★★	13.81	grad
+poincare-conjecture	庞加莱猜想	3	★★★	11.75	grad
+qubit-gates	量子门	3	★★	1.14	grad
+random-matrix	随机矩阵与半圆律	3	★★★	8.28	grad
+riemann-surface	黎曼面	3	★★★	13.92	grad
+schemes	概形语言导论	3	★★★	43.03	grad
+soliton	孤子	3	★★★	2.92	grad
+soul-conjecture	灵魂猜想	3	★★★	9.76	grad
+spectral-sequences	谱序列与同伦论	3	★★★	61.71	grad
+surface-topology	曲面拓扑：分类与覆盖	3	★★★	12.53	grad
+symplectic-geometry	辛几何	3	★★★	24.5	grad
+thermodynamics	热力学与熵	3	★★	0.28	grad
+twin-prime	孪生素数猜想	3	★★★	3.2	grad
+uncertainty	不确定性原理	3	★★	0.87	grad
+boltzmann	Boltzmann方程	4	★★	1.34	grad
+cmb	宇宙微波背景	4	★★★	2.09	grad
+gravitational-lens	引力透镜	4	★★	0.7	grad
+higgs-mechanism	Higgs 机制	4	★★	1.15	grad
+ising-model	Ising 模型	4	★★	2.76	grad
+lorentz-transform	Lorentz 变换	4	★★	0.4	grad
+nuclear-physics	核物理	4	★★★	4.9	grad
+standard-model	标准模型	4	★★★	6.79	grad
+yang-mills-mass-gap	Yang–Mills 与质量缺口	4	★★★	10.03	grad
+abstract-algebra	抽象代数	1	★	0.44	hs
+derivative	导数与切线	1	★	0.85	hs
+determinant	行列式	1	★	0.0	hs
+eigenvectors	特征值与特征向量	1	★	0.47	hs
+epsilon-delta	ε-δ 语言	1	★	0.0	hs
+godel	Gödel 不完备	1	★	0.93	hs
+linear-transform	线性变换	1	★	0.63	hs
+real-analysis	实分析	1	★	1.78	hs
+combinatorics	组合数学	1	★★	0.22	undergrad
+commutative-algebra	交换代数	1	★★	5.07	undergrad
+convex-geometry	凸几何	1	★★★	2.94	undergrad
+cryptography	密码学：RSA 与公钥	1	★★	3.97	undergrad
+fourier-series	傅里叶级数	1	★★	0.48	undergrad
+graph-theory	图论与网络	1	★★	0.34	undergrad
+group-action	群作用	1	★★	1.68	undergrad
+set-theory	集合论	1	★	6.45	undergrad
+sieve	素数筛	1	★★	2.96	undergrad
+turing-machine	图灵机	1	★★★	0.29	undergrad
+universal-algebra	泛代数	1	★★★	4.24	undergrad
+y combinator	Y Combinator	1	★★★	3.83	undergrad
+additive-combinatorics	加性组合学	2	★★★	1.54	undergrad
+bloch-sphere	Bloch 球	2	★★	0.25	undergrad
+complex-plane	复平面与全纯函数	2	★	1.38	undergrad
+contour-integral	围道积分与留数	2	★	1.63	undergrad
+curvature	曲率	2	★★	3.11	undergrad
+diophantine-approximation	丢番图逼近与连分数	2	★★	4.47	undergrad
+fourier-transform	傅里叶变换与卷积	2	★★	2.32	undergrad
+fractal	分形	2	★★★	4.38	undergrad
+functional-analysis	泛函分析	2	★★	5.85	undergrad
+fundamental-group	基本群	2	★★	3.12	undergrad
+geodesic	测地线	2	★★	3.47	undergrad
+geometric-group-theory	几何群论	2	★★★	3.91	undergrad
+gradient	梯度与方向导数	2	★	0.0	undergrad
+hilbert-problems	Hilbert 23个问题	2	★★★	2.38	undergrad
+hyperbolic-geometry	双曲几何与庞加莱圆盘	2	★★	7.04	undergrad
+kakeya	Kakeya猜想	2	★★★	2.69	undergrad
+knot-invariant	纽结不变量	2	★★	6.59	undergrad
+lie-algebra	李代数	2	★★	5.48	undergrad
+lie-group-representations	紧李群表示与 Peter–Weyl	2	★★★	9.57	undergrad
+model-theory	模型论	2	★★★	1.45	undergrad
+numerical-methods	数值计算方法	2	★★	0.0	undergrad
+p-vs-np	P vs NP 与 NP 完备性	2	★★★	1.28	undergrad
+pde	偏微分方程：热与波	2	★★	0.4	undergrad
+probability	概率论基础	2	★★	2.38	undergrad
+proof-theory	证明论	2	★★★	4.02	undergrad
+representation-theory	群表示论	2	★★★	7.21	undergrad
+riemann-integral	黎曼积分	2	★	3.78	undergrad
+several-complex-variables	多复变	2	★★★	5.96	undergrad
+spectral-theorem	谱定理	2	★	0.89	undergrad
+svd	奇异值分解 SVD	2	★	0.0	undergrad
+variational-calculus	变分法	2	★★★	6.93	undergrad

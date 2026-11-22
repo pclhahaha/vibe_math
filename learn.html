@@ -18,6 +18,31 @@
     .note{background:#161b22;border-left:3px solid #f78166;padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0 26px;font-size:.86em;color:#a4acb8;line-height:1.7}
     .note b{color:#e6edf3}
 
+    /* --- 学习阶梯 --- */
+    .sec-title{font-size:1.15em;color:#e6edf3;margin:30px 0 6px;padding-bottom:8px;border-bottom:1px solid #21262d}
+    .sec-sub{font-size:.82em;color:#8b949e;margin-bottom:14px;max-width:820px}
+    .ladder{margin-bottom:8px}
+    .stage{background:#161b22;border:1px solid #30363d;border-radius:12px;margin-bottom:9px;overflow:hidden}
+    .stage-head{display:flex;align-items:center;gap:11px;padding:13px 17px;cursor:pointer;user-select:none}
+    .stage-head:hover .stage-name{color:#58a6ff}
+    .stage-emoji{font-size:1.35em;line-height:1}
+    .stage-name{font-size:1.02em;font-weight:700;color:#e6edf3;transition:color .15s}
+    .stage-grade{font-size:.72em;padding:2px 9px;border-radius:5px;background:#1a2a3a;color:#58a6ff;white-space:nowrap}
+    .stage-count{margin-left:auto;font-size:.76em;color:#6e7681;white-space:nowrap}
+    .stage .caret{color:#6e7681;font-size:.78em;transition:transform .2s}
+    .stage.open .caret{transform:rotate(90deg)}
+    .stage-desc{padding:0 17px 12px;font-size:.81em;color:#8b949e;line-height:1.6}
+    .stage-body{display:none;padding:12px 17px 15px;border-top:1px solid #21262d;background:#0d1117}
+    .stage.open .stage-body{display:block}
+    .rung{margin-bottom:13px}
+    .rung:last-child{margin-bottom:0}
+    .rung-label{font-size:.7em;color:#484f58;letter-spacing:1px;margin-bottom:6px;text-transform:uppercase}
+    .rung-lessons{display:flex;flex-wrap:wrap;gap:6px}
+    .rung-lessons .lc2{display:inline-flex;align-items:center;gap:5px;background:#161b22;border:1px solid #21262d;border-radius:7px;padding:5px 11px;font-size:.82em;color:#c9d1d9;text-decoration:none;transition:border-color .15s,transform .15s}
+    .rung-lessons .lc2:hover{border-color:#58a6ff;color:#58a6ff;transform:translateY(-1px)}
+    .rung-lessons .lc2.entry{border-color:#238636;color:#7ee787}
+    .prep-note{font-size:.82em;color:#8b949e;line-height:1.7}
+
     /* --- track --- */
     .track{margin-bottom:34px}
     .track-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid #21262d;margin-bottom:16px}
@@ -69,12 +94,20 @@
 <div class="top">
   <a id="home-link" href="/">← 返回首页</a>
   <h1>🧭 学习路径</h1>
-  <p>123 门课按三条主线组织：<b>数学</b>、<b>物理</b>、<b>交叉</b>。每条线按前置依赖分四个层次——入门（能看懂）→ 基础（能算）→ 进阶（能证）→ 研究（能做）。每张卡片标注了先修课程。</p>
+  <p>从高中数学出发，沿 <b>11 级前置依赖阶梯</b> 一路走到博士研究。每一级只依赖上一级——不会出现"看不懂是因为跳过了一步"。想按方向深入，下面的三条学科线是同一批课程的另一种组织方式。</p>
 </div>
 <div class="wrap">
   <div class="note">
-    <b>怎么用</b>：先看每条线的「入门」层次，标记 ▶ 的是推荐起点。物理和交叉线都以数学为基础，所以它们的门槛天然更高——这不是缺陷，是真实的知识结构。学完一层再下一层，比跳着看效率高得多。
+    <b>怎么用</b>：先在「学习阶梯」里找到自己的位置（高中基础 → 预备；大一 → 基础语言）。每展开一级，看该级的课程和它需要的前置。标记 ▶ 的是推荐起点。物理和交叉线都以数学为基础，所以门槛天然更高——这不是缺陷，是真实的知识结构。
   </div>
+
+  <h2 class="sec-title">🪜 学习阶梯：从高中到博士</h2>
+  <p class="sec-sub">按前置依赖排出的 11 级阶梯，合并成五个阶段。每一级的课程都只依赖上一级——不会出现"看不懂是因为跳过了一步"。点开每一阶段看具体课程。</p>
+  <div id="ladder" class="ladder"><div class="loading">正在计算阶梯…</div></div>
+
+  <h2 class="sec-title">🧭 按学科线浏览</h2>
+  <p class="sec-sub">同一批课程按数学 / 物理 / 交叉三条线重新组织，适合已经知道自己方向的人。</p>
+
   <div id="paths"><div class="loading">正在加载课程结构…</div></div>
 </div>
 <footer>MIT License · Vibe Math</footer>
@@ -93,15 +126,91 @@ const LEVELS = [
   { n: 4, name: '研究', hint: '能做' },
 ];
 
+// 学习阶梯：按前置依赖深度（depth 0..10）分五阶段。
+// 每一阶段的 rungs 是 depth 值，前端从 curriculum.json 直接分组。
+const STAGES = [
+  {
+    key: 's0', emoji: '🌱', name: '预备', grade: '高中数学 + 一点延伸', rungs: [],
+    desc: '连矩阵、函数、极限都不熟？先从这几门短课开始，它们只补概念、不推公式。',
+    prep: true,
+  },
+  {
+    key: 's1', emoji: '📗', name: '基础语言', grade: '大一', rungs: [0, 1],
+    desc: '集合、线性、极限、结构——后面每一门课都用这套语言写。',
+  },
+  {
+    key: 's2', emoji: '📘', name: '核心工具', grade: '大二 ～ 大三', rungs: [2, 3],
+    desc: '把基础语言用到分析、代数、几何的具体问题上，开始出现真正的证明。',
+  },
+  {
+    key: 's3', emoji: '📙', name: '数学主体', grade: '大三 ～ 研究生', rungs: [4, 5],
+    desc: '概率、偏微分方程、表示论、量子力学——现代数学的主体部分。',
+  },
+  {
+    key: 's4', emoji: '📕', name: '专业方向', grade: '研究生', rungs: [6, 7],
+    desc: '代数几何、p-adic、随机矩阵、概形——选一个方向扎进去。',
+  },
+  {
+    key: 's5', emoji: '🎓', name: '前沿研究', grade: '博士', rungs: [8, 9, 10],
+    desc: '标准模型、宇宙学、Yang–Mills——当前研究的最前线。',
+  },
+];
+
 document.getElementById('home-link').href = BASE;
 
 fetch(BASE + 'curriculum.json')
   .then(r => r.json())
-  .then(lessons => render(lessons))
+  .then(lessons => { render(lessons); renderLadder(lessons); })
   .catch(err => {
     document.getElementById('paths').innerHTML =
       '<div class="loading">课程结构加载失败：' + err.message + '</div>';
   });
+
+// 学习阶梯：按 depth 分五阶段，每阶段展开后显示原始 rung 分组。
+function renderLadder(lessons) {
+  const host = document.getElementById('ladder');
+  if (!host) return;
+  const byDepth = {};
+  lessons.forEach(l => {
+    const d = l.depth != null ? l.depth : 0;
+    (byDepth[d] = byDepth[d] || []).push(l);
+  });
+
+  host.innerHTML = STAGES.map(st => {
+    const items = st.rungs.reduce((acc, r) => acc.concat(byDepth[r] || []), []);
+    const count = items.length;
+    let body;
+    if (st.prep) {
+      body = '<div class="rung"><div class="prep-note">这 4–6 门短课正在编写：<b>矩阵是什么</b>、<b>函数是什么</b>、<b>极限是什么</b>（不讲 ε-δ）、<b>概率是什么</b>（不讲测度）、<b>导数是什么</b>。目标：让只有高中数学基础的人也能走进下面任何一条线。</div></div>';
+    } else {
+      body = st.rungs.map(r => {
+        const rl = (byDepth[r] || []).slice().sort((a, b) => a.title.localeCompare(b.title, 'zh'));
+        if (!rl.length) return '';
+        return '<div class="rung"><div class="rung-label">第 ' + r + ' 级</div><div class="rung-lessons">' +
+          rl.map(l => '<a class="lc2' + (l.entry ? ' entry' : '') + '" href="' + BASE + 'pages/' + l.id + '.html">' +
+            (l.emoji || '') + ' ' + escapeHtml(l.title) + '</a>').join('') +
+          '</div></div>';
+      }).join('');
+    }
+    return '<div class="stage">' +
+      '<div class="stage-head">' +
+        '<span class="stage-emoji">' + st.emoji + '</span>' +
+        '<span class="stage-name">' + st.name + '</span>' +
+        '<span class="stage-grade">' + st.grade + '</span>' +
+        '<span class="stage-count">' + (count ? count + ' 门课' : '4–6 门（编写中）') + '</span>' +
+        '<span class="caret">▶</span>' +
+      '</div>' +
+      '<div class="stage-desc">' + st.desc + '</div>' +
+      '<div class="stage-body">' + body + '</div>' +
+      '</div>';
+  }).join('');
+
+  host.querySelectorAll('.stage-head').forEach(h => {
+    h.addEventListener('click', () => h.parentElement.classList.toggle('open'));
+  });
+  const first = host.querySelector('.stage');
+  if (first) first.classList.add('open');
+}
 
 function render(lessons) {
   const byId = Object.fromEntries(lessons.map(l => [l.id, l]));
