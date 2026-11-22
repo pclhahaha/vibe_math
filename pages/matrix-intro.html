@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="拖动 4 个数字，把正方形搬成任何形状" />
+  <meta property="og:title" content="矩阵是什么 — Vibe Math" />
+  <meta property="og:description" content="拖动 4 个数字，把正方形搬成任何形状" />
+  <title>矩阵是什么 — Vibe Math</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/shared/lesson.css" />
+  <link rel="stylesheet" href="/src/shared/mobile.css" />
+</head>
+<body>
+<div class="progress-bar" id="progress-bar"></div>
+<div class="toc-toggle" id="toc-toggle" title="目录">☰</div>
+<div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open')"></div>
+<nav class="sidebar">
+  <div class="sidebar-header"><a href="/vibe_math/" style="text-decoration:none;color:inherit"><h2>&#127744; Vibe Math</h2></a><p><a href="/vibe_math/learn.html" style="color:#58a6ff">&#127760; 路径</a> · <a href="/vibe_math/graph.html" style="color:#58a6ff">&#129504; 图谱</a> · <a href="/vibe_math/quals.html" style="color:#58a6ff">&#127961; 考试</a> · <a href="/vibe_math/" style="color:#58a6ff">首页</a></p></div>
+</nav>
+<button class="sidebar-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">&#9776;</button>
+
+<div class="lesson-layout">
+  <div class="sketch-col">
+    <h2>🔢 矩阵是什么 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★</span></h2>
+    <p class="subtitle">拖动 4 个数字，把正方形搬成任何形状</p>
+    <span class="cat-tag">Part 0: 预备</span>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#161b22;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='matrix-intro',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#30363d';b.style.color=s[id]?'#3fb950':'#8b949e';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/124 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div id="p5canvas"></div>
+    <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
+    
+<div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
+  <a href="#" id="prev-lesson" style="visibility:hidden;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; </a>
+  <a href="/vibe_math/pages/linear-transform.html" id="next-lesson" style="visibility:visible;background:#161b22;color:#58a6ff;border:1px solid #30363d;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">📐 线性变换 &rarr;</a>
+</div>
+  </div>
+  <div class="content-col deep">
+<section>
+<h3>〇、先看一个问题：怎么用数字描述"把图拉宽"？</h3>
+<p>想象一张方格纸上画着一个正方形，四个顶点是 (0,0)、(1,0)、(0,1)、(1,1)。现在你要把这张纸<strong>沿水平方向拉宽两倍</strong>——左右方向伸长为原来的 2 倍，上下不动。</p>
+<p>拉完之后，每个点跑到哪了？很好算：横坐标乘 2，纵坐标不变。</p>
+<div class="formula display" data-tex="(x,\,y)\;\longmapsto\;(2x,\;y)"></div>
+<p>比如 (3,1) 跑到 (6,1)，(1,1) 跑到 (2,1)，正方形变成一个 2×1 的长方形。</p>
+<p>问题是：<strong>"横坐标乘 2、纵坐标不变"这件事，能不能只写 4 个数字就说清楚？</strong></p>
+<p>能。写成这样：</p>
+<div class="formula display" data-tex="\begin{pmatrix}2 & 0\\ 0 & 1\end{pmatrix}"></div>
+<p>这 4 个数字排成两行两列，就叫一个 <strong>矩阵</strong>（matrix）。不要被这个名字吓到——它只是<strong>一张"搬运表"</strong>：告诉平面上每个点该搬到哪个新位置。</p>
+<div class="key-insight">核心洞察：矩阵不是"一堆数字凑在一起"，它是一条<strong>指令</strong>——"把每个点这样搬"。看懂一个矩阵，就是看懂它怎么搬东西。这一课只需要你会坐标系和乘法。</div>
+</section>
+
+<section>
+<h3>一、怎么用矩阵"搬"一个点？</h3>
+<p>规则只有一条，用上面的矩阵搬 (3,1) 试试：</p>
+<p><strong>新横坐标</strong> = 第 1 行 × 点 = 2×3 + 0×1 = 6<br>
+<strong>新纵坐标</strong> = 第 2 行 × 点 = 0×3 + 1×1 = 1</p>
+<p>所以 (3,1) 被搬到了 (6,1)。正好是"横坐标乘 2、纵坐标不变"。</p>
+<p>写成正式的式子就是：</p>
+<div class="formula display" data-tex="\begin{pmatrix}a & b\\ c & d\end{pmatrix}\begin{pmatrix}x\\ y\end{pmatrix}=\begin{pmatrix}ax+by\\ cx+dy\end{pmatrix}"></div>
+<p>一句话记住：<strong>上排管新横坐标，下排管新纵坐标；斜着乘、加起来。</strong></p>
+<p>现在换个矩阵，比如</p>
+<div class="formula display" data-tex="\begin{pmatrix}0 & -1\\ 1 & 0\end{pmatrix}"></div>
+<p>它把 (1,0) 搬到了 (0,1)——原本指向右的箭头，变成指向上了。再把 (0,1) 搬一下，得到 (-1,0)。<strong>整张平面被逆时针转了 90°</strong>。所以这个矩阵的意思是"转 90 度"。</p>
+<p>同一个正方形，在"拉宽矩阵"下变成扁长方形，在"旋转矩阵"下还是正方形、只是转了个方向。<strong>矩阵不同，"搬法"就不同。</strong></p>
+</section>
+
+<section>
+<h3>二、为什么 4 个数字就够描述整张平面？</h3>
+<p>平面有无穷多个点，凭什么 4 个数字就能说清全部？</p>
+<p>关键在于：平面上任何一个点 (x,y)，都可以看成<strong>两个基本箭头的组合</strong>——</p>
+<ul>
+<li>向右 1 格的箭头，记作 (1,0)，叫它 <strong>e₁</strong></li>
+<li>向上 1 格的箭头，记作 (0,1)，叫它 <strong>e₂</strong></li>
+</ul>
+<p>那么 (3,1) 就是 "3 个 e₁ 加 1 个 e₂"。而矩阵对加法是"听话"的：<strong>先组合再搬 = 分别搬再组合</strong>。于是只要知道 e₁ 和 e₂ 各自被搬到哪，任何点的去向都能算出来。</p>
+<p>而 e₁ 被搬到哪、e₂ 被搬到哪，正好就是矩阵的<strong>两列</strong>：</p>
+<div class="formula display" data-tex="\begin{pmatrix}a & b\\ c & d\end{pmatrix}:\qquad e_1=(1,0)\mapsto(a,c),\qquad e_2=(0,1)\mapsto(b,d)"></div>
+<p>所以回头看那个"拉宽矩阵"：e₁ 从 (1,0) 拉到了 (2,0)——<strong>这正是第一列 (2,0)</strong>；e₂ 待在原地 (0,1)——<strong>这正是第二列 (0,1)</strong>。完全对得上。</p>
+<div class="key-insight">第二层洞察：<strong>矩阵的每一列 = 一个基本箭头的新位置。</strong> 以后看到任何 2×2 矩阵，先问自己"它把向右的箭头搬到哪、把向上的箭头搬到哪"，你就立刻知道它在干什么。</div>
+</section>
+
+<section>
+<h3>三、动手试试：拖动数字，看正方形变形</h3>
+<p>下面这个画布就是一张方格纸。左边是原来的单位正方形（蓝色），右边是它被矩阵搬走后的样子（橙色）。两个箭头是 e₁ 和 e₂ 的去向。</p>
+<p>拖动下面的 4 个滑块，改矩阵的 4 个数字，观察三件事：</p>
+<ul>
+<li>正方形被拉长、压扁、还是旋转了？</li>
+<li>两个箭头分别指向哪？（它们就是矩阵的两列）</li>
+<li>什么时候正方形会"塌成一条线"？（提示：让两列指向同一个方向试试）</li>
+</ul>
+<p>不用记任何公式。玩两分钟，你会对"矩阵 = 搬运规则"有肌肉记忆。</p>
+</section>
+
+<section>
+<h3>四、这一课学完，你手里有什么</h3>
+<p>你知道了三件事：</p>
+<ol>
+<li>矩阵是一张<strong>搬运表</strong>，用 4 个数字就能描述"整张平面怎么变"。</li>
+<li>用矩阵搬一个点：<strong>上排算新横坐标，下排算新纵坐标，斜着乘再相加</strong>。</li>
+<li>矩阵的<strong>两列</strong>就是两个基本箭头 e₁、e₂ 的新位置——这是理解一切线性变换的钥匙。</li>
+</ol>
+<p>下一站：<a href="/pages/linear-transform.html">线性变换</a>会把这件事讲得更完整（包括"面积怎么变"）；<a href="/pages/determinant.html">行列式</a>讲的是"面积被放大了几倍"。</p>
+</section>
+
+<section><h3>前置知识</h3>
+<p>只需要：会看平面直角坐标系、会做乘法和加法。不用学过向量，不用学过矩阵，不用会编程。</p>
+</section>
+
+<section><h3>关联课程</h3>
+<p>&rarr; <strong>线性变换</strong>：本课的直接延续——把"搬运"讲成完整的线性映射，并引入基变换。</p>
+<p>&rarr; <strong>行列式</strong>：一个数字就能告诉你"面积放大几倍"，塌成一条线时它等于 0。</p>
+<p>&rarr; <strong>特征值与特征向量</strong>：有些方向被矩阵搬完之后<strong>方向不变、只是拉长</strong>——那就是特征方向。</p>
+</section>
+  </div>
+</div>
+<button class="back-top" id="back-top" title="回到顶部">&uarr;</button>
+<script type="module" src="/src/sketches/matrix-intro.js"></script>
+<script type="module" src="/src/shared/base-patch.js"></script>
+<script type="module" src="/src/shared/lesson-init.js"></script>
+</body>
+</html>
