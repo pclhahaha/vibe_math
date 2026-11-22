@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
   p.__touch = false;
@@ -10,10 +11,12 @@ const s = (p) => {
   let verts = [{ x: 0, y: -70 }, { x: 80, y: -30 }, { x: 60, y: 50 }, { x: -60, y: 50 }];
   let dragIdx = -1;
   let ballR = 20;
+  let info;
 
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(500, 420).parent('p5canvas');
+    info = sketchInfo();
 
     const sl = document.createElement('input');
     sl.type = 'range'; sl.min = 0; sl.max = 60; sl.value = 20; sl.step = 1;
@@ -124,10 +127,13 @@ const s = (p) => {
 
     p.fill('#8b949e'); p.textSize(11);
     p.text('Brunn-Minkowski: vol(A+B)\u00B9\u207F \u2265 vol(A)\u00B9\u207F + vol(B)\u00B9\u207F', -240, -190);
-    p.text('\u221Aarea(A+B\u1D63): ' + areaAB.toFixed(1) + '  \u221Aarea(A): ' + areaA.toFixed(1) + '  \u221Aarea(B\u1D63): ' + areaB.toFixed(1), -240, -174);
-    p.text('Holds: ' + (bmHolds ? '\u2713 Yes' : '\u2717 No'), -240, -160);
-    p.text('Quermassintegrals (2D): W\u2080=' + W0.toFixed(0) + ' (area)  W\u2081=' + W1.toFixed(1) + ' (perim/2)  W\u2082=' + W2.toFixed(2), -240, -144);
-    p.text('Area: ' + area.toFixed(0) + ' px\u00B2  Perimeter: ' + perim.toFixed(1) + ' px', -240, -128);
+    // 数值读数移到画布上方的信息条（Brunn-Minkowski 公式本身保留在画布上）
+    info.set(
+      `√area(A+B): ${areaAB.toFixed(1)}    √area(A): ${areaA.toFixed(1)}    √area(B): ${areaB.toFixed(1)}    ` +
+      `${bmHolds ? '✓ 不等式成立' : '✗ 不成立'}    ` +
+      `W₀ = ${W0.toFixed(0)}  W₁ = ${W1.toFixed(1)}  W₂ = ${W2.toFixed(2)}    ` +
+      `Area = ${area.toFixed(0)} px²  Perimeter = ${perim.toFixed(1)} px`
+    );
   };
 
   p.mousePressed = () => {

@@ -1,4 +1,5 @@
 import p5 from 'p5';
+import { sketchInfo } from '../shared/p5-helpers.js';
 
 const s = (p) => {
   let __tx = -1e5, __ty = -1e5;
@@ -13,6 +14,7 @@ const s = (p) => {
   let hoverPrime = -1;
   let showKrullDim = true;
   let krullSlider = 3;
+  let info;
 
   // Predefined rings and their spectra
   const rings = [
@@ -25,6 +27,7 @@ const s = (p) => {
   p.setup = () => {
     p.pixelDensity(Math.min(window.devicePixelRatio || 1, 2));
     p.createCanvas(530, 490).parent('p5canvas');
+    info = sketchInfo();
 
     // Ring selector slider
     const sl = document.createElement('input');
@@ -225,21 +228,15 @@ const s = (p) => {
       p.strokeWeight(2);
       p.rect(0, 0, 380, 80, 6);
 
-      p.fill('#c9d1d9');
-      p.textSize(12);
-      p.textAlign(p.LEFT, p.TOP);
-      p.text('Prime ideal: ' + ring.spec[selectedPrime], 10, 10);
-
-      p.fill('#8b949e');
-      p.textSize(10);
+      // 选中素理想的属性移到画布上方的信息条
       const primeDesc = getPrimeDescription(ring.n, ring.spec[selectedPrime]);
-      p.text(primeDesc, 10, 28);
-
-      p.fill('#58a6ff');
-      p.text('ht(P) = ' + Math.min(selectedPrime + 1, ring.dim) + '     dim(R/P) = ' + Math.max(0, ring.dim - 1), 10, 46);
-      p.fill('#8b949e');
-      p.text('Residue field: ' + ring.n.replace(/x.*/, selectedPrime > 0 ? 'Fp' : 'Q'), 10, 62);
+      const ht = Math.min(selectedPrime + 1, ring.dim);
+      const dimQuot = Math.max(0, ring.dim - 1);
+      const residue = ring.n.replace(/x.*/, selectedPrime > 0 ? 'Fp' : 'Q');
+      info.set(`素理想 ${ring.spec[selectedPrime]}    ${primeDesc}    ht(P) = ${ht}    dim(R/P) = ${dimQuot}    剩余域 ${residue}`);
       p.pop();
+    } else {
+      info.set(`Spec(${ring.n})  ·  点击一个素理想，查看它的高度、商环维数与剩余域`);
     }
 
     // --- Ring ladder (right side) ---
