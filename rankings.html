@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="历史数学家与物理学家排行榜：生卒年、国籍、研究领域、代表成果、重大奖项与影响力评分" />
+<title>历史名人堂 · 数学家与物理学家排行榜 — Vibe Math</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#16161a;color:#d8d5cf;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:#a78bfa;text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1280px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:1.7em;color:#f2efe9;letter-spacing:-.5px;margin-bottom:6px}
+.sub{color:#8f8c84;font-size:.88em;margin-bottom:18px}
+.note-bar{background:#1f1f25;border-left:3px solid #a78bfa;border-radius:0 8px 8px 0;padding:10px 16px;font-size:.82em;color:#8f8c84;margin-bottom:22px;line-height:1.75}
+.note-bar b{color:#d8d5cf}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tab{background:#1f1f25;border:1px solid #2e2e37;color:#8f8c84;padding:9px 22px;border-radius:9px;cursor:pointer;font-size:.95em;font-family:inherit;transition:all .16s}
+.tab:hover{border-color:#a78bfa;color:#c4b5fd}
+.tab.active{background:#2a2438;border-color:#a78bfa;color:#c4b5fd;font-weight:600}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar input,.toolbar select{background:#1f1f25;border:1px solid #2e2e37;color:#d8d5cf;padding:8px 13px;border-radius:8px;font-size:.85em;font-family:inherit;outline:none}
+.toolbar input:focus,.toolbar select:focus{border-color:#a78bfa}
+.toolbar input{flex:1 1 220px;min-width:160px}
+.stats{font-size:.8em;color:#6e7681;margin-bottom:10px}
+.table-wrap{overflow-x:auto;border:1px solid #2e2e37;border-radius:11px}
+table{width:100%;border-collapse:collapse;font-size:.85em;table-layout:fixed}
+/* 固定列宽，避免"领域/代表成果"被挤成竖排 */
+th:nth-child(1),td:nth-child(1){width:52px}
+th:nth-child(2),td:nth-child(2){width:168px}
+th:nth-child(3),td:nth-child(3){width:104px}
+th:nth-child(4),td:nth-child(4){width:88px}
+th:nth-child(5),td:nth-child(5){width:132px}
+th:nth-child(6),td:nth-child(6){width:auto;min-width:260px}
+th:nth-child(7),td:nth-child(7){width:118px}
+th:nth-child(8),td:nth-child(8){width:96px}
+thead th{position:sticky;top:0;background:#1f1f25;color:#8f8c84;font-weight:600;text-align:left;padding:10px 12px;border-bottom:1px solid #2e2e37;cursor:pointer;white-space:nowrap;font-size:.92em;user-select:none}
+thead th:hover{color:#c4b5fd}
+thead th.sorted{color:#a78bfa}
+tbody tr{border-bottom:1px solid #24242c;transition:background .12s}
+tbody tr:hover{background:#1f1f25}
+tbody tr.expanded{background:#1f1f25}
+tbody td{padding:9px 12px;vertical-align:top}
+.rank{font-weight:800;color:#a78bfa;font-variant-numeric:tabular-nums}
+.rank.top3{color:#ffd33d}
+.nm{min-width:0}
+.nm .zh{font-weight:700;color:#f2efe9;font-size:1.04em}
+.nm .en{color:#6e7681;font-size:.84em;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.years{white-space:nowrap;color:#8f8c84;font-variant-numeric:tabular-nums}
+.nat{color:#8f8c84}
+.fields{color:#c4b5fd;font-size:.9em;word-break:break-word}
+.works{color:#d8d5cf;font-size:.9em;word-break:break-word}
+.awards{font-size:.82em;word-break:break-word}
+.badge{display:inline-block;padding:1px 7px;border-radius:4px;font-size:.9em;margin:1px 3px 1px 0;font-weight:600}
+.badge.N{background:rgba(255,211,61,.14);color:#ffd33d;border:1px solid rgba(255,211,61,.3)}
+.badge.F{background:rgba(167,139,250,.14);color:#c4b5fd;border:1px solid rgba(167,139,250,.3)}
+.badge.A{background:rgba(88,166,255,.14);color:#58a6ff;border:1px solid rgba(88,166,255,.3)}
+.badge.W{background:rgba(247,129,102,.14);color:#f78166;border:1px solid rgba(247,129,102,.3)}
+.badge.C{background:rgba(126,231,135,.14);color:#7ee787;border:1px solid rgba(126,231,135,.3)}
+.badge.B{background:rgba(255,166,87,.14);color:#ffa657;border:1px solid rgba(255,166,87,.3)}
+.score{width:92px}
+.score-bar{height:5px;background:#2e2e37;border-radius:3px;overflow:hidden;margin-top:4px}
+.score-bar i{display:block;height:100%;background:linear-gradient(90deg,#7c6bd6,#a78bfa);border-radius:3px}
+.score-num{font-variant-numeric:tabular-nums;color:#c4b5fd;font-weight:600;font-size:.92em}
+.detail-row td{background:#0f0f12;padding:0;border-bottom:1px solid #2e2e37}
+.detail{padding:12px 18px;font-size:.88em;color:#8f8c84;line-height:1.8}
+.detail b{color:#d8d5cf}
+.loading{text-align:center;padding:60px;color:#6e7681}
+@media(max-width:768px){
+  .container{padding:18px 12px 40px}
+  h1{font-size:1.3em}
+  table{font-size:.8em;min-width:760px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🏛️ 历史名人堂</h1>
+  <p class="sub">数学家与物理学家排行榜 · 按综合影响力评分排序</p>
+
+  <div class="note-bar">
+    <b>排名说明</b>：评分为 0–100 的<b>综合影响力</b>，依据开创性、影响持久度、领域广度与历史地位。这是<b>编辑判断</b>，不是客观指标——欧拉与牛顿谁第一，本身没有唯一答案。点击任意一行可展开简介。<br>
+    <b>数据说明</b>：生卒年、国籍、奖项为编辑整理，部分在世学者标注"至今"。欢迎指正。奖项缩写：N=Nobel · F=Fields · A=Abel · W=Wolf · C=Copley · B=Breakthrough。
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="math">📐 数学家</button>
+    <button class="tab" data-tab="phys">⚛️ 物理学家</button>
+  </div>
+
+  <div class="toolbar">
+    <input id="search" placeholder="搜索姓名（中/英文）…" />
+    <select id="eraSel"><option value="">全部时代</option></select>
+    <select id="fieldSel"><option value="">全部领域</option></select>
+    <select id="sortSel">
+      <option value="rank">按排名</option>
+      <option value="score">按影响力评分</option>
+      <option value="born">按出生年份</option>
+      <option value="az">按中文名</option>
+    </select>
+  </div>
+
+  <div class="stats" id="stats">加载中…</div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="rank">#</th>
+          <th>姓名</th>
+          <th data-sort="born">生卒</th>
+          <th>国籍</th>
+          <th>领域</th>
+          <th>代表成果</th>
+          <th>奖项</th>
+          <th data-sort="score">影响力</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"><tr><td colspan="8" class="loading">正在加载数据…</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<script type="module">
+const BASE = import.meta.env.BASE_URL || '/';
+const AWARD_NAMES = { N: 'Nobel', F: 'Fields', A: 'Abel', W: 'Wolf', C: 'Copley', B: 'Breakthrough' };
+
+let DATA = { math: [], phys: [] };
+let tab = 'math';
+let search = '', era = '', field = '', sortBy = 'rank';
+
+function renderAwards(awards) {
+  if (!awards || !awards.length) return '<span style="color:#484f58">—</span>';
+  return awards.map(a => {
+    let letter = 'C', text = a;
+    if (a.startsWith('Nobel')) letter = 'N';
+    else if (a.startsWith('Fields')) letter = 'F';
+    else if (a.startsWith('Abel')) letter = 'A';
+    else if (a.startsWith('Wolf')) letter = 'W';
+    else if (a.startsWith('Breakthrough')) letter = 'B';
+    return `<span class="badge ${letter}" title="${a}">${text}</span>`;
+  }).join('');
+}
+
+function fmtYears(d) {
+  const b = d.b < 0 ? Math.abs(d.b) + ' BC' : d.b;
+  if (d.d === null) return b + ' —';
+  const dd = d.d < 0 ? Math.abs(d.d) + ' BC' : d.d;
+  return b + '–' + dd;
+}
+
+function currentList() {
+  const base = DATA[tab] || [];
+  let out = base.filter(d => {
+    if (search) {
+      const q = search.toLowerCase();
+      if (!(d.zh.includes(search) || d.en.toLowerCase().includes(q))) return false;
+    }
+    if (era && d.era !== era) return false;
+    if (field && !d.fields.some(f => f.includes(field))) return false;
+    return true;
+  });
+  if (sortBy === 'score') out.sort((a, b) => b.score - a.score);
+  else if (sortBy === 'born') out.sort((a, b) => a.b - b.b);
+  else if (sortBy === 'az') out.sort((a, b) => a.zh.localeCompare(b.zh, 'zh'));
+  else out.sort((a, b) => a.rank - b.rank);
+  return out;
+}
+
+function render() {
+  const list = currentList();
+  const tbody = document.getElementById('tbody');
+  document.getElementById('stats').textContent =
+    `共 ${list.length} 位 · ${DATA[tab].length} 位中筛选 · 评分范围 ${Math.min(...DATA[tab].map(d=>d.score))}–${Math.max(...DATA[tab].map(d=>d.score))}`;
+
+  if (!list.length) {
+    tbody.innerHTML = '<tr><td colspan="8" class="loading">没有匹配的结果</td></tr>';
+    return;
+  }
+
+  tbody.innerHTML = list.map(d => `
+    <tr data-id="${d.id}">
+      <td class="rank ${d.rank <= 3 ? 'top3' : ''}">${d.rank}</td>
+      <td class="nm"><div class="zh">${d.zh}</div><div class="en">${d.en}</div></td>
+      <td class="years">${fmtYears(d)}</td>
+      <td class="nat">${d.nat}</td>
+      <td class="fields">${d.fields.join(' · ')}</td>
+      <td class="works">${d.works.join('；')}</td>
+      <td class="awards">${renderAwards(d.awards)}</td>
+      <td class="score">
+        <div class="score-num">${d.score}</div>
+        <div class="score-bar"><i style="width:${d.score}%"></i></div>
+      </td>
+    </tr>
+    <tr class="detail-row" data-detail="${d.id}" style="display:none">
+      <td colspan="8"><div class="detail"><b>${d.zh}（${d.en}）</b>：${d.note}</div></td>
+    </tr>
+  `).join('');
+
+  tbody.querySelectorAll('tr[data-id]').forEach(tr => {
+    tr.addEventListener('click', () => {
+      const id = tr.dataset.id;
+      const detail = tbody.querySelector(`tr[data-detail="${id}"]`);
+      if (!detail) return;
+      const open = detail.style.display !== 'none';
+      detail.style.display = open ? 'none' : '';
+      tr.classList.toggle('expanded', !open);
+    });
+  });
+}
+
+function buildFilters() {
+  const eras = [...new Set(DATA[tab].map(d => d.era))];
+  const eraSel = document.getElementById('eraSel');
+  eraSel.innerHTML = '<option value="">全部时代</option>' +
+    eras.map(e => `<option value="${e}">${e}</option>`).join('');
+
+  const fields = new Set();
+  DATA[tab].forEach(d => d.fields.forEach(f => fields.add(f)));
+  const fieldSel = document.getElementById('fieldSel');
+  fieldSel.innerHTML = '<option value="">全部领域</option>' +
+    [...fields].sort().map(f => `<option value="${f}">${f}</option>`).join('');
+}
+
+async function loadAll() {
+  const [m, p] = await Promise.all([
+    fetch(BASE + 'mathematicians.json').then(r => r.json()),
+    fetch(BASE + 'physicists.json').then(r => r.json()),
+  ]);
+  DATA.math = m;
+  DATA.phys = p;
+  buildFilters();
+  render();
+}
+
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    tab = btn.dataset.tab;
+    search = ''; era = ''; field = '';
+    document.getElementById('search').value = '';
+    buildFilters();
+    render();
+  });
+});
+
+document.getElementById('search').addEventListener('input', e => { search = e.target.value.trim(); render(); });
+document.getElementById('eraSel').addEventListener('change', e => { era = e.target.value; render(); });
+document.getElementById('fieldSel').addEventListener('change', e => { field = e.target.value; render(); });
+document.getElementById('sortSel').addEventListener('change', e => { sortBy = e.target.value; render(); });
+
+loadAll().catch(err => {
+  document.getElementById('tbody').innerHTML =
+    `<tr><td colspan="8" class="loading">数据加载失败：${err.message}</td></tr>`;
+});
+</script>
+<script type="module" src="/src/shared/base-patch.js"></script>
+</body>
+</html>

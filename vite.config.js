@@ -9,6 +9,7 @@ function pageEntries() {
     learn: resolve(__dirname, 'learn.html'),
     quals: resolve(__dirname, 'quals.html'),
     graph: resolve(__dirname, 'graph.html'),
+    rankings: resolve(__dirname, 'rankings.html'),
   };
   try {
     const files = readdirSync(resolve(__dirname, 'pages'));

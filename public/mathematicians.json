@@ -1,0 +1,2337 @@
+[
+ {
+  "id": "euler",
+  "zh": "欧拉",
+  "en": "Leonhard Euler",
+  "b": 1707,
+  "d": 1783,
+  "nat": "瑞士",
+  "era": "18世纪",
+  "rank": 1,
+  "score": 100,
+  "fields": [
+   "分析",
+   "数论",
+   "图论",
+   "力学",
+   "变分法"
+  ],
+  "works": [
+   "欧拉公式 e^{iπ}+1=0",
+   "欧拉-拉格朗日方程",
+   "七桥问题（图论起点）",
+   "欧拉示性数",
+   "《无穷分析引论》"
+  ],
+  "awards": [],
+  "note": "史上最多产的数学家，全集 80 余卷；失明后仍口述完成大量论文。"
+ },
+ {
+  "id": "newton",
+  "zh": "牛顿",
+  "en": "Isaac Newton",
+  "b": 1643,
+  "d": 1727,
+  "nat": "英国",
+  "era": "17世纪",
+  "rank": 2,
+  "score": 99,
+  "fields": [
+   "微积分",
+   "力学",
+   "光学",
+   "数论"
+  ],
+  "works": [
+   "微积分（流数术）",
+   "万有引力定律",
+   "三大运动定律",
+   "《自然哲学的数学原理》"
+  ],
+  "awards": [],
+  "note": "与莱布尼茨独立创立微积分，用数学统一天体与地面运动，科学史上影响最大的人之一。"
+ },
+ {
+  "id": "gauss",
+  "zh": "高斯",
+  "en": "Carl Friedrich Gauss",
+  "b": 1777,
+  "d": 1855,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 3,
+  "score": 98,
+  "fields": [
+   "数论",
+   "分析",
+   "几何",
+   "天文学",
+   "统计"
+  ],
+  "works": [
+   "《算术研究》",
+   "正态分布",
+   "高斯消元法",
+   "非欧几何（未发表）",
+   "曲面内蕴几何"
+  ],
+  "awards": [
+   "Copley 1838"
+  ],
+  "note": "'数学王子'，几乎在所有分支留下名字；非欧几何的发现者之一但未发表。"
+ },
+ {
+  "id": "archimedes",
+  "zh": "阿基米德",
+  "en": "Archimedes",
+  "b": -287,
+  "d": -212,
+  "nat": "古希腊",
+  "era": "古代",
+  "rank": 4,
+  "score": 96,
+  "fields": [
+   "几何",
+   "力学",
+   "数学分析"
+  ],
+  "works": [
+   "圆的面积与球体积",
+   "杠杆原理",
+   "浮力定律",
+   "穷竭法（积分雏形）"
+  ],
+  "awards": [],
+  "note": "古代最伟大的数学家，用穷竭法算出球体积与抛物线面积，方法领先微积分两千年。"
+ },
+ {
+  "id": "riemann",
+  "zh": "黎曼",
+  "en": "Bernhard Riemann",
+  "b": 1826,
+  "d": 1866,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 5,
+  "score": 95,
+  "fields": [
+   "分析",
+   "几何",
+   "数论"
+  ],
+  "works": [
+   "黎曼积分",
+   "黎曼曲面",
+   "黎曼几何（广义相对论的数学基础）",
+   "黎曼猜想",
+   "黎曼 ζ 函数"
+  ],
+  "awards": [],
+  "note": "39 岁去世，用一篇就职演讲重建了几何学，其猜想至今是数学中心谜题。"
+ },
+ {
+  "id": "euclid",
+  "zh": "欧几里得",
+  "en": "Euclid",
+  "b": -325,
+  "d": -265,
+  "nat": "古希腊",
+  "era": "古代",
+  "rank": 6,
+  "score": 94,
+  "fields": [
+   "几何",
+   "公理化"
+  ],
+  "works": [
+   "《几何原本》13 卷",
+   "欧几里得算法",
+   "素数无穷多"
+  ],
+  "awards": [],
+  "note": "公理化方法的奠基者，《几何原本》是仅次于《圣经》的流传最广的书。"
+ },
+ {
+  "id": "godel",
+  "zh": "哥德尔",
+  "en": "Kurt Gödel",
+  "b": 1906,
+  "d": 1978,
+  "nat": "奥地利/美国",
+  "era": "20世纪",
+  "rank": 7,
+  "score": 92,
+  "fields": [
+   "数理逻辑",
+   "集合论"
+  ],
+  "works": [
+   "不完备定理",
+   "完备性定理",
+   "连续统假设的相容性"
+  ],
+  "awards": [
+   "Einstein Award 1951"
+  ],
+  "note": "不完备定理彻底改变了数学基础的图景，也摧毁了希尔伯特纲领。"
+ },
+ {
+  "id": "leibniz",
+  "zh": "莱布尼茨",
+  "en": "Gottfried Wilhelm Leibniz",
+  "b": 1646,
+  "d": 1716,
+  "nat": "德国",
+  "era": "17世纪",
+  "rank": 8,
+  "score": 91,
+  "fields": [
+   "微积分",
+   "逻辑",
+   "组合数学"
+  ],
+  "works": [
+   "微积分记号（dy/dx、∫）",
+   "二进制",
+   "行列式雏形",
+   "《单子论》"
+  ],
+  "awards": [],
+  "note": "微积分记号体系至今通用，同时是哲学家、逻辑学家、外交家。"
+ },
+ {
+  "id": "poincare",
+  "zh": "庞加莱",
+  "en": "Henri Poincaré",
+  "b": 1854,
+  "d": 1912,
+  "nat": "法国",
+  "era": "19-20世纪",
+  "rank": 9,
+  "score": 90,
+  "fields": [
+   "拓扑",
+   "微分方程",
+   "天体力学",
+   "数学物理"
+  ],
+  "works": [
+   "庞加莱猜想",
+   "拓扑学奠基",
+   "三体问题的定性理论",
+   "混沌的发现"
+  ],
+  "awards": [],
+  "note": "最后一位'全才'数学家，拓扑学与混沌理论的奠基者。"
+ },
+ {
+  "id": "hilbert",
+  "zh": "希尔伯特",
+  "en": "David Hilbert",
+  "b": 1862,
+  "d": 1943,
+  "nat": "德国",
+  "era": "19-20世纪",
+  "rank": 10,
+  "score": 90,
+  "fields": [
+   "代数",
+   "几何",
+   "分析",
+   "数学基础"
+  ],
+  "works": [
+   "希尔伯特 23 问题",
+   "希尔伯特空间",
+   "几何公理化",
+   "不变量理论"
+  ],
+  "awards": [],
+  "note": "1900 年提出 23 个问题，规划了整个 20 世纪数学的方向。"
+ },
+ {
+  "id": "vonneumann",
+  "zh": "冯·诺依曼",
+  "en": "John von Neumann",
+  "b": 1903,
+  "d": 1957,
+  "nat": "匈牙利/美国",
+  "era": "20世纪",
+  "rank": 11,
+  "score": 89,
+  "fields": [
+   "泛函分析",
+   "博弈论",
+   "计算机科学",
+   "量子力学"
+  ],
+  "works": [
+   "冯·诺依曼代数",
+   "博弈论奠基",
+   "计算机体系结构",
+   "量子力学公理化"
+  ],
+  "awards": [],
+  "note": "20 世纪最全能的人之一，同时奠基了泛函分析、博弈论与计算机科学。"
+ },
+ {
+  "id": "lagrange",
+  "zh": "拉格朗日",
+  "en": "Joseph-Louis Lagrange",
+  "b": 1736,
+  "d": 1813,
+  "nat": "法国",
+  "era": "18世纪",
+  "rank": 12,
+  "score": 88,
+  "fields": [
+   "分析",
+   "数论",
+   "分析力学"
+  ],
+  "works": [
+   "分析力学",
+   "拉格朗日中值定理",
+   "拉格朗日乘数法",
+   "群论的雏形"
+  ],
+  "awards": [],
+  "note": "把力学完全解析化，《分析力学》中几乎不出现几何图形。"
+ },
+ {
+  "id": "cantor",
+  "zh": "康托尔",
+  "en": "Georg Cantor",
+  "b": 1845,
+  "d": 1918,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 13,
+  "score": 88,
+  "fields": [
+   "集合论",
+   "数论"
+  ],
+  "works": [
+   "集合论",
+   "超限数",
+   "对角线法",
+   "连续统假设"
+  ],
+  "awards": [],
+  "note": "用对角线法证明实数不可数，创立集合论，也揭开了数学基础的危机。"
+ },
+ {
+  "id": "noether",
+  "zh": "诺特",
+  "en": "Emmy Noether",
+  "b": 1882,
+  "d": 1935,
+  "nat": "德国",
+  "era": "20世纪",
+  "rank": 14,
+  "score": 87,
+  "fields": [
+   "抽象代数",
+   "数学物理"
+  ],
+  "works": [
+   "诺特定理（对称性 ↔ 守恒律）",
+   "环论奠基",
+   "诺特环"
+  ],
+  "awards": [],
+  "note": "爱因斯坦称她为'数学史上最重要的女性'，诺特定理连接了对称性与守恒律。"
+ },
+ {
+  "id": "laplace",
+  "zh": "拉普拉斯",
+  "en": "Pierre-Simon Laplace",
+  "b": 1749,
+  "d": 1827,
+  "nat": "法国",
+  "era": "18-19世纪",
+  "rank": 15,
+  "score": 86,
+  "fields": [
+   "分析",
+   "概率",
+   "天体力学"
+  ],
+  "works": [
+   "《概率的分析理论》",
+   "拉普拉斯变换",
+   "拉普拉斯方程",
+   "天体力学"
+  ],
+  "awards": [],
+  "note": "概率论的集大成者，'陛下，我不需要这个假设'的著名回答者。"
+ },
+ {
+  "id": "ramanujan",
+  "zh": "拉马努金",
+  "en": "Srinivasa Ramanujan",
+  "b": 1887,
+  "d": 1920,
+  "nat": "印度",
+  "era": "20世纪",
+  "rank": 16,
+  "score": 86,
+  "fields": [
+   "数论",
+   "分析",
+   "组合"
+  ],
+  "works": [
+   "分拆函数公式",
+   "拉马努金求和",
+   "模形式",
+   "大量公式与恒等式"
+  ],
+  "awards": [],
+  "note": "自学成才，32 岁去世，留下数千个惊人公式，很多至今仍在被证明。"
+ },
+ {
+  "id": "turing",
+  "zh": "图灵",
+  "en": "Alan Turing",
+  "b": 1912,
+  "d": 1954,
+  "nat": "英国",
+  "era": "20世纪",
+  "rank": 17,
+  "score": 85,
+  "fields": [
+   "数理逻辑",
+   "计算机科学",
+   "密码学"
+  ],
+  "works": [
+   "图灵机",
+   "可计算性理论",
+   "图灵测试",
+   "破解 Enigma"
+  ],
+  "awards": [],
+  "note": "用图灵机定义'计算'，二战的密码破译拯救了无数生命。"
+ },
+ {
+  "id": "pythagoras",
+  "zh": "毕达哥拉斯",
+  "en": "Pythagoras",
+  "b": -570,
+  "d": -495,
+  "nat": "古希腊",
+  "era": "古代",
+  "rank": 18,
+  "score": 84,
+  "fields": [
+   "几何",
+   "数论",
+   "音乐理论"
+  ],
+  "works": [
+   "毕达哥拉斯定理",
+   "无理数的发现（弟子）",
+   "和谐音程"
+  ],
+  "awards": [],
+  "note": "奠定'万物皆数'传统，学派首次发现不可公度量。"
+ },
+ {
+  "id": "fourier",
+  "zh": "傅里叶",
+  "en": "Joseph Fourier",
+  "b": 1768,
+  "d": 1830,
+  "nat": "法国",
+  "era": "18-19世纪",
+  "rank": 19,
+  "score": 84,
+  "fields": [
+   "分析",
+   "热传导"
+  ],
+  "works": [
+   "傅里叶级数",
+   "傅里叶变换",
+   "热传导方程"
+  ],
+  "awards": [],
+  "note": "用三角函数展开任意函数，深刻改变了分析、信号处理与物理。"
+ },
+ {
+  "id": "fermat",
+  "zh": "费马",
+  "en": "Pierre de Fermat",
+  "b": 1607,
+  "d": 1665,
+  "nat": "法国",
+  "era": "17世纪",
+  "rank": 20,
+  "score": 83,
+  "fields": [
+   "数论",
+   "解析几何",
+   "概率"
+  ],
+  "works": [
+   "费马大定理",
+   "费马小定理",
+   "费马原理",
+   "与帕斯卡共创概率论"
+  ],
+  "awards": [],
+  "note": "业余数学家之王，'空白太小写不下'的费马大定理困扰三百年。"
+ },
+ {
+  "id": "cauchy",
+  "zh": "柯西",
+  "en": "Augustin-Louis Cauchy",
+  "b": 1789,
+  "d": 1857,
+  "nat": "法国",
+  "era": "19世纪",
+  "rank": 21,
+  "score": 82,
+  "fields": [
+   "分析",
+   "复分析",
+   "代数"
+  ],
+  "works": [
+   "严格极限定义（ε-δ 的源头）",
+   "柯西积分定理",
+   "柯西-施瓦茨不等式",
+   "群论奠基"
+  ],
+  "awards": [],
+  "note": "把微积分严格化的关键人物，复分析的奠基者。"
+ },
+ {
+  "id": "alkhwarizmi",
+  "zh": "花拉子米",
+  "en": "Al-Khwarizmi",
+  "b": 780,
+  "d": 850,
+  "nat": "波斯",
+  "era": "中世纪",
+  "rank": 22,
+  "score": 81,
+  "fields": [
+   "代数",
+   "算法",
+   "天文学"
+  ],
+  "works": [
+   "《代数学》",
+   "算法（algorithm 一词来源）",
+   "十进制传入欧洲"
+  ],
+  "awards": [],
+  "note": "'代数'与'算法'两个词的来源，把印度-阿拉伯数字体系传入欧洲。"
+ },
+ {
+  "id": "galois",
+  "zh": "伽罗瓦",
+  "en": "Évariste Galois",
+  "b": 1811,
+  "d": 1832,
+  "nat": "法国",
+  "era": "19世纪",
+  "rank": 23,
+  "score": 81,
+  "fields": [
+   "代数",
+   "群论"
+  ],
+  "works": [
+   "伽罗瓦理论",
+   "群论奠基",
+   "域论"
+  ],
+  "awards": [],
+  "note": "20 岁死于决斗，留下一夜写成的群论手稿，彻底改变代数。"
+ },
+ {
+  "id": "descartes",
+  "zh": "笛卡尔",
+  "en": "René Descartes",
+  "b": 1596,
+  "d": 1650,
+  "nat": "法国",
+  "era": "17世纪",
+  "rank": 24,
+  "score": 80,
+  "fields": [
+   "解析几何",
+   "哲学"
+  ],
+  "works": [
+   "解析几何（坐标系）",
+   "笛卡尔符号法则",
+   "《方法论》"
+  ],
+  "awards": [],
+  "note": "用坐标系把几何与代数统一，开创解析几何。"
+ },
+ {
+  "id": "abel",
+  "zh": "阿贝尔",
+  "en": "Niels Henrik Abel",
+  "b": 1802,
+  "d": 1829,
+  "nat": "挪威",
+  "era": "19世纪",
+  "rank": 25,
+  "score": 80,
+  "fields": [
+   "代数",
+   "分析"
+  ],
+  "works": [
+   "五次方程不可解（根式）",
+   "阿贝尔群",
+   "椭圆函数"
+  ],
+  "awards": [],
+  "note": "27 岁去世，证明五次方程无根式解，开创椭圆函数理论。"
+ },
+ {
+  "id": "bernoulli",
+  "zh": "伯努利家族",
+  "en": "Bernoulli Family",
+  "b": 1654,
+  "d": 1782,
+  "nat": "瑞士",
+  "era": "17-18世纪",
+  "rank": 26,
+  "score": 79,
+  "fields": [
+   "分析",
+   "概率",
+   "流体力学"
+  ],
+  "works": [
+   "伯努利数",
+   "伯努利方程",
+   "大数定律",
+   "变分法奠基"
+  ],
+  "awards": [],
+  "note": "三代出十余位数学家，雅各布、约翰、丹尼尔各有开创贡献。"
+ },
+ {
+  "id": "weyl",
+  "zh": "外尔",
+  "en": "Hermann Weyl",
+  "b": 1885,
+  "d": 1955,
+  "nat": "德国",
+  "era": "20世纪",
+  "rank": 27,
+  "score": 78,
+  "fields": [
+   "几何",
+   "群论",
+   "数学物理",
+   "数学基础"
+  ],
+  "works": [
+   "外尔张量",
+   "规范场论的数学基础",
+   "群表示论",
+   "《对称》"
+  ],
+  "awards": [],
+  "note": "规范场论的数学先驱，连接数学与物理的桥梁人物。"
+ },
+ {
+  "id": "hamilton",
+  "zh": "哈密顿",
+  "en": "William Rowan Hamilton",
+  "b": 1805,
+  "d": 1865,
+  "nat": "爱尔兰",
+  "era": "19世纪",
+  "rank": 28,
+  "score": 77,
+  "fields": [
+   "力学",
+   "代数",
+   "光学"
+  ],
+  "works": [
+   "哈密顿力学",
+   "四元数",
+   "哈密顿图"
+  ],
+  "awards": [],
+  "note": "四元数的发明者，哈密顿力学是量子力学的语言基础。"
+ },
+ {
+  "id": "cartan",
+  "zh": "嘉当",
+  "en": "Élie Cartan",
+  "b": 1869,
+  "d": 1951,
+  "nat": "法国",
+  "era": "20世纪",
+  "rank": 29,
+  "score": 77,
+  "fields": [
+   "微分几何",
+   "李群"
+  ],
+  "works": [
+   "嘉当联络",
+   "外微分形式",
+   "李群理论",
+   "对称空间"
+  ],
+  "awards": [],
+  "note": "微分几何的奠基者，外微分形式是规范场论与广义相对论的语言。"
+ },
+ {
+  "id": "apollonius",
+  "zh": "阿波罗尼奥斯",
+  "en": "Apollonius",
+  "b": -262,
+  "d": -190,
+  "nat": "古希腊",
+  "era": "古代",
+  "rank": 30,
+  "score": 76,
+  "fields": [
+   "几何"
+  ],
+  "works": [
+   "《圆锥曲线论》",
+   "阿波罗尼奥斯圆"
+  ],
+  "awards": [],
+  "note": "圆锥曲线理论的集大成者，为开普勒行星轨道埋下伏笔。"
+ },
+ {
+  "id": "weierstrass",
+  "zh": "魏尔斯特拉斯",
+  "en": "Karl Weierstrass",
+  "b": 1815,
+  "d": 1897,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 31,
+  "score": 76,
+  "fields": [
+   "分析"
+  ],
+  "works": [
+   "ε-δ 定义的严格化",
+   "魏尔斯特拉斯逼近定理",
+   "处处连续无处可导函数（反例）"
+  ],
+  "awards": [
+   "Copley 1895"
+  ],
+  "note": "'现代分析之父'，把极限与连续的定义严格化。"
+ },
+ {
+  "id": "diophantus",
+  "zh": "丢番图",
+  "en": "Diophantus",
+  "b": 200,
+  "d": 284,
+  "nat": "古希腊",
+  "era": "古代",
+  "rank": 32,
+  "score": 75,
+  "fields": [
+   "数论"
+  ],
+  "works": [
+   "《算术》",
+   "丢番图方程"
+  ],
+  "awards": [],
+  "note": "代数符号的先驱，'丢番图方程'以他命名。"
+ },
+ {
+  "id": "cayley",
+  "zh": "凯莱",
+  "en": "Arthur Cayley",
+  "b": 1821,
+  "d": 1895,
+  "nat": "英国",
+  "era": "19世纪",
+  "rank": 33,
+  "score": 75,
+  "fields": [
+   "代数",
+   "矩阵论",
+   "群论"
+  ],
+  "works": [
+   "矩阵运算的系统化",
+   "凯莱-哈密顿定理",
+   "凯莱表（群论）"
+  ],
+  "awards": [
+   "Copley 1882"
+  ],
+  "note": "矩阵代数的奠基者，群论表论的先驱。"
+ },
+ {
+  "id": "pascal",
+  "zh": "帕斯卡",
+  "en": "Blaise Pascal",
+  "b": 1623,
+  "d": 1662,
+  "nat": "法国",
+  "era": "17世纪",
+  "rank": 34,
+  "score": 74,
+  "fields": [
+   "概率",
+   "几何",
+   "数学哲学"
+  ],
+  "works": [
+   "帕斯卡三角形",
+   "概率论奠基",
+   "射影几何",
+   "Pascal 计算机"
+  ],
+  "awards": [],
+  "note": "与费马共同奠基概率论，20 岁前造出机械计算器。"
+ },
+ {
+  "id": "jacobi",
+  "zh": "雅可比",
+  "en": "Carl Gustav Jacob Jacobi",
+  "b": 1804,
+  "d": 1851,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 35,
+  "score": 74,
+  "fields": [
+   "分析",
+   "数论",
+   "椭圆函数"
+  ],
+  "works": [
+   "雅可比矩阵",
+   "雅可比椭圆函数",
+   "Jacobi 恒等式"
+  ],
+  "awards": [],
+  "note": "椭圆函数与行列式理论的奠基者，'雅可比行列式'无处不在。"
+ },
+ {
+  "id": "dedekind",
+  "zh": "戴德金",
+  "en": "Richard Dedekind",
+  "b": 1831,
+  "d": 1916,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 36,
+  "score": 73,
+  "fields": [
+   "代数",
+   "数论",
+   "集合论"
+  ],
+  "works": [
+   "戴德金分割（实数定义）",
+   "理想理论",
+   "代数数论"
+  ],
+  "awards": [],
+  "note": "用'分割'严格定义实数，理想理论的创立者。"
+ },
+ {
+  "id": "zu-chongzhi",
+  "zh": "祖冲之",
+  "en": "Zu Chongzhi",
+  "b": 429,
+  "d": 500,
+  "nat": "中国",
+  "era": "中世纪",
+  "rank": 37,
+  "score": 72,
+  "fields": [
+   "几何",
+   "数论",
+   "天文学"
+  ],
+  "works": [
+   "π 的密率 355/113",
+   "《大明历》",
+   "祖暅原理"
+  ],
+  "awards": [],
+  "note": "π 精确到小数点后 7 位，纪录保持近千年。"
+ },
+ {
+  "id": "dirichlet",
+  "zh": "狄利克雷",
+  "en": "Peter Gustav Lejeune Dirichlet",
+  "b": 1805,
+  "d": 1859,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 38,
+  "score": 72,
+  "fields": [
+   "数论",
+   "分析"
+  ],
+  "works": [
+   "狄利克雷函数",
+   "狄利克雷 L-函数",
+   "抽屉原理的首次命名",
+   "解析数论奠基"
+  ],
+  "awards": [],
+  "note": "解析数论的开创者，现代函数概念的推手。"
+ },
+ {
+  "id": "liu-hui",
+  "zh": "刘徽",
+  "en": "Liu Hui",
+  "b": 225,
+  "d": 295,
+  "nat": "中国",
+  "era": "中世纪",
+  "rank": 39,
+  "score": 71,
+  "fields": [
+   "几何",
+   "算法"
+  ],
+  "works": [
+   "割圆术（π≈3.1416）",
+   "《九章算术注》",
+   "出入相补原理"
+  ],
+  "awards": [],
+  "note": "用'割圆术'把 π 算到 3.1416，思想与极限一致。"
+ },
+ {
+  "id": "kolmogorov",
+  "zh": "柯尔莫哥洛夫",
+  "en": "Andrey Kolmogorov",
+  "b": 1903,
+  "d": 1987,
+  "nat": "苏联",
+  "era": "20世纪",
+  "rank": 40,
+  "score": 71,
+  "fields": [
+   "概率论",
+   "分析",
+   "动力系统",
+   "信息论"
+  ],
+  "works": [
+   "概率论公理化（1933）",
+   "KAM 理论",
+   "柯尔莫哥洛夫复杂性",
+   "湍流理论"
+  ],
+  "awards": [
+   "Wolf 1980"
+  ],
+  "note": "把概率论建立在测度论上，现代概率论的奠基者。"
+ },
+ {
+  "id": "brahmagupta",
+  "zh": "婆罗摩笈多",
+  "en": "Brahmagupta",
+  "b": 598,
+  "d": 668,
+  "nat": "印度",
+  "era": "中世纪",
+  "rank": 41,
+  "score": 70,
+  "fields": [
+   "数论",
+   "代数",
+   "天文学"
+  ],
+  "works": [
+   "零的运算规则",
+   "负数的系统使用",
+   "二次方程通解"
+  ],
+  "awards": [],
+  "note": "首次把零当作一个数来运算，系统使用负数。"
+ },
+ {
+  "id": "klein",
+  "zh": "克莱因",
+  "en": "Felix Klein",
+  "b": 1849,
+  "d": 1925,
+  "nat": "德国",
+  "era": "19世纪",
+  "rank": 42,
+  "score": 70,
+  "fields": [
+   "几何",
+   "群论"
+  ],
+  "works": [
+   "埃尔朗根纲领（几何 = 群作用）",
+   "克莱因瓶"
+  ],
+  "awards": [],
+  "note": "用群论统一所有几何学，'埃尔朗根纲领'是现代几何的起点。"
+ },
+ {
+  "id": "grothendieck",
+  "zh": "格罗滕迪克",
+  "en": "Alexander Grothendieck",
+  "b": 1928,
+  "d": 2014,
+  "nat": "法国",
+  "era": "20世纪",
+  "rank": 43,
+  "score": 70,
+  "fields": [
+   "代数几何",
+   "泛函分析",
+   "范畴论"
+  ],
+  "works": [
+   "概形理论",
+   "étale 上同调",
+   "Grothendieck 拓扑",
+   "范畴论奠基"
+  ],
+  "awards": [
+   "Fields 1966"
+  ],
+  "note": "以一人之力重建代数几何，但后半生隐退，否认现代数学的价值。"
+ },
+ {
+  "id": "fibonacci",
+  "zh": "斐波那契",
+  "en": "Fibonacci",
+  "b": 1170,
+  "d": 1250,
+  "nat": "意大利",
+  "era": "中世纪",
+  "rank": 44,
+  "score": 69,
+  "fields": [
+   "数论",
+   "代数"
+  ],
+  "works": [
+   "《计算之书》",
+   "斐波那契数列",
+   "印度-阿拉伯数字引入欧洲"
+  ],
+  "awards": [],
+  "note": "把印度-阿拉伯数字体系引入欧洲，终结了算盘时代。"
+ },
+ {
+  "id": "omar-khayyam",
+  "zh": "奥马·海亚姆",
+  "en": "Omar Khayyam",
+  "b": 1048,
+  "d": 1131,
+  "nat": "波斯",
+  "era": "中世纪",
+  "rank": 45,
+  "score": 68,
+  "fields": [
+   "代数",
+   "几何",
+   "天文学"
+  ],
+  "works": [
+   "三次方程的几何解",
+   "《鲁拜集》"
+  ],
+  "awards": [],
+  "note": "用圆锥曲线交点解三次方程，同时是伟大诗人。"
+ },
+ {
+  "id": "viete",
+  "zh": "韦达",
+  "en": "François Viète",
+  "b": 1540,
+  "d": 1603,
+  "nat": "法国",
+  "era": "文艺复兴",
+  "rank": 46,
+  "score": 67,
+  "fields": [
+   "代数",
+   "符号系统"
+  ],
+  "works": [
+   "代数符号系统（用字母表示未知数）",
+   "韦达定理"
+  ],
+  "awards": [],
+  "note": "现代代数符号的奠基者，首次用字母表示已知量与未知量。"
+ },
+ {
+  "id": "wiles",
+  "zh": "怀尔斯",
+  "en": "Andrew Wiles",
+  "b": 1953,
+  "d": null,
+  "nat": "英国",
+  "era": "20世纪",
+  "rank": 47,
+  "score": 67,
+  "fields": [
+   "数论"
+  ],
+  "works": [
+   "费马大定理的证明",
+   "谷山-志村猜想（部分）"
+  ],
+  "awards": [
+   "Abel 2016",
+   "Wolf 1996",
+   "Shaw 2005"
+  ],
+  "note": "1994 年证明费马大定理，用到了 20 世纪最深的数论工具。"
+ },
+ {
+  "id": "qin-jiushao",
+  "zh": "秦九韶",
+  "en": "Qin Jiushao",
+  "b": 1208,
+  "d": 1261,
+  "nat": "中国",
+  "era": "中世纪",
+  "rank": 48,
+  "score": 66,
+  "fields": [
+   "代数",
+   "数值方法"
+  ],
+  "works": [
+   "《数书九章》",
+   "中国剩余定理的系统化",
+   "高次方程数值解"
+  ],
+  "awards": [],
+  "note": "秦九韶算法（Horner 法）与高次方程数值解，领先欧洲数百年。"
+ },
+ {
+  "id": "atiyah",
+  "zh": "阿蒂亚",
+  "en": "Michael Atiyah",
+  "b": 1929,
+  "d": 2019,
+  "nat": "英国",
+  "era": "20世纪",
+  "rank": 49,
+  "score": 66,
+  "fields": [
+   "拓扑",
+   "指标定理",
+   "数学物理"
+  ],
+  "works": [
+   "Atiyah-Singer 指标定理",
+   "K-理论",
+   "Atiyah-Bott 不动点定理"
+  ],
+  "awards": [
+   "Fields 1966",
+   "Abel 2004"
+  ],
+  "note": "指标定理连接了分析、拓扑与几何，是 20 世纪最重要的定理之一。"
+ },
+ {
+  "id": "cardano",
+  "zh": "卡尔达诺",
+  "en": "Girolamo Cardano",
+  "b": 1501,
+  "d": 1576,
+  "nat": "意大利",
+  "era": "文艺复兴",
+  "rank": 50,
+  "score": 65,
+  "fields": [
+   "代数",
+   "概率"
+  ],
+  "works": [
+   "三次方程求根公式",
+   "四次方程解法",
+   "《大术》"
+  ],
+  "awards": [],
+  "note": "首次发表三次、四次方程解法，开启代数公式化时代。"
+ },
+ {
+  "id": "serre",
+  "zh": "塞尔",
+  "en": "Jean-Pierre Serre",
+  "b": 1926,
+  "d": null,
+  "nat": "法国",
+  "era": "20世纪",
+  "rank": 51,
+  "score": 64,
+  "fields": [
+   "代数",
+   "代数几何",
+   "数论"
+  ],
+  "works": [
+   "Serre 对偶",
+   "GAGA 定理",
+   "群的上同调"
+  ],
+  "awards": [
+   "Fields 1954",
+   "Abel 2003"
+  ],
+  "note": "20 世纪代数与数论的核心人物，唯一同时获 Fields 与 Abel 的数学家之一。"
+ },
+ {
+  "id": "deligne",
+  "zh": "德尔涅",
+  "en": "Pierre Deligne",
+  "b": 1944,
+  "d": null,
+  "nat": "比利时",
+  "era": "20世纪",
+  "rank": 52,
+  "score": 63,
+  "fields": [
+   "代数几何",
+   "数论"
+  ],
+  "works": [
+   "Weil 猜想的证明",
+   "Hodge 理论",
+   "模形式"
+  ],
+  "awards": [
+   "Fields 1978",
+   "Abel 2013"
+  ],
+  "note": "证明 Weil 猜想，是 Grothendieck 之后代数几何的核心人物。"
+ },
+ {
+  "id": "selberg",
+  "zh": "塞尔伯格",
+  "en": "Atle Selberg",
+  "b": 1917,
+  "d": 2007,
+  "nat": "挪威/美国",
+  "era": "20世纪",
+  "rank": 53,
+  "score": 62,
+  "fields": [
+   "数论",
+   "分析"
+  ],
+  "works": [
+   "Selberg 迹公式",
+   "素数定理的初等证明",
+   "Selberg ζ 函数"
+  ],
+  "awards": [
+   "Fields 1950",
+   "Wolf 1986"
+  ],
+  "note": "素数定理的初等证明震惊数学界，迹公式是自守形式的核心工具。"
+ },
+ {
+  "id": "tao",
+  "zh": "陶哲轩",
+  "en": "Terence Tao",
+  "b": 1975,
+  "d": null,
+  "nat": "澳大利亚/美国",
+  "era": "当代",
+  "rank": 54,
+  "score": 61,
+  "fields": [
+   "分析",
+   "组合",
+   "数论",
+   "PDE"
+  ],
+  "works": [
+   "陶哲轩不等式",
+   "Green-Tao 定理（素数等差数列）",
+   "压缩感知"
+  ],
+  "awards": [
+   "Fields 2006",
+   "Breakthrough 2015",
+   "Abel 2026?"
+  ],
+  "note": "当代最全能的数学家之一，也是最早公开拥抱 AI 的菲尔兹奖得主。"
+ },
+ {
+  "id": "perelman",
+  "zh": "佩雷尔曼",
+  "en": "Grigori Perelman",
+  "b": 1966,
+  "d": null,
+  "nat": "俄罗斯",
+  "era": "当代",
+  "rank": 55,
+  "score": 60,
+  "fields": [
+   "几何",
+   "拓扑"
+  ],
+  "works": [
+   "Poincaré 猜想的证明",
+   "Ricci 流"
+  ],
+  "awards": [
+   "Fields 2006（拒领）"
+  ],
+  "note": "用 Ricci 流证明 Poincaré 猜想，拒绝 Fields 奖与千禧年奖金，隐居至今。"
+ },
+ {
+  "id": "scholze",
+  "zh": "舒尔茨",
+  "en": "Peter Scholze",
+  "b": 1987,
+  "d": null,
+  "nat": "德国",
+  "era": "当代",
+  "rank": 56,
+  "score": 59,
+  "fields": [
+   "算术几何",
+   "数论"
+  ],
+  "works": [
+   "Perfectoid 空间",
+   "p-adic 几何"
+  ],
+  "awards": [
+   "Fields 2018",
+   "Breakthrough 2014"
+  ],
+  "note": "30 岁前用 perfectoid 空间重建 p-adic 几何，也直言批评 IUT 理论。"
+ },
+ {
+  "id": "whitney",
+  "zh": "惠特尼",
+  "en": "Hassler Whitney",
+  "b": 1907,
+  "d": 1989,
+  "nat": "美国",
+  "era": "20世纪",
+  "rank": 57,
+  "score": 57,
+  "fields": [
+   "拓扑",
+   "微分几何"
+  ],
+  "works": [
+   "Whitney 嵌入定理",
+   "特征类",
+   "丛理论"
+  ],
+  "awards": [
+   "Wolf 1982"
+  ],
+  "note": "把微分拓扑严格化，Whitney 嵌入定理是现代拓扑的基石。"
+ },
+ {
+  "id": "zariski",
+  "zh": "扎里斯基",
+  "en": "Oscar Zariski",
+  "b": 1899,
+  "d": 1986,
+  "nat": "俄国/美国",
+  "era": "20世纪",
+  "rank": 58,
+  "score": 56,
+  "fields": [
+   "代数几何"
+  ],
+  "works": [
+   "Zariski 拓扑",
+   "代数曲面的极小模型"
+  ],
+  "awards": [
+   "Wolf 1981"
+  ],
+  "note": "代数几何从经典走向抽象的关键过渡人物。"
+ },
+ {
+  "id": "milnor",
+  "zh": "米尔诺",
+  "en": "John Milnor",
+  "b": 1931,
+  "d": null,
+  "nat": "美国",
+  "era": "20世纪",
+  "rank": 59,
+  "score": 56,
+  "fields": [
+   "拓扑",
+   "微分几何",
+   "数论"
+  ],
+  "works": [
+   "奇异的 7 维球面",
+   "Milnor 不变量"
+  ],
+  "awards": [
+   "Fields 1962",
+   "Abel 2011",
+   "Wolf 1989"
+  ],
+  "note": "发现 7 维球面有 28 种微分结构，微分拓扑的奠基者之一。"
+ },
+ {
+  "id": "yau",
+  "zh": "丘成桐",
+  "en": "Shing-Tung Yau",
+  "b": 1949,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 60,
+  "score": 55,
+  "fields": [
+   "微分几何",
+   "几何分析"
+  ],
+  "works": [
+   "卡拉比-丘流形",
+   "正质量猜想",
+   "几何分析"
+  ],
+  "awards": [
+   "Fields 1982",
+   "Wolf 2010",
+   "Shaw 2023"
+  ],
+  "note": "证明卡拉比猜想，卡拉比-丘流形是弦论的核心几何对象。"
+ },
+ {
+  "id": "smale",
+  "zh": "斯梅尔",
+  "en": "Stephen Smale",
+  "b": 1930,
+  "d": null,
+  "nat": "美国",
+  "era": "20世纪",
+  "rank": 61,
+  "score": 54,
+  "fields": [
+   "拓扑",
+   "动力系统"
+  ],
+  "works": [
+   "高维 Poincaré 猜想",
+   "Smale 马蹄（混沌）",
+   "Smale 18 问题"
+  ],
+  "awards": [
+   "Fields 1966",
+   "Wolf 2006/07"
+  ],
+  "note": "证明五维以上 Poincaré 猜想，也是动力系统混沌理论的奠基者。"
+ },
+ {
+  "id": "ngo",
+  "zh": "吴宝珠",
+  "en": "Ngô Bảo Châu",
+  "b": 1972,
+  "d": null,
+  "nat": "越南/美国",
+  "era": "当代",
+  "rank": 62,
+  "score": 53,
+  "fields": [
+   "表示论",
+   "数论"
+  ],
+  "works": [
+   "基本引理（Langlands 纲领）"
+  ],
+  "awards": [
+   "Fields 2010"
+  ],
+  "note": "2008 年证明朗兰兹纲领中的基本引理，被视为该纲领的关键突破。"
+ },
+ {
+  "id": "faltings",
+  "zh": "法尔廷斯",
+  "en": "Gerd Faltings",
+  "b": 1954,
+  "d": null,
+  "nat": "德国",
+  "era": "当代",
+  "rank": 63,
+  "score": 53,
+  "fields": [
+   "代数几何",
+   "数论"
+  ],
+  "works": [
+   "Mordell 猜想的证明",
+   "p-adic Hodge 理论"
+  ],
+  "awards": [
+   "Fields 1986",
+   "Abel 2026"
+  ],
+  "note": "证明 Mordell 猜想（Faltings 定理），2026 年获 Abel 奖。"
+ },
+ {
+  "id": "mirzakhani",
+  "zh": "米尔扎哈尼",
+  "en": "Maryam Mirzakhani",
+  "b": 1977,
+  "d": 2017,
+  "nat": "伊朗/美国",
+  "era": "当代",
+  "rank": 64,
+  "score": 52,
+  "fields": [
+   "几何",
+   "动力系统"
+  ],
+  "works": [
+   "模空间上的几何与动力学",
+   "双曲曲面的测地线计数"
+  ],
+  "awards": [
+   "Fields 2014"
+  ],
+  "note": "首位获 Fields 奖的女性，2017 年因乳腺癌去世。"
+ },
+ {
+  "id": "langlands",
+  "zh": "兰登",
+  "en": "Robert Langlands",
+  "b": 1936,
+  "d": null,
+  "nat": "加拿大/美国",
+  "era": "当代",
+  "rank": 65,
+  "score": 52,
+  "fields": [
+   "数论",
+   "表示论"
+  ],
+  "works": [
+   "Langlands 纲领"
+  ],
+  "awards": [
+   "Abel 2018",
+   "Wolf 1996"
+  ],
+  "note": "提出连接数论与表示论的宏大纲领，被称为'数学的大统一理论'。"
+ },
+ {
+  "id": "zhang-yitang",
+  "zh": "张益唐",
+  "en": "Yitang Zhang",
+  "b": 1955,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 66,
+  "score": 51,
+  "fields": [
+   "数论"
+  ],
+  "works": [
+   "孪生素数猜想的首次突破（7000 万）"
+  ],
+  "awards": [
+   "MacArthur 2014",
+   "Cole Prize 2014"
+  ],
+  "note": "58 岁在默默无闻中解决孪生素数的关键一步，数学史上最励志的故事之一。"
+ },
+ {
+  "id": "kontsevich",
+  "zh": "康采维奇",
+  "en": "Maxim Kontsevich",
+  "b": 1964,
+  "d": null,
+  "nat": "俄罗斯/法国",
+  "era": "当代",
+  "rank": 67,
+  "score": 51,
+  "fields": [
+   "数学物理",
+   "代数几何",
+   "拓扑"
+  ],
+  "works": [
+   "Kontsevich 积分",
+   "Homological Mirror Symmetry",
+   "形变量子化"
+  ],
+  "awards": [
+   "Fields 1998",
+   "Breakthrough 2015"
+  ],
+  "note": "镜像对称与形变量子化的核心人物，数学物理的桥梁。"
+ },
+ {
+  "id": "witt",
+  "zh": "维特",
+  "en": "Ernst Witt",
+  "b": 1911,
+  "d": 1991,
+  "nat": "德国",
+  "era": "20世纪",
+  "rank": 68,
+  "score": 50,
+  "fields": [
+   "代数",
+   "二次型"
+  ],
+  "works": [
+   "Witt 向量",
+   "Witt 环",
+   "二次型分类"
+  ],
+  "awards": [],
+  "note": "二次型理论的完善者，Witt 环在代数几何中无处不在。"
+ },
+ {
+  "id": "chern",
+  "zh": "陈省身",
+  "en": "Shiing-Shen Chern",
+  "b": 1911,
+  "d": 2004,
+  "nat": "中国/美国",
+  "era": "20世纪",
+  "rank": 69,
+  "score": 50,
+  "fields": [
+   "微分几何"
+  ],
+  "works": [
+   "Chern 类",
+   "Chern-Weil 理论",
+   "整体微分几何"
+  ],
+  "awards": [
+   "Wolf 1984"
+  ],
+  "note": "20 世纪微分几何大师，Chern 类是拓扑与几何的核心不变量。"
+ },
+ {
+  "id": "thurston",
+  "zh": "瑟斯顿",
+  "en": "William Thurston",
+  "b": 1946,
+  "d": 2012,
+  "nat": "美国",
+  "era": "20世纪",
+  "rank": 70,
+  "score": 49,
+  "fields": [
+   "几何拓扑"
+  ],
+  "works": [
+   "几何化猜想",
+   "Thurston 24 问题",
+   "叶状结构理论"
+  ],
+  "awards": [
+   "Fields 1982"
+  ],
+  "note": "提出几何化猜想，是 Perelman 证明 Poincaré 猜想的路线图。"
+ },
+ {
+  "id": "hua-luogeng",
+  "zh": "华罗庚",
+  "en": "Hua Luogeng",
+  "b": 1910,
+  "d": 1985,
+  "nat": "中国",
+  "era": "20世纪",
+  "rank": 71,
+  "score": 48,
+  "fields": [
+   "数论",
+   "矩阵几何",
+   "运筹学"
+  ],
+  "works": [
+   "华氏不等式",
+   "堆垒素数论",
+   "华-王方法"
+  ],
+  "awards": [],
+  "note": "中国现代数学的奠基人，在解析数论与矩阵几何上都有世界级成果。"
+ },
+ {
+  "id": "wang-hong",
+  "zh": "王虹",
+  "en": "Hong Wang",
+  "b": 1991,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 72,
+  "score": 48,
+  "fields": [
+   "调和分析",
+   "几何测度论"
+  ],
+  "works": [
+   "三维 Kakeya 猜想的证明"
+  ],
+  "awards": [
+   "Fields 2026",
+   "Clay Research Award 2026",
+   "Maryam Mirzakhani New Frontiers Prize 2020"
+  ],
+  "note": "2025 年证明三维 Kakeya 猜想，2026 年 Fields 奖得主。"
+ },
+ {
+  "id": "wu-wenchun",
+  "zh": "吴文俊",
+  "en": "Wu Wen-Tsun",
+  "b": 1919,
+  "d": 2017,
+  "nat": "中国",
+  "era": "20世纪",
+  "rank": 73,
+  "score": 47,
+  "fields": [
+   "拓扑",
+   "数学机械化"
+  ],
+  "works": [
+   "吴公式（示性类）",
+   "吴方法（几何定理机器证明）"
+  ],
+  "awards": [
+   "Shaw 2006",
+   "国家最高科学技术奖 2000"
+  ],
+  "note": "从拓扑学到数学机械化，吴方法是几何定理自动证明的里程碑。"
+ },
+ {
+  "id": "deng-yu",
+  "zh": "邓煜",
+  "en": "Yu Deng",
+  "b": 1983,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 74,
+  "score": 47,
+  "fields": [
+   "PDE",
+   "数学物理"
+  ],
+  "works": [
+   "Boltzmann 方程的严格推导",
+   "波动力学方程",
+   "非线性 Schrödinger"
+  ],
+  "awards": [
+   "Fields 2026",
+   "Clay Research Award 2026"
+  ],
+  "note": "2026 年 Fields 奖得主，在动力学方程严格化方面做出里程碑工作。"
+ },
+ {
+  "id": "mochizuki",
+  "zh": "望月新一",
+  "en": "Shinichi Mochizuki",
+  "b": 1969,
+  "d": null,
+  "nat": "日本",
+  "era": "当代",
+  "rank": 75,
+  "score": 46,
+  "fields": [
+   "数论",
+   "代数几何"
+  ],
+  "works": [
+   "IUT 理论（声称证明 abc 猜想）"
+  ],
+  "awards": [],
+  "note": "2012 年声称用 500 页 IUT 理论证明 abc 猜想，争议持续 14 年至今未获公认。"
+ },
+ {
+  "id": "zhang-wei",
+  "zh": "张伟",
+  "en": "Wei Zhang",
+  "b": 1981,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 76,
+  "score": 45,
+  "fields": [
+   "数论",
+   "算术几何"
+  ],
+  "works": [
+   "BSD 猜想的进展",
+   "Gan-Gross-Prasad 猜想"
+  ],
+  "awards": [
+   "Clay Research Award 2019",
+   "SASTRA Ramanujan Prize 2010"
+  ],
+  "note": "算术几何新一代领军人物，在 BSD 猜想上有重要突破。"
+ },
+ {
+  "id": "yun-zhiwei",
+  "zh": "恽之玮",
+  "en": "Zhiwei Yun",
+  "b": 1982,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 77,
+  "score": 45,
+  "fields": [
+   "表示论",
+   "算术几何"
+  ],
+  "works": [
+   "几何 Langlands 纲领",
+   "Springer 对应"
+  ],
+  "awards": [
+   "SASTRA Ramanujan Prize 2012",
+   "Breakthrough New Horizons 2024"
+  ],
+  "note": "几何表示论与算术几何的交叉研究，IMO 满分金牌得主。"
+ },
+ {
+  "id": "xu-chenyang",
+  "zh": "许晨阳",
+  "en": "Chenyang Xu",
+  "b": 1981,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 78,
+  "score": 45,
+  "fields": [
+   "代数几何"
+  ],
+  "works": [
+   "极小模型纲领",
+   "K-稳定性"
+  ],
+  "awards": [
+   "Cole Prize 2021",
+   "Breakthrough New Horizons 2016"
+  ],
+  "note": "极小模型纲领的核心推动者，代数几何新生代代表人物。"
+ },
+ {
+  "id": "tsimerman",
+  "zh": "齐默尔曼",
+  "en": "Jacob Tsimerman",
+  "b": 1988,
+  "d": null,
+  "nat": "加拿大",
+  "era": "当代",
+  "rank": 79,
+  "score": 45,
+  "fields": [
+   "数论",
+   "代数几何"
+  ],
+  "works": [
+   "Ax-Schanuel 猜想的证明",
+   "o-minimality 与算术"
+  ],
+  "awards": [
+   "Fields 2026"
+  ],
+  "note": "2026 年 Fields 奖得主，用模型论方法解决算术几何问题。"
+ },
+ {
+  "id": "su-buqing",
+  "zh": "苏步青",
+  "en": "Su Buqing",
+  "b": 1902,
+  "d": 2003,
+  "nat": "中国",
+  "era": "20世纪",
+  "rank": 80,
+  "score": 44,
+  "fields": [
+   "微分几何"
+  ],
+  "works": [
+   "仿射微分几何",
+   "射影微分几何"
+  ],
+  "awards": [],
+  "note": "中国微分几何学派创始人，在仿射与射影几何上成就卓著。"
+ },
+ {
+  "id": "tian-ye",
+  "zh": "田野",
+  "en": "Ye Tian",
+  "b": 1975,
+  "d": null,
+  "nat": "中国",
+  "era": "当代",
+  "rank": 81,
+  "score": 44,
+  "fields": [
+   "数论"
+  ],
+  "works": [
+   "BSD 猜想的突破",
+   "同余数问题"
+  ],
+  "awards": [
+   "国家自然科学奖 2020",
+   "晨兴数学金奖 2013"
+  ],
+  "note": "在 BSD 猜想与同余数问题上取得世界级成果。"
+ },
+ {
+  "id": "pardon",
+  "zh": "帕顿",
+  "en": "John Pardon",
+  "b": 1989,
+  "d": null,
+  "nat": "美国",
+  "era": "当代",
+  "rank": 82,
+  "score": 43,
+  "fields": [
+   "辛几何"
+  ],
+  "works": [
+   "虚拟基本环",
+   "Fukaya 范畴",
+   "全纯曲线计数"
+  ],
+  "awards": [
+   "Fields 2026"
+  ],
+  "note": "2026 年 Fields 奖得主，辛几何的年轻领袖。"
+ },
+ {
+  "id": "feng-kang",
+  "zh": "冯康",
+  "en": "Feng Kang",
+  "b": 1920,
+  "d": 1993,
+  "nat": "中国",
+  "era": "20世纪",
+  "rank": 83,
+  "score": 42,
+  "fields": [
+   "计算数学",
+   "有限元"
+  ],
+  "works": [
+   "有限元方法（独立发明）",
+   "辛算法"
+  ],
+  "awards": [
+   "国家自然科学奖 1982"
+  ],
+  "note": "有限元法的独立发明者，辛算法为长期数值模拟奠基。"
+ },
+ {
+  "id": "viazovska",
+  "zh": "维亚佐夫斯卡",
+  "en": "Maryna Viazovska",
+  "b": 1984,
+  "d": null,
+  "nat": "乌克兰/瑞士",
+  "era": "当代",
+  "rank": 84,
+  "score": 42,
+  "fields": [
+   "数论",
+   "几何"
+  ],
+  "works": [
+   "8 维与 24 维球堆积问题"
+  ],
+  "awards": [
+   "Fields 2022",
+   "Clay Research Award 2016"
+  ],
+  "note": "用模形式解决 8 维与 24 维球堆积，2022 年 Fields 奖得主。"
+ },
+ {
+  "id": "huh",
+  "zh": "许埈珥",
+  "en": "June Huh",
+  "b": 1983,
+  "d": null,
+  "nat": "韩国/美国",
+  "era": "当代",
+  "rank": 85,
+  "score": 41,
+  "fields": [
+   "组合代数几何"
+  ],
+  "works": [
+   "Dowling-Wilson 猜想",
+   "Rota 猜想",
+   "Hodge 理论用于组合"
+  ],
+  "awards": [
+   "Fields 2022",
+   "Breakthrough New Horizons 2019"
+  ],
+  "note": "把 Hodge 理论引入组合学，曾是诗人、记者，30 岁后才转数学。"
+ },
+ {
+  "id": "maynard",
+  "zh": "梅纳德",
+  "en": "James Maynard",
+  "b": 1987,
+  "d": null,
+  "nat": "英国",
+  "era": "当代",
+  "rank": 86,
+  "score": 41,
+  "fields": [
+   "数论"
+  ],
+  "works": [
+   "素数间隙的突破（600）",
+   "Duffin-Schaeffer 猜想"
+  ],
+  "awards": [
+   "Fields 2022",
+   "SASTRA Ramanujan Prize 2014"
+  ],
+  "note": "把孪生素数间隙压到 600，也对黎曼猜想有重要进展。"
+ },
+ {
+  "id": "birkar",
+  "zh": "比尔卡尔",
+  "en": "Caucher Birkar",
+  "b": 1978,
+  "d": null,
+  "nat": "伊朗/英国",
+  "era": "当代",
+  "rank": 87,
+  "score": 40,
+  "fields": [
+   "代数几何"
+  ],
+  "works": [
+   "极小模型纲领（BAB 猜想）"
+  ],
+  "awards": [
+   "Fields 2018"
+  ],
+  "note": "证明 BAB 猜想，极小模型纲领的完成者之一，现在清华大学任教。"
+ },
+ {
+  "id": "duminil-copin",
+  "zh": "杜米尼尔-科潘",
+  "en": "Hugo Duminil-Copin",
+  "b": 1985,
+  "d": null,
+  "nat": "法国/瑞士",
+  "era": "当代",
+  "rank": 88,
+  "score": 40,
+  "fields": [
+   "概率论",
+   "统计物理"
+  ],
+  "works": [
+   "三维 Ising 模型的相变",
+   "渗流理论"
+  ],
+  "awards": [
+   "Fields 2022"
+  ],
+  "note": "严格证明三维 Ising 模型存在相变，概率与统计物理的桥梁。"
+ },
+ {
+  "id": "siu-man-keung",
+  "zh": "萧荫堂",
+  "en": "Yum-Tong Siu",
+  "b": 1943,
+  "d": null,
+  "nat": "中国/美国",
+  "era": "当代",
+  "rank": 89,
+  "score": 39,
+  "fields": [
+   "复几何",
+   "多复变"
+  ],
+  "works": [
+   "多复变中的 L² 方法",
+   "复几何分析"
+  ],
+  "awards": [
+   "Wolf 2024?"
+  ],
+  "note": "多复变与复几何的领军人物。"
+ },
+ {
+  "id": "caffarelli",
+  "zh": "卡法雷利",
+  "en": "Luis Caffarelli",
+  "b": 1948,
+  "d": null,
+  "nat": "阿根廷/美国",
+  "era": "当代",
+  "rank": 90,
+  "score": 38,
+  "fields": [
+   "PDE",
+   "分析"
+  ],
+  "works": [
+   "自由边界问题",
+   "完全非线性 PDE",
+   "Navier-Stokes 正则性"
+  ],
+  "awards": [
+   "Abel 2023",
+   "Wolf 2012"
+  ],
+  "note": "自由边界问题的奠基者，2023 年 Abel 奖得主。"
+ },
+ {
+  "id": "fefferman",
+  "zh": "费弗曼",
+  "en": "Charles Fefferman",
+  "b": 1949,
+  "d": null,
+  "nat": "美国",
+  "era": "当代",
+  "rank": 91,
+  "score": 37,
+  "fields": [
+   "分析",
+   "PDE"
+  ],
+  "works": [
+   "多复变的边界正则性",
+   "Hardy 空间",
+   "Fefferman 定理"
+  ],
+  "awards": [
+   "Fields 1978"
+  ],
+  "note": "22 岁获 Fields 奖的分析天才。"
+ },
+ {
+  "id": "villani",
+  "zh": "维拉尼",
+  "en": "Cédric Villani",
+  "b": 1973,
+  "d": null,
+  "nat": "法国",
+  "era": "当代",
+  "rank": 92,
+  "score": 36,
+  "fields": [
+   "PDE",
+   "数学物理"
+  ],
+  "works": [
+   "Landau 阻尼",
+   "最优传输理论"
+  ],
+  "awards": [
+   "Fields 2010"
+  ],
+  "note": "证明 Landau 阻尼与收敛到平衡，也是法国政坛的数学明星。"
+ },
+ {
+  "id": "hairer",
+  "zh": "海雷尔",
+  "en": "Martin Hairer",
+  "b": 1975,
+  "d": null,
+  "nat": "奥地利/英国",
+  "era": "当代",
+  "rank": 93,
+  "score": 35,
+  "fields": [
+   "概率论",
+   "PDE"
+  ],
+  "works": [
+   "正则性结构理论",
+   "随机 PDE"
+  ],
+  "awards": [
+   "Fields 2014",
+   "Breakthrough 2021"
+  ],
+  "note": "为随机偏微分方程建立了严格理论框架。"
+ },
+ {
+  "id": "bourgain",
+  "zh": "布尔甘",
+  "en": "Jean Bourgain",
+  "b": 1954,
+  "d": 2018,
+  "nat": "比利时",
+  "era": "当代",
+  "rank": 94,
+  "score": 34,
+  "fields": [
+   "分析",
+   "数论",
+   "组合"
+  ],
+  "works": [
+   "解析数论上的突破",
+   "加法组合",
+   "Banach 空间理论"
+  ],
+  "awards": [
+   "Fields 1994",
+   "Wolf 2010",
+   "Breakthrough 2017"
+  ],
+  "note": "分析、数论、组合的通才，2018 年去世。"
+ },
+ {
+  "id": "figalli",
+  "zh": "菲加利",
+  "en": "Alessio Figalli",
+  "b": 1984,
+  "d": null,
+  "nat": "意大利",
+  "era": "当代",
+  "rank": 95,
+  "score": 33,
+  "fields": [
+   "最优传输",
+   "PDE"
+  ],
+  "works": [
+   "最优传输的正则性理论"
+  ],
+  "awards": [
+   "Fields 2018"
+  ],
+  "note": "最优传输理论的年轻领袖。"
+ },
+ {
+  "id": "mirzakhani2",
+  "zh": "阿维拉",
+  "en": "Artur Avila",
+  "b": 1979,
+  "d": null,
+  "nat": "巴西/法国",
+  "era": "当代",
+  "rank": 96,
+  "score": 32,
+  "fields": [
+   "动力系统",
+   "谱理论"
+  ],
+  "works": [
+   "一维动力系统的刚性",
+   "量子混沌"
+  ],
+  "awards": [
+   "Fields 2014"
+  ],
+  "note": "动力系统理论的核心人物，巴西数学的骄傲。"
+ },
+ {
+  "id": "venkatesh",
+  "zh": "文卡泰什",
+  "en": "Akshay Venkatesh",
+  "b": 1981,
+  "d": null,
+  "nat": "澳大利亚/美国",
+  "era": "当代",
+  "rank": 97,
+  "score": 31,
+  "fields": [
+   "数论",
+   "表示论"
+  ],
+  "works": [
+   "自守形式的周期",
+   "拓扑与数论的联系"
+  ],
+  "awards": [
+   "Fields 2018"
+  ],
+  "note": "用拓扑与动力系统方法研究数论。"
+ },
+ {
+  "id": "sullivan",
+  "zh": "沙利文",
+  "en": "Dennis Sullivan",
+  "b": 1941,
+  "d": null,
+  "nat": "美国",
+  "era": "当代",
+  "rank": 98,
+  "score": 30,
+  "fields": [
+   "拓扑",
+   "动力系统"
+  ],
+  "works": [
+   "有理同伦论",
+   "复动力系统",
+   "Sullivan 定理"
+  ],
+  "awards": [
+   "Abel 2022",
+   "Wolf 2010"
+  ],
+  "note": "拓扑与动力系统的双重领袖。"
+ },
+ {
+  "id": "gromov",
+  "zh": "格罗莫夫",
+  "en": "Mikhail Gromov",
+  "b": 1943,
+  "d": null,
+  "nat": "俄罗斯/法国",
+  "era": "当代",
+  "rank": 99,
+  "score": 29,
+  "fields": [
+   "几何",
+   "几何群论"
+  ],
+  "works": [
+   "Gromov 双曲空间",
+   "Gromov-Hausdorff 距离",
+   "同伦原理",
+   "几何群论奠基"
+  ],
+  "awards": [
+   "Abel 2009",
+   "Wolf 1993"
+  ],
+  "note": "几何群论的奠基者，把度量几何变成一套完整语言。"
+ }
+]

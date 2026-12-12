@@ -68,6 +68,7 @@ const topLevel = [
   { file: 'learn.html', path: 'learn.html', priority: '0.9', freq: 'weekly' },
   { file: 'quals.html', path: 'quals.html', priority: '0.8', freq: 'monthly' },
   { file: 'graph.html', path: 'graph.html', priority: '0.7', freq: 'monthly' },
+  { file: 'rankings.html', path: 'rankings.html', priority: '0.8', freq: 'monthly' },
 ];
 for (const t of topLevel) {
   urls.push({
