@@ -26,7 +26,7 @@
     <h2>🪢 量子纠缠 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">Bell 态——测量一个，另一个瞬间确定</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='entanglement',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='entanglement',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -127,7 +127,7 @@
 <section>
 <h3>七、纠缠判据——约化密度矩阵的纯度</h3>
 <p>设 AB 处于纯态 |ψ⟩ ∈ H<sub>A</sub> ⊗ H<sub>B</sub>。A 的<strong>约化密度矩阵</strong>通过对 B 求迹得到 ρ<sub>A</sub> = Tr<sub>B</sub>|ψ⟩⟨ψ|。作 <strong>Schmidt 分解</strong>（把两体态展开成"正交基之积"的规范形式）|ψ⟩ = Σᵢ √pᵢ |eᵢ⟩ ⊗ |fᵢ⟩(pᵢ&gt;0, Σpᵢ=1)，则 ρ<sub>A</sub> = Σ pᵢ |eᵢ⟩⟨eᵢ|，故</p>
-<div class="formula display" data-tex="|\psi\rangle\ \text{纠缠}\iff \mathrm{Tr}(\rho_A^2)=\sum_i p_i^2<1\iff S(\rho_A)=-\mathrm{Tr}(\rho_A\log\rho_A)>0"></div>
+<div class="formula display" data-tex="|\psi\rangle\ \text{纠缠}\iff \mathrm{Tr}(\rho_A^2)=\sum_i p_i^2&lt;1\iff S(\rho_A)=-\mathrm{Tr}(\rho_A\log\rho_A)>0"></div>
 <p><strong>推导。</strong>Tr(ρ<sub>A</sub>²)=Σpᵢ²=1 当且仅当只有一项 p₁=1(其余为 0)，即 |ψ⟩=|e₁⟩⊗|f₁⟩ 是纯可分离态；此时 ρ<sub>A</sub>=|e₁⟩⟨e₁| 为秩 1 投影，S=0。反之只要有两个 pᵢ&gt;0 就有 Σpᵢ²&lt;1 且 S&gt;0，态不可分离，即纠缠。故对纯态，纠缠 ⟺ 约化密度矩阵非纯。</p>
 </section>
 <section>

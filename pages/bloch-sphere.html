@@ -26,7 +26,7 @@
     <h2>🔮 Bloch 球 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">量子比特的几何——每个态是球面上一点</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='bloch-sphere',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='bloch-sphere',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -104,8 +104,8 @@
 
 <section>
 <h3>七、混合态——球面内部</h3>
-<p>纯态 = 球面上的点。混合态 = 球面<strong>内部</strong>的点。密度矩阵 ρ = ½(I + r·σ)。Bloch 矢量 r = (rₓ, r_y, r_z) 满足 |r|≤1。|r|=1→纯态（球面）。|r|<1→混合态（球内）。r=0→最大混合态 ρ=I/2（球心）。</p>
-<p><strong>完整例题：一个具体的混合态。</strong>取 Bloch 矢量 r = (0, 0, ½)，即 |r|=½<1，应在球内。代入 ρ = ½(I + r·σ) = ½(I + ½σ_z)：σ_z = diag(1,−1)，故</p>
+<p>纯态 = 球面上的点。混合态 = 球面<strong>内部</strong>的点。密度矩阵 ρ = ½(I + r·σ)。Bloch 矢量 r = (rₓ, r_y, r_z) 满足 |r|≤1。|r|=1→纯态（球面）。|r|&lt;1→混合态（球内）。r=0→最大混合态 ρ=I/2（球心）。</p>
+<p><strong>完整例题：一个具体的混合态。</strong>取 Bloch 矢量 r = (0, 0, ½)，即 |r|=½&lt;1，应在球内。代入 ρ = ½(I + r·σ) = ½(I + ½σ_z)：σ_z = diag(1,−1)，故</p>
 <div class="formula display" data-tex="\rho=\frac12\begin{pmatrix}1+\frac12 & 0\\ 0 & 1-\frac12\end{pmatrix}=\begin{pmatrix}\frac34 & 0\\ 0 & \frac14\end{pmatrix}"></div>
 <p>一个对角矩阵，对角元是概率 3/4、1/4，和为 1，是合法密度矩阵。纯度检验：Tr(ρ²) = (3/4)² + (1/4)² = 9/16 + 1/16 = 5/8 ≈ 0.625 &lt; 1 → 确实是混合态。直观：它"离北极还差一截"，像北极和球心之间 3/4 处的一个内部点。极端情形 r=0 给出 ρ=I/2，Tr(ρ²)=1/2，最"混合"。</p>
 <p>量子门作用在密度矩阵上：ρ → UρU†。在Bloch球上这对应旋转——U是SU(2)矩阵，共轭作用恰好是SO(3)的旋转。这就是为什么Bloch球自然编码了量子力学的SU(2)→SO(3)二重覆盖。</p>

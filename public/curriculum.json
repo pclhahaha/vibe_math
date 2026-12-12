@@ -2185,5 +2185,23 @@
       "zeta"
     ],
     "entry": false
+  },
+  {
+    "id": "riemann-lean",
+    "title": "黎曼猜想的机器证明",
+    "emoji": "🤖",
+    "category": "数论",
+    "desc": "1700 万行 Lean 代码，凭什么算一个证明？",
+    "tier": "★★★",
+    "part": "Part 3: 前沿与问题",
+    "depth": 5,
+    "level": 3,
+    "track": "math",
+    "prereqs": [
+      "zeta",
+      "proof-intro",
+      "proof-theory"
+    ],
+    "entry": false
   }
 ]

@@ -176,6 +176,9 @@ PREREQS = {
     'spectral-sequences': ['algebraic-topology-homology', 'homology', 'fiber-bundle'],
     'schemes': ['commutative-algebra', 'algebraic-geometry', 'algebraic-number-theory'],
     'geometric-measure-theory': ['measure-theory', 'fractal', 'kakeya'],
+
+    # === 2026（AI 数学：机器证明） ===
+    'riemann-lean': ['zeta', 'proof-intro', 'proof-theory'],
 }
 
 # Map legacy alias ids to real course ids

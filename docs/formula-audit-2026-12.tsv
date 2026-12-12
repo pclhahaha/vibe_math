@@ -1,0 +1,974 @@
+file	kind	detail	tex
+content/abstract-algebra.html	info-text-cjk	\text{(第一同构定理)} 含中文（字体回退可读，仅字号/基线可能不齐）	G/\ker\varphi \cong \mathrm{im}\,\varphi\quad\text{(第一同构定理)}
+content/abstract-algebra.html	info-text-cjk	\text{(第一同构定理)} 含中文（字体回退可读，仅字号/基线可能不齐）	G/\ker\varphi \cong \mathrm{im}\,\varphi\quad\text{(第一同构定理)}
+content/additive-combinatorics.html	info-text-cjk	\text{最小，} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|=2|A|-1\ (\text{最小，}A\text{ 为等差})\qquad |A+A|\approx\frac{|A|(|A|+1)}{2}\ (\text{最大，}A\text{ 随机
+content/additive-combinatorics.html	info-text-cjk	\text{ 为等差} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|=2|A|-1\ (\text{最小，}A\text{ 为等差})\qquad |A+A|\approx\frac{|A|(|A|+1)}{2}\ (\text{最大，}A\text{ 随机
+content/additive-combinatorics.html	info-text-cjk	\text{最大，} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|=2|A|-1\ (\text{最小，}A\text{ 为等差})\qquad |A+A|\approx\frac{|A|(|A|+1)}{2}\ (\text{最大，}A\text{ 随机
+content/additive-combinatorics.html	info-text-cjk	\text{ 随机} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|=2|A|-1\ (\text{最小，}A\text{ 为等差})\qquad |A+A|\approx\frac{|A|(|A|+1)}{2}\ (\text{最大，}A\text{ 随机
+content/additive-combinatorics.html	info-text-cjk	\text{长度} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|\le 3|A|-4\Rightarrow A\subseteq \text{长度}\le2|A|-3\ \text{的等差}\quad(\text{Freiman 3k−4})
+content/additive-combinatorics.html	info-text-cjk	\text{的等差} 含中文（字体回退可读，仅字号/基线可能不齐）	|A+A|\le 3|A|-4\Rightarrow A\subseteq \text{长度}\le2|A|-3\ \text{的等差}\quad(\text{Freiman 3k−4})
+content/additive-combinatorics.html	info-text-cjk	\text{能量上界} 含中文（字体回退可读，仅字号/基线可能不齐）	E(A)=\#\{a+b=c+d\}=\sum_s r(s)^2;\qquad E(A)\le |A|^3\ (\text{能量上界})
+content/algebraic-K-theory.html	info-text-cjk	\text{上秩-1 复线丛的同构类} 含中文（字体回退可读，仅字号/基线可能不齐）	\{\text{S}^1\ \text{上秩-1 复线丛的同构类}\}\cong H^2(S^1,\mathbb Z)=\mathbb Z
+content/algebraic-K-theory.html	info-text-cjk	\text{有限生成射影} 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(R)=\Big\langle [P]:P\ \text{有限生成射影}\ \Big\rangle\Big/\big\langle [P]=[P']+[P'']:0\to P'\to P\to 
+content/algebraic-K-theory.html	info-text-cjk	\text{短正合} 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(R)=\Big\langle [P]:P\ \text{有限生成射影}\ \Big\rangle\Big/\big\langle [P]=[P']+[P'']:0\to P'\to P\to 
+content/algebraic-K-theory.html	info-text-cjk	\text{由 } 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(\mathbb Z)=\mathbb Z,\qquad K_0(\mathbb C[t])=\mathbb Z\qquad(\text{由 }[R]\text{ 生成})
+content/algebraic-K-theory.html	info-text-cjk	\text{ 生成} 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(\mathbb Z)=\mathbb Z,\qquad K_0(\mathbb C[t])=\mathbb Z\qquad(\text{由 }[R]\text{ 生成})
+content/algebraic-K-theory.html	info-text-cjk	\text{射影、秩 } 含中文（字体回退可读，仅字号/基线可能不齐）	P\ \text{射影、秩 } n\ \Longleftrightarrow\ P\cong \mathcal O_K^{\,n-1}\oplus I,\qquad I\ \text{可逆理想（射影秩
+content/algebraic-K-theory.html	info-text-cjk	\text{可逆理想（射影秩 1 模} 含中文（字体回退可读，仅字号/基线可能不齐）	P\ \text{射影、秩 } n\ \Longleftrightarrow\ P\cong \mathcal O_K^{\,n-1}\oplus I,\qquad I\ \text{可逆理想（射影秩
+content/algebraic-K-theory.html	info-text-cjk	\text{理想 } 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(\mathcal O_K)\cong\mathbb Z\cdot[\mathcal O_K]\oplus \mathrm{Cl}(K),\qquad [I]\mapsto \text{理想 }
+content/algebraic-K-theory.html	info-text-cjk	\text{ 的类} 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(\mathcal O_K)\cong\mathbb Z\cdot[\mathcal O_K]\oplus \mathrm{Cl}(K),\qquad [I]\mapsto \text{理想 }
+content/algebraic-K-theory.html	info-text-cjk	\text{类数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Cl}(\mathbb Z[\sqrt{-5}])\cong\mathbb Z/2\qquad(\text{类数 }2)
+content/algebraic-K-theory.html	info-text-cjk	\text{非零挠元！} 含中文（字体回退可读，仅字号/基线可能不齐）	2\big([I]-[\mathcal O_K]\big)=0\in K_0\qquad(\text{非零挠元！})
+content/algebraic-K-theory.html	info-text-cjk	\text{ 实质上是 GL 模去初} 含中文（字体回退可读，仅字号/基线可能不齐）	K_1(R)\cong GL(R)/E(R)\qquad(\text{K}_1\text{ 实质上是 GL 模去初等矩阵})
+content/algebraic-K-theory.html	info-text-cjk	\text{Whitehead 恒等} 含中文（字体回退可读，仅字号/基线可能不齐）	[e_{12}(r),e_{23}(s)]=e_{13}(rs)\qquad(\text{Whitehead 恒等式})
+content/algebraic-K-theory.html	info-text-cjk	\text{(Dedekind 整环} 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(\mathcal O_K)=\mathbb Z\oplus\mathrm{Cl}(K)\qquad\text{(Dedekind 整环)}
+content/algebraic-K-theory.html	info-text-cjk	\text{(Whitehead 引} 含中文（字体回退可读，仅字号/基线可能不齐）	K_1(R)=GL(R)/E(R),\qquad [GL(R),GL(R)]=E(R)\quad\text{(Whitehead 引理)}
+content/algebraic-K-theory.html	info-text-cjk	\text{-构造} 含中文（字体回退可读，仅字号/基线可能不齐）	K_n(R)=\pi_n(BGL(R)^+)\qquad(n\ge 1,\ \text{Quillen}+\text{-构造})
+content/algebraic-K-theory.html	info-text-cjk	\text{(Quillen Q-构} 含中文（字体回退可读，仅字号/基线可能不齐）	K_n(\mathcal E)=\pi_{n+1}(BQ\mathcal E)\qquad\text{(Quillen Q-构造)}
+content/algebraic-K-theory.html	info-text-cjk	\text{(Bott 周期性)} 含中文（字体回退可读，仅字号/基线可能不齐）	K(X\times S^2)\cong K(X)\quad\text{(Bott 周期性)},\qquad K_1(\mathbb Z)=\mathbb Z/2,\quad K_0(\mathbb Z
+content/algebraic-geometry.html	info-text-cjk	\text{ 代数闭} 含中文（字体回退可读，仅字号/基线可能不齐）	I(V(J))=\sqrt{J}\qquad (k\text{ 代数闭})
+content/algebraic-number-theory.html	info-text-cjk	\text{两种不同的不可约分解！} 含中文（字体回退可读，仅字号/基线可能不齐）	6=2\cdot3=(1+\sqrt{-5})(1-\sqrt{-5})\qquad(\text{两种不同的不可约分解！})
+content/algebraic-number-theory.html	info-text-cjk	\text{Minkowski 界 } 含中文（字体回退可读，仅字号/基线可能不齐）	|\mathrm{N}(\mathfrak a)|\le \Bigl(\frac{4}{\pi}\Bigr)^{r_2}\frac{n!}{n^{n}}\sqrt{|\Delta_K|}\qquad(
+content/algebraic-number-theory.html	info-text-cjk	\text{理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{理想}\ \mathfrak a=\prod \mathfrak p^{v_p(\mathfrak a)}\ (\text{唯一});\qquad h_K=|\mathrm{Cl}(K)|
+content/algebraic-number-theory.html	info-text-cjk	\text{唯一} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{理想}\ \mathfrak a=\prod \mathfrak p^{v_p(\mathfrak a)}\ (\text{唯一});\qquad h_K=|\mathrm{Cl}(K)|
+content/algebraic-number-theory.html	info-text-cjk	\text{单位秩 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单位秩 }r_1+r_2-1;\qquad p=a^{2}+b^{2}\iff p\equiv1\pmod4\ (\text{两平方和})
+content/algebraic-number-theory.html	info-text-cjk	\text{两平方和} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单位秩 }r_1+r_2-1;\qquad p=a^{2}+b^{2}\iff p\equiv1\pmod4\ (\text{两平方和})
+content/algebraic-number-theory.html	info-text-cjk	\text{类数公式} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Res}_{s=1}\zeta_K(s)=\frac{2^{r_1}(2\pi)^{r_2}h_K\,\mathrm{Reg}_K}{w_K\sqrt{|\Delta_K|
+content/algebraic-topology-homology.html	info-text-cjk	\text{紧定向 } 含中文（字体回退可读，仅字号/基线可能不齐）	H^k(M)\cong H_{n-k}(M)\quad(\text{紧定向 }n\text{-流形, Poincar}\acute{\mathrm e}\ \text{对偶})
+content/algebraic-topology-homology.html	info-text-cjk	\text{-流形, Poincar} 含中文（字体回退可读，仅字号/基线可能不齐）	H^k(M)\cong H_{n-k}(M)\quad(\text{紧定向 }n\text{-流形, Poincar}\acute{\mathrm e}\ \text{对偶})
+content/algebraic-topology-homology.html	info-text-cjk	\text{对偶} 含中文（字体回退可读，仅字号/基线可能不齐）	H^k(M)\cong H_{n-k}(M)\quad(\text{紧定向 }n\text{-流形, Poincar}\acute{\mathrm e}\ \text{对偶})
+content/algebraic-topology-homology.html	info-text-cjk	\text{ 的道路连通分量} 含中文（字体回退可读，仅字号/基线可能不齐）	H_0(X)\cong \mathbb Z^{c},\qquad c=\#\{X\text{ 的道路连通分量}\}
+content/band-structure.html	info-text-cjk	\text{本征} 含中文（字体回退可读，仅字号/基线可能不齐）	\sigma_{\mathrm{Cu}}\approx5.96\times10^{7}\,\mathrm{S/m},\qquad \sigma_{\mathrm{Si}}\ (\text{本征})\a
+content/band-structure.html	info-text-cjk	\text{存在某个矢量 } 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda_R=e^{i\mathbf k\cdot\mathbf R}\qquad(\text{存在某个矢量 }\mathbf k)
+content/band-structure.html	info-text-cjk	\text{带宽} 含中文（字体回退可读，仅字号/基线可能不齐）	E(k)=E_0-2t\cos(ka),\qquad W=4t\ (\text{带宽})
+content/bifurcation.html	info-text-cjk	\text{普适} 含中文（字体回退可读，仅字号/基线可能不齐）	\delta=\lim\frac{r_{n+1}-r_n}{r_{n+2}-r_{n+1}}\approx4.6692;\qquad \alpha\approx2.5029\ (\text{普适})
+content/boltzmann.html	info-text-cjk	\text{激发数} 含中文（字体回退可读，仅字号/基线可能不齐）	W(n)=\binom{4}{n}\quad\Rightarrow\quad\begin{array}{c|c|c|c}
+n\ (\text{激发数}) & \text{能量 } n\varepsil
+content/boltzmann.html	info-text-cjk	\text{能量 } 含中文（字体回退可读，仅字号/基线可能不齐）	W(n)=\binom{4}{n}\quad\Rightarrow\quad\begin{array}{c|c|c|c}
+n\ (\text{激发数}) & \text{能量 } n\varepsil
+content/boltzmann.html	info-text-cjk	\text{测试分子能量} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}
+\text{测试分子能量} & \text{热库能量} & \text{热库激发数 }m & W_{\mathrm{res}}=\binom{8}{m}\
+content/boltzmann.html	info-text-cjk	\text{热库能量} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}
+\text{测试分子能量} & \text{热库能量} & \text{热库激发数 }m & W_{\mathrm{res}}=\binom{8}{m}\
+content/boltzmann.html	info-text-cjk	\text{热库激发数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}
+\text{测试分子能量} & \text{热库能量} & \text{热库激发数 }m & W_{\mathrm{res}}=\binom{8}{m}\
+content/boltzmann.html	info-text-cjk	\text{能均分定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle E\rangle_1\approx \hbar\omega\,\frac{1}{y}=kT\qquad(\text{能均分定理}).
+content/boltzmann.html	info-text-cjk	\text{两能级: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两能级: }Z=1+e^{-x},\ \langle E\rangle=\frac{\varepsilon}{1+e^{x}};\qquad \text{谐振子: }Z=\frac{1}{
+content/boltzmann.html	info-text-cjk	\text{谐振子: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两能级: }Z=1+e^{-x},\ \langle E\rangle=\frac{\varepsilon}{1+e^{x}};\qquad \text{谐振子: }Z=\frac{1}{
+content/boltzmann.html	info-text-cjk	\text{-定理} 含中文（字体回退可读，仅字号/基线可能不齐）	H(t)=\int f\log f\,dv,\qquad \frac{dH}{dt}\le 0\quad(H\text{-定理}),\qquad S=-kH
+content/brownian-motion.html	info-text-cjk	\text{Stokes-Einst} 含中文（字体回退可读，仅字号/基线可能不齐）	D=\frac{kT}{6\pi\eta r}\qquad(\text{Stokes-Einstein 公式}).
+content/brownian-motion.html	info-text-cjk	\text{弱收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{S_{nt}}{\sigma\sqrt{n}}\ \xrightarrow{\ \text{弱收敛}\ }\ W(t).
+content/brownian-motion.html	info-text-cjk	\text{ 连续但几乎处处不可微} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum\big(\Delta W\big)^2\to t\ \Rightarrow\ W\text{ 连续但几乎处处不可微}
+content/carnot-cycle.html	info-text-cjk	\text{可逆循环} 含中文（字体回退可读，仅字号/基线可能不齐）	W=Q_h-Q_c,\qquad \oint\frac{\delta Q}{T}=0\quad(\text{可逆循环})
+content/carnot-cycle.html	info-text-cjk	\text{放出} 含中文（字体回退可读，仅字号/基线可能不齐）	Q_c=nRT_c\ln\frac{V_C}{V_D}=8.314\times 300\times\ln 2\approx 1729\ \mathrm{J}\ (\text{放出}),\qquad W
+content/category-theory-adjoint.html	info-text-cjk	\text{群同态 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{群同态 }F(X)\to G\quad\longleftrightarrow\quad\text{集合函数 }X\to U(G)
+content/category-theory-adjoint.html	info-text-cjk	\text{集合函数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{群同态 }F(X)\to G\quad\longleftrightarrow\quad\text{集合函数 }X\to U(G)
+content/classical-mechanics.html	info-text-cjk	\text{ 很小时} 含中文（字体回退可读，仅字号/基线可能不齐）	L=\tfrac12 ml^2\dot\theta^2-mgl(1-\cos\theta)\ \xrightarrow{\ \theta\text{ 很小时}\ }\ L\approx\tfrac12
+content/clt.html	info-text-cjk	\text{分布} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\bar X_n-\mu}{\sigma/\sqrt n}\xrightarrow{\text{分布}} N(0,1)\qquad(\text{中心极限定理})
+content/clt.html	info-text-cjk	\text{中心极限定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\bar X_n-\mu}{\sigma/\sqrt n}\xrightarrow{\text{分布}} N(0,1)\qquad(\text{中心极限定理})
+content/clt.html	info-text-cjk	\text{所以民调样本 ~1000} 含中文（字体回退可读，仅字号/基线可能不齐）	n\ge \Bigl(\frac{1.96\cdot 0.5}{0.03}\Bigr)^{2}\approx 1067\qquad(\text{所以民调样本 ~1000 人就够 ±3\%})
+content/cmb.html	info-text-cjk	\text{COBE 1990 测得} 含中文（字体回退可读，仅字号/基线可能不齐）	T_0=2.725\,\mathrm{K}\quad(\text{COBE 1990 测得}),\qquad \frac{\Delta T}{T}\sim 10^{-5},\qquad \ell_{\
+content/cmb.html	info-text-cjk	\text{微波波段} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda_0=\lambda_{\mathrm{em}}(1+z)=1.0\,\mu\mathrm{m}\times1100\approx1.1\,\mathrm{mm}\quad(\text{
+content/cmb.html	info-text-cjk	\text{万年} 含中文（字体回退可读，仅字号/基线可能不齐）	t_{\mathrm{rec}}=\frac{2}{3}\times25.9\,\mathrm{Gyr}\times2.74\times10^{-5}\approx4.7\times10^5\,\ma
+content/cmb.html	info-text-cjk	\text{物质主导近似} 含中文（字体回退可读，仅字号/基线可能不齐）	t_{\mathrm{rec}}=\frac{2}{3}\times25.9\,\mathrm{Gyr}\times2.74\times10^{-5}\approx4.7\times10^5\,\ma
+content/cmb.html	info-text-cjk	\text{实测} 含中文（字体回退可读，仅字号/基线可能不齐）	\ell_1\approx200\;\Longrightarrow\;\theta_1\approx\frac{180^\circ}{200}\approx0.9^\circ\quad(\text{实
+content/cmb.html	info-text-cjk	\text{Sachs--Wolfe} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\Delta T}{T}=\frac{1}{3}\Phi\quad(\text{Sachs--Wolfe，大尺度})
+content/cmb.html	info-text-cjk	\text{物质时代} 含中文（字体回退可读，仅字号/基线可能不齐）	T=T_0(1+z),\quad T_0=2.725\,\mathrm{K};\qquad a=\frac{1}{1+z};\qquad t(a)\propto a^{3/2}\ (\text{物质时
+content/combinatorics.html	info-text-cjk	\text{1到100中能被2或3整} 含中文（字体回退可读，仅字号/基线可能不齐）	50+33-16=67\qquad(\text{1到100中能被2或3整除的整数个数})
+content/combinatorics.html	info-text-cjk	\text{从 } 含中文（字体回退可读，仅字号/基线可能不齐）	P(n,k)=\frac{n!}{(n-k)!}=n(n-1)\cdots(n-k+1)\qquad(\text{从 }n\text{ 个取 }k\text{ 个的排列数})
+content/combinatorics.html	info-text-cjk	\text{ 个取 } 含中文（字体回退可读，仅字号/基线可能不齐）	P(n,k)=\frac{n!}{(n-k)!}=n(n-1)\cdots(n-k+1)\qquad(\text{从 }n\text{ 个取 }k\text{ 个的排列数})
+content/combinatorics.html	info-text-cjk	\text{ 个的排列数} 含中文（字体回退可读，仅字号/基线可能不齐）	P(n,k)=\frac{n!}{(n-k)!}=n(n-1)\cdots(n-k+1)\qquad(\text{从 }n\text{ 个取 }k\text{ 个的排列数})
+content/combinatorics.html	info-text-cjk	\text{从 } 含中文（字体回退可读，仅字号/基线可能不齐）	\binom{n}{k}=\frac{P(n,k)}{k!}=\frac{n!}{k!(n-k)!}\qquad(\text{从 }n\text{ 个取 }k\text{ 个的组合数})
+content/combinatorics.html	info-text-cjk	\text{ 个取 } 含中文（字体回退可读，仅字号/基线可能不齐）	\binom{n}{k}=\frac{P(n,k)}{k!}=\frac{n!}{k!(n-k)!}\qquad(\text{从 }n\text{ 个取 }k\text{ 个的组合数})
+content/combinatorics.html	info-text-cjk	\text{ 个的组合数} 含中文（字体回退可读，仅字号/基线可能不齐）	\binom{n}{k}=\frac{P(n,k)}{k!}=\frac{n!}{k!(n-k)!}\qquad(\text{从 }n\text{ 个取 }k\text{ 个的组合数})
+content/combinatorics.html	info-text-cjk	\text{既不被2、3、5整除的个} 含中文（字体回退可读，仅字号/基线可能不齐）	100-74=\mathbf{26}\qquad(\text{既不被2、3、5整除的个数})
+content/combinatorics.html	info-text-cjk	\text{Cayley 公式：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Cayley 公式：}n\text{ 个标记顶点的树共有 }n^{n-2}\text{ 棵}
+content/combinatorics.html	info-text-cjk	\text{ 个标记顶点的树共有 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Cayley 公式：}n\text{ 个标记顶点的树共有 }n^{n-2}\text{ 棵}
+content/combinatorics.html	info-text-cjk	\text{ 棵} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Cayley 公式：}n\text{ 个标记顶点的树共有 }n^{n-2}\text{ 棵}
+content/combinatorics.html	info-text-cjk	\text{H 的色数} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{ex}(n,H)=\left(1-\frac{1}{\chi(H)-1}+o(1)\right)\frac{n^2}{2}\qquad(\chi(H)=\text{H 的色数})
+content/combinatorics.html	info-text-cjk	\text{容斥原理} 含中文（字体回退可读，仅字号/基线可能不齐）	\left|\bigcup_{i=1}^n A_i\right|=\sum_{k=1}^n(-1)^{k+1}\sum_{1\le i_1&lt;\cdots&lt;i_k\le n}\left|\b
+content/combinatorics.html	info-text-cjk	\text{Cayley公式：} 含中文（字体回退可读，仅字号/基线可能不齐）	n^{n-2}\quad(\text{Cayley公式：}n\text{ 个标记顶点的树数目})
+content/combinatorics.html	info-text-cjk	\text{ 个标记顶点的树数目} 含中文（字体回退可读，仅字号/基线可能不齐）	n^{n-2}\quad(\text{Cayley公式：}n\text{ 个标记顶点的树数目})
+content/commutative-algebra.html	info-text-cjk	\text{全体} 含中文（字体回退可读，仅字号/基线可能不齐）	V((f_1,\ldots,f_n))=\{P\in k^n:\ f_1(P)=\cdots=f_n(P)=0\}=\{\text{全体}\sum g_i f_i\text{ 都为零的点}\}
+content/commutative-algebra.html	info-text-cjk	\text{ 都为零的点} 含中文（字体回退可读，仅字号/基线可能不齐）	V((f_1,\ldots,f_n))=\{P\in k^n:\ f_1(P)=\cdots=f_n(P)=0\}=\{\text{全体}\sum g_i f_i\text{ 都为零的点}\}
+content/commutative-algebra.html	info-text-cjk	\text{和 } 含中文（字体回退可读，仅字号/基线可能不齐）	V(I+J)=V(I)\cap V(J)\qquad(\text{和 }=\text{几何取交})
+content/commutative-algebra.html	info-text-cjk	\text{几何取交} 含中文（字体回退可读，仅字号/基线可能不齐）	V(I+J)=V(I)\cap V(J)\qquad(\text{和 }=\text{几何取交})
+content/commutative-algebra.html	info-text-cjk	\text{交 } 含中文（字体回退可读，仅字号/基线可能不齐）	V(I\cap J)=V(I)\cup V(J)\qquad(\text{交 }=\text{几何取并})
+content/commutative-algebra.html	info-text-cjk	\text{几何取并} 含中文（字体回退可读，仅字号/基线可能不齐）	V(I\cap J)=V(I)\cup V(J)\qquad(\text{交 }=\text{几何取并})
+content/commutative-algebra.html	info-text-cjk	\text{积} 含中文（字体回退可读，仅字号/基线可能不齐）	V(IJ)=V(I)\cup V(J)\qquad(\text{积}\subseteq\text{交};\ I\cap J\subseteq IJ\ \text{一般不反向})
+content/commutative-algebra.html	info-text-cjk	\text{交} 含中文（字体回退可读，仅字号/基线可能不齐）	V(IJ)=V(I)\cup V(J)\qquad(\text{积}\subseteq\text{交};\ I\cap J\subseteq IJ\ \text{一般不反向})
+content/commutative-algebra.html	info-text-cjk	\text{一般不反向} 含中文（字体回退可读，仅字号/基线可能不齐）	V(IJ)=V(I)\cup V(J)\qquad(\text{积}\subseteq\text{交};\ I\cap J\subseteq IJ\ \text{一般不反向})
+content/commutative-algebra.html	info-text-cjk	\text{域} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb Z/12/(2)\cong\mathbb Z/2\ \text{域}\quad\Rightarrow\quad (2)\ \text{素且极大}
+content/commutative-algebra.html	info-text-cjk	\text{素且极大} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb Z/12/(2)\cong\mathbb Z/2\ \text{域}\quad\Rightarrow\quad (2)\ \text{素且极大}
+content/commutative-algebra.html	info-text-cjk	\text{域} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb Z/12/(3)\cong\mathbb Z/3\ \text{域}\quad\Rightarrow\quad (3)\ \text{素且极大}
+content/commutative-algebra.html	info-text-cjk	\text{素且极大} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb Z/12/(3)\cong\mathbb Z/3\ \text{域}\quad\Rightarrow\quad (3)\ \text{素且极大}
+content/commutative-algebra.html	info-text-cjk	\text{素理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}=\{(2),(3)\}=\text{极大理想}
+content/commutative-algebra.html	info-text-cjk	\text{极大理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}=\{(2),(3)\}=\text{极大理想}
+content/commutative-algebra.html	info-text-cjk	\text{每个理想有限生成} 含中文（字体回退可读，仅字号/基线可能不齐）	R\ \text{Noether}\iff \text{每个理想有限生成}\iff \text{满足 ACC}\iff \text{每个非空理想族有极大元}
+content/commutative-algebra.html	info-text-cjk	\text{满足 ACC} 含中文（字体回退可读，仅字号/基线可能不齐）	R\ \text{Noether}\iff \text{每个理想有限生成}\iff \text{满足 ACC}\iff \text{每个非空理想族有极大元}
+content/commutative-algebra.html	info-text-cjk	\text{每个非空理想族有极大元} 含中文（字体回退可读，仅字号/基线可能不齐）	R\ \text{Noether}\iff \text{每个理想有限生成}\iff \text{满足 ACC}\iff \text{每个非空理想族有极大元}
+content/commutative-algebra.html	info-text-cjk	\text{Hilbert 基定理：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Hilbert 基定理：}\ R\ \text{Noether}\ \Rightarrow\ R[x]\ \text{Noether}\ \Rightarrow\ R[x_1,\ldots
+content/commutative-algebra.html	info-text-cjk	\text{在模 } 含中文（字体回退可读，仅字号/基线可能不齐）	I+J=(y-x^2,\,y)=(y,\,x^2)\qquad(\text{在模 }y\text{ 下 }y-x^2\equiv -x^2)
+content/commutative-algebra.html	info-text-cjk	\text{ 下 } 含中文（字体回退可读，仅字号/基线可能不齐）	I+J=(y-x^2,\,y)=(y,\,x^2)\qquad(\text{在模 }y\text{ 下 }y-x^2\equiv -x^2)
+content/commutative-algebra.html	info-text-cjk	\text{基 } 含中文（字体回退可读，仅字号/基线可能不齐）	k[x,y]/(y,\,x^2)\cong k[x]/(x^2),\qquad \dim_k k[x]/(x^2)=2\quad(\text{基 }1,\ x)
+content/commutative-algebra.html	info-text-cjk	\text{（抛物线 } 含中文（字体回退可读，仅字号/基线可能不齐）	I\cap J=(y(y-x^2))=(y^3-x^2y),\qquad V(I\cap J)=V(I)\cup V(J)\ \text{（抛物线 }\cup\ \text{x 轴）}
+content/commutative-algebra.html	info-text-cjk	\text{x 轴）} 含中文（字体回退可读，仅字号/基线可能不齐）	I\cap J=(y(y-x^2))=(y^3-x^2y),\qquad V(I\cap J)=V(I)\cup V(J)\ \text{（抛物线 }\cup\ \text{x 轴）}
+content/commutative-algebra.html	info-text-cjk	\text{允许除以 } 含中文（字体回退可读，仅字号/基线可能不齐）	S^{-1}R=\left\{\frac{r}{s}: r\in R,\ s\in S\right\}\Big/\sim\qquad(\text{允许除以 }S\text{ 中元素})
+content/commutative-algebra.html	info-text-cjk	\text{ 中元素} 含中文（字体回退可读，仅字号/基线可能不齐）	S^{-1}R=\left\{\frac{r}{s}: r\in R,\ s\in S\right\}\Big/\sim\qquad(\text{允许除以 }S\text{ 中元素})
+content/commutative-algebra.html	info-text-cjk	\text{全为素理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim R=\max\{n: \mathfrak p_0\subsetneq\mathfrak p_1\subsetneq\cdots\subsetneq\mathfrak p_n\ \text{全
+content/commutative-algebra.html	info-text-cjk	\text{坐标环} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim V = \dim_{\mathrm{Krull}} A(V)\qquad(A(V)=\text{坐标环})
+content/commutative-algebra.html	info-text-cjk	\text{域} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb Z[x]/(2,x)\cong\mathbb F_2[x]/(x)\cong\mathbb F_2\qquad(\text{域})
+content/commutative-algebra.html	info-text-cjk	\text{ 为准素理想，} 含中文（字体回退可读，仅字号/基线可能不齐）	I=\bigcap Q_i\qquad(Q_i\text{ 为准素理想，}\sqrt{Q_i}\text{ 为素理想})
+content/commutative-algebra.html	info-text-cjk	\text{ 为素理想} 含中文（字体回退可读，仅字号/基线可能不齐）	I=\bigcap Q_i\qquad(Q_i\text{ 为准素理想，}\sqrt{Q_i}\text{ 为素理想})
+content/commutative-algebra.html	info-text-cjk	\text{等号成立} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{depth}R\le\dim R\qquad(\text{等号成立} \iff R\ \text{是 Cohen–Macaulay 环})
+content/commutative-algebra.html	info-text-cjk	\text{是 Cohen–Maca} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{depth}R\le\dim R\qquad(\text{等号成立} \iff R\ \text{是 Cohen–Macaulay 环})
+content/commutative-algebra.html	info-text-cjk	\text{(Hilbert 基定理} 含中文（字体回退可读，仅字号/基线可能不齐）	R\text{ Noether} \Rightarrow R[x]\text{ Noether}\quad\text{(Hilbert 基定理)}
+content/commutative-algebra.html	info-text-cjk	\text{素理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}\ \longleftrightarrow\ \text{不可约子簇},\qquad \text{极大理想}\ \longleftrightarrow\ \text{点},\qqu
+content/commutative-algebra.html	info-text-cjk	\text{不可约子簇} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}\ \longleftrightarrow\ \text{不可约子簇},\qquad \text{极大理想}\ \longleftrightarrow\ \text{点},\qqu
+content/commutative-algebra.html	info-text-cjk	\text{极大理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}\ \longleftrightarrow\ \text{不可约子簇},\qquad \text{极大理想}\ \longleftrightarrow\ \text{点},\qqu
+content/commutative-algebra.html	info-text-cjk	\text{点} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}\ \longleftrightarrow\ \text{不可约子簇},\qquad \text{极大理想}\ \longleftrightarrow\ \text{点},\qqu
+content/commutative-algebra.html	info-text-cjk	\text{当且仅当 CM} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{素理想}\ \longleftrightarrow\ \text{不可约子簇},\qquad \text{极大理想}\ \longleftrightarrow\ \text{点},\qqu
+content/complex-dynamics.html	info-text-cjk	\text{Julia 集 } 含中文（字体回退可读，仅字号/基线可能不齐）	z_{n+1}=z_n^{2}+c,\qquad z_0=0;\qquad \text{Julia 集 }J_c=\partial\{z:\text{轨道有界}\};\qquad c\in M\iff
+content/complex-dynamics.html	info-text-cjk	\text{轨道有界} 含中文（字体回退可读，仅字号/基线可能不齐）	z_{n+1}=z_n^{2}+c,\qquad z_0=0;\qquad \text{Julia 集 }J_c=\partial\{z:\text{轨道有界}\};\qquad c\in M\iff
+content/complex-dynamics.html	info-text-cjk	\text{连通} 含中文（字体回退可读，仅字号/基线可能不齐）	z_{n+1}=z_n^{2}+c,\qquad z_0=0;\qquad \text{Julia 集 }J_c=\partial\{z:\text{轨道有界}\};\qquad c\in M\iff
+content/complex-dynamics.html	info-text-cjk	\text{ 的轨道有界 } 含中文（字体回退可读，仅字号/基线可能不齐）	0\text{ 的轨道有界 }\iff c\in M;\qquad J_c\ \text{连通}\iff c\in M
+content/complex-dynamics.html	info-text-cjk	\text{连通} 含中文（字体回退可读，仅字号/基线可能不齐）	0\text{ 的轨道有界 }\iff c\in M;\qquad J_c\ \text{连通}\iff c\in M
+content/complex-dynamics.html	info-text-cjk	\text{Julia 集可以是光滑} 含中文（字体回退可读，仅字号/基线可能不齐）	J_{-2}=[-2,2]\qquad(\text{Julia 集可以是光滑线段！})
+content/complex-dynamics.html	info-text-cjk	\text{有界} 含中文（字体回退可读，仅字号/基线可能不齐）	f_c(z)=z^{2}+c;\qquad z_{n+1}=f_c(z_n);\qquad c\in M\iff (f_c^n(0))_n\ \text{有界}
+content/complex-dynamics.html	info-text-cjk	\text{ 有界} 含中文（字体回退可读，仅字号/基线可能不齐）	K_c=\{z:f_c^n(z)\text{ 有界}\},\quad J_c=\partial K_c;\qquad c\in M\iff J_c\ \text{连通}
+content/complex-dynamics.html	info-text-cjk	\text{连通} 含中文（字体回退可读，仅字号/基线可能不齐）	K_c=\{z:f_c^n(z)\text{ 有界}\},\quad J_c=\partial K_c;\qquad c\in M\iff J_c\ \text{连通}
+content/complex-dynamics.html	info-text-cjk	\text{逃逸} 含中文（字体回退可读，仅字号/基线可能不齐）	G(c)=\lim_{n\to\infty}\frac{1}{2^{n}}\log^{+}|f_c^{n}(0)|;\qquad |z_n|>2\Rightarrow\text{逃逸}
+content/complex-plane.html	info-text-cjk	\text{是实数} 含中文（字体回退可读，仅字号/基线可能不齐）	z=a+bi\qquad(a,b\ \text{是实数})
+content/complex-plane.html	info-text-cjk	\text{复数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{复数 } a+bi\ \longleftrightarrow\ \text{点 } (a,b)
+content/complex-plane.html	info-text-cjk	\text{点 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{复数 } a+bi\ \longleftrightarrow\ \text{点 } (a,b)
+content/complex-plane.html	info-text-cjk	\text{（实数）} 含中文（字体回退可读，仅字号/基线可能不齐）	z+\overline{z}=2a\ \text{（实数）},\qquad z-\overline{z}=2bi\ \text{（纯虚数）}
+content/complex-plane.html	info-text-cjk	\text{（纯虚数）} 含中文（字体回退可读，仅字号/基线可能不齐）	z+\overline{z}=2a\ \text{（实数）},\qquad z-\overline{z}=2bi\ \text{（纯虚数）}
+content/complex-plane.html	info-text-cjk	\text{倒数} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{1}{z}=\frac{\overline{z}}{|z|^2}\qquad(\text{倒数})
+content/complex-plane.html	info-text-cjk	\text{模，半径} 含中文（字体回退可读，仅字号/基线可能不齐）	r=|z|=\sqrt{a^2+b^2}\quad(\text{模，半径}),\qquad \theta=\arg z\quad(\text{辐角，与实轴夹角})
+content/complex-plane.html	info-text-cjk	\text{辐角，与实轴夹角} 含中文（字体回退可读，仅字号/基线可能不齐）	r=|z|=\sqrt{a^2+b^2}\quad(\text{模，半径}),\qquad \theta=\arg z\quad(\text{辐角，与实轴夹角})
+content/complex-plane.html	info-text-cjk	\text{模相乘} 含中文（字体回退可读，仅字号/基线可能不齐）	|z_1z_2|=|z_1|\,|z_2|\quad(\text{模相乘}),\qquad \arg(z_1z_2)=\arg z_1+\arg z_2\quad(\text{角相加})
+content/complex-plane.html	info-text-cjk	\text{角相加} 含中文（字体回退可读，仅字号/基线可能不齐）	|z_1z_2|=|z_1|\,|z_2|\quad(\text{模相乘}),\qquad \arg(z_1z_2)=\arg z_1+\arg z_2\quad(\text{角相加})
+content/complex-plane.html	info-text-cjk	\text{是半径 1、转角 } 含中文（字体回退可读，仅字号/基线可能不齐）	e^{i\theta}\ \text{是半径 1、转角 }\theta\ \text{的复数}\quad\Longrightarrow\quad z\,e^{i\theta}=\ \text{把 } 
+content/complex-plane.html	info-text-cjk	\text{的复数} 含中文（字体回退可读，仅字号/基线可能不齐）	e^{i\theta}\ \text{是半径 1、转角 }\theta\ \text{的复数}\quad\Longrightarrow\quad z\,e^{i\theta}=\ \text{把 } 
+content/complex-plane.html	info-text-cjk	\text{把 } 含中文（字体回退可读，仅字号/基线可能不齐）	e^{i\theta}\ \text{是半径 1、转角 }\theta\ \text{的复数}\quad\Longrightarrow\quad z\,e^{i\theta}=\ \text{把 } 
+content/complex-plane.html	info-text-cjk	\text{绕原点旋转 } 含中文（字体回退可读，仅字号/基线可能不齐）	e^{i\theta}\ \text{是半径 1、转角 }\theta\ \text{的复数}\quad\Longrightarrow\quad z\,e^{i\theta}=\ \text{把 } 
+content/complex-plane.html	info-text-cjk	\text{模乘、角加} 含中文（字体回退可读，仅字号/基线可能不齐）	|z_1z_2|=|z_1|\,|z_2|,\qquad \arg(z_1z_2)=\arg z_1+\arg z_2\qquad(\text{模乘、角加})
+content/complex-plane.html	info-text-cjk	\text{Cauchy--Riem} 含中文（字体回退可读，仅字号/基线可能不齐）	u_x = v_y,\qquad v_x = -u_y\qquad(\text{Cauchy--Riemann 方程})
+content/contour-integral.html	info-text-cjk	\text{逆时针} 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{|z|=R}\frac{dz}{z}\qquad(R>0,\ \text{逆时针})
+content/contour-integral.html	info-text-cjk	\text{终点} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_\gamma f(z)\,dz=F(\text{终点})-F(\text{起点})
+content/contour-integral.html	info-text-cjk	\text{起点} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_\gamma f(z)\,dz=F(\text{终点})-F(\text{起点})
+content/contour-integral.html	info-text-cjk	\text{γ 绕原点的圈数} 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{\gamma}\frac{dz}{z}=2\pi i\cdot(\text{γ 绕原点的圈数})
+content/contour-integral.html	info-text-cjk	\text{奇点 } 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{|z|=R}\frac{e^z}{z-a}\,dz=2\pi i\cdot e^a\quad\Longleftrightarrow\quad \text{奇点 }a\text{ 的强度是
+content/contour-integral.html	info-text-cjk	\text{ 的强度是 } 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{|z|=R}\frac{e^z}{z-a}\,dz=2\pi i\cdot e^a\quad\Longleftrightarrow\quad \text{奇点 }a\text{ 的强度是
+content/contour-integral.html	info-text-cjk	\text{一阶极点：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{一阶极点：}\ \mathrm{Res}(f,a)=\lim_{z\to a}(z-a)f(z)
+content/contour-integral.html	info-text-cjk	\text{ 阶极点：} 含中文（字体回退可读，仅字号/基线可能不齐）	m\text{ 阶极点：}\ \mathrm{Res}(f,a)=\lim_{z\to a}\frac{1}{(m-1)!}\frac{d^{\,m-1}}{dz^{\,m-1}}\Big[(z-a)
+content/contour-integral.html	info-text-cjk	\text{(一阶极点)} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Res}(f,a)=\lim_{z\to a}(z-a)f(z)\quad\text{(一阶极点)}
+content/convex-geometry.html	info-text-cjk	\text{Brunn-Minkow} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{vol}(A+B)^{1/n}\ge \mathrm{vol}(A)^{1/n}+\mathrm{vol}(B)^{1/n}\quad(\text{Brunn-Minkowski 不等
+content/convex-geometry.html	info-text-cjk	\text{Steiner 公式} 含中文（字体回退可读，仅字号/基线可能不齐）	V(K+\varepsilon B_n)=\sum_{i=0}^n \varepsilon^{n-i}\omega_{n-i}W_i(K)\quad(\text{Steiner 公式})
+content/convex-geometry.html	info-text-cjk	\text{Mahler, 中心对称} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{vol}(K)\,\mathrm{vol}(K^\circ)\ge \frac{4^n}{n!}\quad(\text{Mahler, 中心对称}),\qquad \le \omega
+content/convex-geometry.html	info-text-cjk	\text{是 } 含中文（字体回退可读，仅字号/基线可能不齐）	V(\lambda_1K_1+\cdots+\lambda_mK_m)\ \text{是 } \lambda_i \text{ 的 } n \text{ 次齐次多项式}
+content/convex-geometry.html	info-text-cjk	\text{ 的 } 含中文（字体回退可读，仅字号/基线可能不齐）	V(\lambda_1K_1+\cdots+\lambda_mK_m)\ \text{是 } \lambda_i \text{ 的 } n \text{ 次齐次多项式}
+content/convex-geometry.html	info-text-cjk	\text{ 次齐次多项式} 含中文（字体回退可读，仅字号/基线可能不齐）	V(\lambda_1K_1+\cdots+\lambda_mK_m)\ \text{是 } \lambda_i \text{ 的 } n \text{ 次齐次多项式}
+content/convex-optimization.html	info-text-cjk	\text{凸} 含中文（字体回退可读，仅字号/基线可能不齐）	f\ \text{凸}\quad\Longrightarrow\quad\text{任何局部最小都是全局最小};\qquad \nabla f(x)=0\iff x\ \text{是全局最优}
+content/convex-optimization.html	info-text-cjk	\text{任何局部最小都是全局最小} 含中文（字体回退可读，仅字号/基线可能不齐）	f\ \text{凸}\quad\Longrightarrow\quad\text{任何局部最小都是全局最小};\qquad \nabla f(x)=0\iff x\ \text{是全局最优}
+content/convex-optimization.html	info-text-cjk	\text{是全局最优} 含中文（字体回退可读，仅字号/基线可能不齐）	f\ \text{凸}\quad\Longrightarrow\quad\text{任何局部最小都是全局最小};\qquad \nabla f(x)=0\iff x\ \text{是全局最优}
+content/convex-optimization.html	info-text-cjk	\text{线性收敛，几何率 } 含中文（字体回退可读，仅字号/基线可能不齐）	f(x_k)-f^{*}\le\Bigl(1-\frac{\mu}{L}\Bigr)^{k}\bigl(f(x_0)-f^{*}\bigr)\qquad(\text{线性收敛，几何率 }1-1/\ka
+content/convex-optimization.html	info-text-cjk	\text{强对偶，对偶间隙 } 含中文（字体回退可读，仅字号/基线可能不齐）	\min f=1=\max_{\lambda\ge0}g(\lambda)\qquad(\text{强对偶，对偶间隙 }0)
+content/convex-optimization.html	info-text-cjk	\text{光滑凸: } 含中文（字体回退可读，仅字号/基线可能不齐）	x_{k+1}=x_k-\eta\nabla f(x_k);\qquad \text{光滑凸: }f(x_k)-f^{*}\le\frac{L\|x_0-x^{*}\|^2}{2k}
+content/convex-optimization.html	info-text-cjk	\text{强凸: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{强凸: }f(x_k)-f^{*}\le\Bigl(1-\frac{\mu}{L}\Bigr)^{k}(f_0-f^{*});\qquad \kappa=\frac{L}{\mu}
+content/convex-optimization.html	info-text-cjk	\text{最优} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Nesterov: }O(1/k^{2})\ (\text{最优});\qquad \min f=\max_{\lambda\ge0}\min_x L(x,\lambda)\ (\text
+content/convex-optimization.html	info-text-cjk	\text{强对偶} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Nesterov: }O(1/k^{2})\ (\text{最优});\qquad \min f=\max_{\lambda\ge0}\min_x L(x,\lambda)\ (\text
+content/cryptography.html	info-text-cjk	\text{乘法容易：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{乘法容易：}p\cdot q=n\quad(\text{快})\qquad\qquad \text{分解难：}n\to p,q\quad(\text{没有多项式算法已知})
+content/cryptography.html	info-text-cjk	\text{快} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{乘法容易：}p\cdot q=n\quad(\text{快})\qquad\qquad \text{分解难：}n\to p,q\quad(\text{没有多项式算法已知})
+content/cryptography.html	info-text-cjk	\text{分解难：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{乘法容易：}p\cdot q=n\quad(\text{快})\qquad\qquad \text{分解难：}n\to p,q\quad(\text{没有多项式算法已知})
+content/cryptography.html	info-text-cjk	\text{没有多项式算法已知} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{乘法容易：}p\cdot q=n\quad(\text{快})\qquad\qquad \text{分解难：}n\to p,q\quad(\text{没有多项式算法已知})
+content/cryptography.html	info-text-cjk	\text{加密} 含中文（字体回退可读，仅字号/基线可能不齐）	c\equiv m^{e}\pmod n\qquad(\text{加密})\qquad\qquad m\equiv c^{d}\pmod n\qquad(\text{解密})
+content/cryptography.html	info-text-cjk	\text{解密} 含中文（字体回退可读，仅字号/基线可能不齐）	c\equiv m^{e}\pmod n\qquad(\text{加密})\qquad\qquad m\equiv c^{d}\pmod n\qquad(\text{解密})
+content/cryptography.html	info-text-cjk	\text{次指数但超多项式} 含中文（字体回退可读，仅字号/基线可能不齐）	O\Bigl(\exp\bigl(c\,(\ln n)^{1/3}(\ln\ln n)^{2/3}\bigr)\Bigr)\qquad(\text{次指数但超多项式})
+content/cryptography.html	info-text-cjk	\text{欧拉/CRT} 含中文（字体回退可读，仅字号/基线可能不齐）	c\equiv m^{e},\quad m\equiv c^{d}\pmod n;\qquad m^{ed}\equiv m\ (\text{欧拉/CRT})
+content/cryptography.html	info-text-cjk	\text{离散对数：已知 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{DH: } A=g^{a},\ B=g^{b},\ s=B^{a}=g^{ab}=A^{b};\qquad \text{离散对数：已知 }A,g,\ \text{求 }a
+content/cryptography.html	info-text-cjk	\text{求 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{DH: } A=g^{a},\ B=g^{b},\ s=B^{a}=g^{ab}=A^{b};\qquad \text{离散对数：已知 }A,g,\ \text{求 }a
+content/curvature.html	info-text-cjk	\text{圆半径 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{圆半径 } R \;\Longrightarrow\; \kappa = \frac{1}{R}
+content/curvature.html	info-text-cjk	\text{-平方项} 含中文（字体回退可读，仅字号/基线可能不齐）	K = \frac{R_{1212}}{EG-F^2},\qquad R_{1212} = -\tfrac12 E_{vv} + F_{uv} - \tfrac12 G_{uu} + \Gamma\t
+content/curvature.html	info-text-cjk	\text{其余} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma^1_{22} = -\sin\theta\cos\theta,\qquad \Gamma^2_{12} = \Gamma^2_{21} = \cot\theta,\qquad \text
+content/curvature.html	info-text-cjk	\text{角盈} 含中文（字体回退可读，仅字号/基线可能不齐）	\alpha + \beta + \gamma = \frac{3\pi}{2},\qquad \text{角盈} = \frac{3\pi}{2} - \pi = \frac{\pi}{2} = 9
+content/curvature.html	info-text-cjk	\text{(Ricci = Rie} 含中文（字体回退可读，仅字号/基线可能不齐）	R_{\mu\nu}=R^{\alpha}_{\mu\alpha\nu}\quad\text{(Ricci = Riemann 的缩并)}
+content/curvature.html	info-text-cjk	\text{(Einstein 方程} 含中文（字体回退可读，仅字号/基线可能不齐）	G_{\mu\nu}=R_{\mu\nu}-\frac{1}{2}R\,g_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}\quad\text{(Einstein 方程)}
+content/curvature.html	info-text-cjk	\text{(内蕴，Gauss 公式} 含中文（字体回退可读，仅字号/基线可能不齐）	K = \frac{R_{\;\,1212}}{EG-F^2}\quad\text{(内蕴，Gauss 公式)}
+content/derivative.html	info-text-cjk	\text{导数 = 切线斜率 = } 含中文（字体回退可读，仅字号/基线可能不齐）	f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}\qquad(\text{导数 = 切线斜率 = 瞬时变化率})
+content/derivative.html	info-text-cjk	\text{中值} 含中文（字体回退可读，仅字号/基线可能不齐）	\Bigl(\frac{u}{v}\Bigr)'=\frac{u'v-uv'}{v^{2}};\qquad (f\circ g)'=f'(g)\,g';\qquad \frac{f(b)-f(a)}{
+content/determinant.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{aligned}\text{面积}&=\tfrac12\left|(0\cdot1-0\cdot2)+(2\cdot4-1\cdot3)+(3\cdot3-4\cdot1)+(1\cdo
+content/determinant.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{面积}^2=\|\mathbf{u}\|^2\|\mathbf{v}\|^2-(\mathbf{u}\cdot\mathbf{v})^2
+content/determinant.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{aligned}\text{面积}^2&=(a^2+c^2)(b^2+d^2)-(ab+cd)^2\\&=a^2b^2+a^2d^2+c^2b^2+c^2d^2-a^2b^2-2abcd
+content/determinant.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{面积}=\left|\det\begin{bmatrix}2&1\\1&3\end{bmatrix}\right|=|2\cdot3-1\cdot1|=5
+content/determinant.html	info-text-cjk	\text{ 不可逆（奇异）} 含中文（字体回退可读，仅字号/基线可能不齐）	\det(A)=0 \iff A\text{ 不可逆（奇异）}\iff \text{rank}(A)&lt;n
+content/differential-forms.html	info-text-cjk	\text{外积：交换两个因子变号} 含中文（字体回退可读，仅字号/基线可能不齐）	dx\wedge dy = -\,dy\wedge dx\qquad(\text{外积：交换两个因子变号})
+content/differential-forms.html	info-text-cjk	\text{广义 Stokes 定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_{\partial M}\omega=\int_{M}d\omega\qquad(\text{广义 Stokes 定理})
+content/differential-forms.html	info-text-cjk	\text{对所有形式} 含中文（字体回退可读，仅字号/基线可能不齐）	d(d\omega)=0\qquad\text{对所有形式}\omega
+content/differential-forms.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{面积}(D)=\frac12\oint_{\partial D}(x\,dy-y\,dx)\qquad(\text{鞋带公式的连续版})
+content/differential-forms.html	info-text-cjk	\text{鞋带公式的连续版} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{面积}(D)=\frac12\oint_{\partial D}(x\,dy-y\,dx)\qquad(\text{鞋带公式的连续版})
+content/differential-forms.html	info-text-cjk	\text{单位圆} 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{\text{单位圆}}\omega=\int_0^{2\pi}dt=2\pi\ne 0\qquad\blacksquare
+content/differential-forms.html	info-text-cjk	\text{广义 Stokes} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_M d\omega=\int_{\partial M}\omega\qquad(\text{广义 Stokes})
+content/differential-forms.html	info-text-cjk	\text{圆} 含中文（字体回退可读，仅字号/基线可能不齐）	\oint_{\text{圆}}\frac{x\,dy-y\,dx}{x^2+y^2}=2\pi;\qquad \operatorname{Area}(D)=\tfrac12\oint_{\parti
+content/differential-forms.html	info-text-cjk	\text{de Rham 定理} 含中文（字体回退可读，仅字号/基线可能不齐）	H^k_{dR}(M)=\frac{\ker d|_{\Lambda^k}}{\operatorname{im} d|_{\Lambda^{k-1}}}\cong H^k(M;\mathbb{R})\
+content/differential-topology-morse.html	info-text-cjk	\text{极值} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{极值}\}-\#\{\text{鞍点}\}+\#\{\text{极大}\}=1-2+1=0
+content/differential-topology-morse.html	info-text-cjk	\text{鞍点} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{极值}\}-\#\{\text{鞍点}\}+\#\{\text{极大}\}=1-2+1=0
+content/differential-topology-morse.html	info-text-cjk	\text{极大} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{极值}\}-\#\{\text{鞍点}\}+\#\{\text{极大}\}=1-2+1=0
+content/differential-topology-morse.html	info-text-cjk	\text{Morse 引理} 含中文（字体回退可读，仅字号/基线可能不齐）	f=f(p)-x_1^2-\cdots-x_\lambda^2+x_{\lambda+1}^2+\cdots+x_n^2\quad(\text{Morse 引理})
+content/diophantine-approximation.html	info-text-cjk	\text{ 整数，} 含中文（字体回退可读，仅字号/基线可能不齐）	\alpha=a_0+\cfrac{1}{a_1+\cfrac{1}{a_2+\cfrac{1}{\ddots}}}\qquad(a_0,a_1,\dots\text{ 整数，}a_i\ge1)
+content/diophantine-approximation.html	info-text-cjk	\text{实际 } 含中文（字体回退可读，仅字号/基线可能不齐）	\Bigl|\pi-\frac{355}{113}\Bigr|<\frac{1}{113\cdot33102}=2.67\times10^{-7}\qquad(\text{实际 }2.6676\tim
+content/diophantine-approximation.html	info-text-cjk	\text{无穷多解} 含中文（字体回退可读，仅字号/基线可能不齐）	\Bigl|\alpha-\frac{p_n}{q_n}\Bigr|<\frac1{q_n q_{n+1}}<\frac1{q_n^2};\qquad \text{Dirichlet: }\Bigl|
+content/diophantine-approximation.html	info-text-cjk	\text{无穷多解} 含中文（字体回退可读，仅字号/基线可能不齐）	\Bigl|\alpha-\frac pq\Bigr|<\frac{1}{\sqrt5\,q^2}\ \text{无穷多解};\qquad \varphi=\frac{1+\sqrt5}{2}=[1;
+content/eigenvectors.html	info-text-cjk	\text{特征方程} 含中文（字体回退可读，仅字号/基线可能不齐）	\det(A-\lambda I)=0\qquad(\text{特征方程})
+content/eigenvectors.html	info-text-cjk	\text{对角化} 含中文（字体回退可读，仅字号/基线可能不齐）	A=PDP^{-1}\qquad(\text{对角化})
+content/eigenvectors.html	info-text-cjk	\text{特征方程} 含中文（字体回退可读，仅字号/基线可能不齐）	\det(A - \lambda I) = 0\quad(\text{特征方程})
+content/eigenvectors.html	info-text-cjk	\text{对角化} 含中文（字体回退可读，仅字号/基线可能不齐）	A = PDP^{-1}\quad(\text{对角化})
+content/elliptic-curves.html	info-text-cjk	\text{（翻折：y 取反）} 含中文（字体回退可读，仅字号/基线可能不齐）	A+B=-R=(2,-3)\qquad\text{（翻折：y 取反）}
+content/elliptic-curves.html	info-text-cjk	\text{（即 } 含中文（字体回退可读，仅字号/基线可能不齐）	2D=(0,-1)\qquad\text{（即 }2D=-B\text{，故 }D\text{ 的阶整除 }6\text{）}
+content/elliptic-curves.html	info-text-cjk	\text{，故 } 含中文（字体回退可读，仅字号/基线可能不齐）	2D=(0,-1)\qquad\text{（即 }2D=-B\text{，故 }D\text{ 的阶整除 }6\text{）}
+content/elliptic-curves.html	info-text-cjk	\text{ 的阶整除 } 含中文（字体回退可读，仅字号/基线可能不齐）	2D=(0,-1)\qquad\text{（即 }2D=-B\text{，故 }D\text{ 的阶整除 }6\text{）}
+content/elliptic-curves.html	info-text-cjk	\text{弦} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda=\frac{y_2-y_1}{x_2-x_1}\ (\text{弦})\quad\text{或}\quad \frac{3x_1^2+a}{2y_1}\ (\text{切线});\qq
+content/elliptic-curves.html	info-text-cjk	\text{或} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda=\frac{y_2-y_1}{x_2-x_1}\ (\text{弦})\quad\text{或}\quad \frac{3x_1^2+a}{2y_1}\ (\text{切线});\qq
+content/elliptic-curves.html	info-text-cjk	\text{切线} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda=\frac{y_2-y_1}{x_2-x_1}\ (\text{弦})\quad\text{或}\quad \frac{3x_1^2+a}{2y_1}\ (\text{切线});\qq
+content/elliptic-curves.html	info-text-cjk	\text{ 第三交点} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda=\frac{y_2-y_1}{x_2-x_1}\ (\text{弦})\quad\text{或}\quad \frac{3x_1^2+a}{2y_1}\ (\text{切线});\qq
+content/elliptic-curves.html	info-text-cjk	\text{BSD 猜想} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{ord}_{s=1}L(E,s)=r\qquad(\text{BSD 猜想});\qquad E\ \text{模}\ \Longleftrightarrow\ a_p(E
+content/elliptic-curves.html	info-text-cjk	\text{模} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{ord}_{s=1}L(E,s)=r\qquad(\text{BSD 猜想});\qquad E\ \text{模}\ \Longleftrightarrow\ a_p(E
+content/elliptic-curves.html	info-text-cjk	\text{模性定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{ord}_{s=1}L(E,s)=r\qquad(\text{BSD 猜想});\qquad E\ \text{模}\ \Longleftrightarrow\ a_p(E
+content/entanglement.html	info-text-cjk	\text{共享 } 含中文（字体回退可读，仅字号/基线可能不齐）	|\psi\rangle=\frac{\sqrt3}{2}|0\rangle+\frac12|1\rangle,\qquad \text{共享 }|\Phi^+\rangle_{12}
+content/entanglement.html	info-text-cjk	\text{纠缠} 含中文（字体回退可读，仅字号/基线可能不齐）	|\psi\rangle\ \text{纠缠}\iff \mathrm{Tr}(\rho_A^2)=\sum_i p_i^2&lt;1\iff S(\rho_A)=-\mathrm{Tr}(\rho_
+content/entanglement.html	info-text-cjk	\text{量子} 含中文（字体回退可读，仅字号/基线可能不齐）	|S|\le 2\ (\text{CHSH}),\qquad |S_q|=2\sqrt2\ (\text{量子})
+content/entanglement.html	info-text-cjk	\text{经典比特} 含中文（字体回退可读，仅字号/基线可能不齐）	1\ \text{qubit}=2\ \text{经典比特}+1\ \text{ebit}
+content/entropy.html	info-text-cjk	\text{宏观状态 (左,右)} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{宏观状态 (左,右)} & \text{微观状态数 }W=\binom{4}{n_{\mathrm{L}}} & \text{熵（nat）}\ln
+content/entropy.html	info-text-cjk	\text{微观状态数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{宏观状态 (左,右)} & \text{微观状态数 }W=\binom{4}{n_{\mathrm{L}}} & \text{熵（nat）}\ln
+content/entropy.html	info-text-cjk	\text{熵（nat）} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{宏观状态 (左,右)} & \text{微观状态数 }W=\binom{4}{n_{\mathrm{L}}} & \text{熵（nat）}\ln
+content/entropy.html	info-too-long	335 字符	\begin{array}{c|c|c}
+\text{宏观状态 (左,右)} & \text{微观状态数 }W=\binom{4}{n_{\mathrm{L}}} & \text{熵（nat）}\ln
+content/entropy.html	info-text-cjk	\text{每个结果意外度 } 含中文（字体回退可读，仅字号/基线可能不齐）	H=-\sum_i p_i\log p_i=\sum_i p_i\,\log\frac{1}{p_i}\qquad(\text{每个结果意外度 }-\log p_i\text{ 的概率平均})
+content/entropy.html	info-text-cjk	\text{ 的概率平均} 含中文（字体回退可读，仅字号/基线可能不齐）	H=-\sum_i p_i\log p_i=\sum_i p_i\,\log\frac{1}{p_i}\qquad(\text{每个结果意外度 }-\log p_i\text{ 的概率平均})
+content/epsilon-delta.html	info-text-cjk	\text{一致连续} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{一致连续}\iff\forall\varepsilon>0\ \exists\delta>0\ \forall x,y:\ |x-y|&lt;\delta\implies|f(x)-f(y
+content/epsilon-delta.html	info-text-cjk	\text{例1} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{例1}: \delta=\frac{\varepsilon}{2}\quad \text{例2}: \delta=\min\left(1,\frac{\varepsilon}{5}\rig
+content/epsilon-delta.html	info-text-cjk	\text{例2} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{例1}: \delta=\frac{\varepsilon}{2}\quad \text{例2}: \delta=\min\left(1,\frac{\varepsilon}{5}\rig
+content/epsilon-delta.html	info-text-cjk	\text{例3} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{例1}: \delta=\frac{\varepsilon}{2}\quad \text{例2}: \delta=\min\left(1,\frac{\varepsilon}{5}\rig
+content/epsilon-delta.html	info-text-cjk	\text{不存在} 含中文（字体回退可读，仅字号/基线可能不齐）	\lim_{x\to0^+}\frac{|x|}{x}=1,\quad \lim_{x\to0^-}\frac{|x|}{x}=-1\ \Longrightarrow\ \lim_{x\to0}\fr
+content/ergodic-theory.html	info-text-cjk	\text{时间平均} 含中文（字体回退可读，仅字号/基线可能不齐）	\lim_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}f(T^{k}x)=\int_X f\,d\mu\qquad(\text{时间平均}=\text{空间平均})
+content/ergodic-theory.html	info-text-cjk	\text{空间平均} 含中文（字体回退可读，仅字号/基线可能不齐）	\lim_{n\to\infty}\frac{1}{n}\sum_{k=0}^{n-1}f(T^{k}x)=\int_X f\,d\mu\qquad(\text{时间平均}=\text{空间平均})
+content/ergodic-theory.html	info-text-cjk	\text{Weyl 判据} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac1n\sum_{k=0}^{n-1}e^{2\pi i m k\alpha}\xrightarrow{n\to\infty}0\qquad(\text{Weyl 判据})
+content/ergodic-theory.html	info-text-cjk	\text{α 无理 } 含中文（字体回退可读，仅字号/基线可能不齐）	x_{n+1}=x_n+\alpha\ (\mathrm{mod}\ 1);\qquad \text{α 无理 } \Longrightarrow\ \{n\alpha\}\ \text{等分布}
+content/ergodic-theory.html	info-text-cjk	\text{等分布} 含中文（字体回退可读，仅字号/基线可能不齐）	x_{n+1}=x_n+\alpha\ (\mathrm{mod}\ 1);\qquad \text{α 无理 } \Longrightarrow\ \{n\alpha\}\ \text{等分布}
+content/ergodic-theory.html	info-text-cjk	\text{强混合} 含中文（字体回退可读，仅字号/基线可能不齐）	\mu(T^{-n}A\cap B)\to\mu(A)\mu(B)\quad(\text{强混合});\qquad h(x\mapsto\{2x\})=\ln 2
+content/ergodic-theory.html	info-text-cjk	\text{等分布} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Weyl:}\ \ \frac1n\sum_{k<n}e^{2\pi imk\alpha}\to 0\ \forall m\ne0\iff \{n\alpha\}\ \text{等分布}
+content/feynman-diagram.html	info-text-cjk	\text{时间排序} 含中文（字体回退可读，仅字号/基线可能不齐）	\underbrace{\mathcal{T}\{\phi(x_1)\cdots\phi(x_n)\}}_{\text{时间排序}}=\underbrace{:\phi(x_1)\cdots\phi(
+content/feynman-diagram.html	info-text-cjk	\text{正规序} 含中文（字体回退可读，仅字号/基线可能不齐）	\underbrace{\mathcal{T}\{\phi(x_1)\cdots\phi(x_n)\}}_{\text{时间排序}}=\underbrace{:\phi(x_1)\cdots\phi(
+content/feynman-diagram.html	info-text-cjk	\text{配对} 含中文（字体回退可读，仅字号/基线可能不齐）	\underbrace{\mathcal{T}\{\phi(x_1)\cdots\phi(x_n)\}}_{\text{时间排序}}=\underbrace{:\phi(x_1)\cdots\phi(
+content/feynman-diagram.html	info-text-cjk	\text{Feynman规范} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{-ig_{\mu\nu}}{p^2+i\varepsilon}\;(\text{Feynman规范})
+content/feynman-diagram.html	info-text-cjk	\text{(QED 顶点因子)} 含中文（字体回退可读，仅字号/基线可能不齐）	-ie\gamma^\mu\quad\text{(QED 顶点因子)}
+content/feynman-diagram.html	info-text-cjk	\text{下半平面} 含中文（字体回退可读，仅字号/基线可能不齐）	p^0=E_p-i\epsilon'\ (\text{下半平面}),\qquad p^0=-E_p+i\epsilon'\ (\text{上半平面})
+content/feynman-diagram.html	info-text-cjk	\text{上半平面} 含中文（字体回退可读，仅字号/基线可能不齐）	p^0=E_p-i\epsilon'\ (\text{下半平面}),\qquad p^0=-E_p+i\epsilon'\ (\text{上半平面})
+content/feynman-diagram.html	info-text-cjk	\text{QED顶点} 含中文（字体回退可读，仅字号/基线可能不齐）	-ie\gamma^\mu\ (\text{QED顶点}),\qquad \sigma(e^+e^-\to\mu^+\mu^-)=\frac{4\pi\alpha^2}{3s}
+content/fiber-bundle.html	info-text-cjk	\text{(Cartan结构方程)} 含中文（字体回退可读，仅字号/基线可能不齐）	\Omega = d\omega + \frac{1}{2}[\omega,\omega] = d\omega + \omega\wedge\omega\quad\text{(Cartan结构方程)}
+content/forcing-ch.html	info-text-cjk	\text{Cohen, 力迫} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Con(ZFC)}\Rightarrow\mathrm{Con(ZFC+\lnot CH)}\ (\text{Cohen, 力迫});\qquad \text{ccc}\Rightar
+content/forcing-ch.html	info-text-cjk	\text{基数保持} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Con(ZFC)}\Rightarrow\mathrm{Con(ZFC+\lnot CH)}\ (\text{Cohen, 力迫});\qquad \text{ccc}\Rightar
+content/forcing-ch.html	info-text-cjk	\text{力迫定理} 含中文（字体回退可读，仅字号/基线可能不齐）	M[G]\vDash\varphi(\tau^{G})\iff \exists p\in G:\ p\Vdash\varphi(\tau)\qquad(\text{力迫定理})
+content/fourier-series.html	info-text-cjk	\text{系数 } 含中文（字体回退可读，仅字号/基线可能不齐）	x\;\sim\;2\left(\sin x-\frac{\sin 2x}{2}+\frac{\sin 3x}{3}-\frac{\sin 4x}{4}+\cdots\right),\qquad \t
+content/fourier-series.html	info-text-cjk	\text{低频} 含中文（字体回退可读，仅字号/基线可能不齐）	f(x)=\underbrace{a_1\sin x}_{\text{低频}}+\underbrace{a_3\sin 3x}_{\text{更高频}}+\underbrace{a_5\sin 5x}
+content/fourier-series.html	info-text-cjk	\text{更高频} 含中文（字体回退可读，仅字号/基线可能不齐）	f(x)=\underbrace{a_1\sin x}_{\text{低频}}+\underbrace{a_3\sin 3x}_{\text{更高频}}+\underbrace{a_5\sin 5x}
+content/fourier-series.html	info-text-cjk	\text{再高一点} 含中文（字体回退可读，仅字号/基线可能不齐）	f(x)=\underbrace{a_1\sin x}_{\text{低频}}+\underbrace{a_3\sin 3x}_{\text{更高频}}+\underbrace{a_5\sin 5x}
+content/fourier-series.html	info-text-cjk	\text{奇} 含中文（字体回退可读，仅字号/基线可能不齐）	b_n=\frac{4}{n\pi}\ \ (n\ \text{奇}),\qquad b_n=0\ \ (n\ \text{偶}).
+content/fourier-series.html	info-text-cjk	\text{偶} 含中文（字体回退可读，仅字号/基线可能不齐）	b_n=\frac{4}{n\pi}\ \ (n\ \text{奇}),\qquad b_n=0\ \ (n\ \text{偶}).
+content/fourier-series.html	info-text-cjk	\text{奇} 含中文（字体回退可读，仅字号/基线可能不齐）	a_n=\frac{2}{\pi}\cdot\frac{(-1)^n-1}{n^2}\quad\Longrightarrow\quad a_n=-\frac{4}{\pi n^2}\ (n\ \tex
+content/fourier-series.html	info-text-cjk	\text{偶} 含中文（字体回退可读，仅字号/基线可能不齐）	a_n=\frac{2}{\pi}\cdot\frac{(-1)^n-1}{n^2}\quad\Longrightarrow\quad a_n=-\frac{4}{\pi n^2}\ (n\ \tex
+content/fourier-series.html	info-text-cjk	\text{锯齿 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{锯齿 }f(x)=x:\ 2\sum_{n\ge1}\frac{(-1)^{n+1}}{n}\sin nx;\qquad \text{方波}=\frac{4}{\pi}\sum_{n\te
+content/fourier-series.html	info-text-cjk	\text{方波} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{锯齿 }f(x)=x:\ 2\sum_{n\ge1}\frac{(-1)^{n+1}}{n}\sin nx;\qquad \text{方波}=\frac{4}{\pi}\sum_{n\te
+content/fourier-series.html	info-text-cjk	\text{三角波 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角波 }|x|:\ \frac{\pi}{2}-\frac{4}{\pi}\sum_{n\text{ odd}}\frac{\cos nx}{n^2};\qquad \hat{f}(\x
+content/fourier-transform.html	info-text-cjk	\text{傅里叶变换} 含中文（字体回退可读，仅字号/基线可能不齐）	\hat f(\xi)=\int_{-\infty}^{\infty}f(x)\,e^{-2\pi i x\xi}\,dx\qquad(\text{傅里叶变换})
+content/fourier-transform.html	info-text-cjk	\text{时域卷积} 含中文（字体回退可读，仅字号/基线可能不齐）	\widehat{f\ast g}(\xi)=\hat f(\xi)\,\hat g(\xi)\qquad(\text{时域卷积}\ =\ \text{频域乘法})
+content/fourier-transform.html	info-text-cjk	\text{频域乘法} 含中文（字体回退可读，仅字号/基线可能不齐）	\widehat{f\ast g}(\xi)=\hat f(\xi)\,\hat g(\xi)\qquad(\text{时域卷积}\ =\ \text{频域乘法})
+content/fourier-transform.html	info-text-cjk	\text{三角形，高度 } 含中文（字体回退可读，仅字号/基线可能不齐）	h(x)=\max(0,\,1-|x|)\qquad(\text{三角形，高度 }1\text{、支撑宽度 }2)
+content/fourier-transform.html	info-text-cjk	\text{、支撑宽度 } 含中文（字体回退可读，仅字号/基线可能不齐）	h(x)=\max(0,\,1-|x|)\qquad(\text{三角形，高度 }1\text{、支撑宽度 }2)
+content/fractal.html	info-text-cjk	\text{s 维测度} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{s 维测度}\sim N_n\,\varepsilon_n^s=(4^n)(3^{-n})^s=\left(\frac{4}{3^s}\right)^n
+content/fractal.html	info-text-cjk	\text{Mandelbrot 迭} 含中文（字体回退可读，仅字号/基线可能不齐）	z_{n+1} = z_n^2 + c,\quad c\in\mathbb{C}\qquad(\text{Mandelbrot 迭代})
+content/fractal.html	info-text-cjk	\text{Mandelbrot 边} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H(\partial M) = 2\qquad(\text{Mandelbrot 边界 Hausdorff 维数})
+content/fractal.html	info-text-cjk	\text{自相似集：} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H=\frac{\log N}{\log(1/r)}\qquad(\text{自相似集：} N\text{ 个 } r\text{ 倍副本})
+content/fractal.html	info-text-cjk	\text{ 个 } 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H=\frac{\log N}{\log(1/r)}\qquad(\text{自相似集：} N\text{ 个 } r\text{ 倍副本})
+content/fractal.html	info-text-cjk	\text{ 倍副本} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H=\frac{\log N}{\log(1/r)}\qquad(\text{自相似集：} N\text{ 个 } r\text{ 倍副本})
+content/functional-analysis.html	info-text-cjk	\text{调和级数发散} 含中文（字体回退可读，仅字号/基线可能不齐）	\|x\|_1=\sum_{n=1}^{\infty}\frac{1}{n}=\infty\qquad(\text{调和级数发散}).
+content/functional-analysis.html	info-text-cjk	\text{向量} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Q}^2\subset\mathbb{R}^2:\quad \text{向量}(1,1.4,1.41,\ldots)\text{ 在 }\mathbb{Q}^2\text{ 里柯西，却
+content/functional-analysis.html	info-text-cjk	\text{ 在 } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Q}^2\subset\mathbb{R}^2:\quad \text{向量}(1,1.4,1.41,\ldots)\text{ 在 }\mathbb{Q}^2\text{ 里柯西，却
+content/functional-analysis.html	info-text-cjk	\text{ 里柯西，却没有落点} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Q}^2\subset\mathbb{R}^2:\quad \text{向量}(1,1.4,1.41,\ldots)\text{ 在 }\mathbb{Q}^2\text{ 里柯西，却
+content/functional-analysis.html	info-text-cjk	\text{有界} 含中文（字体回退可读，仅字号/基线可能不齐）	\|T\|=\sup_{\|x\|\le1}\|Tx\|,\qquad \text{有界}\iff\text{连续}
+content/functional-analysis.html	info-text-cjk	\text{连续} 含中文（字体回退可读，仅字号/基线可能不齐）	\|T\|=\sup_{\|x\|\le1}\|Tx\|,\qquad \text{有界}\iff\text{连续}
+content/functional-analysis.html	info-text-cjk	\text{(一致有界原理)} 含中文（字体回退可读，仅字号/基线可能不齐）	\sup_\alpha\|T_\alpha x\|<\infty\ \forall x\in X\ \Longrightarrow\ \sup_\alpha\|T_\alpha\|<\infty\qu
+content/functional-analysis.html	info-text-cjk	\text{(紧致自伴谱定理)} 含中文（字体回退可读，仅字号/基线可能不齐）	T=\sum\lambda_n\langle\cdot,e_n\rangle e_n\quad\text{(紧致自伴谱定理)}
+content/galois-theory.html	info-text-cjk	\text{扩张次数＝最小多项式的次} 含中文（字体回退可读，仅字号/基线可能不齐）	[\,\mathbb Q(\sqrt[3]{2}):\mathbb Q\,]=3\qquad(\text{扩张次数＝最小多项式的次数})
+content/galois-theory.html	info-text-cjk	\text{固定 } 含中文（字体回退可读，仅字号/基线可能不齐）	G=\mathrm{Gal}(K/\mathbb Q)=\{\text{固定 }\mathbb Q\text{ 不动的 }K\text{ 的自同构}\}
+content/galois-theory.html	info-text-cjk	\text{ 不动的 } 含中文（字体回退可读，仅字号/基线可能不齐）	G=\mathrm{Gal}(K/\mathbb Q)=\{\text{固定 }\mathbb Q\text{ 不动的 }K\text{ 的自同构}\}
+content/galois-theory.html	info-text-cjk	\text{ 的自同构} 含中文（字体回退可读，仅字号/基线可能不齐）	G=\mathrm{Gal}(K/\mathbb Q)=\{\text{固定 }\mathbb Q\text{ 不动的 }K\text{ 的自同构}\}
+content/galois-theory.html	info-text-cjk	\text{三阶：三个根轮换} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:\ \sqrt[3]{2}\mapsto\omega\sqrt[3]{2},\ \ \omega\mapsto\omega\qquad(\text{三阶：三个根轮换})\\ \tau:\ \
+content/galois-theory.html	info-text-cjk	\text{二阶：交换 } 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:\ \sqrt[3]{2}\mapsto\omega\sqrt[3]{2},\ \ \omega\mapsto\omega\qquad(\text{三阶：三个根轮换})\\ \tau:\ \
+content/galois-theory.html	info-text-cjk	\text{ 与 } 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:\ \sqrt[3]{2}\mapsto\omega\sqrt[3]{2},\ \ \omega\mapsto\omega\qquad(\text{三阶：三个根轮换})\\ \tau:\ \
+content/galois-theory.html	info-double-backslash	公式里的 \\ 会换行	\rho:\ \sqrt[3]{2}\mapsto\omega\sqrt[3]{2},\ \ \omega\mapsto\omega\qquad(\text{三阶：三个根轮换})\\ \tau:\ \
+content/galois-theory.html	info-text-cjk	\text{中间域 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{中间域 }E\ (\mathbb Q\subseteq E\subseteq K)\ \longleftrightarrow\ \text{子群 }H\ (H\le G)
+content/galois-theory.html	info-text-cjk	\text{子群 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{中间域 }E\ (\mathbb Q\subseteq E\subseteq K)\ \longleftrightarrow\ \text{子群 }H\ (H\le G)
+content/galois-theory.html	info-text-cjk	\text{非循环！} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Gal}(\mathbb Q(\sqrt2,\sqrt3)/\mathbb Q)\cong \mathbb Z/2\times\mathbb Z/2=V_4\qquad(\text{非
+content/galois-theory.html	info-text-cjk	\text{（乘法）} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Gal}(\mathbb Q(\zeta_5)/\mathbb Q)\cong(\mathbb Z/5)^\times=\{1,2,3,4\}\ \text{（乘法）}\cong C_
+content/galois-theory.html	info-text-cjk	\text{中间域} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Gal}(K/\mathbb Q) \leftrightarrow \{\text{中间域}\} \leftrightarrow \{\text{子群}\},\qquad [E:\ma
+content/galois-theory.html	info-text-cjk	\text{子群} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Gal}(K/\mathbb Q) \leftrightarrow \{\text{中间域}\} \leftrightarrow \{\text{子群}\},\qquad [E:\ma
+content/galois-theory.html	info-text-cjk	\text{方程可根式解} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{方程可根式解} \iff \text{伽罗瓦群可解}
+content/galois-theory.html	info-text-cjk	\text{伽罗瓦群可解} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{方程可根式解} \iff \text{伽罗瓦群可解}
+content/galois-theory.html	info-text-cjk	\text{ 不可解} 含中文（字体回退可读，仅字号/基线可能不齐）	S_n\ (n\ge 5)\text{ 不可解} \implies \text{五次以上一般方程不可根式解}
+content/galois-theory.html	info-text-cjk	\text{五次以上一般方程不可根式} 含中文（字体回退可读，仅字号/基线可能不齐）	S_n\ (n\ge 5)\text{ 不可解} \implies \text{五次以上一般方程不可根式解}
+content/geodesic.html	info-text-cjk	\text{优弧} 含中文（字体回退可读，仅字号/基线可能不齐）	d(p,q) = R\,\arccos\!\Big(\frac{p\cdot q}{R^2}\Big),\qquad L_{\text{优弧}} = 2\pi R - R\theta
+content/geodesic.html	info-text-cjk	\text{(测地线方程)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{d^2x^\mu}{d\tau^2} + \Gamma^\mu_{\alpha\beta}\frac{dx^\alpha}{d\tau}\frac{dx^\beta}{d\tau} = 0
+content/geodesic.html	info-text-cjk	\text{(最短路径=变分极值)} 含中文（字体回退可读，仅字号/基线可能不齐）	\delta\int ds = 0\quad\text{(最短路径=变分极值)}
+content/geodesic.html	info-text-cjk	\text{(Christoffel} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma^\mu_{\alpha\beta} = \frac{1}{2}g^{\mu\sigma}(\partial_\alpha g_{\beta\sigma} + \partial_\beta
+content/geodesic.html	info-text-cjk	\text{(等速参数化)} 含中文（字体回退可读，仅字号/基线可能不齐）	\ddot\gamma^\sigma + \Gamma^\sigma_{\alpha\mu}\dot\gamma^\alpha\dot\gamma^\mu = 0,\qquad g_{\mu\nu}\
+content/geometric-group-theory.html	info-text-cjk	\text{三角形任意边} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角形任意边}\ \subseteq\ \text{另外两条边的 }\delta\text{-邻域}\qquad(\text{对固定 }\delta\text{ 一致成立}).
+content/geometric-group-theory.html	info-text-cjk	\text{另外两条边的 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角形任意边}\ \subseteq\ \text{另外两条边的 }\delta\text{-邻域}\qquad(\text{对固定 }\delta\text{ 一致成立}).
+content/geometric-group-theory.html	info-text-cjk	\text{-邻域} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角形任意边}\ \subseteq\ \text{另外两条边的 }\delta\text{-邻域}\qquad(\text{对固定 }\delta\text{ 一致成立}).
+content/geometric-group-theory.html	info-text-cjk	\text{对固定 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角形任意边}\ \subseteq\ \text{另外两条边的 }\delta\text{-邻域}\qquad(\text{对固定 }\delta\text{ 一致成立}).
+content/geometric-group-theory.html	info-text-cjk	\text{ 一致成立} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三角形任意边}\ \subseteq\ \text{另外两条边的 }\delta\text{-邻域}\qquad(\text{对固定 }\delta\text{ 一致成立}).
+content/geometric-group-theory.html	info-text-cjk	\text{Cantor 集} 含中文（字体回退可读，仅字号/基线可能不齐）	\partial F_2\cong \text{Cantor 集},\qquad \partial\mathbb{Z}^2\ \text{无边(ℤ² 不双曲,无此边界)},\qquad \partia
+content/geometric-group-theory.html	info-text-cjk	\text{无边(ℤ² 不双曲,无此} 含中文（字体回退可读，仅字号/基线可能不齐）	\partial F_2\cong \text{Cantor 集},\qquad \partial\mathbb{Z}^2\ \text{无边(ℤ² 不双曲,无此边界)},\qquad \partia
+content/geometric-group-theory.html	info-text-cjk	\text{曲面群} 含中文（字体回退可读，仅字号/基线可能不齐）	\partial F_2\cong \text{Cantor 集},\qquad \partial\mathbb{Z}^2\ \text{无边(ℤ² 不双曲,无此边界)},\qquad \partia
+content/geometric-measure-theory.html	info-text-cjk	\text{两个拷贝、尺度 } 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H C=\frac{\ln 2}{\ln 3}\approx0.6309\qquad(\text{两个拷贝、尺度 }1/3)
+content/geometric-measure-theory.html	info-text-cjk	\text{重积分 + 纤维计数} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_A Jf(x)\,dx=\int_{\mathbb R^{n}} H^{m}(A\cap f^{-1}(y))\,dH^{m}(y)\qquad(\text{重积分 + 纤维计数})
+content/geometric-measure-theory.html	info-text-cjk	\text{面积公式: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Frostman: }\dim A>s\iff\exists\mu:\ \mu(B(x,r))\le Cr^{s};\qquad \text{面积公式: }\int_A Jf=\int H
+content/godel.html	info-text-cjk	\text{Consistent (} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Consistent (一致):}\ \nexists\,\varphi\ \big(T\vdash \varphi \wedge T\vdash \neg \varphi\big)
+content/godel.html	info-text-cjk	\text{Complete (完备} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Complete (完备):}\ \forall\,\varphi\ \big(T\vdash \varphi \vee T\vdash \neg \varphi\big)
+content/goldbach.html	info-text-cjk	\text{哥德巴赫猜想：对每个偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想：对每个偶数 }n\ge4,\ \exists\ \text{素数 }p,q\text{ 使得 }n=p+q
+content/goldbach.html	info-text-cjk	\text{素数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想：对每个偶数 }n\ge4,\ \exists\ \text{素数 }p,q\text{ 使得 }n=p+q
+content/goldbach.html	info-text-cjk	\text{ 使得 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想：对每个偶数 }n\ge4,\ \exists\ \text{素数 }p,q\text{ 使得 }n=p+q
+content/goldbach.html	info-text-cjk	\text{陈景润(1966)} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{陈景润(1966)}: 2N = p + P_2\quad\text{(1+2)}
+content/goldbach.html	info-text-cjk	\text{素数?} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|ccccccccccccccc}
+p&3&5&7&11&13&17&19&23&29&31&37&41&43&47\\
+q=100-p&97&95&93&89&87&8
+content/goldbach.html	info-text-cjk	\text{哥德巴赫猜想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想}: n=p+q,\quad n\ge4\ \text{偶数},\ p,q\ \text{素数}
+content/goldbach.html	info-text-cjk	\text{偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想}: n=p+q,\quad n\ge4\ \text{偶数},\ p,q\ \text{素数}
+content/goldbach.html	info-text-cjk	\text{素数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哥德巴赫猜想}: n=p+q,\quad n\ge4\ \text{偶数},\ p,q\ \text{素数}
+content/goldbach.html	info-text-cjk	\text{弱哥德巴赫} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{弱哥德巴赫}: n=p_1+p_2+p_3\quad(\text{奇数 }n&gt;5,\ \text{Helfgott 2013 已解})
+content/goldbach.html	info-text-cjk	\text{奇数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{弱哥德巴赫}: n=p_1+p_2+p_3\quad(\text{奇数 }n&gt;5,\ \text{Helfgott 2013 已解})
+content/goldbach.html	info-text-cjk	\text{Helfgott 201} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{弱哥德巴赫}: n=p_1+p_2+p_3\quad(\text{奇数 }n&gt;5,\ \text{Helfgott 2013 已解})
+content/goldbach.html	info-text-cjk	\text{陈景润(1966)} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{陈景润(1966)}: 2N=p+P_2\quad\text{(1+2)}
+content/goldbach.html	info-text-cjk	\text{圆法恒等式} 含中文（字体回退可读，仅字号/基线可能不齐）	r(n)=\int_0^1\left(\sum_{p\le n}e(p\alpha)\right)^2 e(-n\alpha)\,d\alpha\quad(\text{圆法恒等式})
+content/goldbach.html	info-text-cjk	\text{素数} 含中文（字体回退可读，仅字号/基线可能不齐）	W=\sum_{\substack{p\le 2N\\ p\ \text{素数}}}\Big(1-\sum_{\substack{d\mid 2N-p\\ d\le D}} w(d)\Big)
+content/gradient.html	info-text-cjk	\text{在 } 含中文（字体回退可读，仅字号/基线可能不齐）	\nabla f(x_0)\ \perp\ \{f=c\}\ \text{在 }x_0\text{ 的切空间}
+content/gradient.html	info-text-cjk	\text{ 的切空间} 含中文（字体回退可读，仅字号/基线可能不齐）	\nabla f(x_0)\ \perp\ \{f=c\}\ \text{在 }x_0\text{ 的切空间}
+content/gradient.html	info-text-cjk	\text{(梯度下降)} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbf{w}_{t+1}=\mathbf{w}_t-\eta\nabla L(\mathbf{w}_t)\quad\text{(梯度下降)}
+content/graph-theory.html	info-text-cjk	\text{ 为奇数} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{v\in V}\deg(v)\;=\;2\,|E|\quad\Longrightarrow\quad \#\{\,v:\deg(v)\text{ 为奇数}\,\}\equiv 0 \pmo
+content/graph-theory.html	info-text-cjk	\text{奇点} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{v}\deg(v)=2|E|\qquad \#\{\text{奇点}\}\text{ 为偶数}
+content/graph-theory.html	info-text-cjk	\text{ 为偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{v}\deg(v)=2|E|\qquad \#\{\text{奇点}\}\text{ 为偶数}
+content/graph-theory.html	info-text-cjk	\text{欧拉回路} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{欧拉回路}\iff \deg(v)\text{ 全偶};\qquad \text{欧拉路径}\iff \text{奇点恰 }0\text{ 或 }2
+content/graph-theory.html	info-text-cjk	\text{ 全偶} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{欧拉回路}\iff \deg(v)\text{ 全偶};\qquad \text{欧拉路径}\iff \text{奇点恰 }0\text{ 或 }2
+content/graph-theory.html	info-text-cjk	\text{欧拉路径} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{欧拉回路}\iff \deg(v)\text{ 全偶};\qquad \text{欧拉路径}\iff \text{奇点恰 }0\text{ 或 }2
+content/graph-theory.html	info-text-cjk	\text{奇点恰 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{欧拉回路}\iff \deg(v)\text{ 全偶};\qquad \text{欧拉路径}\iff \text{奇点恰 }0\text{ 或 }2
+content/graph-theory.html	info-text-cjk	\text{ 或 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{欧拉回路}\iff \deg(v)\text{ 全偶};\qquad \text{欧拉路径}\iff \text{奇点恰 }0\text{ 或 }2
+content/graph-theory.html	info-text-cjk	\text{连通平面图} 含中文（字体回退可读，仅字号/基线可能不齐）	V-E+F=2\qquad(\text{连通平面图});\qquad |E|\le 3|V|-6\quad(\text{简单平面图})
+content/graph-theory.html	info-text-cjk	\text{简单平面图} 含中文（字体回退可读，仅字号/基线可能不齐）	V-E+F=2\qquad(\text{连通平面图});\qquad |E|\le 3|V|-6\quad(\text{简单平面图})
+content/graph-theory.html	info-text-cjk	\text{树} 含中文（字体回退可读，仅字号/基线可能不齐）	|E_{\text{树}}|=n-1;\qquad \#\{\text{标号树}\}=n^{n-2}\quad(\text{Cayley})
+content/graph-theory.html	info-text-cjk	\text{标号树} 含中文（字体回退可读，仅字号/基线可能不齐）	|E_{\text{树}}|=n-1;\qquad \#\{\text{标号树}\}=n^{n-2}\quad(\text{Cayley})
+content/graph-theory.html	info-text-cjk	\text{非平面} 含中文（字体回退可读，仅字号/基线可能不齐）	R(3,3)=6;\qquad K_5,\,K_{3,3}\ \text{非平面};\qquad \text{平面图 }\le 5\text{-可着色}
+content/graph-theory.html	info-text-cjk	\text{平面图 } 含中文（字体回退可读，仅字号/基线可能不齐）	R(3,3)=6;\qquad K_5,\,K_{3,3}\ \text{非平面};\qquad \text{平面图 }\le 5\text{-可着色}
+content/graph-theory.html	info-text-cjk	\text{-可着色} 含中文（字体回退可读，仅字号/基线可能不齐）	R(3,3)=6;\qquad K_5,\,K_{3,3}\ \text{非平面};\qquad \text{平面图 }\le 5\text{-可着色}
+content/graph-theory.html	info-text-cjk	\text{连通阈值 } 含中文（字体回退可读，仅字号/基线可能不齐）	G(n,p):\ \text{连通阈值 }p\sim\frac{\ln n}{n};\qquad \lambda_2(L)\text{ 越大越“连通”}\ (\text{Cheeger})
+content/graph-theory.html	info-text-cjk	\text{ 越大越“连通”} 含中文（字体回退可读，仅字号/基线可能不齐）	G(n,p):\ \text{连通阈值 }p\sim\frac{\ln n}{n};\qquad \lambda_2(L)\text{ 越大越“连通”}\ (\text{Cheeger})
+content/gravitational-lens.html	info-text-cjk	\text{(Einstein 场方} 含中文（字体回退可读，仅字号/基线可能不齐）	G_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}\quad\text{(Einstein 场方程)}
+content/gravitational-lens.html	info-text-cjk	\text{(只有一半)} 含中文（字体回退可读，仅字号/基线可能不齐）	\alpha_{\text{Newton}}=\frac{2GM}{c^2b}\quad\text{(只有一半)}
+content/gravitational-lens.html	info-text-cjk	\text{(偏折角)} 含中文（字体回退可读，仅字号/基线可能不齐）	\alpha = \frac{4GM}{c^2 b}\quad\text{(偏折角)}
+content/gravitational-lens.html	info-text-cjk	\text{(Einstein环半径} 含中文（字体回退可读，仅字号/基线可能不齐）	\theta_E = \sqrt{\frac{4GM}{c^2}\frac{D_{ls}}{D_l D_s}}\quad\text{(Einstein环半径)}
+content/gravitational-lens.html	info-text-cjk	\text{(Einstein场方程} 含中文（字体回退可读，仅字号/基线可能不齐）	G_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}\quad\text{(Einstein场方程)}
+content/gravitational-lens.html	info-text-cjk	\text{(广义相对论版 Bine} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{d^2u}{d\varphi^2}+u=\frac{3GM}{c^2}u^2\quad\text{(广义相对论版 Binet 方程)}
+content/group-action.html	info-text-cjk	\text{(类方程)} 含中文（字体回退可读，仅字号/基线可能不齐）	|G|=|Z(G)|+\sum_{i}[G:C_G(x_i)]\quad\text{(类方程)}
+content/harmonic-oscillator.html	info-text-cjk	\text{湮灭一个量子} 含中文（字体回退可读，仅字号/基线可能不齐）	\hat a|n\rangle=\sqrt{n}\,|n-1\rangle\quad(\text{湮灭一个量子}),\qquad \hat a^\dagger|n\rangle=\sqrt{n+1}\
+content/harmonic-oscillator.html	info-text-cjk	\text{产生一个量子} 含中文（字体回退可读，仅字号/基线可能不齐）	\hat a|n\rangle=\sqrt{n}\,|n-1\rangle\quad(\text{湮灭一个量子}),\qquad \hat a^\dagger|n\rangle=\sqrt{n+1}\
+content/higgs-mechanism.html	info-text-cjk	\text{自相互作用} 含中文（字体回退可读，仅字号/基线可能不齐）	V=\frac{1}{2}(2\lambda v^2)\,h^2+\underbrace{\lambda v\,h^3+\frac{\lambda}{4}h^4}_{\text{自相互作用}}+\te
+content/higgs-mechanism.html	info-text-cjk	\text{常数} 含中文（字体回退可读，仅字号/基线可能不齐）	V=\frac{1}{2}(2\lambda v^2)\,h^2+\underbrace{\lambda v\,h^3+\frac{\lambda}{4}h^4}_{\text{自相互作用}}+\te
+content/higgs-mechanism.html	info-text-cjk	\text{树级} 含中文（字体回退可读，仅字号/基线可能不齐）	m_W=\frac{gv}{2}=\frac{0.6636\times246.2}{2}\approx81.7\,\mathrm{GeV}\ (\text{树级})
+content/high-dim-geometry.html	info-text-cjk	\text{在 } 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{在 } \varepsilon\text{-壳内})=1-(1-2\varepsilon)^{d}\approx 1-e^{-2\varepsilon d}\qquad(\vareps
+content/high-dim-geometry.html	info-text-cjk	\text{-壳内} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{在 } \varepsilon\text{-壳内})=1-(1-2\varepsilon)^{d}\approx 1-e^{-2\varepsilon d}\qquad(\vareps
+content/high-dim-geometry.html	info-text-cjk	\text{ 大时} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{在 } \varepsilon\text{-壳内})=1-(1-2\varepsilon)^{d}\approx 1-e^{-2\varepsilon d}\qquad(\vareps
+content/high-dim-geometry.html	info-text-cjk	\text{任意固定的 } 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\operatorname{Vol}(B_{(1-\varepsilon)})}{\operatorname{Vol}(B_{1})}=(1-\varepsilon)^{d}\approx
+content/high-dim-geometry.html	info-text-cjk	\text{是 } 含中文（字体回退可读，仅字号/基线可能不齐）	P\bigl(|f(g)-\mathbb{E}f|>t\bigr)\le 2e^{-t^{2}/2}\qquad(f\ \text{是 }1\text{-Lipschitz})
+content/high-dim-geometry.html	info-text-cjk	\text{1\% 壳内} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{1\% 壳内})\approx 1-1.7\times10^{-9}\ \approx\ 99.9999998\%\qquad\blacksquare
+content/high-dim-geometry.html	info-text-cjk	\text{波动} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\text{波动}}{\text{期望}}\approx\frac{O(\sqrt d)}{2d}=O\Bigl(\frac{1}{\sqrt d}\Bigr)\xrightarrow{d
+content/high-dim-geometry.html	info-text-cjk	\text{期望} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\text{波动}}{\text{期望}}\approx\frac{O(\sqrt d)}{2d}=O\Bigl(\frac{1}{\sqrt d}\Bigr)\xrightarrow{d
+content/high-dim-geometry.html	info-text-cjk	\text{球内 } 含中文（字体回退可读，仅字号/基线可能不齐）	(1-\varepsilon)^d\approx e^{-\varepsilon d};\qquad P(\text{球内 }r>1-\varepsilon)=1-(1-\varepsilon)^d
+content/higher-category-theory.html	info-text-cjk	\text{Mac Lane五边形公} 含中文（字体回退可读，仅字号/基线可能不齐）	(hg)f\xrightarrow{\;a_{h,g,f}\;}h(gf),\quad\text{Mac Lane五边形公理}
+content/higher-category-theory.html	info-text-cjk	\text{同伦假设:} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{同伦假设:}\;\infty\text{-Gpd}\simeq\text{Top}_{/\text{homotopy}}\;\text{(Grothendieck, Pursuing St
+content/higher-category-theory.html	info-text-cjk	\text{Kan复形} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Kan复形}\simeq\text{空间},\quad \text{拟范畴}\simeq(\infty,1)\text{-范畴 (Joyal)}
+content/higher-category-theory.html	info-text-cjk	\text{空间} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Kan复形}\simeq\text{空间},\quad \text{拟范畴}\simeq(\infty,1)\text{-范畴 (Joyal)}
+content/higher-category-theory.html	info-text-cjk	\text{拟范畴} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Kan复形}\simeq\text{空间},\quad \text{拟范畴}\simeq(\infty,1)\text{-范畴 (Joyal)}
+content/higher-category-theory.html	info-text-cjk	\text{-范畴 (Joyal)} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Kan复形}\simeq\text{空间},\quad \text{拟范畴}\simeq(\infty,1)\text{-范畴 (Joyal)}
+content/higher-category-theory.html	info-text-cjk	\text{是} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Fun}^\otimes(\operatorname{Bord}_n^\otimes,\mathcal{C})\xrightarrow{\;\operatorname{ev
+content/higher-category-theory.html	info-text-cjk	\text{-广群的弱等价} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Fun}^\otimes(\operatorname{Bord}_n^\otimes,\mathcal{C})\xrightarrow{\;\operatorname{ev
+content/higher-category-theory.html	info-text-cjk	\text{是自由生成的对称mono} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Bord}_n^\otimes\;\text{是自由生成的对称monoidal}\;(\infty,n)\text{-范畴，生成元为点}
+content/higher-category-theory.html	info-text-cjk	\text{-范畴，生成元为点} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Bord}_n^\otimes\;\text{是自由生成的对称monoidal}\;(\infty,n)\text{-范畴，生成元为点}
+content/hilbert-problems.html	info-text-cjk	\text{第 7 问：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 7 问：}\ 2^{\sqrt2}\approx 2.6651\ldots\ \text{是超越数吗？}\qquad\text{（1934 年已答：是）}
+content/hilbert-problems.html	info-text-cjk	\text{是超越数吗？} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 7 问：}\ 2^{\sqrt2}\approx 2.6651\ldots\ \text{是超越数吗？}\qquad\text{（1934 年已答：是）}
+content/hilbert-problems.html	info-text-cjk	\text{（1934 年已答：是）} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 7 问：}\ 2^{\sqrt2}\approx 2.6651\ldots\ \text{是超越数吗？}\qquad\text{（1934 年已答：是）}
+content/hilbert-problems.html	info-text-cjk	\text{第 3 问：体积相等的正} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 3 问：体积相等的正方体与正四面体，能量一定用剪刀拼成吗？}\qquad\text{（1900 年已答：不能）}
+content/hilbert-problems.html	info-text-cjk	\text{（1900 年已答：不能} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 3 问：体积相等的正方体与正四面体，能量一定用剪刀拼成吗？}\qquad\text{（1900 年已答：不能）}
+content/hilbert-problems.html	info-text-cjk	\text{第 8 问：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 8 问：}\ \zeta(s)\ \text{的非平凡零点都在实部 }1/2\ \text{上吗？}\qquad\text{（至今未解，悬赏百万美元）}
+content/hilbert-problems.html	info-text-cjk	\text{的非平凡零点都在实部 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 8 问：}\ \zeta(s)\ \text{的非平凡零点都在实部 }1/2\ \text{上吗？}\qquad\text{（至今未解，悬赏百万美元）}
+content/hilbert-problems.html	info-text-cjk	\text{上吗？} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 8 问：}\ \zeta(s)\ \text{的非平凡零点都在实部 }1/2\ \text{上吗？}\qquad\text{（至今未解，悬赏百万美元）}
+content/hilbert-problems.html	info-text-cjk	\text{（至今未解，悬赏百万美元} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{第 8 问：}\ \zeta(s)\ \text{的非平凡零点都在实部 }1/2\ \text{上吗？}\qquad\text{（至今未解，悬赏百万美元）}
+content/hilbert-problems.html	info-text-cjk	\text{棱 } 含中文（字体回退可读，仅字号/基线可能不齐）	D(P)=\sum_{\text{棱 }e} \ell(e)\otimes \frac{\theta(e)}{\pi}\ \in\ \mathbb{R}\otimes_{\mathbb Z}\frac
+content/hilbert-problems.html	info-text-cjk	\text{正方体} 含中文（字体回退可读，仅字号/基线可能不齐）	D(\text{正方体})=12\cdot\Big(1\otimes\frac{1}{2}\Big)=6\cdot(1\otimes 1)=0
+content/hilbert-problems.html	info-text-cjk	\text{正四面体} 含中文（字体回退可读，仅字号/基线可能不齐）	D(\text{正四面体})=6a\otimes\frac{\theta}{\pi},\qquad \cos\theta=\frac13,\ \theta\approx 70.53^{\circ}
+content/hydrogen-atom.html	info-text-cjk	\text{(里德伯常数)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{1}{\lambda}=R\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right),\qquad R=1.097\times10^7\ \mathrm{m}
+content/hydrogen-atom.html	info-text-cjk	\text{(库仑势)} 含中文（字体回退可读，仅字号/基线可能不齐）	-\frac{\hbar^2}{2m}\nabla^2\psi+V(r)\psi=E\psi,\qquad V(r)=-\frac{e^2}{4\pi\epsilon_0 r}\ \text{(库仑势
+content/hydrogen-atom.html	info-text-cjk	\text{待定} 含中文（字体回退可读，仅字号/基线可能不齐）	u(r)=r\,e^{-r/a}\qquad(a\ \text{待定})
+content/hydrogen-atom.html	info-text-cjk	\text{(玻尔半径)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\hbar^2}{ma}=\frac{e^2}{4\pi\epsilon_0}\quad\Longrightarrow\quad a=\frac{4\pi\epsilon_0\hbar^2
+content/hyperbolic-geometry.html	info-text-cjk	\text{过直线外一点，恰有一条直} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{过直线外一点，恰有一条直线与之平行}\qquad(\text{第五公设 / 平行公设})
+content/hyperbolic-geometry.html	info-text-cjk	\text{第五公设 / 平行公设} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{过直线外一点，恰有一条直线与之平行}\qquad(\text{第五公设 / 平行公设})
+content/hyperbolic-geometry.html	info-text-cjk	\text{越靠边界，同样 } 含中文（字体回退可读，仅字号/基线可能不齐）	ds=\frac{2\,|dz|}{1-|z|^{2}}\qquad(\text{越靠边界，同样 }|dz|\text{ 越“长”})
+content/hyperbolic-geometry.html	info-text-cjk	\text{ 越“长”} 含中文（字体回退可读，仅字号/基线可能不齐）	ds=\frac{2\,|dz|}{1-|z|^{2}}\qquad(\text{越靠边界，同样 }|dz|\text{ 越“长”})
+content/hyperbolic-geometry.html	info-text-cjk	\text{内角和} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{内角和}=0^{\circ},\qquad \text{面积}=\pi-0=\pi\qquad(\text{高斯–博内，}K=-1)</div>
+<p><strong>第二步：高斯–博内公
+content/hyperbolic-geometry.html	info-text-cjk	\text{面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{内角和}=0^{\circ},\qquad \text{面积}=\pi-0=\pi\qquad(\text{高斯–博内，}K=-1)</div>
+<p><strong>第二步：高斯–博内公
+content/hyperbolic-geometry.html	info-text-cjk	\text{高斯–博内，} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{内角和}=0^{\circ},\qquad \text{面积}=\pi-0=\pi\qquad(\text{高斯–博内，}K=-1)</div>
+<p><strong>第二步：高斯–博内公
+content/hyperbolic-geometry.html	info-text-cjk	\text{圆盘} 含中文（字体回退可读，仅字号/基线可能不齐）	ds=\frac{2|dz|}{1-|z|^{2}}\ (\text{圆盘});\qquad ds=\frac{|dz|}{\operatorname{Im} z}\ (\text{上半平面});\q
+content/hyperbolic-geometry.html	info-text-cjk	\text{上半平面} 含中文（字体回退可读，仅字号/基线可能不齐）	ds=\frac{2|dz|}{1-|z|^{2}}\ (\text{圆盘});\qquad ds=\frac{|dz|}{\operatorname{Im} z}\ (\text{上半平面});\q
+content/hyperbolic-geometry.html	info-text-cjk	\text{内角和} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Area}(\Delta)=\pi-(\alpha+\beta+\gamma);\qquad \text{内角和}<\pi;\qquad \text{Area}\le\pi
+content/hyperbolic-geometry.html	info-text-cjk	\text{等距： } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{等距： }z\mapsto e^{i\theta}\frac{z-a}{1-\bar a z}\ (|a|&lt;1);\qquad \text{测地线 }\perp\text{ 边界}
+content/hyperbolic-geometry.html	info-text-cjk	\text{测地线 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{等距： }z\mapsto e^{i\theta}\frac{z-a}{1-\bar a z}\ (|a|&lt;1);\qquad \text{测地线 }\perp\text{ 边界}
+content/hyperbolic-geometry.html	info-text-cjk	\text{ 边界} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{等距： }z\mapsto e^{i\theta}\frac{z-a}{1-\bar a z}\ (|a|&lt;1);\qquad \text{测地线 }\perp\text{ 边界}
+content/ising-model.html	info-text-cjk	\text{低温：能量赢，有序；高温} 含中文（字体回退可读，仅字号/基线可能不齐）	F=E-TS\;\Longrightarrow\; \text{低温：能量赢，有序；高温：熵赢，无序}
+content/ising-model.html	info-text-cjk	\text{翻转} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta E=4\times 2J=8J\;\Longrightarrow\; P(\text{翻转})\propto e^{-8\beta J}:\ \ T=\tfrac Jk\Rightarr
+content/ising-model.html	info-text-cjk	\text{对任何 } 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta F=2J-kT\ln N\;\Longrightarrow\; \text{对任何 }T>0,\ \text{只要 }N>e^{2J/kT},\ \Delta F&lt;0
+content/ising-model.html	info-text-cjk	\text{只要 } 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta F=2J-kT\ln N\;\Longrightarrow\; \text{对任何 }T>0,\ \text{只要 }N>e^{2J/kT},\ \Delta F&lt;0
+content/ising-model.html	info-text-cjk	\text{ 为 } 含中文（字体回退可读，仅字号/基线可能不齐）	Z=\mathrm{Tr}(T^M),\qquad T \text{ 为 } 2^N\times 2^N \text{ 的对称矩阵}
+content/ising-model.html	info-text-cjk	\text{ 的对称矩阵} 含中文（字体回退可读，仅字号/基线可能不齐）	Z=\mathrm{Tr}(T^M),\qquad T \text{ 为 } 2^N\times 2^N \text{ 的对称矩阵}
+content/ising-model.html	info-text-cjk	\text{(对偶)} 含中文（字体回退可读，仅字号/基线可能不齐）	M \propto (T_c - T)^{\beta},\quad \beta = 1/8\ \text{(2D Ising)},\qquad \sinh(2\tilde K)\sinh(2K)=1\
+content/kakeya.html	info-text-cjk	\text{两个底为 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两个底为 }b\text{、高为 }h\text{ 的直角三角形重叠后：}\quad A_{\text{并}}=2\cdot\frac{bh}{2}-\frac{bh}{4}=\frac3
+content/kakeya.html	info-text-cjk	\text{、高为 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两个底为 }b\text{、高为 }h\text{ 的直角三角形重叠后：}\quad A_{\text{并}}=2\cdot\frac{bh}{2}-\frac{bh}{4}=\frac3
+content/kakeya.html	info-text-cjk	\text{ 的直角三角形重叠后：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两个底为 }b\text{、高为 }h\text{ 的直角三角形重叠后：}\quad A_{\text{并}}=2\cdot\frac{bh}{2}-\frac{bh}{4}=\frac3
+content/kakeya.html	info-text-cjk	\text{并} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{两个底为 }b\text{、高为 }h\text{ 的直角三角形重叠后：}\quad A_{\text{并}}=2\cdot\frac{bh}{2}-\frac{bh}{4}=\frac3
+content/kakeya.html	info-text-cjk	\text{中点} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{中点}}=\pi\left(\frac12\right)^2=\frac{\pi}{4}\approx0.7854
+content/kakeya.html	info-text-cjk	\text{端点} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{端点}}=\pi\cdot1^2=\pi\approx3.1416
+content/kakeya.html	info-text-cjk	\text{并} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{并}}=A_{T_1}+A_{T_2}-A_{\text{重叠}}=\frac{bh}{2}+\frac{bh}{2}-\frac{1}{2}\Bigl(\frac{b}{2}\Bi
+content/kakeya.html	info-text-cjk	\text{重叠} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{并}}=A_{T_1}+A_{T_2}-A_{\text{重叠}}=\frac{bh}{2}+\frac{bh}{2}-\frac{1}{2}\Bigl(\frac{b}{2}\Bi
+content/kakeya.html	info-text-cjk	\text{(Kakeya猜想, 3} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim_H(K) = 3\quad\text{(Kakeya猜想, 3D)}
+content/kakeya.html	info-text-cjk	\text{(限制性猜想)} 含中文（字体回退可读，仅字号/基线可能不齐）	\|\hat{f}\|_{L^q(S^2)} \le C\|f\|_{L^p(\mathbb{R}^3)}\quad\text{(限制性猜想)}
+content/kakeya.html	info-text-cjk	\text{(有限域 Kakeya,} 含中文（字体回退可读，仅字号/基线可能不齐）	|K| \ge \binom{q+n-1}{n}\quad\text{(有限域 Kakeya, Dvir 2008)}
+content/kakeya.html	info-text-cjk	\text{重叠} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{deltoid}}=\tfrac{\pi}{8},\qquad A_{\text{重叠}}=\tfrac34 bh\qquad\text{(例题 1、2 的数字)}
+content/kakeya.html	info-text-cjk	\text{(例题 1、2 的数字)} 含中文（字体回退可读，仅字号/基线可能不齐）	A_{\text{deltoid}}=\tfrac{\pi}{8},\qquad A_{\text{重叠}}=\tfrac34 bh\qquad\text{(例题 1、2 的数字)}
+content/kakeya.html	info-text-cjk	\text{个（d 次项有 d+1 } 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{d=0}^{q-1}(d+1)=\frac{q(q+1)}{2}\qquad\text{个（d 次项有 d+1 个单项式）}
+content/kalman-filter.html	info-text-cjk	\text{状态方程，} 含中文（字体回退可读，仅字号/基线可能不齐）	x_k=Fx_{k-1}+w_{k-1}\qquad(\text{状态方程，}w\sim\mathcal N(0,Q))
+content/kalman-filter.html	info-text-cjk	\text{观测方程，} 含中文（字体回退可读，仅字号/基线可能不齐）	y_k=Hx_k+v_k\qquad(\text{观测方程，}v\sim\mathcal N(0,R))
+content/kalman-filter.html	info-text-cjk	\text{精度相加} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{1}{P_{k|k}}=\frac{1}{P_{k|k-1}}+\frac{1}{R}\qquad(\text{精度相加})
+content/kalman-filter.html	info-text-cjk	\text{预测：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{预测：}\ \hat{x}_{k|k-1}=F\hat{x}_{k-1|k-1},\quad P_{k|k-1}=FP_{k-1|k-1}F^T+Q
+content/kalman-filter.html	info-text-cjk	\text{更新：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{更新：}\ K_k=P_{k|k-1}H^T(HP_{k|k-1}H^T+R)^{-1}
+content/kalman-filter.html	info-text-cjk	\text{最小} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb E[\|x_k-\hat x_{k|k}\|^2]\ \text{最小} \iff \mathbb E[(x_k-\hat x_{k|k})y^\top]=0\quad(\text{正
+content/kalman-filter.html	info-text-cjk	\text{正交性条件} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb E[\|x_k-\hat x_{k|k}\|^2]\ \text{最小} \iff \mathbb E[(x_k-\hat x_{k|k})y^\top]=0\quad(\text{正
+content/kalman-filter.html	info-text-cjk	\text{信息形式} 含中文（字体回退可读，仅字号/基线可能不齐）	P_{k|k}^{-1}=P_{k|k-1}^{-1}+H^TR^{-1}H\quad(\text{信息形式})
+content/knot-invariant.html	info-text-cjk	\text{R1：去掉/添一个无意义} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{R1：去掉/添一个无意义的小圈}\quad \text{R2：两股分开或叠上}\quad \text{R3：一股从另两股的交叉上方滑过}
+content/knot-invariant.html	info-text-cjk	\text{R2：两股分开或叠上} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{R1：去掉/添一个无意义的小圈}\quad \text{R2：两股分开或叠上}\quad \text{R3：一股从另两股的交叉上方滑过}
+content/knot-invariant.html	info-text-cjk	\text{R3：一股从另两股的交叉} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{R1：去掉/添一个无意义的小圈}\quad \text{R2：两股分开或叠上}\quad \text{R3：一股从另两股的交叉上方滑过}
+content/knot-invariant.html	info-text-cjk	\text{图 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{图 }D_1\text{ 与 }D_2\text{ 能经 R1/R2/R3 互变 }\implies F(D_1)=F(D_2)
+content/knot-invariant.html	info-text-cjk	\text{ 与 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{图 }D_1\text{ 与 }D_2\text{ 能经 R1/R2/R3 互变 }\implies F(D_1)=F(D_2)
+content/knot-invariant.html	info-text-cjk	\text{ 能经 R1/R2/R3} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{图 }D_1\text{ 与 }D_2\text{ 能经 R1/R2/R3 互变 }\implies F(D_1)=F(D_2)
+content/knot-invariant.html	info-text-cjk	\text{三叶} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta_{\text{三叶}}(t)=t-1+t^{-1}
+content/knot-invariant.html	info-text-cjk	\text{三叶} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\text{三叶}}(t)=-t^{-4}+t^{-3}+t^{-1}
+content/knot-invariant.html	info-text-cjk	\text{镜像} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\text{镜像}}(t)=-t^{4}+t^{3}+t\neq V_{\text{三叶}}(t)
+content/knot-invariant.html	info-text-cjk	\text{三叶} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\text{镜像}}(t)=-t^{4}+t^{3}+t\neq V_{\text{三叶}}(t)
+content/knot-invariant.html	info-text-cjk	\text{平凡结} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Jones：}\quad t^{-1}V(L_+)-t\,V(L_-)=(t^{1/2}-t^{-1/2})V(L_0),\quad V(\text{平凡结})=1
+content/knot-invariant.html	info-text-cjk	\text{镜像：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{镜像：}\quad V_{L^*}(t)=V_L(t^{-1})
+content/knot-invariant.html	info-text-cjk	\text{平凡结} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Alexander：}\quad \Delta(L_+)-\Delta(L_-)=(t^{1/2}-t^{-1/2})\Delta(L_0),\quad \Delta(\text{平凡结}
+content/knot-invariant.html	info-text-cjk	\text{三叶结：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{三叶结：}\quad \Delta=t-1+t^{-1},\quad V=-t^{-4}+t^{-3}+t^{-1}
+content/laplace-eigenvalue.html	info-text-cjk	\text{在域内} 含中文（字体回退可读，仅字号/基线可能不齐）	-\Delta\varphi=\lambda\varphi\quad\text{在域内},\qquad \varphi=0\quad\text{在边界上}\qquad(\text{Dirichlet 
+content/laplace-eigenvalue.html	info-text-cjk	\text{在边界上} 含中文（字体回退可读，仅字号/基线可能不齐）	-\Delta\varphi=\lambda\varphi\quad\text{在域内},\qquad \varphi=0\quad\text{在边界上}\qquad(\text{Dirichlet 
+content/laplace-eigenvalue.html	info-text-cjk	\text{Dirichlet 特征} 含中文（字体回退可读，仅字号/基线可能不齐）	-\Delta\varphi=\lambda\varphi\quad\text{在域内},\qquad \varphi=0\quad\text{在边界上}\qquad(\text{Dirichlet 
+content/laplace-eigenvalue.html	info-text-cjk	\text{矩形} 含中文（字体回退可读，仅字号/基线可能不齐）	-\Delta\varphi=\lambda\varphi,\ \varphi|_{\partial\Omega}=0;\qquad \lambda_k=\pi^2\Bigl(\frac{m^2}{a
+content/laplace-eigenvalue.html	info-text-cjk	\text{节域数} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda_k=\min_{\dim S=k}\ \max_{u\in S}\ \frac{\int|\nabla u|^2}{\int u^2};\qquad \text{节域数}\le k\ 
+content/lattice-crypto.html	info-text-cjk	\text{格 = 整系数线性组合的} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathcal L=B\mathbb Z^{n}=\Bigl\{\sum_{i}z_i b_i:\ z_i\in\mathbb Z\Bigr\}\qquad(\text{格 = 整系数线性组合的点阵
+content/lattice-crypto.html	info-text-cjk	\text{Ajtai 1996: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Ajtai 1996: SIS 平均情形困难}\Rightarrow\text{单向函数存在};\qquad \text{Regev 2005: 破 LWE}\Rightarrow_{\t
+content/lattice-crypto.html	info-text-cjk	\text{单向函数存在} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Ajtai 1996: SIS 平均情形困难}\Rightarrow\text{单向函数存在};\qquad \text{Regev 2005: 破 LWE}\Rightarrow_{\t
+content/lattice-crypto.html	info-text-cjk	\text{Regev 2005: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Ajtai 1996: SIS 平均情形困难}\Rightarrow\text{单向函数存在};\qquad \text{Regev 2005: 破 LWE}\Rightarrow_{\t
+content/lattice-crypto.html	info-text-cjk	\text{量子} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Ajtai 1996: SIS 平均情形困难}\Rightarrow\text{单向函数存在};\qquad \text{Regev 2005: 破 LWE}\Rightarrow_{\t
+content/lattice-crypto.html	info-text-cjk	\text{最坏情形 SIVP 易} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Ajtai 1996: SIS 平均情形困难}\Rightarrow\text{单向函数存在};\qquad \text{Regev 2005: 破 LWE}\Rightarrow_{\t
+content/lattice-crypto.html	info-text-cjk	\text{LWE: 给定 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LWE: 给定 }(A,\ b=As+e\bmod q),\ e\leftarrow\chi_{小}\qquad \text{求 }s\qquad(\text{困难})
+content/lattice-crypto.html	info-text-cjk	\text{求 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LWE: 给定 }(A,\ b=As+e\bmod q),\ e\leftarrow\chi_{小}\qquad \text{求 }s\qquad(\text{困难})
+content/lattice-crypto.html	info-text-cjk	\text{困难} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LWE: 给定 }(A,\ b=As+e\bmod q),\ e\leftarrow\chi_{小}\qquad \text{求 }s\qquad(\text{困难})
+content/lattice-crypto.html	info-text-cjk	\text{小} 含中文（字体回退可读，仅字号/基线可能不齐）	b=As+e\pmod q,\ e\ \text{小}\ (\text{LWE});\qquad Az\equiv0\pmod q,\ z\ne0\ \text{短}\ (\text{SIS})
+content/lattice-crypto.html	info-text-cjk	\text{短} 含中文（字体回退可读，仅字号/基线可能不齐）	b=As+e\pmod q,\ e\ \text{小}\ (\text{LWE});\qquad Az\equiv0\pmod q,\ z\ne0\ \text{短}\ (\text{SIS})
+content/lattice-crypto.html	info-text-cjk	\text{破 LWE} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LLL: } \|\tilde b_1\|\le2^{(n-1)/2}\lambda_1;\qquad \text{破 LWE}\Rightarrow_{\text{量子}}\text{S
+content/lattice-crypto.html	info-text-cjk	\text{量子} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LLL: } \|\tilde b_1\|\le2^{(n-1)/2}\lambda_1;\qquad \text{破 LWE}\Rightarrow_{\text{量子}}\text{S
+content/lattice-crypto.html	info-text-cjk	\text{易} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{LLL: } \|\tilde b_1\|\le2^{(n-1)/2}\lambda_1;\qquad \text{破 LWE}\Rightarrow_{\text{量子}}\text{S
+content/lie-algebra.html	info-text-cjk	\text{记作 } 含中文（字体回退可读，仅字号/基线可能不齐）	R_z(0.001)\approx\begin{pmatrix}1&-0.001&0\\0.001&1&0\\0&0&1\end{pmatrix}=I+0.001\cdot\underbrace{\b
+content/lie-algebra.html	info-text-cjk	\text{其中 } 含中文（字体回退可读，仅字号/基线可能不齐）	\exp:\mathfrak g\to G,\qquad \exp(tX)=\gamma_X(t)\quad\text{其中 }\gamma_X'(0)=X,\ \gamma_X(s+t)=\gamm
+content/lie-algebra.html	info-text-cjk	\text{忽略 } 含中文（字体回退可读，仅字号/基线可能不齐）	e^{sX}e^{tY}e^{-sX}e^{-tY}\approx e^{st[X,Y]}\qquad(\text{忽略 }s^2t,\,st^2\text{ 以上各项})
+content/lie-algebra.html	info-text-cjk	\text{ 以上各项} 含中文（字体回退可读，仅字号/基线可能不齐）	e^{sX}e^{tY}e^{-sX}e^{-tY}\approx e^{st[X,Y]}\qquad(\text{忽略 }s^2t,\,st^2\text{ 以上各项})
+content/lie-algebra.html	info-text-cjk	\text{反对称} 含中文（字体回退可读，仅字号/基线可能不齐）	[X,X]=0\ \Rightarrow\ [X,Y]=-[Y,X]\qquad(\text{反对称})
+content/lie-algebra.html	info-text-cjk	\text{Jacobi 恒等式} 含中文（字体回退可读，仅字号/基线可能不齐）	[X,[Y,Z]]+[Y,[Z,X]]+[Z,[X,Y]]=0\qquad(\text{Jacobi 恒等式})
+content/lie-algebra.html	info-text-cjk	\text{权重 } 含中文（字体回退可读，仅字号/基线可能不齐）	V=\mathrm{span}\{v_0,v_1,\ldots,v_n\},\qquad \dim V=n+1,\qquad \text{权重 }\{n,n-2,\ldots,-n\}
+content/lie-algebra.html	info-text-cjk	\text{Dynkin 图} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Dynkin 图}\ \longleftrightarrow\ \text{Cartan 矩阵}\ \longleftrightarrow\ \text{根系}\ \longleftrig
+content/lie-algebra.html	info-text-cjk	\text{Cartan 矩阵} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Dynkin 图}\ \longleftrightarrow\ \text{Cartan 矩阵}\ \longleftrightarrow\ \text{根系}\ \longleftrig
+content/lie-algebra.html	info-text-cjk	\text{根系} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Dynkin 图}\ \longleftrightarrow\ \text{Cartan 矩阵}\ \longleftrightarrow\ \text{根系}\ \longleftrig
+content/lie-algebra.html	info-text-cjk	\text{半单李代数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Dynkin 图}\ \longleftrightarrow\ \text{Cartan 矩阵}\ \longleftrightarrow\ \text{根系}\ \longleftrig
+content/lie-algebra.html	info-text-cjk	\text{对矩阵李群} 含中文（字体回退可读，仅字号/基线可能不齐）	\exp(X) = \sum_{n=0}^\infty \frac{X^n}{n!} \quad (\text{对矩阵李群})
+content/lie-algebra.html	info-text-cjk	\text{（单参数子群）} 含中文（字体回退可读，仅字号/基线可能不齐）	\exp(tX)=\sum_{n=0}^{\infty}\frac{t^n X^n}{n!}\quad\text{（单参数子群）}
+content/lie-algebra.html	info-text-cjk	\text{半单李代数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{半单李代数}\ \longleftrightarrow\ \text{Dynkin 图}\quad (A_n,B_n,C_n,D_n,G_2,F_4,E_6,E_7,E_8)
+content/lie-algebra.html	info-text-cjk	\text{Dynkin 图} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{半单李代数}\ \longleftrightarrow\ \text{Dynkin 图}\quad (A_n,B_n,C_n,D_n,G_2,F_4,E_6,E_7,E_8)
+content/lie-group-representations.html	info-text-cjk	\text{Haar：左/右不变、归} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_G f(g)\,dg\quad(\text{Haar：左/右不变、归一化})\qquad \text{紧性}\Rightarrow\text{与有限群同款“平均技巧”}
+content/lie-group-representations.html	info-text-cjk	\text{紧性} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_G f(g)\,dg\quad(\text{Haar：左/右不变、归一化})\qquad \text{紧性}\Rightarrow\text{与有限群同款“平均技巧”}
+content/lie-group-representations.html	info-text-cjk	\text{与有限群同款“平均技巧”} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_G f(g)\,dg\quad(\text{Haar：左/右不变、归一化})\qquad \text{紧性}\Rightarrow\text{与有限群同款“平均技巧”}
+content/lie-group-representations.html	info-text-cjk	\text{每个不可约出现 dim } 含中文（字体回退可读，仅字号/基线可能不齐）	L^{2}(G)\ \cong\ \bigoplus_{\hat G}\ V_{i}\otimes V_{i}^{*}\qquad(\text{每个不可约出现 dim }V_i\text{ 次})
+content/lie-group-representations.html	info-text-cjk	\text{ 次} 含中文（字体回退可读，仅字号/基线可能不齐）	L^{2}(G)\ \cong\ \bigoplus_{\hat G}\ V_{i}\otimes V_{i}^{*}\qquad(\text{每个不可约出现 dim }V_i\text{ 次})
+content/lie-group-representations.html	info-text-cjk	\text{酉化：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{酉化：} \langle u,v\rangle'=\int_G\langle \rho(g)u,\rho(g)v\rangle\,dg;\qquad \text{Schur 引理、特征标正
+content/lie-group-representations.html	info-text-cjk	\text{Schur 引理、特征标} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{酉化：} \langle u,v\rangle'=\int_G\langle \rho(g)u,\rho(g)v\rangle\,dg;\qquad \text{Schur 引理、特征标正
+content/light-cone.html	info-text-cjk	\text{(固有时)} 含中文（字体回退可读，仅字号/基线可能不齐）	\tau = \frac{1}{c}\int\sqrt{-ds^2}\quad\text{(固有时)}
+content/light-cone.html	info-text-cjk	\text{年} 含中文（字体回退可读，仅字号/基线可能不齐）	\tau = \int dt\sqrt{1-v^2/c^2} = 20\times\sqrt{1-0.36} = 20\times 0.8 = 16\ \text{年}
+content/light-cone.html	info-text-cjk	\text{: 类时} 含中文（字体回退可读，仅字号/基线可能不齐）	ds^2 &lt; 0\text{: 类时},\ ds^2 = 0\text{: 类光},\ ds^2 &gt; 0\text{: 类空}
+content/light-cone.html	info-text-cjk	\text{: 类光} 含中文（字体回退可读，仅字号/基线可能不齐）	ds^2 &lt; 0\text{: 类时},\ ds^2 = 0\text{: 类光},\ ds^2 &gt; 0\text{: 类空}
+content/light-cone.html	info-text-cjk	\text{: 类空} 含中文（字体回退可读，仅字号/基线可能不齐）	ds^2 &lt; 0\text{: 类时},\ ds^2 = 0\text{: 类光},\ ds^2 &gt; 0\text{: 类空}
+content/light-cone.html	info-text-cjk	\text{(固有时)} 含中文（字体回退可读，仅字号/基线可能不齐）	\tau = \frac{1}{c}\int\sqrt{-ds^2}\quad\text{(固有时)}
+content/light-cone.html	info-text-cjk	\text{光信号} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta s^2&lt;0:\ \exists\,(\Delta\tau,0,0,0);\qquad \Delta s^2=0:\ \text{光信号};\qquad \Delta s^2&gt;
+content/linear-transform.html	info-text-cjk	\text{旋转} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\qquad(\text{旋转}90^\circ)
+content/linear-transform.html	info-text-cjk	\text{关于} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\qquad(\text{关于}x\text{轴反射})
+content/linear-transform.html	info-text-cjk	\text{轴反射} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\begin{pmatrix}1&0\\0&-1\end{pmatrix}\qquad(\text{关于}x\text{轴反射})
+content/linear-transform.html	info-text-cjk	\text{剪切} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\begin{pmatrix}1&1\\0&1\end{pmatrix}\qquad(\text{剪切})
+content/linear-transform.html	info-text-cjk	\text{(面积放大倍数)} 含中文（字体回退可读，仅字号/基线可能不齐）	\det(A) = ad - bc\quad\text{(面积放大倍数)}
+content/linear-transform.html	info-text-cjk	\text{(SVD分解)} 含中文（字体回退可读，仅字号/基线可能不齐）	A = U\Sigma V^T\quad\text{(SVD分解)}
+content/lorentz-transform.html	info-text-cjk	\text{(速度加法)} 含中文（字体回退可读，仅字号/基线可能不齐）	u = \frac{u' + v}{1 + u'v/c^2}\quad\text{(速度加法)}
+content/lorentz-transform.html	info-text-cjk	\text{(时间膨胀)} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta T = \gamma\tau_0\quad\text{(时间膨胀)},\qquad L = \frac{L_0}{\gamma}\quad\text{(长度收缩)}
+content/lorentz-transform.html	info-text-cjk	\text{(长度收缩)} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta T = \gamma\tau_0\quad\text{(时间膨胀)},\qquad L = \frac{L_0}{\gamma}\quad\text{(长度收缩)}
+content/lorentz-transform.html	info-text-cjk	\text{而在 S 中} 含中文（字体回退可读，仅字号/基线可能不齐）	t'_F=t'_B=\frac{L}{c},\quad \text{而在 S 中}\quad t_F=\frac{\gamma L}{c}\Big(1+\frac{v}{c}\Big),\ t_B=\
+content/lorenz-attractor.html	info-text-cjk	\text{Lyapunov 指数} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda=\lim_{t\to\infty}\frac{1}{t}\log\frac{\|\delta(t)\|}{\|\delta(0)\|}\quad(\text{Lyapunov 指数})
+content/lorenz-attractor.html	info-text-cjk	\text{Kaplan--York} 含中文（字体回退可读，仅字号/基线可能不齐）	D_{\mathrm{KY}}=k+\frac{\lambda_1+\lambda_2+\cdots+\lambda_k}{|\lambda_{k+1}|}\quad(\text{Kaplan--Yo
+content/martingales.html	info-text-cjk	\text{条件期望下“不赚不亏” } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{E}[X_{n+1}\mid \mathcal F_n]=X_n\qquad(\text{条件期望下“不赚不亏” = 公平})
+content/martingales.html	info-text-cjk	\text{先到 } 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{先到 }0)=\frac{N-i}{N}\qquad(\text{目标 }N\to\infty \Rightarrow\ \text{概率}\to1)
+content/martingales.html	info-text-cjk	\text{目标 } 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{先到 }0)=\frac{N-i}{N}\qquad(\text{目标 }N\to\infty \Rightarrow\ \text{概率}\to1)
+content/martingales.html	info-text-cjk	\text{概率} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{先到 }0)=\frac{N-i}{N}\qquad(\text{目标 }N\to\infty \Rightarrow\ \text{概率}\to1)
+content/martingales.html	info-text-cjk	\text{破产} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{破产})=1-\frac{i}{N}=\frac{9}{10}=0.9\qquad\blacksquare
+content/martingales.html	info-text-cjk	\text{公平} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb E[X_{n+1}\mid\mathcal F_n]=X_n;\qquad S_n=\sum_{k\le n}\epsilon_k\ (\epsilon_k=\pm1\ \text{公
+content/martingales.html	info-text-cjk	\text{破产} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{破产})=\frac{N-i}{N}\ (\text{公平});\qquad \mathbb E[S_\tau]=\mathbb E[S_0]\ (\text{有界停时})
+content/martingales.html	info-text-cjk	\text{公平} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{破产})=\frac{N-i}{N}\ (\text{公平});\qquad \mathbb E[S_\tau]=\mathbb E[S_0]\ (\text{有界停时})
+content/martingales.html	info-text-cjk	\text{有界停时} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{破产})=\frac{N-i}{N}\ (\text{公平});\qquad \mathbb E[S_\tau]=\mathbb E[S_0]\ (\text{有界停时})
+content/martingales.html	info-text-cjk	\text{常返} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Pólya: } \mathbb Z,\mathbb Z^{2}\ \text{常返},\ \mathbb Z^{3}\ \text{暂态};\qquad \text{非负上鞅 }a.s.
+content/martingales.html	info-text-cjk	\text{暂态} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Pólya: } \mathbb Z,\mathbb Z^{2}\ \text{常返},\ \mathbb Z^{3}\ \text{暂态};\qquad \text{非负上鞅 }a.s.
+content/martingales.html	info-text-cjk	\text{非负上鞅 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Pólya: } \mathbb Z,\mathbb Z^{2}\ \text{常返},\ \mathbb Z^{3}\ \text{暂态};\qquad \text{非负上鞅 }a.s.
+content/martingales.html	info-text-cjk	\text{收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Pólya: } \mathbb Z,\mathbb Z^{2}\ \text{常返},\ \mathbb Z^{3}\ \text{暂态};\qquad \text{非负上鞅 }a.s.
+content/measure-theory.html	info-text-cjk	\text{0 到 1 之间的所有有} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\mathbb{Q}\cap[0,1]=\{\text{0 到 1 之间的所有有理数}\},\qquad A\text{ 的“长度”是多少？}
+content/measure-theory.html	info-text-cjk	\text{ 的“长度”是多少？} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\mathbb{Q}\cap[0,1]=\{\text{0 到 1 之间的所有有理数}\},\qquad A\text{ 的“长度”是多少？}
+content/measure-theory.html	info-text-cjk	\text{ 为开区间} 含中文（字体回退可读，仅字号/基线可能不齐）	m^{*}(A)=\inf\Big\{\sum_{n=1}^{\infty}|I_n|\ :\ A\subset\bigcup_{n}I_n,\ I_n\text{ 为开区间}\Big\}.
+content/measure-theory.html	info-text-cjk	\text{ 简单} 含中文（字体回退可读，仅字号/基线可能不齐）	\int f\,d\mu=\sup\Big\{\int s\,d\mu\ :\ s\text{ 简单},\ 0\le s\le f\Big\}
+content/measure-theory.html	info-text-cjk	\text{其余} 含中文（字体回退可读，仅字号/基线可能不齐）	\int d\,d\lambda=1\cdot\lambda(\mathbb{Q}\cap[0,1])+0\cdot\lambda(\text{其余})=1\cdot0=0.
+content/measure-theory.html	info-text-cjk	\text{对某非负可测 } 含中文（字体回退可读，仅字号/基线可能不齐）	\nu\ll\mu\ \Longleftrightarrow\ \nu(A)=\int_A f\,d\mu\quad\text{对某非负可测 }f.
+content/measure-theory.html	info-text-cjk	\text{(Lebesgue测度)} 含中文（字体回退可读，仅字号/基线可能不齐）	\lambda([a,b])=b-a\quad\text{(Lebesgue测度)}
+content/measure-theory.html	info-text-cjk	\text{(外测度)} 含中文（字体回退可读，仅字号/基线可能不齐）	m^{*}(A)=\inf\Big\{\sum|I_n|\ :\ A\subset\cup I_n\Big\}\quad\text{(外测度)}
+content/measure-theory.html	info-text-cjk	\text{ 可测} 含中文（字体回退可读，仅字号/基线可能不齐）	A\text{ 可测}\iff m^{*}(E)=m^{*}(E\cap A)+m^{*}(E\cap A^c)\ \forall E\quad\text{(Carathéodory)}
+content/measure-theory.html	info-text-cjk	\text{ 简单} 含中文（字体回退可读，仅字号/基线可能不齐）	\int f\,d\mu=\sup\Big\{\int s\,d\mu\ :\ 0\le s\le f,\ s\text{ 简单}\Big\}\quad\text{(Lebesgue 积分)}
+content/measure-theory.html	info-text-cjk	\text{(Lebesgue 积分} 含中文（字体回退可读，仅字号/基线可能不齐）	\int f\,d\mu=\sup\Big\{\int s\,d\mu\ :\ 0\le s\le f,\ s\text{ 简单}\Big\}\quad\text{(Lebesgue 积分)}
+content/measure-theory.html	info-text-cjk	\text{约定} 含中文（字体回退可读，仅字号/基线可能不齐）	\int f\,d\mu=\lim_{n\to\infty}\int f_n\,d\mu\qquad(0\cdot\infty=0\ \text{约定}).
+content/millennium-problems.html	info-text-cjk	\text{P vs NP: 答案能} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{P vs NP: 答案能秒验证的问题，答案也能秒找到吗？}\quad\text{（验证 30 个城市的一条回路 &lt; 1 秒，找出来呢？）}
+content/millennium-problems.html	info-text-cjk	\text{（验证 30 个城市的一} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{P vs NP: 答案能秒验证的问题，答案也能秒找到吗？}\quad\text{（验证 30 个城市的一条回路 &lt; 1 秒，找出来呢？）}
+content/millennium-problems.html	info-text-cjk	\text{Poincaré: 无洞} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Poincaré: 无洞的三维空间一定是三维球面吗？}\quad\text{（✅ Perelman 2003 已解）}
+content/millennium-problems.html	info-text-cjk	\text{（✅ Perelman } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Poincaré: 无洞的三维空间一定是三维球面吗？}\quad\text{（✅ Perelman 2003 已解）}
+content/millennium-problems.html	info-text-cjk	\text{ 的零点全在实部 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Riemann: }\zeta(s)\text{ 的零点全在实部 }1/2\text{ 上吗？}\quad\text{（已验 10}^{13}\text{ 个，仍是猜）}
+content/millennium-problems.html	info-text-cjk	\text{ 上吗？} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Riemann: }\zeta(s)\text{ 的零点全在实部 }1/2\text{ 上吗？}\quad\text{（已验 10}^{13}\text{ 个，仍是猜）}
+content/millennium-problems.html	info-text-cjk	\text{（已验 10} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Riemann: }\zeta(s)\text{ 的零点全在实部 }1/2\text{ 上吗？}\quad\text{（已验 10}^{13}\text{ 个，仍是猜）}
+content/millennium-problems.html	info-text-cjk	\text{ 个，仍是猜）} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Riemann: }\zeta(s)\text{ 的零点全在实部 }1/2\text{ 上吗？}\quad\text{（已验 10}^{13}\text{ 个，仍是猜）}
+content/millennium-problems.html	info-text-cjk	\text{哈密顿回路数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哈密顿回路数}=\frac{(n-1)!}{2}\ \Rightarrow\ K_5:\ \frac{4!}{2}=12\ \text{条};\qquad K_{30}:\ \frac{2
+content/millennium-problems.html	info-text-cjk	\text{条} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哈密顿回路数}=\frac{(n-1)!}{2}\ \Rightarrow\ K_5:\ \frac{4!}{2}=12\ \text{条};\qquad K_{30}:\ \frac{2
+content/millennium-problems.html	info-text-cjk	\text{条} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{哈密顿回路数}=\frac{(n-1)!}{2}\ \Rightarrow\ K_5:\ \frac{4!}{2}=12\ \text{条};\qquad K_{30}:\ \frac{2
+content/model-theory.html	info-text-cjk	\text{理论 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{理论 }T\text{ 的每个有限子集都有模型}\quad\Longrightarrow\quad T\text{ 本身有模型}
+content/model-theory.html	info-text-cjk	\text{ 的每个有限子集都有模型} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{理论 }T\text{ 的每个有限子集都有模型}\quad\Longrightarrow\quad T\text{ 本身有模型}
+content/model-theory.html	info-text-cjk	\text{ 本身有模型} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{理论 }T\text{ 的每个有限子集都有模型}\quad\Longrightarrow\quad T\text{ 本身有模型}
+content/model-theory.html	info-text-cjk	\text{语义蕴含} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma\vDash\varphi\ \iff\ \Gamma\vdash\varphi\qquad(\text{语义蕴含}=\text{可证明性})
+content/model-theory.html	info-text-cjk	\text{可证明性} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma\vDash\varphi\ \iff\ \Gamma\vdash\varphi\qquad(\text{语义蕴含}=\text{可证明性})
+content/model-theory.html	info-text-cjk	\text{完备性} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma\vDash\varphi\iff\Gamma\vdash\varphi\qquad(\text{完备性})
+content/model-theory.html	info-text-cjk	\text{有限} 含中文（字体回退可读，仅字号/基线可能不齐）	\forall T_0\subseteq_{\text{有限}} T:\ T_0\text{ 有模型}\iff T\text{ 有模型}\qquad(\text{紧致性})
+content/model-theory.html	info-text-cjk	\text{ 有模型} 含中文（字体回退可读，仅字号/基线可能不齐）	\forall T_0\subseteq_{\text{有限}} T:\ T_0\text{ 有模型}\iff T\text{ 有模型}\qquad(\text{紧致性})
+content/model-theory.html	info-text-cjk	\text{ 有模型} 含中文（字体回退可读，仅字号/基线可能不齐）	\forall T_0\subseteq_{\text{有限}} T:\ T_0\text{ 有模型}\iff T\text{ 有模型}\qquad(\text{紧致性})
+content/model-theory.html	info-text-cjk	\text{紧致性} 含中文（字体回退可读，仅字号/基线可能不齐）	\forall T_0\subseteq_{\text{有限}} T:\ T_0\text{ 有模型}\iff T\text{ 有模型}\qquad(\text{紧致性})
+content/model-theory.html	info-text-cjk	\text{ 有无限模型} 含中文（字体回退可读，仅字号/基线可能不齐）	T\text{ 有无限模型}\ \Longrightarrow\ \forall\kappa\ \exists M\models T,\ |M|=\kappa\qquad(\text{Löwenhei
+content/model-theory.html	info-text-cjk	\text{量词消去} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{ACF}_p\ \text{量词消去};\qquad \text{Morley: 可数理论不可数范畴性}\Rightarrow\ \text{一切不可数基数范畴}
+content/model-theory.html	info-text-cjk	\text{Morley: 可数理论} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{ACF}_p\ \text{量词消去};\qquad \text{Morley: 可数理论不可数范畴性}\Rightarrow\ \text{一切不可数基数范畴}
+content/model-theory.html	info-text-cjk	\text{一切不可数基数范畴} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{ACF}_p\ \text{量词消去};\qquad \text{Morley: 可数理论不可数范畴性}\Rightarrow\ \text{一切不可数基数范畴}
+content/modular-forms.html	info-text-cjk	\text{为偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	G_k(\tau)=\sum_{(m,n)\neq(0,0)}\frac{1}{(m\tau+n)^k}\qquad(k\ \text{为偶数},\ k\ge4)
+content/modular-forms.html	info-text-cjk	\text{Bernoulli 数} 含中文（字体回退可读，仅字号/基线可能不齐）	G_k(\tau)=\frac{-\!B_k}{2k}+\sum_{n\ge 1}\sigma_{k-1}(n)\,q^n,\qquad \sigma_{k-1}(n)=\sum_{d\mid n}d
+content/modular-forms.html	info-text-cjk	\text{偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\dim M_k-\dim S_k=1\qquad(k&gt;2\ \text{偶数})
+content/modular-forms.html	info-text-cjk	\text{Ramanujan 同余} 含中文（字体回退可读，仅字号/基线可能不齐）	\tau(n)\equiv\sigma_{11}(n)\pmod{691}\qquad(\text{Ramanujan 同余})
+content/modular-forms.html	info-text-cjk	\text{当 } 含中文（字体回退可读，仅字号/基线可能不齐）	\tau(mn)=\tau(m)\tau(n)\qquad(\text{当 }(m,n)=1)
+content/modular-forms.html	info-text-cjk	\text{Ramanujan 猜想} 含中文（字体回退可读，仅字号/基线可能不齐）	|\tau(p)|\le 2p^{11/2}\qquad(\text{Ramanujan 猜想，Deligne 1974 证明——Weil 猜想的推论})
+content/modular-forms.html	info-text-cjk	\text{偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{n\in\mathbb{Z}}\frac{1}{(z+n)^k}=\frac{(-1)^k(2\pi i)^k}{(k-1)!}\sum_{r\ge1}r^{k-1}e^{2\pi i r
+content/modular-forms.html	info-text-cjk	\text{Monster 表示维数} 含中文（字体回退可读，仅字号/基线可能不齐）	196884=196883+1\qquad(\text{Monster 表示维数})
+content/modular-forms.html	info-text-cjk	\text{偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	M_k=E_k\oplus S_k,\qquad \dim M_k-\dim S_k=1\ (k&gt;2\ \text{偶数})
+content/navier-stokes.html	info-text-cjk	\text{层流边缘} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Re}=\frac{UL}{\nu}=\frac{0.3\times 0.02}{3.8\times 10^{-6}}\approx 1600\quad(\text{层流边缘})
+content/navier-stokes.html	info-text-cjk	\text{深湍流} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Re}=\frac{1\times 1}{10^{-6}}=10^6\quad(\text{深湍流})
+content/navier-stokes.html	info-text-cjk	\text{黏性海洋} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Re}=\frac{3\times 10^{-5}\times 10^{-6}}{10^{-6}}=3\times 10^{-5}\quad(\text{黏性海洋})
+content/navier-stokes.html	info-text-cjk	\text{层流/湍流判据} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{Re}=\frac{UL}{\nu}\qquad(\text{层流/湍流判据})
+content/navier-stokes.html	info-text-cjk	\text{Poiseuille 流} 含中文（字体回退可读，仅字号/基线可能不齐）	u(r)=\frac{\Delta P}{4\mu L}\left(R^2-r^2\right),\qquad Q=\frac{\pi\Delta P R^4}{8\mu L}\qquad(\text
+content/navier-stokes.html	info-text-cjk	\text{K41 能谱} 含中文（字体回退可读，仅字号/基线可能不齐）	E(k)\propto\varepsilon^{2/3}k^{-5/3}\qquad(\text{K41 能谱})
+content/noncommutative-geometry.html	info-text-cjk	\text{无理} 含中文（字体回退可读，仅字号/基线可能不齐）	A_\theta=C(\mathbb T)\rtimes_\theta\mathbb Z\qquad(\theta\ \text{无理})
+content/noncommutative-geometry.html	info-text-cjk	\text{非交换商 / 轨道代数的} 含中文（字体回退可读，仅字号/基线可能不齐）	A_\theta=C(\mathbb T)\rtimes_{\alpha}\mathbb Z\qquad(\text{非交换商 / 轨道代数的替身})
+content/noncommutative-geometry.html	info-text-cjk	\text{(Connes 距离公式} 含中文（字体回退可读，仅字号/基线可能不齐）	d(x,y)=\sup\{\,|f(x)-f(y)|: f\in C^\infty(M),\ \|[D,f]\|\le 1\,\}\quad\text{(Connes 距离公式)}
+content/noncommutative-geometry.html	info-text-cjk	\text{(Dixmier 迹恢复} 含中文（字体回退可读，仅字号/基线可能不齐）	\int_M f\,d\mathrm{vol}=c(n)\cdot\mathrm{Tr}_\omega(f\,|D|^{-n})\quad\text{(Dixmier 迹恢复体积)}
+content/noncommutative-geometry.html	info-text-cjk	\text{乘以 } 含中文（字体回退可读，仅字号/基线可能不齐）	[D,f]=-i\,\frac{d}{dt}(f\,\cdot)+f\cdot i\frac{d}{dt}=-i f'\cdot\ (\text{乘以 } -i f')\quad\Longrighta
+content/noncommutative-geometry.html	info-text-cjk	\text{由 } 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(C(\mathbb T))=\mathbb Z\ (\text{由 }[1]),\qquad K_1(C(\mathbb T))=\mathbb Z\ (\text{由 }[z\mapsto 
+content/noncommutative-geometry.html	info-text-cjk	\text{由 } 含中文（字体回退可读，仅字号/基线可能不齐）	K_0(C(\mathbb T))=\mathbb Z\ (\text{由 }[1]),\qquad K_1(C(\mathbb T))=\mathbb Z\ (\text{由 }[z\mapsto 
+content/noncommutative-geometry.html	info-text-cjk	\text{(非交换环面 A} 含中文（字体回退可读，仅字号/基线可能不齐）	VU=e^{2\pi i\theta}UV\quad\text{(非交换环面 A}_\theta\text{)},\qquad \tau(U^mV^n)=\delta_{m,0}\delta_{n,0
+content/noncommutative-geometry.html	info-text-cjk	\text{(Connes 距离公式} 含中文（字体回退可读，仅字号/基线可能不齐）	d(x,y)=\sup\{\,|f(x)-f(y)|:\|[D,f]\|\le 1\,\}\quad\text{(Connes 距离公式)}
+content/noncommutative-geometry.html	info-text-cjk	\text{(谱作用量)} 含中文（字体回退可读，仅字号/基线可能不齐）	S=\operatorname{Tr}(f(D_\omega/\Lambda))\quad\text{(谱作用量)}
+content/nuclear-physics.html	info-text-cjk	\text{氘核} 含中文（字体回退可读，仅字号/基线可能不齐）	B_{\mathrm{d}}=2.224\,\mathrm{MeV}\quad(\text{氘核}),\qquad B_\alpha=28.3\,\mathrm{MeV}\quad(\text{氦-4
+content/nuclear-physics.html	info-text-cjk	\text{氦-4} 含中文（字体回退可读，仅字号/基线可能不齐）	B_{\mathrm{d}}=2.224\,\mathrm{MeV}\quad(\text{氘核}),\qquad B_\alpha=28.3\,\mathrm{MeV}\quad(\text{氦-4
+content/nuclear-physics.html	info-text-cjk	\text{核子} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}\Big|_{\mathrm{Fe\text{-}56}}\approx8.8\,\mathrm{MeV}/\text{核子}\quad(\text{结合能曲线最高点}),\qq
+content/nuclear-physics.html	info-text-cjk	\text{结合能曲线最高点} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}\Big|_{\mathrm{Fe\text{-}56}}\approx8.8\,\mathrm{MeV}/\text{核子}\quad(\text{结合能曲线最高点}),\qq
+content/nuclear-physics.html	info-text-cjk	\text{铀-235 裂变} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}\Big|_{\mathrm{Fe\text{-}56}}\approx8.8\,\mathrm{MeV}/\text{核子}\quad(\text{结合能曲线最高点}),\qq
+content/nuclear-physics.html	info-text-cjk	\text{氢原子} 含中文（字体回退可读，仅字号/基线可能不齐）	m_H=1.007825\,\mathrm{u}\ (\text{氢原子}),\qquad m_n=1.008665\,\mathrm{u}
+content/nuclear-physics.html	info-text-cjk	\text{核子} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B_\alpha}{A}=\frac{28.30}{4}\approx7.07\,\mathrm{MeV}/\text{核子}
+content/nuclear-physics.html	info-text-cjk	\text{体项} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{体项}=15.8\times56=884.8\,\mathrm{MeV},\qquad \text{表面项}=18.3\times56^{2/3};\quad 56^{2/3}=(56^{
+content/nuclear-physics.html	info-text-cjk	\text{表面项} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{体项}=15.8\times56=884.8\,\mathrm{MeV},\qquad \text{表面项}=18.3\times56^{2/3};\quad 56^{2/3}=(56^{
+content/nuclear-physics.html	info-text-cjk	\text{表面项} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{表面项}=18.3\times14.64=267.9\,\mathrm{MeV},\qquad \text{库仑项}=0.714\times\frac{26\times25}{56^{1/
+content/nuclear-physics.html	info-text-cjk	\text{库仑项} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{表面项}=18.3\times14.64=267.9\,\mathrm{MeV},\qquad \text{库仑项}=0.714\times\frac{26\times25}{56^{1/
+content/nuclear-physics.html	info-text-cjk	\text{对称项} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{对称项}=23.2\times\frac{(30-26)^2}{56}=23.2\times\frac{16}{56}=6.63\,\mathrm{MeV},\qquad \delta=\
+content/nuclear-physics.html	info-text-cjk	\text{核子} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}=\frac{490.6}{56}\approx8.76\,\mathrm{MeV}/\text{核子}\quad(\text{实验 }8.79,\ \text{误差}\less
+content/nuclear-physics.html	info-text-cjk	\text{实验 } 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}=\frac{490.6}{56}\approx8.76\,\mathrm{MeV}/\text{核子}\quad(\text{实验 }8.79,\ \text{误差}\less
+content/nuclear-physics.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{B}{A}=\frac{490.6}{56}\approx8.76\,\mathrm{MeV}/\text{核子}\quad(\text{实验 }8.79,\ \text{误差}\less
+content/nuclear-physics.html	info-text-cjk	\text{ITER 引用的标准值 } 含中文（字体回退可读，仅字号/基线可能不齐）	Q=0.018883\times931.5\approx17.6\,\mathrm{MeV}\quad(\text{ITER 引用的标准值 }17.59\,\mathrm{MeV})
+content/nuclear-physics.html	info-text-cjk	\text{氘氚聚变} 含中文（字体回退可读，仅字号/基线可能不齐）	nT\tau>3\times10^{21}\,\mathrm{keV\cdot m^{-3}\cdot s}\qquad(\text{氘氚聚变})
+content/numerical-methods.html	info-text-cjk	\text{任何浮点运算的相对误差上} 含中文（字体回退可读，仅字号/基线可能不齐）	\epsilon_{mach}=2^{-52}\approx2.2\times10^{-16}\qquad(\text{任何浮点运算的相对误差上界})
+content/numerical-methods.html	info-text-cjk	\text{条件数：问题本身对扰动的} 含中文（字体回退可读，仅字号/基线可能不齐）	\kappa(f)\approx\frac{\|f'(x)\|\,\|x\|}{\|f(x)\|}\qquad(\text{条件数：问题本身对扰动的敏感度})
+content/numerical-methods.html	info-text-cjk	\text{二次收敛：误差每步平方} 含中文（字体回退可读，仅字号/基线可能不齐）	e_{n+1}\approx\frac{f''(r)}{2f'(r)}\,e_n^2\qquad(\text{二次收敛：误差每步平方})
+content/numerical-methods.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	x_1=1-\frac{-1}{2}=1.5\qquad(\text{误差}\ 0.0858)
+content/numerical-methods.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	x_2=1.5-\frac{0.25}{3}=1.5-0.08333\approx1.41667\qquad(\text{误差}\ 0.00245)
+content/numerical-methods.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	x_3=1.41667-\frac{0.006944}{2.83333}\approx1.41667-0.00245\approx1.41422\qquad(\text{误差}\ 2.1\times1
+content/numerical-methods.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	x_4\approx1.4142136\qquad(\text{误差}\ \approx10^{-12})
+content/numerical-methods.html	info-text-cjk	\text{沿切线走一步 } 含中文（字体回退可读，仅字号/基线可能不齐）	x_{n+1}=x_n+h\,f(x_n)\qquad(\text{沿切线走一步 }h)
+content/numerical-methods.html	info-text-cjk	\text{精确} 含中文（字体回退可读，仅字号/基线可能不齐）	x(t+h)=x(t)+h\,x'(t)+\tfrac{h^2}{2}x''(\xi)\qquad(\text{精确})
+content/numerical-methods.html	info-text-cjk	\text{全局误差} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{全局误差}\ \approx N\times O(h^2)=\frac{t}{h}\times O(h^2)=O(h)
+content/numerical-methods.html	info-text-cjk	\text{条件数} 含中文（字体回退可读，仅字号/基线可能不齐）	\kappa(A)=\|A\|\,\|A^{-1}\|=\sigma_{max}/\sigma_{min}\qquad(\text{条件数})
+content/numerical-methods.html	info-text-cjk	\text{牛顿，二次收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)},\qquad e_{n+1}\approx\frac{f''(r)}{2f'(r)}e_n^2\quad(\text{牛顿，二次收
+content/numerical-methods.html	info-text-cjk	\text{局部: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{局部: }\mathrm{RK4}=O(h^5),\ \text{全局: }O(h^4);\qquad |R_{Euler}(\lambda h)|=|1+\lambda h|\le 1
+content/numerical-methods.html	info-text-cjk	\text{全局: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{局部: }\mathrm{RK4}=O(h^5),\ \text{全局: }O(h^4);\qquad |R_{Euler}(\lambda h)|=|1+\lambda h|\le 1
+content/numerical-methods.html	info-text-cjk	\text{热方程显式: } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{CFL: }\ \frac{a\,\Delta t}{\Delta x}\le1,\qquad \text{热方程显式: }\ r=\frac{\alpha\,\Delta t}{\Del
+content/numerical-methods.html	info-text-cjk	\text{故 } 含中文（字体回退可读，仅字号/基线可能不齐）	(1-h)^{1/h}\to e^{-1}\ (h\to0),\quad \text{故 } x_N\approx e^{-t_N},\ \text{误差}\approx |(1-h)^{t/h}-e
+content/numerical-methods.html	info-text-cjk	\text{误差} 含中文（字体回退可读，仅字号/基线可能不齐）	(1-h)^{1/h}\to e^{-1}\ (h\to0),\quad \text{故 } x_N\approx e^{-t_N},\ \text{误差}\approx |(1-h)^{t/h}-e
+content/operator-algebras.html	info-text-cjk	\text{非零} 含中文（字体回退可读，仅字号/基线可能不齐）	\Omega_A=\{\chi:A\to\mathbb C\ \text{非零}*\text{-同态}\}\qquad\text{(A 的谱空间 / 极大理想空间)}
+content/operator-algebras.html	info-text-cjk	\text{-同态} 含中文（字体回退可读，仅字号/基线可能不齐）	\Omega_A=\{\chi:A\to\mathbb C\ \text{非零}*\text{-同态}\}\qquad\text{(A 的谱空间 / 极大理想空间)}
+content/operator-algebras.html	info-text-cjk	\text{(A 的谱空间 / 极大} 含中文（字体回退可读，仅字号/基线可能不齐）	\Omega_A=\{\chi:A\to\mathbb C\ \text{非零}*\text{-同态}\}\qquad\text{(A 的谱空间 / 极大理想空间)}
+content/operator-algebras.html	info-text-cjk	\text{ 弱闭} 含中文（字体回退可读，仅字号/基线可能不齐）	M\text{ 弱闭} \iff M=M''\qquad M'=\{T\in B(H):\forall x\in M,\ Tx=xT\}</div>
+<p>其中 M' 是 M 的<strong>换位子
+content/operator-algebras.html	info-text-cjk	\text{von Neumann } 含中文（字体回退可读，仅字号/基线可能不齐）	R=\bigotimes_{n=1}^\infty \big(M_2(\mathbb C),\ \mathrm{tr}\big)^{\ \text{von Neumann 完备化}}
+content/operator-algebras.html	info-text-cjk	\text{Jones 多项式} 含中文（字体回退可读，仅字号/基线可能不齐）	V_L(t)=(-t^{1/2}-t^{-1/2})\cdot\operatorname{Tr}(\rho(b)),\qquad b\in B_n\quad(\text{Jones 多项式})
+content/operator-algebras.html	info-text-cjk	\text{基本构造的基本关系} 含中文（字体回退可读，仅字号/基线可能不齐）	e_1 a e_1=\mathrm{tr}(a)\,e_1\qquad\forall a\in M\quad(\text{基本构造的基本关系})
+content/operator-algebras.html	info-text-cjk	\text{量子交互证明可以验证停机} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{MIP}^*=\text{RE}\qquad(\text{量子交互证明可以验证停机问题})
+content/operator-algebras.html	info-text-cjk	\text{(C* 恒等式)} 含中文（字体回退可读，仅字号/基线可能不齐）	\|a^*a\|=\|a\|^2\qquad\text{(C* 恒等式)}
+content/operator-algebras.html	info-text-cjk	\text{(双交换子定理, von} 含中文（字体回退可读，仅字号/基线可能不齐）	M=M''\qquad\text{(双交换子定理, von Neumann 1929)}
+content/operator-algebras.html	info-text-cjk	\text{(Jones 指标)} 含中文（字体回退可读，仅字号/基线可能不齐）	[M:N]\in\{4\cos^2(\pi/n):n=3,4,\ldots\}\cup[4,\infty]\qquad\text{(Jones 指标)}
+content/optics.html	info-text-cjk	\text{双缝} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{双缝}:\ d=0.25\,\mathrm{mm},\ \lambda=546\,\mathrm{nm},\ L=1.2\,\mathrm{m}\;\Longrightarrow\;\De
+content/optics.html	info-text-cjk	\text{单缝} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单缝}:\ a=0.10\,\mathrm{mm},\ \lambda=632.8\,\mathrm{nm},\ L=2.00\,\mathrm{m}\;\Longrightarrow\;
+content/optics.html	info-text-cjk	\text{光栅} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{光栅}:\ 600\ \text{线/mm},\ \lambda=632.8\,\mathrm{nm}\;\Longrightarrow\;\theta_1=\arcsin(\lambda
+content/optics.html	info-text-cjk	\text{线/mm} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{光栅}:\ 600\ \text{线/mm},\ \lambda=632.8\,\mathrm{nm}\;\Longrightarrow\;\theta_1=\arcsin(\lambda
+content/optics.html	info-text-cjk	\text{极值} 含中文（字体回退可读，仅字号/基线可能不齐）	\int n\,ds=0\quad(\text{极值})
+content/optics.html	info-text-cjk	\text{远场/近轴近似 } 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta l=d\sin\theta\approx d\frac{y}{L}\qquad(\text{远场/近轴近似 }\theta\ll1)
+content/optics.html	info-text-cjk	\text{(镜像Green函数)} 含中文（字体回退可读，仅字号/基线可能不齐）	U(\mathbf r) = \frac{1}{4\pi}\oint\Big[U\frac{\partial G}{\partial n'} - G\frac{\partial U}{\partial
+content/optics.html	info-text-cjk	\text{双缝/光栅:} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{双缝/光栅:}\ d\sin\theta=m\lambda;\qquad \text{单缝极小:}\ a\sin\theta=m\lambda;\qquad \Delta y=\frac{
+content/optics.html	info-text-cjk	\text{单缝极小:} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{双缝/光栅:}\ d\sin\theta=m\lambda;\qquad \text{单缝极小:}\ a\sin\theta=m\lambda;\qquad \Delta y=\frac{
+content/optics.html	info-text-cjk	\text{薄膜:} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{薄膜:}\ 2nt=m\lambda\ \text{或}\ (m+\tfrac12)\lambda;\qquad \text{增透膜:}\ t=\frac{\lambda}{4n};\qq
+content/optics.html	info-text-cjk	\text{或} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{薄膜:}\ 2nt=m\lambda\ \text{或}\ (m+\tfrac12)\lambda;\qquad \text{增透膜:}\ t=\frac{\lambda}{4n};\qq
+content/optics.html	info-text-cjk	\text{增透膜:} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{薄膜:}\ 2nt=m\lambda\ \text{或}\ (m+\tfrac12)\lambda;\qquad \text{增透膜:}\ t=\frac{\lambda}{4n};\qq
+content/optimal-transport.html	info-text-cjk	\text{Brenier, 二次成} 含中文（字体回退可读，仅字号/基线可能不齐）	T=\nabla\varphi\ \ (\text{Brenier, 二次成本}),\qquad \det(D^2\varphi)=\frac{\mu(x)}{\nu(\nabla\varphi(x)
+content/optimal-transport.html	info-text-cjk	\text{为分布函数} 含中文（字体回退可读，仅字号/基线可能不齐）	T=F_\nu^{-1}\circ F_\mu,\qquad F_\mu(x)=\int_{-\infty}^x d\mu\ \text{为分布函数}
+content/optimal-transport.html	info-text-cjk	\text{ 凸、下半连续} 含中文（字体回退可读，仅字号/基线可能不齐）	T=\nabla\varphi\ \ (\,\mu\text{-a.e.}),\qquad \varphi\text{ 凸、下半连续},\qquad \nu=(\nabla\varphi)_\#\mu
+content/p-adic-numbers.html	info-text-cjk	\text{x 中因子 } 含中文（字体回退可读，仅字号/基线可能不齐）	|x|_p=p^{-v_p(x)},\qquad v_p(x)=\text{x 中因子 }p\text{ 的个数};\qquad |p^{k}|_p=p^{-k}\xrightarrow{k\to\i
+content/p-adic-numbers.html	info-text-cjk	\text{ 的个数} 含中文（字体回退可读，仅字号/基线可能不齐）	|x|_p=p^{-v_p(x)},\qquad v_p(x)=\text{x 中因子 }p\text{ 的个数};\qquad |p^{k}|_p=p^{-k}\xrightarrow{k\to\i
+content/p-adic-numbers.html	info-text-cjk	\text{往左无限} 含中文（字体回退可读，仅字号/基线可能不齐）	x=\sum_{k\ge N}a_k p^{k}= \dots a_3a_2a_1a_0\ \ (\text{往左无限}),\qquad a_k\in\{0,1,\dots,p-1\}
+content/p-adic-numbers.html	info-text-cjk	\text{可核验：每步 } 含中文（字体回退可读，仅字号/基线可能不齐）	\tfrac13 = \dots 010101011_2 = 1+2+0\cdot4+8+0\cdot16+32+\dots\qquad(\text{可核验：每步 }3x\equiv1\pmod{2^
+content/p-adic-numbers.html	info-text-cjk	\text{收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	|x|_p=p^{-v_p(x)};\qquad |x+y|_p\le\max(|x|_p,|y|_p);\qquad \sum a_k p^{k}\ \text{收敛}\iff a_kp^{k}\t
+content/p-vs-np.html	info-text-cjk	\text{且} 含中文（字体回退可读，仅字号/基线可能不齐）	x\in L\iff \exists w,\ |w|\le |x|^{c}\ \text{且}\ V(x,w)=1
+content/p-vs-np.html	info-text-cjk	\text{对任意 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{对任意 }L\in NP:\qquad L\le_p \text{SAT}\qquad(\text{多项式时间归约})
+content/p-vs-np.html	info-text-cjk	\text{多项式时间归约} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{对任意 }L\in NP:\qquad L\le_p \text{SAT}\qquad(\text{多项式时间归约})
+content/p-vs-np.html	info-text-cjk	\text{可满足} 含中文（字体回退可读，仅字号/基线可能不齐）	\varphi_N(x)\ \text{可满足}\iff N\text{ 接受 }x\qquad\text{（构造时间多项式，故 }L\le_p SAT\text{）}\qquad\blacksqua
+content/p-vs-np.html	info-text-cjk	\text{ 接受 } 含中文（字体回退可读，仅字号/基线可能不齐）	\varphi_N(x)\ \text{可满足}\iff N\text{ 接受 }x\qquad\text{（构造时间多项式，故 }L\le_p SAT\text{）}\qquad\blacksqua
+content/p-vs-np.html	info-text-cjk	\text{（构造时间多项式，故 } 含中文（字体回退可读，仅字号/基线可能不齐）	\varphi_N(x)\ \text{可满足}\iff N\text{ 接受 }x\qquad\text{（构造时间多项式，故 }L\le_p SAT\text{）}\qquad\blacksqua
+content/p-vs-np.html	info-text-cjk	\text{独立集} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{3SAT}\le_p \text{独立集}\le_p \text{团}\le_p \text{顶点覆盖}\le_p\cdots\qquad(\text{Karp 链})
+content/p-vs-np.html	info-text-cjk	\text{团} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{3SAT}\le_p \text{独立集}\le_p \text{团}\le_p \text{顶点覆盖}\le_p\cdots\qquad(\text{Karp 链})
+content/p-vs-np.html	info-text-cjk	\text{顶点覆盖} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{3SAT}\le_p \text{独立集}\le_p \text{团}\le_p \text{顶点覆盖}\le_p\cdots\qquad(\text{Karp 链})
+content/p-vs-np.html	info-text-cjk	\text{Karp 链} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathrm{3SAT}\le_p \text{独立集}\le_p \text{团}\le_p \text{顶点覆盖}\le_p\cdots\qquad(\text{Karp 链})
+content/parallel-transport.html	info-text-cjk	\text{转角} 含中文（字体回退可读，仅字号/基线可能不齐）	V(T) = \cos(2\pi\cos\theta_0)\,e_\theta - \sin(2\pi\cos\theta_0)\,e_\varphi,\qquad \text{转角} = 2\pi\
+content/parallel-transport.html	info-text-cjk	\text{旋转角} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{旋转角} = K\cdot A + O(\text{高阶}),\qquad A = \text{环路所围面积}
+content/parallel-transport.html	info-text-cjk	\text{高阶} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{旋转角} = K\cdot A + O(\text{高阶}),\qquad A = \text{环路所围面积}
+content/parallel-transport.html	info-text-cjk	\text{环路所围面积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{旋转角} = K\cdot A + O(\text{高阶}),\qquad A = \text{环路所围面积}
+content/parallel-transport.html	info-text-cjk	\text{转角} 含中文（字体回退可读，仅字号/基线可能不齐）	A = \int_0^{\theta_0}\!\int_0^{2\pi} R^2\sin\theta\,d\varphi\,d\theta = 2\pi R^2(1-\cos\theta_0),\qq
+content/parallel-transport.html	info-text-cjk	\text{holonomy 转角} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{holonomy 转角} = \frac{\pi}{2} = 90^\circ
+content/parallel-transport.html	info-text-cjk	\text{转角} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{转角} = \text{角盈} = \alpha+\beta+\gamma-\pi = \frac{\pi}{2} = \int_T K\,dA
+content/parallel-transport.html	info-text-cjk	\text{角盈} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{转角} = \text{角盈} = \alpha+\beta+\gamma-\pi = \frac{\pi}{2} = \int_T K\,dA
+content/parallel-transport.html	info-text-cjk	\text{周游角} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{周游角} = \int_{\text{球冠}} K\,dA = \frac{1}{R^2}\cdot 2\pi R^2(1-\cos\theta_0) = 2\pi(1-\cos\thet
+content/parallel-transport.html	info-text-cjk	\text{球冠} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{周游角} = \int_{\text{球冠}} K\,dA = \frac{1}{R^2}\cdot 2\pi R^2(1-\cos\theta_0) = 2\pi(1-\cos\thet
+content/parallel-transport.html	info-text-cjk	\text{(平行移动)} 含中文（字体回退可读，仅字号/基线可能不齐）	\nabla_\gamma v=0\quad\text{(平行移动)}
+content/parallel-transport.html	info-text-cjk	\text{(分量形式)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{dV^k}{dt} + \Gamma^k_{ij}\,\dot\gamma^i V^j = 0\quad\text{(分量形式)}
+content/parallel-transport.html	info-text-cjk	\text{(小环路 holonom} 含中文（字体回退可读，仅字号/基线可能不齐）	P_\square = \mathrm{Id} + \varepsilon^2 R(X,Y) + O(\varepsilon^3)\quad\text{(小环路 holonomy)}
+content/parallel-transport.html	info-text-cjk	\text{周游角} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{周游角} = \int_{\text{所围区域}} K\,dA = \frac{1}{R^2}\cdot 2\pi R^2(1-\cos\theta_0)\quad\text{(球面纬圈)
+content/parallel-transport.html	info-text-cjk	\text{所围区域} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{周游角} = \int_{\text{所围区域}} K\,dA = \frac{1}{R^2}\cdot 2\pi R^2(1-\cos\theta_0)\quad\text{(球面纬圈)
+content/parallel-transport.html	info-text-cjk	\text{(球面纬圈)} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{周游角} = \int_{\text{所围区域}} K\,dA = \frac{1}{R^2}\cdot 2\pi R^2(1-\cos\theta_0)\quad\text{(球面纬圈)
+content/pde.html	info-text-cjk	\text{热方程，Fourier } 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\partial u}{\partial t}=\alpha\,\frac{\partial^2 u}{\partial x^2}\quad(\text{热方程，Fourier 1822}
+content/pde.html	info-text-cjk	\text{波动方程，d'Alemb} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\partial u}{\partial t}=\alpha\,\frac{\partial^2 u}{\partial x^2}\quad(\text{热方程，Fourier 1822}
+content/pde.html	info-text-cjk	\text{热} 含中文（字体回退可读，仅字号/基线可能不齐）	u_t=\alpha u_{xx}\ (\text{热})\qquad u_{tt}=c^{2}u_{xx}\ (\text{波})\qquad \nabla^{2}u=0\ (\text{Lapla
+content/pde.html	info-text-cjk	\text{波} 含中文（字体回退可读，仅字号/基线可能不齐）	u_t=\alpha u_{xx}\ (\text{热})\qquad u_{tt}=c^{2}u_{xx}\ (\text{波})\qquad \nabla^{2}u=0\ (\text{Lapla
+content/pde.html	info-text-cjk	\text{守恒} 含中文（字体回退可读，仅字号/基线可能不齐）	E(t)=\tfrac12\int_0^L\bigl(u_t^{2}+c^{2}u_x^{2}\bigr)dx\ \text{守恒}\qquad(\text{能量法})
+content/pde.html	info-text-cjk	\text{能量法} 含中文（字体回退可读，仅字号/基线可能不齐）	E(t)=\tfrac12\int_0^L\bigl(u_t^{2}+c^{2}u_x^{2}\bigr)dx\ \text{守恒}\qquad(\text{能量法})
+content/percolation.html	info-text-cjk	\text{ 属于无穷团簇} 含中文（字体回退可读，仅字号/基线可能不齐）	\theta(p)=P_p(0\text{ 属于无穷团簇})=\lim_{n}P_p(|C(0)|\ge n)
+content/percolation.html	info-text-cjk	\text{存在无限开团簇} 含中文（字体回退可读，仅字号/基线可能不齐）	P_p(\text{存在无限开团簇})+P_{1-p}(\text{存在无限闭团簇})\le 1
+content/percolation.html	info-text-cjk	\text{存在无限闭团簇} 含中文（字体回退可读，仅字号/基线可能不齐）	P_p(\text{存在无限开团簇})+P_{1-p}(\text{存在无限闭团簇})\le 1
+content/percolation.html	info-text-cjk	\text{质量} 含中文（字体回退可读，仅字号/基线可能不齐）	P_p(|C|=k)\sim k^{-\tau}\ (k\to\infty),\qquad \text{质量}\sim \text{半径}^{d_f};\qquad 2\text{D: }\tau=\
+content/percolation.html	info-text-cjk	\text{半径} 含中文（字体回退可读，仅字号/基线可能不齐）	P_p(|C|=k)\sim k^{-\tau}\ (k\to\infty),\qquad \text{质量}\sim \text{半径}^{d_f};\qquad 2\text{D: }\tau=\
+content/percolation.html	info-text-cjk	\text{键: } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Z}^2\ \text{键: }p_c=\tfrac12\ (\text{Kesten});\qquad \text{三角键 }2\sin\tfrac{\pi}{18};\qquad 
+content/percolation.html	info-text-cjk	\text{三角键 } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Z}^2\ \text{键: }p_c=\tfrac12\ (\text{Kesten});\qquad \text{三角键 }2\sin\tfrac{\pi}{18};\qquad 
+content/percolation.html	info-text-cjk	\text{方形点 } 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{Z}^2\ \text{键: }p_c=\tfrac12\ (\text{Kesten});\qquad \text{三角键 }2\sin\tfrac{\pi}{18};\qquad 
+content/percolation.html	info-text-cjk	\text{穿越窗口} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{穿越窗口}\sim L^{-1/\nu}=L^{-3/4}\qquad(\text{sharp threshold})
+content/poincare-conjecture.html	info-text-cjk	\text{(Ricci流)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\partial g}{\partial t} = -2\mathrm{Ric}(g)\quad\text{(Ricci流)}
+content/poincare-conjecture.html	info-text-cjk	\text{但} 含中文（字体回退可读，仅字号/基线可能不齐）	H_*(M;\mathbb{Z})=H_*(S^3;\mathbb{Z})\quad\text{但}\quad \pi_1(M)=I^*\ne0
+content/poincare-conjecture.html	info-text-cjk	\text{(Ricci流)} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\partial g}{\partial t} = -2\mathrm{Ric}(g)\quad\text{(Ricci流)}
+content/poincare-conjecture.html	info-text-cjk	\text{单位 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单位 }S^3:\ \mathrm{Ric}=(n-1)g;\qquad r(t)^2=r_0^2-2(n-1)t
+content/poincare-conjecture.html	info-text-cjk	\text{闭三维流形} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi_1(M)=0,\ M\ \text{闭三维流形}\Rightarrow M\cong S^3\quad\text{(庞加莱猜想)}
+content/poincare-conjecture.html	info-text-cjk	\text{(庞加莱猜想)} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi_1(M)=0,\ M\ \text{闭三维流形}\Rightarrow M\cong S^3\quad\text{(庞加莱猜想)}
+content/poincare-conjecture.html	info-text-cjk	\text{(同调球反例)} 含中文（字体回退可读，仅字号/基线可能不齐）	H_*(M)\cong H_*(S^3)\ \not\Rightarrow\ M\cong S^3\quad\text{(同调球反例)}
+content/probability.html	info-text-cjk	\text{事件} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{事件})=\frac{\text{该事件包含的基本事件数}}{\text{所有基本事件数}}
+content/probability.html	info-text-cjk	\text{该事件包含的基本事件数} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{事件})=\frac{\text{该事件包含的基本事件数}}{\text{所有基本事件数}}
+content/probability.html	info-text-cjk	\text{所有基本事件数} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{事件})=\frac{\text{该事件包含的基本事件数}}{\text{所有基本事件数}}
+content/probability.html	info-text-cjk	\text{患病} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{患病}\mid\text{阳性})=\frac{99}{594}\approx 0.167\approx 16.7\%
+content/probability.html	info-text-cjk	\text{阳性} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{患病}\mid\text{阳性})=\frac{99}{594}\approx 0.167\approx 16.7\%
+content/probability.html	info-text-cjk	\text{红} 含中文（字体回退可读，仅字号/基线可能不齐）	P(\text{红})=\frac12\cdot\frac25+\frac12\cdot\frac23=\frac15+\frac13=\frac{8}{15}\approx 0.5333.
+content/probability.html	info-text-cjk	\text{红} 含中文（字体回退可读，仅字号/基线可能不齐）	P(A\mid\text{红})=\frac{P(\text{红}\mid A)P(A)}{P(\text{红})}=\frac{\frac12\cdot\frac25}{\frac{8}{15}}=
+content/probability.html	info-text-cjk	\text{红} 含中文（字体回退可读，仅字号/基线可能不齐）	P(A\mid\text{红})=\frac{P(\text{红}\mid A)P(A)}{P(\text{红})}=\frac{\frac12\cdot\frac25}{\frac{8}{15}}=
+content/probability.html	info-text-cjk	\text{红} 含中文（字体回退可读，仅字号/基线可能不齐）	P(A\mid\text{红})=\frac{P(\text{红}\mid A)P(A)}{P(\text{红})}=\frac{\frac12\cdot\frac25}{\frac{8}{15}}=
+content/probability.html	info-text-cjk	\text{元} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{E}[X]=5000\times\frac{1}{10000}+100\times\frac{1}{1000}+0\times 0.9989=0.5+0.1=0.6\ \text{元}
+content/probability.html	info-text-cjk	\text{正反} 含中文（字体回退可读，仅字号/基线可能不齐）	P(X=1)=P(\{\text{正反},\text{反正}\})=\frac{2}{4}=0.5.
+content/probability.html	info-text-cjk	\text{反正} 含中文（字体回退可读，仅字号/基线可能不齐）	P(X=1)=P(\{\text{正反},\text{反正}\})=\frac{2}{4}=0.5.
+content/proof-theory.html	info-text-cjk	\text{假设} 含中文（字体回退可读，仅字号/基线可能不齐）	\dfrac{A\ \ (\text{假设})}{A}\qquad \Rightarrow\qquad \dfrac{\dfrac{}{A\vdash A}}{{}\vdash A\rightarro
+content/proof-theory.html	info-text-cjk	\text{指数也写成 } 含中文（字体回退可读，仅字号/基线可能不齐）	266 = 2^{2^3}+2^3+2^1\qquad(\text{指数也写成 }2\text{ 的幂，递归到底}).
+content/proof-theory.html	info-text-cjk	\text{ 的幂，递归到底} 含中文（字体回退可读，仅字号/基线可能不齐）	266 = 2^{2^3}+2^3+2^1\qquad(\text{指数也写成 }2\text{ 的幂，递归到底}).
+content/qubit-gates.html	info-text-cjk	\text{幺正性} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{CNOT} = |0\rangle\langle 0|\otimes I + |1\rangle\langle 1|\otimes X,\qquad U^{\dagger}U=I\ (\t
+content/qubit-gates.html	info-text-cjk	\text{通用} 含中文（字体回退可读，仅字号/基线可能不齐）	\{H,T,\text{CNOT}\}\ \text{通用},\qquad \{H,T\}\ \text{稠密于}\ SU(2)
+content/qubit-gates.html	info-text-cjk	\text{稠密于} 含中文（字体回退可读，仅字号/基线可能不齐）	\{H,T,\text{CNOT}\}\ \text{通用},\qquad \{H,T\}\ \text{稠密于}\ SU(2)
+content/random-matrix.html	info-text-cjk	\text{Catalan 数：} 含中文（字体回退可读，仅字号/基线可能不齐）	\int x^{2k}\rho(x)\,dx=C_k=\frac{1}{k+1}\binom{2k}{k}\qquad(\text{Catalan 数：}1,2,5,14,42,\dots)
+content/real-analysis.html	info-text-cjk	\text{负根 } 含中文（字体回退可读，仅字号/基线可能不齐）	L=\lim a_{n+1}=\lim\sqrt{2+a_n}=\sqrt{2+L}\ \Longrightarrow\ L^2-L-2=0\ \Longrightarrow\ L=2\ (\text
+content/real-analysis.html	info-text-cjk	\text{ 舍弃，因 } 含中文（字体回退可读，仅字号/基线可能不齐）	L=\lim a_{n+1}=\lim\sqrt{2+a_n}=\sqrt{2+L}\ \Longrightarrow\ L^2-L-2=0\ \Longrightarrow\ L=2\ (\text
+content/real-analysis.html	info-text-cjk	\text{阿基米德性质：几何级数可} 含中文（字体回退可读，仅字号/基线可能不齐）	b_n-a_n=\frac{b_1-a_1}{2^{n-1}}\ \to\ 0\qquad(\text{阿基米德性质：几何级数可压到任意小})
+content/real-analysis.html	info-text-cjk	\text{上确界的 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{上确界的 }\varepsilon\text{-刻画}:\quad s=\sup A\iff \forall a\in A\ a\le s,\ \text{且 }\forall\varep
+content/real-analysis.html	info-text-cjk	\text{-刻画} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{上确界的 }\varepsilon\text{-刻画}:\quad s=\sup A\iff \forall a\in A\ a\le s,\ \text{且 }\forall\varep
+content/real-analysis.html	info-text-cjk	\text{且 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{上确界的 }\varepsilon\text{-刻画}:\quad s=\sup A\iff \forall a\in A\ a\le s,\ \text{且 }\forall\varep
+content/real-analysis.html	info-text-cjk	\text{上确界公理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{上确界公理}:\quad A\ \text{非空有上界}\ \Longrightarrow\ \exists\,\sup A\in\mathbb{R}
+content/real-analysis.html	info-text-cjk	\text{非空有上界} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{上确界公理}:\quad A\ \text{非空有上界}\ \Longrightarrow\ \exists\,\sup A\in\mathbb{R}
+content/real-analysis.html	info-text-cjk	\text{单调收敛定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单调收敛定理}:\quad a_n\uparrow\text{ 有上界}\ \Longrightarrow\ \lim a_n=\sup\{a_n\}
+content/real-analysis.html	info-text-cjk	\text{ 有上界} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{单调收敛定理}:\quad a_n\uparrow\text{ 有上界}\ \Longrightarrow\ \lim a_n=\sup\{a_n\}
+content/real-analysis.html	info-text-cjk	\text{柯西序列} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{柯西序列}:\quad \forall\varepsilon&gt;0\ \exists N:\ m,n\ge N\Rightarrow |a_m-a_n|&lt;\varepsilon
+content/real-analysis.html	info-text-cjk	\text{完备性三等价} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{完备性三等价}:\quad \text{上确界公理}\ \iff\ \text{单调有界收敛}\ \iff\ \text{柯西收敛}
+content/real-analysis.html	info-text-cjk	\text{上确界公理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{完备性三等价}:\quad \text{上确界公理}\ \iff\ \text{单调有界收敛}\ \iff\ \text{柯西收敛}
+content/real-analysis.html	info-text-cjk	\text{单调有界收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{完备性三等价}:\quad \text{上确界公理}\ \iff\ \text{单调有界收敛}\ \iff\ \text{柯西收敛}
+content/real-analysis.html	info-text-cjk	\text{柯西收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{完备性三等价}:\quad \text{上确界公理}\ \iff\ \text{单调有界收敛}\ \iff\ \text{柯西收敛}
+content/real-analysis.html	info-text-cjk	\text{紧致} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{紧致}+\text{连续}\ \Longrightarrow\ \text{一致连续且取到最大最小值};\qquad \text{M-判别法}:\ |f_n|\le M_n,\ \sum 
+content/real-analysis.html	info-text-cjk	\text{连续} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{紧致}+\text{连续}\ \Longrightarrow\ \text{一致连续且取到最大最小值};\qquad \text{M-判别法}:\ |f_n|\le M_n,\ \sum 
+content/real-analysis.html	info-text-cjk	\text{一致连续且取到最大最小值} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{紧致}+\text{连续}\ \Longrightarrow\ \text{一致连续且取到最大最小值};\qquad \text{M-判别法}:\ |f_n|\le M_n,\ \sum 
+content/real-analysis.html	info-text-cjk	\text{M-判别法} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{紧致}+\text{连续}\ \Longrightarrow\ \text{一致连续且取到最大最小值};\qquad \text{M-判别法}:\ |f_n|\le M_n,\ \sum 
+content/real-analysis.html	info-text-cjk	\text{一致收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{紧致}+\text{连续}\ \Longrightarrow\ \text{一致连续且取到最大最小值};\qquad \text{M-判别法}:\ |f_n|\le M_n,\ \sum 
+content/real-analysis.html	info-text-cjk	\text{ 为奇整数} 含中文（字体回退可读，仅字号/基线可能不齐）	f(x)=\sum_{n=0}^{\infty}a^{n}\cos(b^{n}\pi x),\qquad 0&lt;a&lt;1,\ b\text{ 为奇整数},\ ab&gt;1+\frac{3\p
+content/representation-theory.html	info-text-cjk	\text{是同态，即} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to \mathrm{GL}(V)\ \text{是同态，即}\ \rho(gh)=\rho(g)\rho(h)\quad\Longrightarrow\quad \text{称 }V\
+content/representation-theory.html	info-text-cjk	\text{称 } 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to \mathrm{GL}(V)\ \text{是同态，即}\ \rho(gh)=\rho(g)\rho(h)\quad\Longrightarrow\quad \text{称 }V\
+content/representation-theory.html	info-text-cjk	\text{ 是 } 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to \mathrm{GL}(V)\ \text{是同态，即}\ \rho(gh)=\rho(g)\rho(h)\quad\Longrightarrow\quad \text{称 }V\
+content/representation-theory.html	info-text-cjk	\text{ 的表示（模）} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to \mathrm{GL}(V)\ \text{是同态，即}\ \rho(gh)=\rho(g)\rho(h)\quad\Longrightarrow\quad \text{称 }V\
+content/representation-theory.html	info-text-cjk	\text{满足 } 含中文（字体回退可读，仅字号/基线可能不齐）	Pv=\frac{1}{|G|}\sum_{g\in G}\rho(g)v\qquad\text{满足 }P^2=P,\ \ \rho(h)P=P\ \forall h
+content/representation-theory.html	info-text-cjk	\text{类大小} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|ccc} & e & (123) & (12)\\ \text{类大小} & 1 & 2 & 3\\ \hline \chi_0 & 1 & 1 & 1\\ \chi_
+content/representation-theory.html	info-text-cjk	\text{平凡} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{C}^3\ \cong\ \underbrace{\mathbb{C}}_{\text{平凡}}\ \oplus\ \underbrace{\{(x_1,x_2,x_3):x_1+x_
+content/representation-theory.html	info-text-cjk	\text{标准（迹零超平面）} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb{C}^3\ \cong\ \underbrace{\mathbb{C}}_{\text{平凡}}\ \oplus\ \underbrace{\{(x_1,x_2,x_3):x_1+x_
+content/representation-theory.html	info-text-cjk	\text{ 表示论的换基矩阵} 含中文（字体回退可读，仅字号/基线可能不齐）	F_{jk}=\frac{1}{\sqrt n}\,e^{-2\pi i jk/n}\qquad\Longrightarrow\qquad \text{DFT = C}_n\text{ 表示论的换基矩
+content/representation-theory.html	info-text-cjk	\text{同态} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to GL(V)\ \text{同态};\qquad \chi_\rho(g)=\operatorname{tr}\rho(g)\ \text{（类函数）}
+content/representation-theory.html	info-text-cjk	\text{（类函数）} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho:G\to GL(V)\ \text{同态};\qquad \chi_\rho(g)=\operatorname{tr}\rho(g)\ \text{（类函数）}
+content/representation-theory.html	info-text-cjk	\text{不可约} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{不可约}\}=\#\{\text{共轭类}\};\qquad \mathbb{C}[G]\cong\bigoplus_i (\dim V_i)\,V_i\ \text{（正则表示）
+content/representation-theory.html	info-text-cjk	\text{共轭类} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{不可约}\}=\#\{\text{共轭类}\};\qquad \mathbb{C}[G]\cong\bigoplus_i (\dim V_i)\,V_i\ \text{（正则表示）
+content/representation-theory.html	info-text-cjk	\text{（正则表示）} 含中文（字体回退可读，仅字号/基线可能不齐）	\#\{\text{不可约}\}=\#\{\text{共轭类}\};\qquad \mathbb{C}[G]\cong\bigoplus_i (\dim V_i)\,V_i\ \text{（正则表示）
+content/representation-theory.html	info-text-cjk	\text{置换表示特征标} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{置换表示特征标}=\text{固定点数};\qquad \text{DFT 矩阵}=\tfrac1{\sqrt n}e^{-2\pi ijk/n}\ (\text{C}_n\ \text{
+content/representation-theory.html	info-text-cjk	\text{固定点数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{置换表示特征标}=\text{固定点数};\qquad \text{DFT 矩阵}=\tfrac1{\sqrt n}e^{-2\pi ijk/n}\ (\text{C}_n\ \text{
+content/representation-theory.html	info-text-cjk	\text{DFT 矩阵} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{置换表示特征标}=\text{固定点数};\qquad \text{DFT 矩阵}=\tfrac1{\sqrt n}e^{-2\pi ijk/n}\ (\text{C}_n\ \text{
+content/representation-theory.html	info-text-cjk	\text{表示} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{置换表示特征标}=\text{固定点数};\qquad \text{DFT 矩阵}=\tfrac1{\sqrt n}e^{-2\pi ijk/n}\ (\text{C}_n\ \text{
+content/riemann-integral.html	info-text-cjk	\text{条数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}\text{条数 }n &amp; \text{左端点估} &amp; \text{右端点估} &amp; \text{夹缝宽}\\ \hline 10 &
+content/riemann-integral.html	info-text-cjk	\text{左端点估} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}\text{条数 }n &amp; \text{左端点估} &amp; \text{右端点估} &amp; \text{夹缝宽}\\ \hline 10 &
+content/riemann-integral.html	info-text-cjk	\text{右端点估} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}\text{条数 }n &amp; \text{左端点估} &amp; \text{右端点估} &amp; \text{夹缝宽}\\ \hline 10 &
+content/riemann-integral.html	info-text-cjk	\text{夹缝宽} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c|c}\text{条数 }n &amp; \text{左端点估} &amp; \text{右端点估} &amp; \text{夹缝宽}\\ \hline 10 &
+content/riemann-integral.html	info-text-cjk	\text{黎曼可积} 含中文（字体回退可读，仅字号/基线可能不齐）	f\ \text{黎曼可积}\iff\forall\,\varepsilon&gt;0\ \exists P:\ U(f,P)-L(f,P)&lt;\varepsilon
+content/riemann-integral.html	info-text-cjk	\text{因为小区间宽度 } 含中文（字体回退可读，仅字号/基线可能不齐）	M_i-m_i&lt;\frac{\varepsilon}{b-a}\qquad(\text{因为小区间宽度 }&lt;\delta)
+content/riemann-integral.html	info-text-cjk	\text{若 } 含中文（字体回退可读，仅字号/基线可能不齐）	F'(x)=\lim_{h\to0}\frac{F(x+h)-F(x)}{h}=f(x)\qquad(\text{若 }f\text{ 在 }x\text{ 连续})
+content/riemann-integral.html	info-text-cjk	\text{ 在 } 含中文（字体回退可读，仅字号/基线可能不齐）	F'(x)=\lim_{h\to0}\frac{F(x+h)-F(x)}{h}=f(x)\qquad(\text{若 }f\text{ 在 }x\text{ 连续})
+content/riemann-integral.html	info-text-cjk	\text{ 连续} 含中文（字体回退可读，仅字号/基线可能不齐）	F'(x)=\lim_{h\to0}\frac{F(x+h)-F(x)}{h}=f(x)\qquad(\text{若 }f\text{ 在 }x\text{ 连续})
+content/riemann-integral.html	info-text-cjk	\text{可积} 含中文（字体回退可读，仅字号/基线可能不齐）	f\ \text{可积}\iff\forall\varepsilon&gt;0\ \exists P:\ U(f,P)-L(f,P)&lt;\varepsilon
+content/riemann-integral.html	info-text-cjk	\text{微积分基本定理 I} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{d}{dx}\int_a^x f(t)\,dt=f(x)\quad(\text{微积分基本定理 I}),\qquad \int_a^b F'(x)\,dx=F(b)-F(a)\quad(\
+content/riemann-lean.html	info-text-cjk	\text{天} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{2.5\times10^{5}}{50}=5\times10^{3}\ \text{天}\approx 13.7\ \text{年}
+content/riemann-lean.html	info-text-cjk	\text{年} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{2.5\times10^{5}}{50}=5\times10^{3}\ \text{天}\approx 13.7\ \text{年}
+content/schemes.html	info-text-cjk	\text{素理想} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Spec} A=\{\mathfrak p\lhd A\ \text{素理想}\};\qquad O_p=A_{\mathfrak p};\qquad \kappa(\ma
+content/schemes.html	info-text-cjk	\text{素数} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{Spec}\mathbb Z=\{(0)\}\cup\{(p):p\ \text{素数}\};\qquad \dim\operatorname{Spec}\mathbb Z
+content/schemes.html	info-text-cjk	\text{切向量} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{切向量}: \operatorname{Hom}_X(\operatorname{Spec} k[\varepsilon]/(\varepsilon^{2}), X)\ \longleft
+content/set-theory.html	info-text-cjk	\text{良序原理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{AC} \iff \text{良序原理} \iff \text{Zorn 引理} \iff \text{Tychonoff 定理}
+content/set-theory.html	info-text-cjk	\text{Zorn 引理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{AC} \iff \text{良序原理} \iff \text{Zorn 引理} \iff \text{Tychonoff 定理}
+content/set-theory.html	info-text-cjk	\text{Tychonoff 定理} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{AC} \iff \text{良序原理} \iff \text{Zorn 引理} \iff \text{Tychonoff 定理}
+content/set-theory.html	info-text-cjk	\text{(CH — 独立于ZFC} 含中文（字体回退可读，仅字号/基线可能不齐）	2^{\aleph_0} = \aleph_1?\quad\text{(CH — 独立于ZFC)}
+content/set-theory.html	info-text-cjk	\text{良序} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{AC} \iff \text{Zorn} \iff \text{良序} \iff \text{Tychonoff}
+content/several-complex-variables.html	info-text-cjk	\text{连通但函数可以无界} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb C\setminus\{0\}:\ \text{连通但函数可以无界}\ \Longrightarrow\ \text{洞能装奇点}
+content/several-complex-variables.html	info-text-cjk	\text{洞能装奇点} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathbb C\setminus\{0\}:\ \text{连通但函数可以无界}\ \Longrightarrow\ \text{洞能装奇点}
+content/several-complex-variables.html	info-text-cjk	\text{只含非负次齐次项} 含中文（字体回退可读，仅字号/基线可能不齐）	f(z)=\sum_{k\ge 0}F_k(z)\qquad(\text{只含非负次齐次项})
+content/several-complex-variables.html	info-text-cjk	\text{(Dolbeault 上} 含中文（字体回退可读，仅字号/基线可能不齐）	H^{k}(M,\mathbb C)=\bigoplus_{p+q=k}H^{p,q}(M)\qquad\text{(Dolbeault 上同调 / Hodge 分解)}
+content/several-complex-variables.html	info-text-cjk	\text{Stein 流形} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Stein 流形}=\text{有严格多重次调和穷竭函数的 } n\text{-维复流形}
+content/several-complex-variables.html	info-text-cjk	\text{有严格多重次调和穷竭函数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Stein 流形}=\text{有严格多重次调和穷竭函数的 } n\text{-维复流形}
+content/several-complex-variables.html	info-text-cjk	\text{-维复流形} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Stein 流形}=\text{有严格多重次调和穷竭函数的 } n\text{-维复流形}
+content/several-complex-variables.html	info-text-cjk	\text{严格多重次调和} 含中文（字体回退可读，仅字号/基线可能不齐）	\rho\ \text{严格多重次调和} \Longrightarrow \operatorname{ind}_{\text{Morse}}(\rho)\le n \Longrightarrow \o
+content/several-complex-variables.html	info-text-cjk	\text{且} 含中文（字体回退可读，仅字号/基线可能不齐）	P(h)(w)=\frac{1}{\pi}\int_{\Delta}\frac{h(\zeta)}{w-\zeta}\,dA(\zeta),\qquad \frac{\partial}{\partia
+content/several-complex-variables.html	info-text-cjk	\text{光滑依赖参数} 含中文（字体回退可读，仅字号/基线可能不齐）	P(h)(w)=\frac{1}{\pi}\int_{\Delta}\frac{h(\zeta)}{w-\zeta}\,dA(\zeta),\qquad \frac{\partial}{\partia
+content/several-complex-variables.html	info-text-cjk	\text{用 } 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\partial g'}{\partial\bar z_1}=\frac{\partial g_2}{\partial\bar z_1}-\frac{\partial}{\partial\
+content/several-complex-variables.html	info-text-cjk	\text{ 延拓：} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{L}^2\text{ 延拓：} f\in\mathcal O(\{z_n=0\})\ \text{的 } L^2 \text{ 延拓 } F\in\mathcal O(\Omega)\ \
+content/several-complex-variables.html	info-text-cjk	\text{的 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{L}^2\text{ 延拓：} f\in\mathcal O(\{z_n=0\})\ \text{的 } L^2 \text{ 延拓 } F\in\mathcal O(\Omega)\ \
+content/several-complex-variables.html	info-text-cjk	\text{ 延拓 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{L}^2\text{ 延拓：} f\in\mathcal O(\{z_n=0\})\ \text{的 } L^2 \text{ 延拓 } F\in\mathcal O(\Omega)\ \
+content/several-complex-variables.html	info-text-cjk	\text{ 存在且 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{L}^2\text{ 延拓：} f\in\mathcal O(\{z_n=0\})\ \text{的 } L^2 \text{ 延拓 } F\in\mathcal O(\Omega)\ \
+content/several-complex-variables.html	info-text-cjk	\text{ 紧} 含中文（字体回退可读，仅字号/基线可能不齐）	f\in\mathcal{O}(\Omega\setminus K)\Rightarrow f\in\mathcal{O}(\Omega)\quad\text{(Hartogs 1906, } n\g
+content/several-complex-variables.html	info-text-cjk	\text{ 连通)} 含中文（字体回退可读，仅字号/基线可能不齐）	f\in\mathcal{O}(\Omega\setminus K)\Rightarrow f\in\mathcal{O}(\Omega)\quad\text{(Hartogs 1906, } n\g
+content/several-complex-variables.html	info-text-cjk	\text{ 可解于拟凸域 (Hör} 含中文（字体回退可读，仅字号/基线可能不齐）	\bar\partial^2=0,\qquad \bar\partial u=g\text{ 可解于拟凸域 (Hörmander L}^2\text{)}
+content/several-complex-variables.html	info-text-cjk	\text{(紧 Kähler 上的} 含中文（字体回退可读，仅字号/基线可能不齐）	H^{k}(M,\mathbb C)=\bigoplus_{p+q=k}H^{p,q}(M)\quad\text{(紧 Kähler 上的 Hodge 分解)}
+content/several-complex-variables.html	info-text-cjk	\text{(Hodge 对称 / } 含中文（字体回退可读，仅字号/基线可能不齐）	h^{p,q}=h^{q,p},\qquad h^{p,q}=h^{n-p,n-q}\quad\text{(Hodge 对称 / 对偶)}
+content/several-complex-variables.html	info-text-cjk	\text{Stein 流形同伦型维} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{Stein 流形同伦型维数}\le n\quad\text{(Andreotti–Frankel)},\qquad \text{CP}^2:\ h^{1,1}=1
+content/sieve.html	info-text-cjk	\text{其中小于} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi(100)=25\qquad(\text{其中小于}\ \sqrt{100}=10\ \text{的素数}\ 2,3,5,7\ \text{也在})
+content/sieve.html	info-text-cjk	\text{的素数} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi(100)=25\qquad(\text{其中小于}\ \sqrt{100}=10\ \text{的素数}\ 2,3,5,7\ \text{也在})
+content/sieve.html	info-text-cjk	\text{也在} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi(100)=25\qquad(\text{其中小于}\ \sqrt{100}=10\ \text{的素数}\ 2,3,5,7\ \text{也在})
+content/sieve.html	info-text-cjk	\text{个被划掉的} 含中文（字体回退可读，仅字号/基线可能不齐）	15+10+6-5-3-2+1=22\ \text{个被划掉的}\ \Longrightarrow\ 30-22=8\ \text{个幸存者}
+content/sieve.html	info-text-cjk	\text{个幸存者} 含中文（字体回退可读，仅字号/基线可能不齐）	15+10+6-5-3-2+1=22\ \text{个被划掉的}\ \Longrightarrow\ 30-22=8\ \text{个幸存者}
+content/sieve.html	info-text-cjk	\text{为 Mertens 常数} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{p\le x}\frac{1}{p}=\log\log x+M+o(1)\qquad(M\ \text{为 Mertens 常数})
+content/sieve.html	info-text-cjk	\text{Selberg 上界筛} 含中文（字体回退可读，仅字号/基线可能不齐）	S(\mathcal{A};z)\le\sum_{n\in\mathcal{A}}\Big(\sum_{d\mid(n,P(z))}\lambda_d\Big)^2\quad(\text{Selber
+content/smooth-manifolds.html	info-text-cjk	\text{单位圆反演，自逆且光滑} 含中文（字体回退可读，仅字号/基线可能不齐）	\varphi_S\circ\varphi_N^{-1}(u,v)=\frac{(u,v)}{u^2+v^2}\qquad(\text{单位圆反演，自逆且光滑})
+content/smooth-manifolds.html	info-text-cjk	\text{正则值} 含中文（字体回退可读，仅字号/基线可能不齐）	T_P M=\ker dF_P,\qquad \dim F^{-1}(q)=\dim M-\dim N\quad(q\ \text{正则值})
+content/smooth-manifolds.html	info-text-cjk	\text{链式法则} 含中文（字体回退可读，仅字号/基线可能不齐）	d(G\circ F)_P=dG_{F(P)}\circ dF_P\qquad(\text{链式法则})
+content/smooth-manifolds.html	info-text-cjk	\text{导子定义切向量} 含中文（字体回退可读，仅字号/基线可能不齐）	v(fg)=v(f)\,g(P)+f(P)\,v(g)\qquad(\text{导子定义切向量})
+content/soliton.html	info-text-cjk	\text{KdV 方程} 含中文（字体回退可读，仅字号/基线可能不齐）	u_t+u_{xxx}+6uu_x=0\qquad(\text{KdV 方程})
+content/soliton.html	info-text-cjk	\text{孤波解，振幅 } 含中文（字体回退可读，仅字号/基线可能不齐）	u(x,t)=\frac{c}{2}\operatorname{sech}^2\!\left(\frac{\sqrt{c}}{2}(x-ct)\right)\qquad(\text{孤波解，振幅 } 
+content/soliton.html	info-text-cjk	\text{速度 } 含中文（字体回退可读，仅字号/基线可能不齐）	u(x,t)=\frac{c}{2}\operatorname{sech}^2\!\left(\frac{\sqrt{c}}{2}(x-ct)\right)\qquad(\text{孤波解，振幅 } 
+content/soliton.html	info-text-cjk	\text{ 的特征值不变} 含中文（字体回退可读，仅字号/基线可能不齐）	L=-\frac{d^2}{dx^2}+u,\qquad \frac{dL}{dt}=[M,L]\ \Rightarrow\ L\text{ 的特征值不变}\qquad(\text{Lax 对})
+content/soliton.html	info-text-cjk	\text{Lax 对} 含中文（字体回退可读，仅字号/基线可能不齐）	L=-\frac{d^2}{dx^2}+u,\qquad \frac{dL}{dt}=[M,L]\ \Rightarrow\ L\text{ 的特征值不变}\qquad(\text{Lax 对})
+content/soliton.html	info-text-cjk	\text{ 的特征值不变} 含中文（字体回退可读，仅字号/基线可能不齐）	L=-\frac{d^2}{dx^2}+u,\qquad \frac{dL}{dt}=[M,L]\ \Rightarrow\ L\text{ 的特征值不变}
+content/soul-conjecture.html	info-text-cjk	\text{(圆柱面是圆的法丛)} 含中文（字体回退可读，仅字号/基线可能不齐）	S^1\times\mathbb R\ \cong\ \nu(S^1)\quad\text{(圆柱面是圆的法丛)}
+content/soul-conjecture.html	info-text-cjk	\text{(M 是灵魂 S 的法丛} 含中文（字体回退可读，仅字号/基线可能不齐）	M\cong \nu(S)\quad\text{(M 是灵魂 S 的法丛)}
+content/soul-conjecture.html	info-text-cjk	\text{如果} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{如果}\exists p\in M:\sec>0\Rightarrow S=\{\mathrm{point}\}\quad\text{(Perelman, 1994)}
+content/soul-conjecture.html	info-text-cjk	\text{(灵魂定理, 1972)} 含中文（字体回退可读，仅字号/基线可能不齐）	M \cong \nu(S)\cong S\times\mathbb{R}^k\quad\text{(灵魂定理, 1972)}
+content/soul-conjecture.html	info-text-cjk	\text{点} 含中文（字体回退可读，仅字号/基线可能不齐）	\exists p\in M:\ \sec_p>0\ \Longrightarrow\ S=\{\text{点}\}\ \text{且}\ M\cong\mathbb{R}^n\quad\text{(
+content/soul-conjecture.html	info-text-cjk	\text{且} 含中文（字体回退可读，仅字号/基线可能不齐）	\exists p\in M:\ \sec_p>0\ \Longrightarrow\ S=\{\text{点}\}\ \text{且}\ M\cong\mathbb{R}^n\quad\text{(
+content/soul-conjecture.html	info-text-cjk	\text{(抛物面)} 含中文（字体回退可读，仅字号/基线可能不齐）	K=\frac{4}{(1+4(x^2+y^2))^2}>0\quad\text{(抛物面)}
+content/soul-conjecture.html	info-text-cjk	\text{(Sharafutdin} 含中文（字体回退可读，仅字号/基线可能不齐）	|\varphi_t(x)-\varphi_t(y)|=e^{-t}|x-y|\le|x-y|\quad\text{(Sharafutdinov 收缩 1-Lipschitz)}
+content/spectral-sequences.html	info-text-cjk	\text{切片层的同调} 含中文（字体回退可读，仅字号/基线可能不齐）	E_0^{p,q}=F^{p}C^{p+q}/F^{p+1}C^{p+q};\qquad E_1^{p,q}=H^{p+q}(E_0^{p,*})\ (\text{切片层的同调})
+content/spectral-sequences.html	info-text-cjk	\text{associated g} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{gr}^{p}H^{p+q}(C)\cong E_\infty^{p,q}\qquad(\text{associated graded 与 }E_\infty\text{ 
+content/spectral-sequences.html	info-text-cjk	\text{ 相等} 含中文（字体回退可读，仅字号/基线可能不齐）	\operatorname{gr}^{p}H^{p+q}(C)\cong E_\infty^{p,q}\qquad(\text{associated graded 与 }E_\infty\text{ 
+content/spectral-sequences.html	info-text-cjk	\text{各一个 } 含中文（字体回退可读，仅字号/基线可能不齐）	E_2:\ (0,0),(0,1),(2,0),(2,1)\qquad(\text{各一个 }\mathbb Z)
+content/spectral-sequences.html	info-text-cjk	\text{同构} 含中文（字体回退可读，仅字号/基线可能不齐）	d_2:(0,1)\to(2,0)\ \text{同构}\quad\Rightarrow\quad E_3=E_\infty:\ (0,0)\ \text{与}\ (2,1)\ \text{各一个 }
+content/spectral-sequences.html	info-text-cjk	\text{与} 含中文（字体回退可读，仅字号/基线可能不齐）	d_2:(0,1)\to(2,0)\ \text{同构}\quad\Rightarrow\quad E_3=E_\infty:\ (0,0)\ \text{与}\ (2,1)\ \text{各一个 }
+content/spectral-sequences.html	info-text-cjk	\text{各一个 } 含中文（字体回退可读，仅字号/基线可能不齐）	d_2:(0,1)\to(2,0)\ \text{同构}\quad\Rightarrow\quad E_3=E_\infty:\ (0,0)\ \text{与}\ (2,1)\ \text{各一个 }
+content/spectral-theorem.html	info-text-cjk	\text{或} 含中文（字体回退可读，仅字号/基线可能不齐）	\det(A-\lambda I)=(3-\lambda)^2-1=0\;\Longrightarrow\;\lambda=4\ \text{或}\ 2
+content/spectral-theorem.html	info-text-cjk	\text{两个方向互相垂直} 含中文（字体回退可读，仅字号/基线可能不齐）	(1,1)\cdot(1,-1)=1\cdot1+1\cdot(-1)=0\;\Longrightarrow\;\text{两个方向互相垂直}
+content/spectral-theorem.html	info-text-cjk	\text{(自伴性)} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle Av,w\rangle=\langle v,Aw\rangle\quad\text{(自伴性)}
+content/spectral-theorem.html	info-text-cjk	\text{(正交对角化)} 含中文（字体回退可读，仅字号/基线可能不齐）	A=Q\Lambda Q^{T}\quad\text{(正交对角化)}
+content/spectral-theorem.html	info-text-cjk	\text{正交投影到特征空间} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\sum_{i}\lambda_i P_i,\qquad P_i=\text{正交投影到特征空间}
+content/spectral-theorem.html	info-text-cjk	\text{可对角化但非正交} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{bmatrix}2&amp;1\\0&amp;3\end{bmatrix}\ \text{可对角化但非正交};\qquad \begin{bmatrix}0&amp;1\\0&amp;0
+content/spectral-theorem.html	info-text-cjk	\text{亏损、不可对角化} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{bmatrix}2&amp;1\\0&amp;3\end{bmatrix}\ \text{可对角化但非正交};\qquad \begin{bmatrix}0&amp;1\\0&amp;0
+content/standard-model.html	info-text-cjk	\text{规范} 含中文（字体回退可读，仅字号/基线可能不齐）	3\ (\text{规范})+2\ (\text{Higgs})+9\ (\text{Yukawa})+4\ (\text{CKM})+1\ (\theta)=19
+content/standard-model.html	info-text-cjk	\text{跨越 } 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{y_t}{y_e}\approx\frac{0.99}{2.9\times10^{-6}}\approx3.4\times10^{5}\quad(\text{跨越 }6\ \text{个数
+content/standard-model.html	info-text-cjk	\text{个数量级} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{y_t}{y_e}\approx\frac{0.99}{2.9\times10^{-6}}\approx3.4\times10^{5}\quad(\text{跨越 }6\ \text{个数
+content/standard-model.html	info-text-cjk	\text{树级} 含中文（字体回退可读，仅字号/基线可能不齐）	m_W=\frac{gv}{2}=\frac{0.6636\times246.2}{2}\approx81.7\,\mathrm{GeV}\quad(\text{树级})
+content/standard-model.html	info-text-cjk	\text{QED 预言 vs 实验} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{g}{2}=1.00115965218073\ldots\quad(\text{QED 预言 vs 实验})
+content/standard-model.html	info-text-cjk	\text{各一} 含中文（字体回退可读，仅字号/基线可能不齐）	\Gamma_Z=2.4952\,\mathrm{GeV},\qquad \Gamma_{\mathrm{had}}=1.7444\,\mathrm{GeV},\qquad \Gamma_{ll}\a
+content/standard-model.html	info-text-cjk	\text{12 位有效数字} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{g}{2}=1.001159652\ldots\ (\text{12 位有效数字});\qquad N_\nu=\frac{\Gamma_Z-\Gamma_{\mathrm{had}}-3
+content/standard-model.html	info-text-cjk	\text{角} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\mathrm{CKM}}:\ 3\ \text{角}+1\ \text{相};\qquad \text{自由参数}:3+2+9+4+1=19\ (\text{中微子另加 }7\text{–}9
+content/standard-model.html	info-text-cjk	\text{相} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\mathrm{CKM}}:\ 3\ \text{角}+1\ \text{相};\qquad \text{自由参数}:3+2+9+4+1=19\ (\text{中微子另加 }7\text{–}9
+content/standard-model.html	info-text-cjk	\text{自由参数} 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\mathrm{CKM}}:\ 3\ \text{角}+1\ \text{相};\qquad \text{自由参数}:3+2+9+4+1=19\ (\text{中微子另加 }7\text{–}9
+content/standard-model.html	info-text-cjk	\text{中微子另加 } 含中文（字体回退可读，仅字号/基线可能不齐）	V_{\mathrm{CKM}}:\ 3\ \text{角}+1\ \text{相};\qquad \text{自由参数}:3+2+9+4+1=19\ (\text{中微子另加 }7\text{–}9
+content/surface-topology.html	info-text-cjk	\text{连通紧曲面（无边界）} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{连通紧曲面（无边界）}\ =\ \begin{cases} \text{球面}\ \#\ \underbrace{T^2\#\cdots\#T^2}_{g}\quad(\text{可定向，
+content/surface-topology.html	info-text-cjk	\text{球面} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{连通紧曲面（无边界）}\ =\ \begin{cases} \text{球面}\ \#\ \underbrace{T^2\#\cdots\#T^2}_{g}\quad(\text{可定向，
+content/surface-topology.html	info-text-cjk	\text{可定向，亏格 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{连通紧曲面（无边界）}\ =\ \begin{cases} \text{球面}\ \#\ \underbrace{T^2\#\cdots\#T^2}_{g}\quad(\text{可定向，
+content/surface-topology.html	info-text-cjk	\text{球面} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{连通紧曲面（无边界）}\ =\ \begin{cases} \text{球面}\ \#\ \underbrace{T^2\#\cdots\#T^2}_{g}\quad(\text{可定向，
+content/surface-topology.html	info-text-cjk	\text{不可定向} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{连通紧曲面（无边界）}\ =\ \begin{cases} \text{球面}\ \#\ \underbrace{T^2\#\cdots\#T^2}_{g}\quad(\text{可定向，
+content/surface-topology.html	info-text-cjk	\text{可定向： } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{可定向： } a_1b_1a_1^{-1}b_1^{-1}\cdots a_gb_ga_g^{-1}b_g^{-1};\qquad \text{不可定向： } a_1a_1a_2a_2\c
+content/surface-topology.html	info-text-cjk	\text{不可定向： } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{可定向： } a_1b_1a_1^{-1}b_1^{-1}\cdots a_gb_ga_g^{-1}b_g^{-1};\qquad \text{不可定向： } a_1a_1a_2a_2\c
+content/surface-topology.html	info-text-cjk	\text{定向} 含中文（字体回退可读，仅字号/基线可能不齐）	\chi(\Sigma)=V-E+F;\qquad \chi_{\text{定向}}=2-2g;\qquad \chi_{\text{非定向}}=2-k
+content/surface-topology.html	info-text-cjk	\text{非定向} 含中文（字体回退可读，仅字号/基线可能不齐）	\chi(\Sigma)=V-E+F;\qquad \chi_{\text{定向}}=2-2g;\qquad \chi_{\text{非定向}}=2-k
+content/surface-topology.html	info-text-cjk	\text{覆盖} 含中文（字体回退可读，仅字号/基线可能不齐）	\chi(A\#B)=\chi(A)+\chi(B)-2;\qquad \chi(\tilde X)=d\cdot\chi(X)\ (\text{覆盖})
+content/surface-topology.html	info-text-cjk	\text{子群 } 含中文（字体回退可读，仅字号/基线可能不齐）	\pi_1(S^1)\cong\mathbb Z:\ \text{子群 }n\mathbb Z\leftrightarrow n\text{ 重覆盖};\qquad \pi_1(T^2)\cong\m
+content/surface-topology.html	info-text-cjk	\text{ 重覆盖} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi_1(S^1)\cong\mathbb Z:\ \text{子群 }n\mathbb Z\leftrightarrow n\text{ 重覆盖};\qquad \pi_1(T^2)\cong\m
+content/surface-topology.html	info-text-cjk	\text{指数} 含中文（字体回退可读，仅字号/基线可能不齐）	\pi_1(S^1)\cong\mathbb Z:\ \text{子群 }n\mathbb Z\leftrightarrow n\text{ 重覆盖};\qquad \pi_1(T^2)\cong\m
+content/svd.html	info-text-cjk	\text{简单变换 1} 含中文（字体回退可读，仅字号/基线可能不齐）	A = \text{简单变换 1}\times\text{简单变换 2}\times\text{简单变换 3}
+content/svd.html	info-text-cjk	\text{简单变换 2} 含中文（字体回退可读，仅字号/基线可能不齐）	A = \text{简单变换 1}\times\text{简单变换 2}\times\text{简单变换 3}
+content/svd.html	info-text-cjk	\text{简单变换 3} 含中文（字体回退可读，仅字号/基线可能不齐）	A = \text{简单变换 1}\times\text{简单变换 2}\times\text{简单变换 3}
+content/svd.html	info-text-cjk	\text{逆时针转 } 含中文（字体回退可读，仅字号/基线可能不齐）	R=\begin{bmatrix}0&-1\\1&0\end{bmatrix}\quad(\text{逆时针转 }90^\circ)
+content/svd.html	info-text-cjk	\text{横向拉 } 含中文（字体回退可读，仅字号/基线可能不齐）	\Sigma=\begin{bmatrix}3&0\\0&0.5\end{bmatrix}\quad(\text{横向拉 }3\text{ 倍，纵向压成一半})
+content/svd.html	info-text-cjk	\text{ 倍，纵向压成一半} 含中文（字体回退可读，仅字号/基线可能不齐）	\Sigma=\begin{bmatrix}3&0\\0&0.5\end{bmatrix}\quad(\text{横向拉 }3\text{ 倍，纵向压成一半})
+content/svd.html	info-text-cjk	\text{(秩-k 最优近似)} 含中文（字体回退可读，仅字号/基线可能不齐）	A_k = \sum_{i=1}^k \sigma_i u_i v_i^T\quad\text{(秩-k 最优近似)}
+content/svd.html	info-text-cjk	\text{(条件数)} 含中文（字体回退可读，仅字号/基线可能不齐）	\kappa(A) = \sigma_1 / \sigma_r\quad\text{(条件数)}
+content/svd.html	info-text-cjk	\text{谱分解} 含中文（字体回退可读，仅字号/基线可能不齐）	A=Q\Lambda Q^{T}\ \ (\text{谱分解}),\qquad A=U\Sigma V^{T}\ \ (\text{SVD})
+content/svd.html	info-text-cjk	\text{（维数不同）} 含中文（字体回退可读，仅字号/基线可能不齐）	A=\begin{bmatrix}1&0\\0&1\\0&0\end{bmatrix}=I_3\begin{bmatrix}1&0\\0&1\\0&0\end{bmatrix}I_2,\qquad U
+content/symplectic-geometry.html	info-text-cjk	\text{Darboux 标准形} 含中文（字体回退可读，仅字号/基线可能不齐）	\omega=\sum dp_i\wedge dq_i\quad(\text{Darboux 标准形})
+content/symplectic-geometry.html	info-text-cjk	\text{哈密顿流保 } 含中文（字体回退可读，仅字号/基线可能不齐）	\iota_{X_H}\omega=dH,\qquad L_{X_H}\omega=0\quad(\text{哈密顿流保 } \omega)
+content/symplectic-geometry.html	info-text-cjk	\text{矩映射定义} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle d\mu(p)(v),\xi\rangle=\omega_p(X_\xi(p),v)\quad(\text{矩映射定义})
+content/symplectic-geometry.html	info-text-cjk	\text{经 } 含中文（字体回退可读，仅字号/基线可能不齐）	\mu^{-1}(0)/S^1\cong\mathbb{C}\quad(\text{经 } w=z_1z_2),\qquad \dim(M/\!/G)=2=4-2\cdot1
+content/thermodynamics.html	info-text-cjk	\text{δ 非全微分 vs d } 含中文（字体回退可读，仅字号/基线可能不齐）	\oint \delta Q \ne 0,\qquad \oint dU=0\quad(\text{δ 非全微分 vs d 全微分})
+content/thermodynamics.html	info-text-cjk	\text{自由膨胀} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta S = nR\ln\frac{V_2}{V_1}\gt 0\quad(\text{自由膨胀})
+content/thermodynamics.html	info-text-cjk	\text{恒容} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta U=nC_v\Delta T\ (\text{恒容}),\qquad Q_P=\Delta U+P\Delta V\ (\text{恒压})
+content/thermodynamics.html	info-text-cjk	\text{恒压} 含中文（字体回退可读，仅字号/基线可能不齐）	\Delta U=nC_v\Delta T\ (\text{恒容}),\qquad Q_P=\Delta U+P\Delta V\ (\text{恒压})
+content/thermodynamics.html	info-text-cjk	\text{热力学恒等式} 含中文（字体回退可读，仅字号/基线可能不齐）	dU=T\,dS-P\,dV\qquad(\text{热力学恒等式})
+content/thermodynamics.html	info-text-cjk	\text{自由能—配分函数} 含中文（字体回退可读，仅字号/基线可能不齐）	F=-k_B T\ln Z\qquad(\text{自由能—配分函数})
+content/thermodynamics.html	info-text-cjk	\text{Maxwell 关系之一} 含中文（字体回退可读，仅字号/基线可能不齐）	\left(\frac{\partial S}{\partial V}\right)_T=\left(\frac{\partial P}{\partial T}\right)_V\qquad(\tex
+content/thermodynamics.html	info-text-cjk	\text{第二定律 + Boltz} 含中文（字体回退可读，仅字号/基线可能不齐）	dS_{int}\ge 0,\qquad S=k_B\ln W\qquad(\text{第二定律 + Boltzmann 熵})
+content/turing-machine.html	info-text-cjk	\text{有限} 含中文（字体回退可读，仅字号/基线可能不齐）	M=(Q,\ \Sigma,\ \Gamma,\ \delta),\qquad Q\ \text{有限},\ \Sigma\subseteq\Gamma\setminus\{\square\},\ \
+content/turing-machine.html	info-text-cjk	\text{有限含} 含中文（字体回退可读，仅字号/基线可能不齐）	M=(Q,\ \Sigma,\ \Gamma,\ \delta),\qquad Q\ \text{有限},\ \Sigma\subseteq\Gamma\setminus\{\square\},\ \
+content/turing-machine.html	info-text-cjk	\text{已证} 含中文（字体回退可读，仅字号/基线可能不齐）	P\ \subseteq\ NP\ \subseteq\ PSPACE\ \subseteq\ EXPTIME,\qquad P\ \neq\ EXPTIME\ (\text{已证}).
+content/twin-prime.html	info-text-cjk	\text{是否存在无穷多对素数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{是否存在无穷多对素数 }(p,p+2)?
+content/twin-prime.html	info-text-cjk	\text{对} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{对} & \text{本项} & \text{累计}\\
+(3,5)&0.5333&0.5333\\
+(5,7)&0.3429&0.8762\\
+
+content/twin-prime.html	info-text-cjk	\text{本项} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{对} & \text{本项} & \text{累计}\\
+(3,5)&0.5333&0.5333\\
+(5,7)&0.3429&0.8762\\
+
+content/twin-prime.html	info-text-cjk	\text{累计} 含中文（字体回退可读，仅字号/基线可能不齐）	\begin{array}{c|c|c}
+\text{对} & \text{本项} & \text{累计}\\
+(3,5)&0.5333&0.5333\\
+(5,7)&0.3429&0.8762\\
+
+content/twin-prime.html	info-text-cjk	\text{存在无穷多素数 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{存在无穷多素数 }p\text{ 使 }p+2\text{ 是至多两个素数之积}
+content/twin-prime.html	info-text-cjk	\text{ 使 } 含中文（字体回退可读，仅字号/基线可能不齐）	\text{存在无穷多素数 }p\text{ 使 }p+2\text{ 是至多两个素数之积}
+content/twin-prime.html	info-text-cjk	\text{ 是至多两个素数之积} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{存在无穷多素数 }p\text{ 使 }p+2\text{ 是至多两个素数之积}
+content/twin-prime.html	info-text-cjk	\text{每个大偶数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{每个大偶数}=\text{素数}+P_2
+content/twin-prime.html	info-text-cjk	\text{素数} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{每个大偶数}=\text{素数}+P_2
+content/twin-prime.html	info-text-cjk	\text{孪生素数猜想} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{孪生素数猜想}: \liminf_{n\to\infty}(p_{n+1}-p_n)=2
+content/twin-prime.html	info-text-cjk	\text{EH 成立} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{EH 成立}\ \Rightarrow\ \liminf(p_{n+1}-p_n)\le 6
+content/twin-prime.html	info-text-cjk	\text{Brun 常数，收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	B=\sum_{(p,p+2)}\left(\frac1p+\frac1{p+2}\right)\approx 1.90216\quad(\text{Brun 常数，收敛})
+content/twin-prime.html	info-text-cjk	\text{可容许} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{可容许}: \forall p,\ H\ \text{不覆盖}\ \mathbb{Z}/p\mathbb{Z}\ \text{的全部剩余类}
+content/twin-prime.html	info-text-cjk	\text{不覆盖} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{可容许}: \forall p,\ H\ \text{不覆盖}\ \mathbb{Z}/p\mathbb{Z}\ \text{的全部剩余类}
+content/twin-prime.html	info-text-cjk	\text{的全部剩余类} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{可容许}: \forall p,\ H\ \text{不覆盖}\ \mathbb{Z}/p\mathbb{Z}\ \text{的全部剩余类}
+content/variational-calculus.html	info-text-cjk	\text{ 不显含 } 含中文（字体回退可读，仅字号/基线可能不齐）	L-y'\frac{\partial L}{\partial y'}=\text{const}\quad(\text{Beltrami, } L\text{ 不显含 }x)
+content/variational-calculus.html	info-text-cjk	\text{Noether 守恒量} 含中文（字体回退可读，仅字号/基线可能不齐）	Q=\frac{\partial L}{\partial \dot{q}}\,\delta q-K\quad(\text{Noether 守恒量})
+content/variational-calculus.html	info-text-cjk	\text{长度} 含中文（字体回退可读，仅字号/基线可能不齐）	y=2x,\qquad \text{长度}=\int_0^1\sqrt{1+4}\,dx=\sqrt{5}\approx 2.236
+content/variational-calculus.html	info-text-cjk	\text{(Noether 守恒量} 含中文（字体回退可读，仅字号/基线可能不齐）	Q=\frac{\partial L}{\partial \dot{q}}\,\delta q-K\quad\text{(Noether 守恒量)}
+content/y combinator.html	info-text-cjk	\text{注意绑定变量先 α 改名} 含中文（字体回退可读，仅字号/基线可能不齐）	(\lambda x.\,M)\,N\longrightarrow M[x:=N]\qquad(\text{注意绑定变量先 α 改名避开冲突}).
+content/y combinator.html	info-text-cjk	\text{不动点恒等式} 含中文（字体回退可读，仅字号/基线可能不齐）	YF = F(YF)\qquad(\text{不动点恒等式})
+content/yang-mills-mass-gap.html	info-text-cjk	\text{非阿贝尔：场自带电荷} 含中文（字体回退可读，仅字号/基线可能不齐）	\mathcal{L}_{\mathrm{YM}}=-\frac14\operatorname{Tr}(F_{\mu\nu}F^{\mu\nu}),\qquad F=dA+A\wedge A\qqua
+content/yang-mills-mass-gap.html	info-text-cjk	\text{非线性的场方程} 含中文（字体回退可读，仅字号/基线可能不齐）	D_\mu F^{\mu\nu}=0,\qquad D=\partial+g[A,\ \cdot\ ]\qquad(\text{非线性的场方程})
+content/yang-mills-mass-gap.html	info-text-cjk	\text{对 SU(2)} 含中文（字体回退可读，仅字号/基线可能不齐）	F^{a}_{\mu\nu}=\partial_\mu A^{a}_{\nu}-\partial_\nu A^{a}_{\mu}+g\,f^{abc}A^{b}_{\mu}A^{c}_{\nu}\qq
+content/yang-mills-mass-gap.html	info-text-cjk	\text{面积律} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle W(C)\rangle\sim e^{-\sigma A(C)}\ (\text{面积律});\qquad V(R)\sim\sigma R\ (\text{禁闭});\qquad \
+content/yang-mills-mass-gap.html	info-text-cjk	\text{禁闭} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle W(C)\rangle\sim e^{-\sigma A(C)}\ (\text{面积律});\qquad V(R)\sim\sigma R\ (\text{禁闭});\qquad \
+content/yang-mills-mass-gap.html	info-text-cjk	\text{谱 gap} 含中文（字体回退可读，仅字号/基线可能不齐）	\langle W(C)\rangle\sim e^{-\sigma A(C)}\ (\text{面积律});\qquad V(R)\sim\sigma R\ (\text{禁闭});\qquad \
+content/yang-mills-mass-gap.html	info-text-cjk	\text{渐近自由} 含中文（字体回退可读，仅字号/基线可能不齐）	\alpha_s(Q^2)\sim\frac{1}{\beta_0\ln(Q^2/\Lambda^2)}\to0\ (Q\to\infty)\qquad(\text{渐近自由})
+content/zeta.html	info-text-cjk	\text{通常称黎曼} 含中文（字体回退可读，仅字号/基线可能不齐）	\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}\qquad(\text{通常称黎曼}\ \zeta\ \text{函数})
+content/zeta.html	info-text-cjk	\text{函数} 含中文（字体回退可读，仅字号/基线可能不齐）	\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}\qquad(\text{通常称黎曼}\ \zeta\ \text{函数})
+content/zeta.html	info-text-cjk	\text{收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{n=1}^{\infty}\frac{1}{n^s}\ \text{收敛}\iff \int_1^\infty\frac{dx}{x^s}\ \text{收敛}\iff s&gt;1
+content/zeta.html	info-text-cjk	\text{收敛} 含中文（字体回退可读，仅字号/基线可能不齐）	\sum_{n=1}^{\infty}\frac{1}{n^s}\ \text{收敛}\iff \int_1^\infty\frac{dx}{x^s}\ \text{收敛}\iff s&gt;1
+content/zeta.html	info-text-cjk	\text{只含} 含中文（字体回退可读，仅字号/基线可能不齐）	\prod_{p\le P}\left(1-\frac1p\right)^{-1}=\sum_{\substack{n\ge1\\ \text{只含}\le P\ \text{的素因子}}}\frac
+content/zeta.html	info-text-cjk	\text{的素因子} 含中文（字体回退可读，仅字号/基线可能不齐）	\prod_{p\le P}\left(1-\frac1p\right)^{-1}=\sum_{\substack{n\ge1\\ \text{只含}\le P\ \text{的素因子}}}\frac
+content/zeta.html	info-text-cjk	\text{素数无穷多} 含中文（字体回退可读，仅字号/基线可能不齐）	\therefore\ \text{素数无穷多}\qquad\blacksquare
+content/zeta.html	info-text-cjk	\text{平凡零点} 含中文（字体回退可读，仅字号/基线可能不齐）	\zeta(-2)=\zeta(-4)=\zeta(-6)=\cdots=0\quad(\text{平凡零点})
+content/zeta.html	info-text-cjk	\text{所有非平凡零点都在临界线} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{所有非平凡零点都在临界线 }\ \mathrm{Re}(s)=\frac12\ \text{上}\qquad(\text{黎曼假设，RH})
+content/zeta.html	info-text-cjk	\text{上} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{所有非平凡零点都在临界线 }\ \mathrm{Re}(s)=\frac12\ \text{上}\qquad(\text{黎曼假设，RH})
+content/zeta.html	info-text-cjk	\text{黎曼假设，RH} 含中文（字体回退可读，仅字号/基线可能不齐）	\text{所有非平凡零点都在临界线 }\ \mathrm{Re}(s)=\frac12\ \text{上}\qquad(\text{黎曼假设，RH})
+content/zeta.html	info-text-cjk	\text{——逐渐逼近，但永远慢吞} 含中文（字体回退可读，仅字号/基线可能不齐）	\frac{\pi^2}{6}=1.644934\ 0668\ldots\qquad S_{10000}\approx 1.64483\ \text{——逐渐逼近，但永远慢吞吞}
+content/zeta.html	info-text-cjk	\text{平凡零点} 含中文（字体回退可读，仅字号/基线可能不齐）	\zeta(-2)=\zeta(-4)=\zeta(-6)=\cdots=0\qquad(\text{平凡零点})
+content/zeta.html	info-text-cjk	\text{在 } 含中文（字体回退可读，仅字号/基线可能不齐）	|\zeta(\sigma)^3\,\zeta(\sigma+it)^4\,\zeta(\sigma+2it)|\ \text{在 }\sigma\downarrow1\ \text{时趋向 }\in
+content/zeta.html	info-text-cjk	\text{时趋向 } 含中文（字体回退可读，仅字号/基线可能不齐）	|\zeta(\sigma)^3\,\zeta(\sigma+it)^4\,\zeta(\sigma+2it)|\ \text{在 }\sigma\downarrow1\ \text{时趋向 }\in

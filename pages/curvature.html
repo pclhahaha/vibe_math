@@ -26,7 +26,7 @@
     <h2>📐 曲率 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">平行移动绕一圈，矢量转了多少</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='curvature',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='curvature',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -87,7 +87,7 @@
 <div class="formula display" data-tex="K = 0\cdot\frac{1}{R} = 0,\qquad H = \frac{0 + 1/R}{2} = \frac{1}{2R}"></div>
 <p>圆柱"看起来弯"但 K = 0——它摊得平（〇节的纸卷）。H ≠ 0 说明它的弯只是"外在的"。</p>
 <p><strong>例 4：马鞍面 z = x² − y² 在原点。</strong> 沿 x 轴：法截线 z = x²，向上弯，κ₁ = 2。沿 y 轴：法截线 z = −y²，向下弯，κ₂ = −2。主曲率异号：</p>
-<div class="formula display" data-tex="K = 2\cdot(-2) = -4 < 0,\qquad H = \frac{2 + (-2)}{2} = 0"></div>
+<div class="formula display" data-tex="K = 2\cdot(-2) = -4 &lt; 0,\qquad H = \frac{2 + (-2)}{2} = 0"></div>
 <p>马鞍面 K &lt; 0（薯片形），且 H = 0——它是极小曲面的局部代表。对照：抛物面 z = x² + y² 在原点两个方向都向上弯，K = 4 &gt; 0。</p>
 <div class="key-insight">三种符号一次集齐：球面 K &gt; 0、平面与圆柱 K = 0、马鞍面 K &lt; 0。而 H 单独说了不算——圆柱和平面 K 相同但 H 不同。K 才是"曲面自己"的弯曲。</div>
 </section>

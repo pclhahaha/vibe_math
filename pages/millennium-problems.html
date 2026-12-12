@@ -26,20 +26,20 @@
     <h2>🏆 千禧年大奖问题 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★★</span></h2>
     <p class="subtitle">Clay研究所2000年悬赏的7个百万美元问题——1个已解,6个等待英雄</p>
     <span class="cat-tag">Part 3: 前沿与问题</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='millennium-problems',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='millennium-problems',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
 <div class="lesson-nav" style="display:flex;justify-content:space-between;margin-top:12px;gap:8px">
   <a href="/vibe_math/pages/hilbert-problems.html" id="prev-lesson" style="visibility:visible;background:#1f1f25;color:#a78bfa;border:1px solid #3a3a45;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">&larr; 📋 Hilbert 23个问题</a>
-  <a href="#" id="next-lesson" style="visibility:hidden;background:#1f1f25;color:#a78bfa;border:1px solid #3a3a45;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em"> &rarr;</a>
+  <a href="/vibe_math/pages/riemann-lean.html" id="next-lesson" style="visibility:visible;background:#1f1f25;color:#a78bfa;border:1px solid #3a3a45;padding:6px 16px;border-radius:6px;text-decoration:none;font-size:.85em">🤖 黎曼猜想的机器证明 &rarr;</a>
 </div>
   </div>
   <div class="content-col deep">
 <section>
 <h3>〇、具体动机——七道一百万美金、至今六道没解的题</h3>
 <p>先认识这七个"超级谜题"里的具体面孔——每道都能用一句话和一个具体例子说出来：</p>
-<div class="formula display" data-tex="\text{P vs NP: 答案能秒验证的问题，答案也能秒找到吗？}\quad\text{（验证 30 个城市的一条回路 < 1 秒，找出来呢？）}"></div>
+<div class="formula display" data-tex="\text{P vs NP: 答案能秒验证的问题，答案也能秒找到吗？}\quad\text{（验证 30 个城市的一条回路 &lt; 1 秒，找出来呢？）}"></div>
 <div class="formula display" data-tex="\text{Poincaré: 无洞的三维空间一定是三维球面吗？}\quad\text{（✅ Perelman 2003 已解）}"></div>
 <div class="formula display" data-tex="\text{Riemann: }\zeta(s)\text{ 的零点全在实部 }1/2\text{ 上吗？}\quad\text{（已验 10}^{13}\text{ 个，仍是猜）}"></div>
 <p>2000 年 5 月，位于美国麻省剑桥的 Clay 数学研究所在巴黎宣布了<strong>七个千禧年大奖问题</strong>——每个解决者一百万美元。它们覆盖数学的方方面面：从"验证很快是否意味着求解很快"（P vs NP）、到"水流会不会突然爆掉"（Navier–Stokes）、再到"数字密码的安全根基"（Riemann 假设）。</p>

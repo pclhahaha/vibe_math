@@ -26,7 +26,7 @@
     <h2>📦 高维几何与测度集中 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">调维度看真相：体积都在表面壳里，随机向量几乎正交</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='high-dim-geometry',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='high-dim-geometry',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -76,7 +76,7 @@
 <div class="formula display" data-tex="P(\text{1\% 壳内})\approx 1-1.7\times10^{-9}\ \approx\ 99.9999998\%\qquad\blacksquare"></div>
 <p>——d=1000 时"内部"几乎是空集：99.9999998% 的点离边界不到 1%。</p>
 <p><strong>第二步：(b) 球壳。</strong> (0.99)^1000 = e^{1000·ln0.99}=e^{−10.05}≈4.3×10⁻⁵：</p>
-<div class="formula display" data-tex="P(r<0.99)=4.3\times10^{-5},\qquad P(r>0.99)=99.9957\%\qquad\blacksquare"></div>
+<div class="formula display" data-tex="P(r&lt;0.99)=4.3\times10^{-5},\qquad P(r>0.99)=99.9957\%\qquad\blacksquare"></div>
 <p><strong>第三步：(c) 到中心距离。</strong> 立方体中心 (½,…,½)，随机点 X 的 E[‖X−½‖²] = d·Var(U)=d/12，故</p>
 <div class="formula display" data-tex="\mathbb{E}\|X-\tfrac12\mathbf{1}\|\approx\sqrt{d/12}=\sqrt{83.3}\approx9.1\qquad(d=1000)"></div>
 <p>而最远角点距离 = √d/2 ≈ 15.8。<strong>几乎每个点都在距中心 9.1 附近的壳层里，既不远也不近</strong>——"角点极端""中心空旷"同时成立。∎</p>

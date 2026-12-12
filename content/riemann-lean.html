@@ -1,0 +1,206 @@
+<section>
+<h3>〇、直觉入门——2026 年 11 月 20 日，一份 1700 万行的代码</h3>
+<p>1859 年，Riemann 在一篇八页的论文里随手写下了一个猜想：ζ 函数的非平凡零点，全都落在复平面上一条竖直的直线上。此后 167 年，它成了数学里最有名的一道门——Clay 研究所给它挂上 100 万美元，无数人撞在上面。</p>
+<p>2026 年 11 月 20 日，Anthropic 的数学家 Levent Alpöge 公布了一份"证明"：不是论文，而是<strong>约 1700 万行 Lean 代码</strong>，分 14 个压缩包发布。按他的说法，若把论证摊成人能读的文本，超过 <strong>25 万页</strong>；而真正给人看的说明只有 <strong>4 页</strong>。同一天，Lean 与 Mathlib 社区发布联合声明：他们核验了这份代码，<strong>确认它证明的命题就是黎曼猜想，且证明本身正确</strong>。</p>
+<p>同一天还有另一件事：美国数学会主席 Ravi Vakil 公布了一份 <strong>940 页、完全由人力完成</strong>的广义黎曼猜想证明草稿，作者是 Alessandro Masullo。两件事撞在同一天，把数学界劈成了两半：一半在惊叹，一半在问——<strong>25 万页的东西，算"知道"吗？</strong></p>
+<div class="key-insight">洞察：这一课不教你证黎曼猜想（没人教得了），而是教你读懂"机器证明"这件事本身：它凭什么算证明、它会在哪里骗你、以及一个普通人怎样真正参与进去。看到这里，你已经拿到了本课的核心问题。</div>
+</section>
+<div class="key-insight" style="border-left-color:#f78166"><strong>⚠️ 背景提示</strong>：本课属于 <strong>前沿</strong> 级别，但路线是"少公式、多结构"——真正需要的前置只有 <a href="/pages/zeta.html">黎曼 ζ 函数</a> 里的零点概念，以及 <a href="/pages/proof-intro.html">证明是什么</a> 里"什么叫证明"。<p><strong>建议先掌握</strong>：<a href="/pages/zeta.html">黎曼 ζ 函数</a>、<a href="/pages/proof-intro.html">证明是什么</a>。若没读过，先看「〇、直觉入门」也能跟上；形式逻辑部分可回头补 <a href="/pages/proof-theory.html">证明论</a>。</p></div>
+
+<section>
+<h3>一、一个具体问题——"零点都在一条线上"到底在说什么</h3>
+<p>先把对象摆出来。对 Re(s) &gt; 1，ζ 由两个等价的定义给出：</p>
+<div class="formula display" data-tex="\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^{s}}=\prod_{p}\left(1-p^{-s}\right)^{-1},\qquad \operatorname{Re}(s)\gt 1"></div>
+<p>右边那个乘积（Euler 乘积）是全部魔力的来源：它把"加法"（求和）和"乘法"（素数）缝在了一起。用解析延拓把 ζ 推到整个复平面（除了 s=1 的一个单极点），就得到两类零点：</p>
+<ul>
+<li><strong>平凡零点</strong>：s = −2, −4, −6, …，来自函数方程里的 Γ 因子，位置完全已知；</li>
+<li><strong>非平凡零点</strong>：全在带状区域 0 &lt; Re(s) &lt; 1 里，位置是谜。</li>
+</ul>
+<p>黎曼猜想（RH）说的就是：非平凡零点全部落在<strong>临界线</strong> Re(s) = 1/2 上。</p>
+<div class="formula display" data-tex="\zeta(s)=0,\quad 0\lt \operatorname{Re}(s)\lt 1\ \Longrightarrow\ \operatorname{Re}(s)=\tfrac12"></div>
+<p><strong>为什么这条线重要？</strong>因为零点的位置直接控制素数分布的误差项。Riemann 的显式公式把素数计数函数和零点一个个对应起来：</p>
+<div class="formula display" data-tex="\psi(x)=x-\sum_{\rho}\frac{x^{\rho}}{\rho}-\ln(2\pi)-\tfrac12\ln\!\left(1-x^{-2}\right)"></div>
+<p>求和跑遍所有非平凡零点 ρ。每个零点贡献一个振幅约 x<sup>Re(ρ)</sup> 的振荡项：零点越靠右，误差越大。RH 等价于说这些振荡全都只有 √x 的振幅，于是</p>
+<div class="formula display" data-tex="\pi(x)=\operatorname{Li}(x)+O\!\left(\sqrt{x}\,\ln x\right)"></div>
+<p>这就是"素数分布几乎和随机一样规整"的精确版本。反过来说，只要有一个零点偏到 Re(s) = 0.6，素数就会出现肉眼可见的、幅度 x<sup>0.6</sup> 的集体偏移。</p>
+<p><strong>数值上早就"验"过了：</strong>前 10<sup>13</sup> 个非平凡零点全部在线上（Gourdon, 2004）。但数学要的不是"前多少个"，是"全部"——这正是 2026 年那份代码声称做到的事。</p>
+</section>
+
+<section>
+<h3>二、先直觉后严格——"编译通过"为什么能当证明用</h3>
+<p>纸上的证明靠同行读。机器证明靠<strong>内核</strong>（kernel）读。这条路的理论根基是 Curry–Howard 对应：<strong>命题 = 类型，证明 = 该类型的一个项</strong>。于是"证明 P"变成"写出一个类型为 P 的程序"，而"检查证明"变成"类型检查"——后者是一个可以被几百行代码实现、且不会说谎的过程。</p>
+<p>Lean 4 就是这样一台检查器。它的信任基础小得惊人：一个几百行的内核、加上少数几条公理（Mathlib 允许的是 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code>）。你不需要相信 Alpöge、不需要相信 Claude、甚至不需要相信 Lean 的编译器——只要相信那几百行内核和几条公理。</p>
+<div class="key-insight">这就是"机器证明"的全部赌注：<strong>把对"人"的信任，换成对"内核 + 公理"的信任</strong>。前者会疲劳、会偏心、会漏看；后者不会。但代价是：内核只保证"从公理到结论"这一步，不保证"结论就是你想证的那个命题"。</div>
+<p>所以一次完整的机器验证至少有四道关，缺一不可：</p>
+<ol>
+<li><strong>陈述关</strong>：形式化的命题，是否忠实于自然语言的原命题？</li>
+<li><strong>证明关</strong>：代码里有没有 <code>sorry</code>（洞）、有没有偷偷加公理？</li>
+<li><strong>内核关</strong>：内核是否接受了这份证明？它依赖哪些公理？</li>
+<li><strong>复核关</strong>：换一台机器、换一个人、换一个检查器（comparator），结果是否一致？</li>
+</ol>
+<p>2026 年那份 RH 证明，四道关都过了：陈述取自 Mathlib 里经专家审校的定义，代码直接依赖的只有 Mathlib；数十人独立编译通过；社区用独立文件和 comparator 工具比对，确认所证定理与标准命题一致；导出证明再经 Lean 官方内核、con-leche、con-ron 以及多个第三方检查器验证。这就是 Lean 与 Mathlib 社区敢发那份联合声明的底气。</p>
+</section>
+
+<section>
+<h3>三、例题 1——为什么"陈述"才是最容易翻车的一关（一步步算完）</h3>
+<p><strong>题目。</strong> 下面这条 Lean 陈述，错在哪？</p>
+<pre class="lean-code">theorem rh_wrong : ∀ s : ℂ, riemannZeta s = 0 → s.re = 1 / 2</pre>
+<p><strong>第一步：读逻辑结构。</strong> 它是一个全称命题：对任意复数 s，只要 ζ(s) = 0，就要求 Re(s) = 1/2。</p>
+<p><strong>第二步：找反例。</strong> 平凡零点 s = −2 满足 ζ(−2) = 0，但 Re(−2) = −2 ≠ 1/2。所以这条命题<strong>是假的</strong>。</p>
+<p><strong>第三步：Lean 会怎么反应？</strong> 如果你试图证它，Lean 会拒绝——因为不存在这样的证明。但更阴险的情况是：命题本身假，你却用 <code>sorry</code> 让它"编译通过"（见例题 2）。这时系统一切正常，结论却是错的。</p>
+<p><strong>第四步：正确的写法。</strong> 必须把范围限制在临界带里（下面是结构示意，不是 Mathlib 原文）：</p>
+<pre class="lean-code">def RiemannHypothesis : Prop :=
+  ∀ s : ℂ, riemannZeta s = 0 → 0 &lt; s.re → s.re &lt; 1 → s.re = 1 / 2</pre>
+<p>或者等价地：先排除平凡零点，再断言 Re = 1/2。两种写法在数学上等价，但在形式化里"排除"的方式会影响后续每一条引理的写法——这就是为什么<strong>陈述的形式化本身就是一项研究工作</strong>，而不是抄写工作。</p>
+<p><strong>第五步：为什么这一关最贵？</strong> 2026 年的 Palomar 注册表把"陈述是否忠实"列成第一条检查，并专门用一个大模型当"陈述审稿人"。原因很实在：证明错了，内核会拦住；<strong>陈述错了，没有任何自动机制能拦住</strong>——只能靠人。</p>
+<div class="key-insight">教训：机器验证保证的是"从公理到你所写命题"这一段的正确性。它<strong>不保证你写对了命题</strong>。这也是为什么"AI 证明了 X"这类新闻，第一个该问的问题永远是：X 被形式化成了什么？</div>
+</section>
+
+<section>
+<h3>四、例题 2——亲手看见一个洞：<code>sorry</code> 与公理审计（本机实测）</h3>
+<p><strong>题目。</strong> 下面两条"定理"，一条真、一条假。为什么 Lean 对两条都"编译通过"？怎么把它们区分开？</p>
+<pre class="lean-code">theorem add_zero_demo (n : Nat) : n + 0 = n := by simp
+
+theorem cheat : 1 = 2 := by sorry</pre>
+<p><strong>第一步：编译。</strong> 把这两条存成 <code>Demo.lean</code>，运行 <code>lean Demo.lean</code>（不需要 Mathlib）。本机（Lean 4.36.0）的实测输出是：</p>
+<pre class="lean-code">Demo.lean:16:8: warning: declaration uses `sorry`
+'add_zero_demo' depends on axioms: [propext]
+'cheat' depends on axioms: [sorryAx]</pre>
+<p><strong>第二步：读输出。</strong> 注意三件事：</p>
+<ul>
+<li>假的 <code>cheat</code> <strong>没有报错</strong>，只有一条 warning——编译器允许你留下洞；</li>
+<li><code>#print axioms</code> 把洞暴露成了公理 <code>sorryAx</code>：任何依赖它的定理都"继承"了这个洞；</li>
+<li>真的 <code>add_zero_demo</code> 依赖 <code>propext</code>，这是 Mathlib 白名单里的公理，可接受。</li>
+</ul>
+<p><strong>第三步：结论。</strong> 判断一份 Lean 证明是否可信，不能看"编译成功"，要看<strong>公理列表</strong>。工程上的标准做法是：全仓库禁止 <code>sorry</code>/<code>admit</code>，跑 <code>#print axioms</code> 审计，只允许 <code>propext</code>、<code>Classical.choice</code>、<code>Quot.sound</code> 三条。</p>
+<p><strong>第四步：那 <code>cheat</code> 为什么还能"通过"？</strong> 因为 Lean 的设计哲学是"允许你先搭骨架，再填洞"。<code>sorry</code> 是一个显式的、可被审计的占位符——它的危险不在于存在，而在于<strong>没人去查</strong>。2026 年那份 1700 万行的代码，第一件被检查的事就是"有没有 sorry"。</p>
+</section>
+
+<section>
+<h3>五、例题 3——25 万页到底有多长（一步步算完）</h3>
+<p><strong>题目。</strong> 已知：1700 万行代码、约 25 万页自然语言、从介入到完成不足 6 周。请估算"人类读完"需要多久，并说明这意味着什么。</p>
+<p><strong>第一步：每行多少字符。</strong> 一页按 3000 字符算：</p>
+<div class="formula display" data-tex="\frac{2.5\times10^{5}\times 3\times10^{3}}{1.7\times10^{7}}\approx 44.1"></div>
+<p>即平均每行约 44 个字符。这个密度很像真实的 Lean 代码（短行、多缩进）。说明"25 万页"不是夸张，而是 1700 万行的合理展开。</p>
+<p><strong>第二步：按人类阅读速度算。</strong> 一个数学家一天精读 50 页（已经很快）：</p>
+<div class="formula display" data-tex="\frac{2.5\times10^{5}}{50}=5\times10^{3}\ \text{天}\approx 13.7\ \text{年}"></div>
+<p><strong>第三步：换成"团队并行"。</strong> 1000 人同时读，每人 250 页，5 天就能"过一遍"。但读一遍≠读懂：真正的理解要求能复述证明的<strong>策略</strong>、能指出<strong>关键引理</strong>、能回答"去掉哪一步会崩"。这一步没有并行解法。</p>
+<p><strong>第四步：对比生成速度。</strong> 6 周 vs 13.7 年，差了两个数量级。Tao 在 2026 年 ICM 的公开讲座里给这个现象起了个名字：<strong>证明消化不良</strong>（proof indigestion）——生成和验证被 AI 加速了，<strong>消化</strong>没有。</p>
+<div class="key-insight">这就是 2026 年之后数学最真实的瓶颈：不是"证不出来"，是"证出来之后没人吃得下"。谁能让 25 万页变成人能懂的东西，谁就站在了最缺人的位置上。</div>
+</section>
+
+<section>
+<h3>六、严格陈述——RH 的精确形式与"形式化陈述"的对应</h3>
+<p><strong>黎曼猜想（RH）。</strong> ζ 的所有非平凡零点 ρ 满足 Re(ρ) = 1/2。</p>
+<p><strong>广义黎曼猜想（GRH）。</strong> 对任意 Dirichlet 特征 χ，其 L 函数 L(s, χ) 的非平凡零点也满足 Re(s) = 1/2。GRH 蕴含 RH（取主特征），但严格更强。</p>
+<p><strong>零点计数。</strong> 令 N(T) 为 0 &lt; Im(ρ) ≤ T 的非平凡零点个数。Riemann–von Mangoldt 公式给出</p>
+<div class="formula display" data-tex="N(T)=\frac{T}{2\pi}\ln\frac{T}{2\pi}-\frac{T}{2\pi}+\frac78+O(\ln T)"></div>
+<p>这条公式只数"有多少个"，不数"在哪"。RH 等价于说：把这公式的误差项压到 O(ln T) 且所有零点都在线上——即"计数正确"加上"位置全对"。</p>
+<p><strong>形式化陈述长什么样。</strong> 在 Lean 里，它最终会被写成一条关于 <code>riemannZeta</code> 的 <code>Prop</code>，形如上面例题 1 第四步的结构：全称量化 + 零点条件 + 临界带限制 + 结论 Re = 1/2。真正的 Mathlib 版本还会处理 s = 1 的极点、平凡零点的排除方式、以及"临界带"的严格不等式——这些细节决定了后续几百条引理的形状。</p>
+<p><strong>2026 年那份证明到底证了什么。</strong> 按 Alpöge 的说明与社区声明：RH 与 GRH 都证了，且所证命题就是 Mathlib 中经审校的标准陈述。但要注意边界：</p>
+<ul>
+<li>形式化核验通过 ≠ 数学界"普遍接受"。Maynard 说他有 98%–99% 的把握；<strong>把握</strong>和<strong>共识</strong>是两件事。</li>
+<li>自然语言证明没有公开，只有 4 页说明。人类要"理解"，得从 Lean 代码反推——这是一项以年计的工作。</li>
+<li>同日的 Masullo 人力证明（940 页）走的是另一条路，学界对它的审读也在进行中。两条路互不替代。</li>
+</ul>
+</section>
+
+<section>
+<h3>七、AI 是怎么"参与"的——生成、验证、再生成</h3>
+<p>把 2026 年发生的事拆开看，AI 的作用不是"灵光一现"，而是一个极朴素的循环：</p>
+<pre class="lean-code">while 未通过:
+    草稿 = 模型(目标陈述, 上下文, Lean 报错历史)
+    结果 = Lean 编译(草稿)
+    if 结果.通过: break
+    上下文 += 结果.错误信息</pre>
+<p>DeepMind 的 AlphaProof Nexus（2026 年 10 月登上《Science》）就是这套循环的工程化版本：在 353 个 Erdős 开放问题里自主解决 9 个（其中两个悬了 56 年），在 OEIS 的 492 个开放猜想里解决 44 个。关键发现是：<strong>最基础的版本（商用大模型 + Lean 反馈循环）同样解决了那 9 个 Erdős 问题</strong>，只是难题上更费算力。换句话说，胜负手不在"更聪明的编排"，而在"更高效的 Lean 接口 + 更多尝试"。</p>
+<p>同一年，另外几种规模把这条路推到了极致：</p>
+<ul>
+<li><strong>OpenAI（2026-09-08）</strong>：约 1 万个 Agent、88 小时，产出 Navier–Stokes 存在性与光滑性问题的手稿。随后陷入"是否接触过他人未发表成果"的争议。</li>
+<li><strong>OpenAI（2026-10-06）</strong>：一次性公开 722 篇 AI 生成手稿（372 个结果族、17 个领域）。第一篇就被查出关键符号 +1 写成 −1，整条论证失效。</li>
+<li><strong>知乎哥德巴赫协作平台（2026-11-23 起）</strong>：6.5 万人、1095 个常驻 Agent，十来天把陈景润"1+2"推进到全偶数范围并通过 Lean 检验；两支队伍随后把"1+1.x"的数值一路压到 1+1.69。这是<strong>众包 + Agent + 形式化</strong>第一次跑通完整闭环。</li>
+</ul>
+<p>三条路的共同点：<strong>生成端已经很便宜，验证端成了稀缺资源</strong>。这就是为什么 2026 年下半年最稀缺的岗位不是"会调模型的人"，而是"能把数学写成 Lean、并能判断陈述对不对的人"。</p>
+</section>
+
+<section>
+<h3>八、反例与陷阱——机器证明会在哪些地方骗你</h3>
+<p><strong>陷阱 1：陈述错位（最致命）。</strong> 例题 1 已经演示：把平凡零点漏掉，命题就假了。更隐蔽的是"弱化"：证了一个比原命题弱的版本，新闻稿却按原命题发。防法：陈述必须能回溯到权威定义（Mathlib 的审校定义、论文原文），并逐条比对。</p>
+<p><strong>陷阱 2：<code>sorry</code> 与偷偷加公理。</strong> 例题 2 演示了 <code>sorryAx</code>。另一种更隐蔽：把某篇文献的结论直接 <code>axiom</code> 掉，然后"证明"它。防法：全仓库 <code>#print axioms</code> 审计 + 禁止新增公理。</p>
+<p><strong>陷阱 3：内核之外的信任。</strong> Lean 内核只有几百行，但<strong>编译器、硬件、以及"你运行的那份二进制"</strong>不在内核里。真正的极端场景要独立实现检查器（comparator）交叉验证——2026 年的 RH 证明正是这么做的。这不是偏执：如果结论是"千禧年难题"，验证成本必须匹配。</p>
+<p><strong>陷阱 4：把"通过核验"当成"理解"。</strong> 这是最容易被新闻带偏的一条。机器核验解决的是"对不对"，不解决"为什么"。丘成桐的说法是"数学研究进入了一个新纪元"，但他同时强调：<strong>理解证明、提炼理论、提出新问题，仍须由人类完成</strong>。</p>
+<p><strong>陷阱 5：优先权与污染。</strong> AI 生成的证明可能"记得"训练数据里的未发表想法。OpenAI 的 Navier–Stokes 手稿就因此被质疑。防法：公开时间戳、公开完整对话/工具链、接受独立复现。</p>
+</section>
+
+<section>
+<h3>九、当前状态——什么已经解决，什么还开着</h3>
+<p><strong>已经发生（2026）：</strong></p>
+<ul>
+<li>RH 与 GRH 的 Lean 形式化证明通过社区核验（2026-11-20）；</li>
+<li>AI 在 Erdős 问题、OEIS 猜想上批量产出可核验结果（AlphaProof Nexus，2026-10）；</li>
+<li>众包平台把"1+2"推到全偶数范围（2026-11），证明"普通人 + Agent + Lean"这条流水线可行；</li>
+<li>验证基础设施成型：Palomar 注册表（2026-08）、erdosproblems.ai、Formal Conjectures（7559 条形式化陈述，其中 1642 条开放）。</li>
+</ul>
+<p><strong>还开着的（也是机会）：</strong></p>
+<ul>
+<li><strong>人类可读化</strong>：25 万页 → 一本能读的书。目前几乎没人做，且做出来就是历史级的工作。</li>
+<li><strong>证明的"骨架提取"</strong>：哪些引理是本质的？哪些是机器绕路？这需要数学品味，AI 暂时给不了。</li>
+<li><strong>GRH 的人类证明</strong>：Masullo 的 940 页仍在审读；它与 Lean 证明互不替代。</li>
+<li><strong>Mathlib 化</strong>：把新证明里的通用工具抽进 Mathlib，供后人复用——这是最"工程"也最缺人的活。</li>
+<li><strong>教学</strong>：怎么把"机器证明"讲给高中生听？这门课就是一个尝试。</li>
+</ul>
+</section>
+
+<section>
+<h3>关键论文</h3>
+<ul>
+<li><strong>Riemann (1859)</strong>：<em>"Über die Anzahl der Primzahlen unter einer gegebenen Grösse"</em>——八页论文，ζ 与素数分布的全部起点。</li>
+<li><strong>Gourdon (2004)</strong>：<em>"The 10<sup>13</sup> first zeros of the Riemann zeta function"</em>——数值验证的里程碑，前 10<sup>13</sup> 个零点全在线上。</li>
+<li><strong>Alpöge (2026)</strong>：RH 的 Lean 形式化证明，1700 万行、14 个压缩包，附 4 页说明；与 Claude 协作，从介入到完成不足 6 周。</li>
+<li><strong>Lean FRO / Mathlib Initiative (2026-11-20)</strong>：联合声明，按四条准则认证该证明的陈述与证明均正确。</li>
+<li><strong>Masullo (2026)</strong>：940 页广义黎曼猜想人力证明草稿，由 AMS 主席 Vakil 公布并邀请同行审读。</li>
+<li><strong>AlphaProof Nexus (2026, <em>Science</em>)</strong>：LLM + Lean 反馈循环，353 个 Erdős 问题解决 9 个、OEIS 492 个猜想解决 44 个。</li>
+<li><strong>h1 (2026)</strong>：极简 Agent 循环 + 高效 Lean 接口，在若干基准上追平复杂工作流，并解决 8 个 Formal Conjectures 开放问题。</li>
+<li><strong>Palomar (2026-08)</strong>：Lean 验证数学的注册表，用 Comparator + 陈述审稿 + 披露审计建立"可引用"的最低标准。</li>
+</ul>
+</section>
+
+<section>
+<h3>工作题——从陈述到流水线</h3><p class="practice-hint">建议：从 <b>入门</b> 开始做；卡住时先看「提示」，实在不会再展开「显示解答」。最后一道 <b>挑战</b> 是真正检验理解的那道。</p>
+<p><span class="difficulty easy">入门</span><strong>题 1（平凡零点）。</strong> 写出 ζ 的平凡零点通式，并说明为什么 RH 的形式化陈述必须把它们排除在外。<strong>提示：</strong>函数方程里的 Γ 因子在负偶数处有极点。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2（零点计数）。</strong> 用 N(T) 公式估算 N(1000)，并与已知值 649 比较。<strong>提示：</strong>先算 T/2π，再算 ln(T/2π)。</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3（四道关）。</strong> 假设有人发给你一个 Lean 仓库，声称证明了某个猜想。写出你会依次检查的 5 件事，并说明每件事能挡住什么。<strong>提示：</strong>从"陈述从哪来"开始，到"有没有 sorry"、"公理列表"、"独立编译"、"comparator 比对"。</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4（为什么"简单循环"够用）。</strong> 用"生成—验证"循环的视角解释：为什么 AlphaProof Nexus 的基础版（只靠商用模型 + Lean 反馈）也能解决 9 个 Erdős 问题？这对"个人怎么参与"意味着什么？<strong>提示：</strong>把"模型的智力"和"尝试的次数 × 验证的严格性"分开看。</p>
+<details><summary>显示解答</summary>
+<p><span class="difficulty easy">入门</span><strong>题 1</strong>：平凡零点是 s = −2n（n = 1, 2, 3, …）。它们来自函数方程中 Γ(s/2) 在非正整数处的极点，位置完全已知、与素数分布无关。若不排除，命题"ζ(s)=0 ⟹ Re(s)=1/2"在 s=−2 处为假，整个陈述失去意义。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 2</strong>：T = 1000，T/2π ≈ 159.155，ln(159.155) ≈ 5.070，乘积 ≈ 806.9；减 159.155 得 647.7；加 7/8 得 <strong>648.6</strong>。取整为 649，与已知值一致（误差来自 O(ln T) 项）。∎</p>
+<p><span class="difficulty mid">进阶</span><strong>题 3</strong>：① 陈述来源——挡住"证错命题"；② 全仓库搜 <code>sorry</code>/<code>admit</code>——挡住"洞"；③ <code>#print axioms</code> 白名单——挡住"偷偷加公理"；④ 干净环境独立编译——挡住"本机能过、别人不能过"；⑤ comparator/独立检查器比对陈述与证明——挡住"陈述被悄悄改写"和"内核/工具链差异"。∎</p>
+<p><span class="difficulty hard">挑战</span><strong>题 4</strong>：因为这类问题的瓶颈不是"想出一个绝妙思路"，而是"在巨大搜索空间里持续试错，且每一步都能被严格判定"。Lean 把"判定"变得免费且可靠，于是"尝试次数"可以直接换成"成功率"；基础版模型智力够用，缺的只是算力和反馈接口。对个人的含义：<strong>你不需要训模型，你需要提供"高质量的验证环境 + 好问题"</strong>——这正是形式化、陈述审校、题目拆解值钱的原因。∎</p>
+</details>
+</section>
+
+<section><h3>试试看——练习与提示</h3>
+<p><strong>试试看 1（跑一遍）。</strong> 把例题 2 的代码存成 <code>Demo.lean</code>，用 Lean 4 跑一遍，确认输出里的 <code>sorryAx</code>。<strong>提示：</strong>仓库里已有 <code>lean/Demo.lean</code>，直接 <code>lean lean/Demo.lean</code> 即可；不需要 Mathlib。想边玩边学，先跑 <code>npm run lean:play</code>，再打开 <a href="/lean/index.html">Lean 闯关</a>（16+ 关，每步都由本机 Lean 判定）。</p>
+<p><strong>试试看 2（把洞补上）。</strong> 把 <code>cheat</code> 里的 <code>sorry</code> 换成 <code>rfl</code>，看 Lean 报什么错。<strong>提示：</strong>会报"类型不匹配"——这就是 Lean 拒绝假证明的方式，也是它和"嘴上说证完了"的区别。</p>
+<p><strong>试试看 3（读一条真陈述）。</strong> 到 Formal Conjectures 仓库里找一条你熟悉的猜想，读它的 Lean 陈述，指出它比自然语言版本多了哪些限制条件。<strong>提示：</strong>重点看边界情形：0、1、平凡解、空集。</p>
+<p><strong>试试看 4（给新闻打分）。</strong> 找一条"AI 证明了 X"的新闻，用本课的四道关给它打分：陈述、证明、内核、复核，各能打几分？<strong>提示：</strong>大多数新闻只覆盖了第 2–3 关，第 1 关几乎从不提。</p>
+</section>
+
+<section><h3>教科书与进一步阅读</h3>
+<p>本课的博士级标准教材：</p>
+<p>&rarr; <strong>H. M. Edwards, <em>Riemann's Zeta Function</em></strong>（1974）——ζ 与 RH 的经典导论。</p>
+<p>&rarr; <strong>E. C. Titchmarsh, <em>The Theory of the Riemann Zeta-Function</em></strong>（1986）——最全的技术参考。</p>
+<p>&rarr; <strong>J. Avigad 等, <em>Theorem Proving in Lean 4</em></strong>——Lean 的官方教材，从零到能读 Mathlib。</p>
+<p>&rarr; <strong>Lean 官方文档与 mathlib4 文档</strong>——查 <code>riemannZeta</code>、<code>Complex</code> 等定义的第一手来源。</p>
+</section>
+<section><h3>前置知识</h3>
+<p>学习本课前，建议先掌握：<a href="/pages/zeta.html">黎曼 ζ 函数</a>、<a href="/pages/proof-intro.html">证明是什么</a>、<a href="/pages/proof-theory.html">证明论</a>。</p>
+</section>
+<section><h3>关联课程</h3>
+<p>&rarr; <a href="/pages/zeta.html">〰️ 黎曼 ζ 函数</a>：本课的对象，零点与临界线的几何。</p>
+<p>&rarr; <a href="/pages/millennium-problems.html">🏆 千禧年大奖问题</a>：RH 是七个问题之一，本课是它在 2026 年的最新进展。</p>
+<p>&rarr; <a href="/pages/goldbach.html">👬 哥德巴赫猜想</a>：同一套"AI + Lean + 众包"流水线在数论另一端的实战。</p>
+<p>&rarr; <a href="/pages/proof-theory.html">📑 证明论</a>：什么叫"证明"、什么叫"可判定"，本课的哲学底座。</p>
+<p>&rarr; <a href="/pages/godel.html">⚡ Gödel 不完备</a>：形式系统的边界，理解"内核能保证什么"的另一面。</p>
+<p>&rarr; <a href="/pages/complex-plane.html">🔄 复平面与全纯函数</a>：解析延拓、零点、留数——读懂 ζ 的语言。</p>
+</section>

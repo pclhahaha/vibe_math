@@ -1,0 +1,1148 @@
+[
+ {
+  "file": "content/band-structure.html",
+  "idx": 12,
+  "heading": "五、教科书例题 2——一个真实的一维势：算带隙",
+  "before": "对 Fourier 分量，且 \\(V_G=V_{-G}=U=2\\,\\mathrm{eV}\\)。 第 2 步：代入带隙公式。 第 3 步：算边界处的自由电子能量（带隙的中心位置）。 在 \\(k=\\pi/a\\) 处，\\(E_k^0=\\hbar^2 k^2/2m\\)： <div class=\"formula display\"",
+  "after": "> 第 4 步：读出带边位置。 劈开后两个能级在 \\(2.35\\,\\mathrm{eV}\\) 上下各移 \\(2\\,\\mathrm{eV}\\)： <div cla",
+  "tex": "E_k^0=\\frac{\\hbar^2}{2m}\\left(\\frac{\\pi}{a}\\right)^2=\\frac{1.113\\times10^{-68}\\,(7.85\\times10^9)^2}{2\\times9.11\\times10^{-31}}\\,\\mathrm{J}\\approx2.35\\,\\mathrm{eV}",
+  "score": 9,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/bifurcation.html",
+  "idx": 4,
+  "heading": "六、关键公式",
+  "before": "赖）。 r=4 解析混沌： x=sin²θ 共轭于 θ↦2θ（mod 2π）；λ=ln 2。 窗口结构： r>r_∞ 的混沌区含无穷多稳定窗口（如 r=1+√8 周期 3 窗口），窗口内倍周期级联重演——分岔图是\"分形的\"（把窗口放大又见分岔图）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"x=\\sin",
+  "tex": "r_1=3,\\ r_2=1+\\sqrt6\\approx3.4495,\\ r_3\\approx3.5441,\\ldots\\ r_\\infty\\approx3.5699457",
+  "score": 9,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/fractal.html",
+  "idx": 0,
+  "heading": "一、一个具体问题——Koch 雪花的周长和面积：无限长的线怎么包住有限的雪",
+  "before": "的周长和面积：无限长的线怎么包住有限的雪 从等边三角形出发，每步把每条边中间的三分之一换成两条\"往外凸\"的边（形成一个角）。这就是 Koch 雪花 。我们用具体数字盯着它看。 周长。 设初始三角形边长为 1：每条边每步变成 4 条长度为原来的 1/3 的边。所以 <div class=\"formula display\"",
+  "after": "> 面积。 第 1 步加上 3 个边长为 1/3 的小三角形，第 2 步加上 12 个边长为 1/9 的、……每一步新增面积是上一步的 4/9 倍（数量×4，单",
+  "tex": "P_0=3,\\qquad P_n=3\\cdot\\left(\\tfrac43\\right)^n\\qquad\\Longrightarrow\\quad P_1=4,\\ P_2=\\tfrac{16}{3}\\approx5.33,\\ P_3=\\tfrac{64}{9}\\approx7.11,\\ \\dots\\to\\infty",
+  "score": 9,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/functional-analysis.html",
+  "idx": 1,
+  "heading": "〇、开场问题——\"无穷多个坐标\"的向量，怎么算长度？",
+  "before": "〇、开场问题——\"无穷多个坐标\"的向量，怎么算长度？ 平面向量 (1,2) 的长度是 √5，你一眼会算。现在看这个\"无穷坐标\"的向量： 它该有多长？最自然的答案是把\"勾股定理\"推广到无穷项： <div class=\"formula display\"",
+  "after": "> 这个数收敛（Euler：Σ1/n² = π²/6），所以 x 是\"有限长\"的——它属于 ℓ² 空间。可要是改用另一种\"长度\"： 同一个",
+  "tex": "\\|x\\|_2=\\sqrt{\\sum_{n=1}^{\\infty}\\frac{1}{n^2}}=\\sqrt{\\frac{\\pi^2}{6}}\\approx 1.28.",
+  "score": 9,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/zeta.html",
+  "idx": 28,
+  "heading": "十五、关键公式",
+  "before": "= ∞（这是 Euler 1740 的经典结果）。 6. 想一想：Riemann 精确公式里，为什么零点的实部越小（越靠左）越好？ 提示：x ρ =x σ e it log x ，σ 越小则振幅 x σ 衰减越快，主项 Li(x) 越\"说了算\"。 十五、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-",
+  "tex": "\\zeta(2)=\\frac{\\pi^2}{6}\\approx 1.644934,\\qquad \\zeta(1)=\\infty",
+  "score": 9,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/brownian-motion.html",
+  "idx": 5,
+  "heading": "二、Einstein 的推导——为什么 ⟨x²⟩=2Dt 证明原子存在",
+  "before": "05\"奇迹年\"四篇论文中最接地气的一篇——实验设备只需一台显微镜。 例 2（一步步算：用 Stokes-Einstein 公式把数字代到底）。 花粉 r=10⁻⁶ m，水在 300 K 下 η≈10⁻³ Pa·s，k=1.38×10⁻²³ J/K。 ① 算 D： <div class=\"formula display\"",
+  "after": "> ② 算 1 秒的均方位移： ⟨x²⟩=2Dt=4.4×10⁻¹³ m²，√⟨x²⟩≈6.6×10⁻⁷ m≈0.7 μm。 ③ 算 100 秒： ⟨x²⟩=4",
+  "tex": "D=\\frac{1.38\\times10^{-23}\\times300}{6\\pi\\times10^{-3}\\times10^{-6}}=\\frac{4.14\\times10^{-21}}{1.885\\times10^{-8}}\\approx2.2\\times10^{-13}\\ \\text{m}^2/\\text{s}.",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/clt.html",
+  "idx": 1,
+  "heading": "二、先直觉后严格——两条定理的证明骨架",
+  "before": "率论列为现代数学分支（Part IV.21），CLT 正是概率论回赠给全人类的那件礼物。 二、先直觉后严格——两条定理的证明骨架 弱大数定律（证明只需三行）。 设 X₁,…,X_n iid，期望 μ、方差 σ²<∞。由 Markov/Chebyshev 不等式： <div class=\"formula display\"",
+  "after": "> ——\"均值偏离期望超过 ε 的概率趋于 0\"。这就是弱收敛。强大数定律（Kolmogorov，1933）更强：P(lim X̄_n = μ)=1（几乎处处）",
+  "tex": "P\\bigl(|\\bar X_n-\\mu|\\ge\\varepsilon\\bigr)\\ \\le\\ \\frac{\\operatorname{Var}(\\bar X_n)}{\\varepsilon^{2}}=\\frac{\\sigma^{2}}{n\\varepsilon^{2}}\\xrightarrow{n\\to\\infty}0",
+  "score": 8,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/cmb.html",
+  "idx": 22,
+  "heading": "十、关键公式",
+  "before": "-模\"的结论，都必须经受多频段前景拟合的考验——这是 CMB 观测方法论的\"反例教材\"。 三处修正：偶极（我们自己在动）、最后散射面的厚度（照片有点糊）、前景污染（信号上蒙着灰）。读懂这三条，才算真的读懂 CMB 观测——也才不会被\"发现\"冲昏头。 十、关键公式 <div class=\"formula display\"",
+  "after": "> <div",
+  "tex": "u_\\gamma=aT^4,\\ a=7.566\\times10^{-16}\\,\\mathrm{J\\,m^{-3}K^{-4}};\\qquad n_\\gamma\\approx411\\,\\mathrm{cm^{-3}};\\qquad \\eta=\\frac{n_b}{n_\\gamma}\\approx6\\times10^{-10}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/cmb.html",
+  "idx": 24,
+  "heading": "十、关键公式",
+  "before": "-16}\\,\\mathrm{J\\,m^{-3}K^{-4}};\\qquad n_\\gamma\\approx411\\,\\mathrm{cm^{-3}};\\qquad \\eta=\\frac{n_b}{n_\\gamma}\\approx6\\times10^{-10}\"> <div class=\"formula display\"",
+  "after": "> 十一、试试看（每题附提示） 1. 用维恩位移定律算 CMB 的峰值波长。 λ_max = b/T，b = 2.898×10⁻³ m·K。2.725 K 的峰",
+  "tex": "\\ell_{\\mathrm{peak1}}\\approx200\\;\\Rightarrow\\;\\Omega_k\\approx0;\\qquad \\frac{\\Delta T}{T}=\\frac13\\Phi\\ (\\text{Sachs--Wolfe});\\qquad r=\\frac{P_T}{P_S}\\;<0.036\\ (\\text{BICEP/Keck 2021})",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/electromagnetism.html",
+  "idx": 6,
+  "heading": "四、从库仑定律到 Maxwell 方程组",
+  "before": "阶偏微分方程——这就是麦克斯韦的整理。 完整例题 3：一个具体的场积分——点电荷的电场通量。 点电荷 q = 2.0×10⁻⁹ C（2 纳库）放在球心，取半径 R = 0.50 m 的球面，计算电场通量 ∮E·dS。库仑定律保证球面上处处 E 沿径向、大小相等： <div class=\"formula display\"",
+  "after": "> 注意通量与半径 R 无关——把 R 换成 0.10 m、0.50 m 或 10 m，答案都是 226。这就是 Gauss 定律的积分形式： 穿过任何闭合面的",
+  "tex": "\\oint\\mathbf{E}\\cdot d\\mathbf{S}=E\\oint dS=\\frac{q}{4\\pi\\varepsilon_0 R^2}\\times4\\pi R^2=\\frac{q}{\\varepsilon_0}=\\frac{2.0\\times10^{-9}}{8.85\\times10^{-12}}\\approx226\\,\\mathrm{N\\cdot m^2/C}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/feynman-diagram.html",
+  "idx": 28,
+  "heading": "五、教科书例题 3——真空极化：α 从 1/137 跑到 1/128",
+  "before": "，贡献约为电子圈的 3 倍。夸克圈的精确大小不能纯解析算出（低能强耦合），必须由 \\(e^+e^-\\to\\) 强子的\"R 值\"实验数据确定。这一事实在 LHC 的所有电弱精度计算中都要用到。 第 5 步：Landau 极点——预言这套公式何时失效。 令分母为零： <div class=\"formula display\"",
+  "after": "> 在如此荒唐的能量下 QED 的微扰公式发散——但物理上远在此之前的 TeV 尺度，弱力和强力已经主导，QED 作为孤立理论早已让位于标准模型。Landau ",
+  "tex": "1-\\frac{\\alpha}{3\\pi}\\log\\frac{Q^2}{m_e^2}=0\\ \\Longrightarrow\\ Q_{\\mathrm{pole}}=m_e\\,e^{\\,3\\pi/2\\alpha}\\approx0.511\\,\\mathrm{MeV}\\cdot e^{645}\\approx10^{277}\\,\\mathrm{GeV}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/fourier-series.html",
+  "idx": 20,
+  "heading": "七、关键公式",
+  "before": "‖₂ = ‖f‖₂——傅里叶变换是 L² 上的酉算子，能量在时域和频域守恒。 不确定性原理的傅里叶版本 ：函数越\"集中\"在时域→傅里叶变换越\"分散\"在频域，反之亦然。这和量子力学的 Δx·Δp≥ħ/2 是同一个数学现象——位置和动量互为傅里叶变换。 七、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formul",
+  "tex": "f(x)=\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}\\left(a_n\\cos nx+b_n\\sin nx\\right),\\qquad a_n=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)dx,\\ b_n=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)dx",
+  "score": 8,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/gravitational-lens.html",
+  "idx": 1,
+  "heading": "〇、开场问题——太阳有多重？用一块 1.75″ 的偏折角称出来",
+  "before": "M。 偏折角由一条极简洁的公式给出： 其中 b 是光线到质量中心的最远近距离（碰撞参数）。用太阳的具体数字代入（M☉=1.989×10³⁰ kg，b=R☉=6.963×10⁸ m，G=6.674×10⁻¹¹ m³kg⁻¹s⁻²，c=2.998×10⁸ m/s）： <div class=\"formula display\"",
+  "after": "> 一个公式，两端连着宇宙：左边是天文观测，右边是天体质量。本课要回答三个\"为什么\"：为什么质量会弯曲时空（从而弯光）？为什么系数是 4 而不是 2（牛顿只给一",
+  "tex": "\\alpha=\\frac{4\\times6.674\\times10^{-11}\\times1.989\\times10^{30}}{(2.998\\times10^8)^2\\times6.963\\times10^8}=8.49\\times10^{-6}\\ \\text{rad}\\approx1.75''",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/harmonic-oscillator.html",
+  "idx": 16,
+  "heading": "六、完整例题3：这台弹簧的具体能级与跃迁辐射",
+  "before": "意味着 Δx=Δp=0。粒子被迫在\"太局域→动能爆炸\"与\"太弥散→势能升高\"之间取最优折中，而最优折中的能量恰好是 ½ħω。 六、完整例题3：这台弹簧的具体能级与跃迁辐射 把前面两条公式落到具体数字上。 第1步：能级数值。 由 ħω≈1.04×10⁻¹⁴ eV： <div class=\"formula display\"",
+  "after": "> 相邻能级间隔 ΔE=ħω≈1.04×10⁻¹⁴ eV。 第2步：跃迁光子波长。 若弹簧从 n=1 落到 n=0，放出的光子能量 E=ΔE=ħω，波长为 <d",
+  "tex": "E_0=\\tfrac12\\hbar\\omega\\approx5.2\\times10^{-15}\\ \\mathrm{eV},\\quad E_1=\\tfrac32\\hbar\\omega\\approx1.56\\times10^{-14}\\ \\mathrm{eV},\\quad E_2=\\tfrac52\\hbar\\omega\\approx2.60\\times10^{-14}\\ \\mathrm{eV}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/high-dim-geometry.html",
+  "idx": 1,
+  "heading": "二、先直觉后严格——为什么质量\"贴边\"：一个积分就能懂",
+  "before": " ~1/√d→0 ，所以\"最近邻 vs 最远邻\"的距离几乎相同。 二、先直觉后严格——为什么质量\"贴边\"：一个积分就能懂 球壳的算术。 d 维球内半径为 r 的球占总体积的 (r/1)^d。于是\"半径 ≤1−ε\"的体积分额是 (1−ε)^d ≈ e^{−εd}： <div class=\"formula display\"",
+  "after": "> 体积元 r^{d−1}dr 在 r 接近 1 处爆炸（Jacobian 的 d 次幂），把质量全部推到表面。 \"球是空心的\"不是比喻，是这个指数的严格推论。",
+  "tex": "\\frac{\\operatorname{Vol}(B_{(1-\\varepsilon)})}{\\operatorname{Vol}(B_{1})}=(1-\\varepsilon)^{d}\\approx e^{-\\varepsilon d}\\xrightarrow{d\\to\\infty}0\\qquad(\\text{任意固定的 }\\varepsilon>0)",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/ising-model.html",
+  "idx": 9,
+  "heading": "四、二维 Ising——Onsager 的精确解（1944）与具体磁化数字（完整例题 3）",
+  "before": "证证明二维确实有有序相，真相才被翻过来。 四、二维 Ising——Onsager 的精确解（1944）与具体磁化数字（完整例题 3） 二维才有真正的相变，而 1944 年 Onsager 给出了自由能的 闭型精确解 ——被称为\"统计力学的费马大定理\"。核心结果： <div class=\"formula display\"",
+  "after": "> 注意那个指数 1/8——它和后面要讲的临界指数 β=1/8 直接挂钩，也和平均场理论（β=1/2）完全不同，是\"普适类\"概念的历史源头。 完整例题 3：用精",
+  "tex": "\\sinh(2\\beta_c J)=1\\;\\Longrightarrow\\; k_B T_c=\\frac{2J}{\\ln(1+\\sqrt2)}\\approx 2.269\\,J,\\qquad M=\\big[1-\\sinh^{-4}(2\\beta J)\\big]^{1/8}\\ (T<T_c)",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/nuclear-physics.html",
+  "idx": 15,
+  "heading": "四、教科书例题 2——用半经验公式算铁-56：结合能曲线为什么在 A≈56 封顶",
+  "before": "es\\frac{650}{3.826}=121.3\\,\\mathrm{MeV}\"> 第 2 步：求和。 <div class=\"formula display\"",
+  "after": "> 一个 0.4% 的误差——液滴模型在铁处给出了近乎精确的预言。 第 3 步：为什么 B/A 在这里封顶。 把每核子结合能写成五项除以 A： <div cla",
+  "tex": "\\frac{B}{A}=\\frac{490.6}{56}\\approx8.76\\,\\mathrm{MeV}/\\text{核子}\\quad(\\text{实验 }8.79,\\ \\text{误差}\\lesssim0.4\\%)",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/nuclear-physics.html",
+  "idx": 24,
+  "heading": "十一、关键公式",
+  "before": "两颗中子星并合时炼出来的 。GW170817 让\"重元素起源\"从假说变成了可检验的观测。 GW170817 一石三鸟：引力波+伽马暴同源（光速检验）、定位+千新星（r-过程验证）、潮汐形变（EoS 约束）。多信使天文学由此成为重元素起源的裁定者。 十一、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" d",
+  "tex": "R=r_0A^{1/3},\\ r_0\\approx1.2\\,\\mathrm{fm};\\qquad \\rho_{\\mathrm{nuc}}\\approx2.3\\times10^{17}\\,\\mathrm{kg/m^3};\\qquad m\\approx\\frac{\\hbar}{rc}\\;\\Rightarrow\\;m_\\pi\\approx140\\,\\mathrm{MeV/c^2}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/optics.html",
+  "idx": 29,
+  "heading": "十三、关键公式",
+  "before": "iv> <div class=\"formula display\"",
+  "after": "> 十四、试试看（每题附提示） 1. 双缝间距减半，条纹间距怎么变？ 提示：Δy = λL/d ∝ 1/d。d 减半则 Δy 加倍。这不只是算术——它意味着\"测",
+  "tex": "\\nabla^2\\mathbf E-\\mu_0\\varepsilon_0\\partial_t^2\\mathbf E=0,\\quad c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}\\approx3\\times10^8\\,\\mathrm{m/s};\\qquad P=\\varepsilon_0(\\chi^{(1)}E+\\chi^{(2)}E^2+\\chi^{(3)}E^3+\\cdots)",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/percolation.html",
+  "idx": 3,
+  "heading": "四、例题 2——临界团簇的分形与普适指数（一步步算完）",
+  "before": ")^{5/36}=10^{−30/36}=10^{−0.833}≈0.147·C——临界点附近的序参量从零\"翘起\"得非常慢，这是连续（二级）相变的标志。 第三步：临界团簇是分形。 在 p=p_c，无穷大团簇尚不存在，但有限团簇的尺寸分布与\"质量—半径\"满足幂律： <div class=\"formula display\"",
+  "after": "> d_f≈1.9 介于线(1)与面(2)之间——临界团簇是 分形 （→ 分形 课）。∎ 第四步：普适与不普适。 上述 ν、β、τ、d_f 对方形/三角/蜂窝 ",
+  "tex": "P_p(|C|=k)\\sim k^{-\\tau}\\ (k\\to\\infty),\\qquad \\text{质量}\\sim \\text{半径}^{d_f};\\qquad 2\\text{D: }\\tau=\\tfrac{187}{91}\\approx2.055,\\ d_f=\\tfrac{91}{48}\\approx1.896",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/probability.html",
+  "idx": 29,
+  "heading": "十一、工作题",
+  "before": ")。用中心极限定理近似求 P(40 ≤ S ≤ 60)，并给出你使用的标准化形式。 显示解答 μ = np = 50，σ² = np(1−p) = 25，σ = 5。由 Lindeberg–Lévy CLT，标准化变量 (S−50)/5 渐近服从 N(0,1)： <div class=\"formula display\"",
+  "after": "> 查正态分布表（可用 68–95–99.7 法则的记忆值 Φ(2)≈0.9772）： 与 68–95–99.7 法则一致（±2σ 区间含约 95% 概率）",
+  "tex": "P(40\\le S\\le 60)=P\\left(\\frac{40-50}{5}\\le\\frac{S-50}{5}\\le\\frac{60-50}{5}\\right)\\approx\\Phi(2)-\\Phi(-2)",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/real-analysis.html",
+  "idx": 14,
+  "heading": "十、关键公式",
+  "before": "f 逐点，则 ∫fₙ → ∫f。 这是物理学和概率论中 不可或缺 的工具——极限与积分的交换在应用中天天发生。注意它的成立前提（被可积函数 g 罩住）与一致收敛的条件（同一条 ε 管道）都指向同一类直觉： 不让函数在某个地方\"爆掉\" ，交换才安全。 十、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\text{单调收敛定理}:\\quad a_n\\",
+  "tex": "\\text{上确界的 }\\varepsilon\\text{-刻画}:\\quad s=\\sup A\\iff \\forall a\\in A\\ a\\le s,\\ \\text{且 }\\forall\\varepsilon>0\\ \\exists a\\in A:\\ s-\\varepsilon<a",
+  "score": 8,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/standard-model.html",
+  "idx": 7,
+  "heading": "四、教科书例题 2——从 v 到质量谱：W 质量与 Yukawa 层次",
+  "before": "_f v/√2（v/√2 ≈ 174 GeV 是 Higgs 场的真空值），所以 这个公式的动机：质量不是\"放进 Lagrangian 的\"，而是\"真空值 v 乘上耦合 y_f\"——每个费米子质量都是它与 Higgs 场的\"握手力度\"。 第 2 步：代入三个数。 <div class=\"formula display\"",
+  "after": "> 第 3 步：层次的量级。 顶夸克与电子之比 </",
+  "tex": "y_e=\\frac{1.414\\times0.511}{246\\,220}\\approx2.9\\times10^{-6},\\qquad y_\\tau=\\frac{1.414\\times1\\,777}{246\\,220}\\approx1.0\\times10^{-2},\\qquad y_t=\\frac{1.414\\times172\\,700}{246\\,220}\\approx0.99",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/standard-model.html",
+  "idx": 17,
+  "heading": "十三、关键公式",
+  "before": "g−2 超出 4.2σ、B 介子 LFU 偏离 3σ——标准模型的\"最精确预言\"在重轻子处出现裂缝。是统计涨落、还是新物理的第一扇门？2025–2026 的数据将给出裁决。 十三、关键公式 <div class=\"formula display\"",
+  "after": "> <div c",
+  "tex": "m_f=\\frac{y_f v}{\\sqrt2},\\quad v\\approx246.22\\,\\mathrm{GeV};\\qquad m_W=\\frac{gv}{2}\\approx80.4\\,\\mathrm{GeV},\\quad m_Z=\\frac{\\sqrt{g^2+g'^2}\\,v}{2}\\approx91.2\\,\\mathrm{GeV}",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/twin-prime.html",
+  "idx": 12,
+  "heading": "九、关键公式",
+  "before": "奇偶性问题，筛法结构上够不到。 九、关键公式 <div class=\"formula display\"",
+  "after": "> 证明：可容许性与素数定理的启发表 这里给出一条 完整可",
+  "tex": "B=\\sum_{(p,p+2)}\\left(\\frac1p+\\frac1{p+2}\\right)\\approx 1.90216\\quad(\\text{Brun 常数，收敛})",
+  "score": 8,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/additive-combinatorics.html",
+  "idx": 0,
+  "heading": "〇、直觉入门——把集合\"加上自己\"：膨胀的方式泄露集合的结构",
+  "before": "（最小可能）。 若 A 是 随机点 ，几乎所有和都不同：|A+A|≈|A|²/2（最大可能）。 中间地带几乎不存在： 和集\"小\" ⟺ A 藏在算术结构里（Freiman 定理）；和集\"大\" ⟺ A 像随机集。加性组合学就是研究这张\"结构 ↔ 膨胀\"对偶表的学问。 <div class=\"formula display\"",
+  "after": "> 为什么值得研究？因为\"小和集→结构\"是通向一堆著名难题的通用引擎：Szemerédi 定理（正密度整数集含任意长等差数列）、Green–Tao 定理（ 素数",
+  "tex": "|A+A|=2|A|-1\\ (\\text{最小，}A\\text{ 为等差})\\qquad |A+A|\\approx\\frac{|A|(|A|+1)}{2}\\ (\\text{最大，}A\\text{ 随机})",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/bifurcation.html",
+  "idx": 5,
+  "heading": "六、关键公式",
+  "before": "t;r_∞ 的混沌区含无穷多稳定窗口（如 r=1+√8 周期 3 窗口），窗口内倍周期级联重演——分岔图是\"分形的\"（把窗口放大又见分岔图）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> 七、延伸——从一维迭代到世界的秩序与混乱 实验物理中的普适性。",
+  "tex": "\\delta=\\lim\\frac{r_{n+1}-r_n}{r_{n+2}-r_{n+1}}\\approx4.6692;\\qquad \\alpha\\approx2.5029\\ (\\text{普适})",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/cmb.html",
+  "idx": 7,
+  "heading": "二、教科书例题 2——微波光子海：能量密度、光子数与重子不对称 η",
+  "before": "γ；(3) 和普通物质（重子）比，光子多出多少倍？这个倍数告诉你一个关于宇宙构成的惊人事实。 第 1 步：能量密度。 黑体辐射的能量密度由 Stefan–Boltzmann 定律给出：u_γ = aT⁴，其中 a = 7.566×10⁻¹⁶ J/(m³·K⁴)： <div class=\"formula display\"",
+  "after": "> 换算成质量密度 ρ_γ = u_γ/c² = 4.17×10⁻¹⁴/9×10¹⁶ ≈ 4.6×10⁻³¹ kg/m³。把它和临界密度 ρ_crit = 3H",
+  "tex": "u_\\gamma=aT^4=7.566\\times10^{-16}\\times(2.725)^4=7.566\\times10^{-16}\\times55.14\\approx4.17\\times10^{-14}\\,\\mathrm{J/m^3}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/cmb.html",
+  "idx": 23,
+  "heading": "十、关键公式",
+  "before": "关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\ell_{\\mathrm{peak1}}\\approx200\\;\\Right",
+  "tex": "\\frac{\\Delta T}{T}=\\sum a_{\\ell m}Y_{\\ell m},\\qquad C_\\ell=\\frac{1}{2\\ell+1}\\sum_m|a_{\\ell m}|^2;\\qquad \\ell\\approx\\frac{180^\\circ}{\\theta}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/complex-plane.html",
+  "idx": 64,
+  "heading": "证明二：全纯 ⇒ 解析（Cauchy 积分公式与幂级数展开）",
+  "before": "小圆上的积分；写 ζ − z = (ζ − z₀) − (z − z₀)，令小圆半径 → 0，利用 ∫ 小圆 dζ/(ζ−z) = 2πi，被积函数趋于 f(z)/(ζ−z)，即得公式。 幂级数展开。 对 |ζ − z₀| = R，几何级数（在边界上一致收敛）： <div class=\"formula display\"",
+  "after": "> 代入积分公式，因级数一致收敛可与积分交换次序： <div class=\"formula display\" data-tex=\"f(z) = \\sum_{n=",
+  "tex": "\\frac{1}{\\zeta - z} = \\frac{1}{\\zeta - z_0}\\cdot\\frac{1}{1 - \\frac{z-z_0}{\\zeta-z_0}} = \\sum_{n=0}^{\\infty}\\frac{(z-z_0)^n}{(\\zeta-z_0)^{n+1}}",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/contour-integral.html",
+  "idx": 40,
+  "heading": "十一、关键公式",
+  "before": "ay\" data-tex=\"f(a)=\\frac{1}{2\\pi i}\\oint\\frac{f(z)}{z-a}\\,dz,\\qquad f^{(n)}(a)=\\frac{n!}{2\\pi i}\\oint\\frac{f(z)}{(z-a)^{n+1}}\\,dz\"> <div class=\"formula display\"",
+  "after": "> 十二、试试看（带提示） 1. 计算 ∮ dz/z 沿半径 = 2 的圆；把半径改成 5，积分值变吗？为什么？ 提示：参数化 z = Re^{it}，R 在分",
+  "tex": "\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^2}=\\pi,\\qquad \\int_{-\\infty}^{\\infty}\\frac{\\sin x}{x}\\,dx=\\pi,\\qquad \\int_0^{2\\pi}\\frac{d\\theta}{a+\\cos\\theta}=\\frac{2\\pi}{\\sqrt{a^2-1}}\\ (a>1)",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/contour-integral.html",
+  "idx": 50,
+  "heading": "附六：标准反例——本性奇点与无穷远点的留数",
+  "before": "）。但 f 在 0 的任一去心邻域内取到除一个例外外的所有复值（Picard 大定理）—— 留数 ≠ 函数\"留在\"该点的值 ，它只是 Laurent 系数 c₋₁。 反例 2（无穷远点的留数与定向）。 把 ℙ¹ = ℂ ∪ {∞} 视为流形，无穷远点的留数定义为 <div class=\"formula display\"",
+  "after": "> （负号来自换坐标 w = 1/z 的定向反转）。例：f(z) = 1/z ⟹ Res(1/z, ∞) = −Res(w²·(1/w), 0) = −Res(",
+  "tex": "\\mathrm{Res}(f,\\infty)=-\\mathrm{Res}\\!\\left(\\frac{1}{z^2}f\\!\\left(\\frac{1}{z}\\right),0\\right)",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/diophantine-approximation.html",
+  "idx": 8,
+  "heading": "六、关键公式",
+  "before": "}+q_{n-2}\"> <div class=\"formula display\"",
+  "after": "> 七、延伸——连分数的亲戚们 Gauss 映射与遍历论。 部分商 a_n 的分布由 Gauss 测度 1/((1+x)ln2) 控制（Gauss–Kuzmin",
+  "tex": "\\pi=[3;7,15,1,292,\\dots];\\qquad \\Bigl|\\pi-\\frac{355}{113}\\Bigr|<\\frac1{113\\cdot33102}\\approx2.7\\times10^{-7}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/electromagnetism.html",
+  "idx": 0,
+  "heading": "一、电荷和电场——两个电荷之间，隔着真空的力怎么传？",
+  "before": "开，那些线就是磁感线——\"中间人\"留下的脚印。电场也一样，可以想象成布满空间的箭头，每个箭头告诉你：放在这里的电荷会被往哪个方向推、推得多用力。箭头越密越强，越远越弱（所以距离越远，电荷间的力越小）。 现在用数字感受这个\"中间人\"的力气。库仑定律是这一切的起点： <div class=\"formula display\"",
+  "after": "> 完整例题 1：两个点电荷之间的斥力。 两个各带 q₁ = q₂ = 1.0×10⁻⁶ C（1 微库）的电荷，相距 r = 0.30 m。它们之间的力有多大？",
+  "tex": "F=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^2},\\qquad \\frac{1}{4\\pi\\varepsilon_0}\\approx8.99\\times10^9\\,\\mathrm{N\\cdot m^2/C^2}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/electromagnetism.html",
+  "idx": 1,
+  "heading": "一、电荷和电场——两个电荷之间，隔着真空的力怎么传？",
+  "before": "越远越弱（所以距离越远，电荷间的力越小）。 现在用数字感受这个\"中间人\"的力气。库仑定律是这一切的起点： 完整例题 1：两个点电荷之间的斥力。 两个各带 q₁ = q₂ = 1.0×10⁻⁶ C（1 微库）的电荷，相距 r = 0.30 m。它们之间的力有多大？ <div class=\"formula display\"",
+  "after": "> 0.10 N 大约是一枚 10 g 硬币所受的重力——两个微库电荷隔着 30 cm 就能互相推着玩。再看电场强度：q = 1.0×10⁻⁶ C 在 r = ",
+  "tex": "F=8.99\\times10^9\\times\\frac{(1.0\\times10^{-6})^2}{(0.30)^2}=8.99\\times10^9\\times\\frac{10^{-12}}{9\\times10^{-2}}\\approx0.10\\,\\mathrm{N}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/entropy.html",
+  "idx": 4,
+  "heading": "五、Shannon 信息熵：同一个公式，另一种单位",
+  "before": "）。第三节已逐步算过：均匀分布 H = log₂ n，偏斜分布更小，退化分布为 0。 完整例题：把同一分布用两种单位各算一遍，看到\"换单位\"。 取 p=(½, ¼, ⅛, ⅛)，第二节已算过 log₂ 底：H = 1.75 bit。现在换成 e 为底（nat）： <div class=\"formula display\"",
+  "after": "> 换算验证：1.2130 ÷ ln 2 ≈ 1.2130 ÷ 0.6931 ≈ 1.75。✓ 底从 e 换成 2、系数从 k 换成 1——Shannon 的熵",
+  "tex": "H=\\tfrac12\\ln 2+\\tfrac14\\ln 4+\\tfrac18\\ln 8+\\tfrac18\\ln 8\\approx 0.3466+0.3466+0.2599+0.2599=1.2130\\ \\text{nat}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/feynman-diagram.html",
+  "idx": 35,
+  "heading": "八、关键公式",
+  "before": "section> 八、关键公式 <div class=\"formula display\"",
+  "after": "> 九、试试看（每题附提示） 1. 不查资料，用一句话解释：为什么费曼图数从 1 圈到 5 圈依次是 1、7、72、891、12672，而贡献却依次缩小 2～3",
+  "tex": "\\alpha(Q^2)=\\frac{\\alpha(0)}{1-\\frac{\\alpha(0)}{3\\pi}\\log\\frac{Q^2}{m_e^2}+\\cdots},\\qquad \\alpha(m_Z^2)\\approx\\frac{1}{128}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/fourier-series.html",
+  "idx": 8,
+  "heading": "二、完整例题 1：算 f(x) = x 的傅里叶系数——把公式真正用起来",
+  "before": " 设 f(x) = x，定义在 (−π, π) 上，再周期延拓（锯齿形状）。求它的傅里叶级数。 第一步（判断奇偶，消掉一半系数）。 f(x) = x 是奇函数，cos nx 是偶函数，乘积 x·cos(nx) 是奇函数，在对称区间 [−π,π] 上积分为 0，故 <div class=\"formula display\"",
+  "after": "> 第二步（算余弦系数 bₙ——分部积分）。 用奇偶性把积分折半，再分部积分： <div class=\"formula display\" data-tex=\"b",
+  "tex": "a_0=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\,dx=0,\\qquad a_n=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}x\\cos(nx)\\,dx=0\\quad(\\forall n\\ge 1).",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/fourier-series.html",
+  "idx": 11,
+  "heading": "二、完整例题 1：算 f(x) = x 的傅里叶系数——把公式真正用起来",
+  "before": "{-x\\cos(nx)}{n}+\\frac{\\sin(nx)}{n^2}\\right]_{0}^{\\pi}.\"> 第三步（代入端点，化简）。 在 x=π 处 sin(nπ)=0、cos(nπ)=(−1)ⁿ；在 x=0 处两项都是 0： 第四步（写级数，并验证）。 <div class=\"formula display\"",
+  "after": "> 第五步（用已知值校验——这就是〇节的预告）。 在 x=π/2（连续点）代入：π/2 = 2(1 − ⅓ + ⅕ − ⅐ + …)，这正是 Leibniz 级",
+  "tex": "f(x)=x\\ \\sim\\ 2\\sum_{n=1}^{\\infty}\\frac{(-1)^{n+1}}{n}\\sin(nx)=2\\left(\\sin x-\\frac{\\sin 2x}{2}+\\frac{\\sin 3x}{3}-\\cdots\\right).",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/fourier-series.html",
+  "idx": 22,
+  "heading": "七、关键公式",
+  "before": "s nx+b_n\\sin nx\\right),\\qquad a_n=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\cos(nx)dx,\\ b_n=\\frac{1}{\\pi}\\int_{-\\pi}^{\\pi}f(x)\\sin(nx)dx\"> <div class=\"formula display\"",
+  "after": "> 八、试试看（带提示） 1. 20 个谐波时方波的 Gibbs 过冲还在——增加到 100 个会消失吗？ 提示： 不会。过冲约 9% 且与项数 N 无关（见「",
+  "tex": "\\text{三角波 }|x|:\\ \\frac{\\pi}{2}-\\frac{4}{\\pi}\\sum_{n\\text{ odd}}\\frac{\\cos nx}{n^2};\\qquad \\hat{f}(\\xi)=\\int_{-\\infty}^{\\infty}f(x)e^{-2\\pi i x\\xi}\\,dx",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/fourier-series.html",
+  "idx": 23,
+  "heading": "十、反例：Gibbs 现象与处处发散傅里叶级数",
+  "before": " = π 的体现）。 十、反例：Gibbs 现象与处处发散傅里叶级数 Gibbs 现象的数学解释。 对方波 f（从 −1 跳到 +1，跳变 Δ=2），部分和在紧邻跳变点 x=0 处过冲。设 x_N = π/(2N) 为部分和 s_N 在跳变点右侧最近的极值点，则 <div class=\"formula display\"",
+  "after": "> 过冲量 ≈ 0.179 ≈ 9% 的跳变幅度， 与 N 无关 ——取再多谐波也不消失。原因：s_N 在跳变点附近的行为由 Dirichlet 核的振荡尾巴决",
+  "tex": "\\lim_{N\\to\\infty}s_N(x_N)-1=\\frac{2}{\\pi}\\int_0^{\\pi}\\frac{\\sin t}{t}\\,dt-1\\approx 0.179.",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "量词/无穷"
+  ]
+ },
+ {
+  "file": "content/fourier-transform.html",
+  "idx": 6,
+  "heading": "四、例题 2——卷积定理实操：盒卷积盒 = 三角（一步步算完）",
+  "before": "中心极限定理的雏形： 反复卷积收敛到高斯 （→ CLT 课）。 第四步：一个漂亮的守恒。 用 Parseval：∫sinc²ξ dξ = ∫|1_{[−1/2,1/2]}(x)|²dx = 1。频域里\"拖尾\"的 sinc² 总能量恰为 1——能量不因换域而增减。 <div class=\"formula display\"",
+  "after": "> 五、严格陈述——变换的\"查表与规则\" 约定 f̂(ξ)=∫f(x)e^{−2πixξ}dx。核心事实（L¹/L² 框架下）： 反演： 若 f、f̂ 都绝对可",
+  "tex": "\\int_{-\\infty}^{\\infty}\\operatorname{sinc}^{2}\\xi\\,d\\xi=\\int_{-\\infty}^{\\infty}|\\hat f(\\xi)|^2\\,d\\xi=\\int_{-\\infty}^{\\infty}|f(x)|^2\\,dx=1\\qquad(\\text{Parseval})",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/geometric-measure-theory.html",
+  "idx": 4,
+  "heading": "六、关键公式",
+  "before": "ch–Federer）。 变分框架： BV 函数与周长（De Giorgi）、integral currents 的紧性（Federer–Fleming 1960）⟹ Plateau/极小曲面存在性；isoperimetric 不等式的测度论证明。 六、关键公式 <div class=\"formula display\"",
+  "after": "> s\\iff\\exists\\mu:\\ \\mu(B(x,r))\\le Cr^{s};\\qquad \\text{面积公式: }\\int_A Jf=\\int H^{",
+  "tex": "\\dim_H(C)=\\frac{\\ln2}{\\ln3}\\approx0.631;\\qquad \\dim_H(\\text{Koch})=\\frac{\\ln4}{\\ln3}\\approx1.262",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/geometric-measure-theory.html",
+  "idx": 5,
+  "heading": "六、关键公式",
+  "before": "au/极小曲面存在性；isoperimetric 不等式的测度论证明。 六、关键公式 <div class=\"formula display\"",
+  "after": "> 七、延伸——几何测度论的现代足迹 分形与复动力学。 Julia 集、康托尔集的维数计算（→ 分形 、 复动力系统 ）用 F",
+  "tex": "\\text{Frostman: }\\dim A>s\\iff\\exists\\mu:\\ \\mu(B(x,r))\\le Cr^{s};\\qquad \\text{面积公式: }\\int_A Jf=\\int H^{m}(A\\cap f^{-1}y)\\,dH^{m}y",
+  "score": 7,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/goldbach.html",
+  "idx": 9,
+  "heading": "五、完整例题——三个例子一步步算完",
+  "before": "100，检验 q=200−p：得到合格对 （逐一检验：如 p=67 得 133=7×19 不合格；p=79 得 121=11² 不合格；p=89 得 111=3×37 不合格。） 第二步，看 Hardy–Littlewood 的 奇异级数预测 （n 越大越准）： <div class=\"formula display\"",
+  "after": "> 对 n=200（即 N=100）：200=2³×5²，奇数素因子只有 5，因子 (5−1)/(5−2)=4/3。 第三步，代入： <div class=\"f",
+  "tex": "r(2N)\\;\\sim\\;2C_2\\prod_{p\\mid N,\\ p>2}\\frac{p-1}{p-2}\\cdot\\frac{2N}{(\\log 2N)^2},\\qquad C_2=\\prod_{p>2}\\left(1-\\frac1{(p-1)^2}\\right)\\approx 0.66016",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/higgs-mechanism.html",
+  "idx": 13,
+  "heading": "四、教科书例题 2——从 G_F 到 v：验证 W、Z 质量",
+  "before": "\\mu\\) 衰变测出的 \\(G_F\\) 反推的 。 第 3 步：验证 Weinberg 角与 W、Z 质量。 由测得的两个质量反推混合角（在 \\(\\overline{\\mathrm{MS}}\\) 方案下 sin²θ_W≈0.231，这里用质量公式给出树级关系）： <div class=\"formula display\"",
+  "after": "> 第 4 步：验证 m_W=gv/2。 用 \\(\\alpha=1/128\\) 得 \\(e=\\sqrt{4\\pi\\alpha}=0.3133\\)，于是 \\(g=",
+  "tex": "\\cos\\theta_W=\\frac{m_W}{m_Z}=\\frac{80.379}{91.188}=0.8815\\ \\Longrightarrow\\ \\sin^2\\theta_W=1-(0.8815)^2\\approx0.223",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/higgs-mechanism.html",
+  "idx": 14,
+  "heading": "四、教科书例题 2——从 G_F 到 v：验证 W、Z 质量",
+  "before": "里用质量公式给出树级关系）： 第 4 步：验证 m_W=gv/2。 用 \\(\\alpha=1/128\\) 得 \\(e=\\sqrt{4\\pi\\alpha}=0.3133\\)，于是 \\(g=e/\\sin\\theta_W=0.3133/0.4721=0.6636\\)： <div class=\"formula display\"",
+  "after": "> 树级结果 81.7 GeV 与实验值 80.379 GeV 差约 1.7%——这个残差正是辐射修正（圈图）的贡献，而 LEP 正是靠精确测量这类修正确定了顶",
+  "tex": "m_W=\\frac{gv}{2}=\\frac{0.6636\\times246.2}{2}\\approx81.7\\,\\mathrm{GeV}\\ (\\text{树级})",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/higgs-mechanism.html",
+  "idx": 17,
+  "heading": "八、关键公式",
+  "before": " 0⁻（赝标量）和自旋 1 假设——与 0⁺ (CP-even) 高度吻合。与顶夸克 (t̄tH, tH)、矢量玻色子 (VBF, VH) 和 τ 轻子的耦合均被观测到 (>5σ)。这些实验事实的一致程度使 SM Higgs 假说变得几乎不可撼动。 八、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=",
+  "tex": "V(\\phi) = -\\mu^2|\\phi|^2 + \\lambda|\\phi|^4,\\qquad \\lambda\\approx0.129,\\quad \\mu\\approx88.6\\,\\mathrm{GeV}",
+  "score": 7,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/abstract-algebra.html",
+  "idx": 3,
+  "heading": "第5章 子群、陪集与 Lagrange 定理——怎么\"数\"一个群",
+  "before": "~ 是等价关系，其等价类恰为左陪集 gH，故陪集两两不交且覆盖 G。 第二步：所有陪集等势。映射 H→gH, h↦gh 是双射：满射显然；单射由消去律（gh₁=gh₂ ⟹ h₁=h₂）。故 |gH|=|H|。 第三步：合并计数。设共有 r=[G:H] 个陪集，则 <div class=\"formula display\"",
+  "after": "> 故 |H| 整除 |G|。∎ 关键洞察：陪集是等价类，等价类必然划分全集；\"乘法平移\"是双射保证各陪集等势。 推论。 素数阶群必循环；|G|/|H| 是整数",
+  "tex": "G = g_1H\\sqcup g_2H\\sqcup\\cdots\\sqcup g_rH,\\qquad |G|=\\sum_{i=1}^{r}|g_iH|=r|H|",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/additive-combinatorics.html",
+  "idx": 5,
+  "heading": "六、关键公式",
+  "before": "小 ⟹ f 对 (k+1)-AP 的计数像随机（Gowers 2001）——把 Roth 的\"傅里叶找结构\"推广到任意长 AP。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\text{cap set: } r_3(\\",
+  "tex": "E(A)=\\#\\{a+b=c+d\\}=\\sum_s r(s)^2;\\qquad E(A)\\le |A|^3\\ (\\text{能量上界})",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/algebraic-K-theory.html",
+  "idx": 6,
+  "heading": "三、完整例题 2：K₀(ℤ[√−5]) = ℤ ⊕ ℤ/2——理想类群跳出来",
+  "before": " 0 短正合（I ⊆ I⊕J 商 = J），故 [I ⊕ J] = [I] + [J] 与理想类的乘积律兼容。 第 3 步：算出 Cl(ℤ[√−5])。 用 Minkowski 界：K = ℚ(√−5)，判别式 d = −20，n = 2，Minkowski 界 <div class=\"formula display\"",
+  "after": "> 每个理想类有范数 ≤ 2.85 的代表元，即范数 1 或 2：范数 1 只有 (1)；范数 2 的理想是 (2, 1+√−5) 与 (2, 1−√−5)，两",
+  "tex": "M=\\Big(\\frac{4}{\\pi}\\Big)\\frac{2!}{2^2}\\sqrt{20}=\\frac{2}{\\pi}\\cdot 2\\sqrt5\\approx 2.85",
+  "score": 5,
+  "why": [
+   "近似值",
+   "含数值等式"
+  ]
+ },
+ {
+  "file": "content/algebraic-geometry.html",
+  "idx": 0,
+  "heading": "三、关键公式",
+  "before": "——数论问题变成几何问题。 étale 上同调 → Deligne（1974）证明 Weil 猜想（RH 的函数域类比）。模空间分类代数-几何对象。Calabi-Yau 流形 = 弦论紧致化的 6 维内空间。代数几何是 20 世纪数学最深刻的综合。 三、关键公式 <div class=\"formula display\"",
+  "after": "> 四、概形论——Grothendieck 的核心发明 经典代数几何的对象是代数簇——多项式方程零点集，基域必须是代数闭域。Grothendieck 的关键洞察",
+  "tex": "V(I)=\\{p:f(p)=0\\ \\forall f\\in I\\}",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/algebraic-number-theory.html",
+  "idx": 2,
+  "heading": "六、关键公式",
+  "before": "。 类数公式（解析侧）： ζ_K(s) 的极点留数 = 2^{r₁}(2π)^{r₂}h_K·Reg_K/(w_K·√|Δ_K|)——类数藏在 Dedekind ζ 函数里（→ ζ ）。BSD 猜想正是这个公式在椭圆曲线上的类比（→ 椭圆曲线 ）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex",
+  "tex": "6=2\\cdot3=(1+\\sqrt{-5})(1-\\sqrt{-5});\\qquad \\mathrm N(a+b\\sqrt{-5})=a^{2}+5b^{2}",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/algebraic-topology-homology.html",
+  "idx": 1,
+  "heading": "三、关键公式",
+  "before": "化。 H₂(X) = 2 维空洞（封闭曲面裹着的空腔）。 同调在数学中无处不在：代数拓扑(空间的洞)、代数几何(Koszul复形,层上同调)、表示论(群上同调H^n(G,M))、李代数(李代数上同调)。∂²=0是数学中最深层、最普适的代数结构之一。 三、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"H^k(M)\\cong H_",
+  "tex": "H_n(X)=\\ker\\partial_n/\\mathrm{im}\\,\\partial_{n+1},\\qquad \\partial^2=0",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/band-structure.html",
+  "idx": 1,
+  "heading": "一、为什么周期势会\"劈\"出带隙——数字与直觉",
+  "before": "应背景，未掌握可先看「〇、开场问题」了解核心思想，或回到前置课程补基础。 一、为什么周期势会\"劈\"出带隙——数字与直觉 先看一块真实金属的数字。铜的电子密度 \\(n=8.5\\times10^{22}\\,\\mathrm{cm^{-3}}\\)，自由电子气体模型给出： <div class=\"formula display\"",
+  "after": "> 费米能 \\(E_F\\approx7\\,\\mathrm{eV}\\) 是电子填充的最高能量。问题来了：如果电子完全自由，能级连续铺满，铜为什么只有 7 eV 而",
+  "tex": "k_F=(3\\pi^2 n)^{1/3}\\approx1.36\\times10^{10}\\,\\mathrm{m^{-1}},\\qquad E_F=\\frac{\\hbar^2 k_F^2}{2m}\\approx7.0\\,\\mathrm{eV},\\qquad v_F\\approx1.6\\times10^{6}\\,\\mathrm{m/s}",
+  "score": 6,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/bifurcation.html",
+  "idx": 3,
+  "heading": "六、关键公式",
+  "before": "赖）。 r=4 解析混沌： x=sin²θ 共轭于 θ↦2θ（mod 2π）；λ=ln 2。 窗口结构： r>r_∞ 的混沌区含无穷多稳定窗口（如 r=1+√8 周期 3 窗口），窗口内倍周期级联重演——分岔图是\"分形的\"（把窗口放大又见分岔图）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\delta=\\lim\\frac{r_{",
+  "tex": "x_{n+1}=r x_n(1-x_n);\\qquad x^{*}=1-\\tfrac1r;\\qquad |f'(x^{*})|=|2-r|",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/bloch-sphere.html",
+  "idx": 5,
+  "heading": "九、关键公式",
+  "before": "果一致 ✓。赤道上的态 θ=π/2 给 P(0)=P(1)=1/2——完全对半。 这正是量子计算的力量来源：n个qubit可以在2ⁿ维Hilbert空间中做干涉——不是\"同时做很多事\"，而是在指数大的空间中设计干涉模式使正确答案相长、错误答案相消。 九、关键公式 <div class=\"formula display\"",
+  "after": "> 十、试试看（带提示） 1. 正交态在Bloch球上是什么位置关系？ 提示：对径点。例：|0⟩ 与 |1⟩ 是北极 vs 南极。一般地，若 ⟨ψ|φ⟩=0，则",
+  "tex": "\\rho = \\frac{1}{2}(I + \\mathbf{r}\\cdot\\boldsymbol{\\sigma}),\\quad |\\mathbf{r}|\\le 1",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/boltzmann.html",
+  "idx": 17,
+  "heading": "五、完整例题 2：简谐振子——几何级数求和，Planck 与能均分",
+  "before": " 0.0259 eV 的约 1/3 ——量子效应把能量\"冻住\"了，比经典预期（kT）低得多。 第四步（两个极限，读出物理）。 低温（y ≫ 1）：⟨E⟩ ≈ ħω e −y → 0，系统蜷缩在基态，振动\"量子冻结\"。高温（y ≪ 1）：e y − 1 ≈ y，故 <div class=\"formula display\"",
+  "after": "> 高温极限回到经典能均分：每个二次型自由度分到 kT。数字检验：T = 1000 K 时 kT = 0.0862 eV，y = 0.05/0.0862 = 0",
+  "tex": "\\langle E\\rangle_1\\approx \\hbar\\omega\\,\\frac{1}{y}=kT\\qquad(\\text{能均分定理}).",
+  "score": 5,
+  "why": [
+   "近似值",
+   "含数值等式"
+  ]
+ },
+ {
+  "file": "content/brownian-motion.html",
+  "idx": 10,
+  "heading": "四、Wiener 过程——布朗运动的严格数学：为什么连续但不可微？",
+  "before": "式 min(s,t) 浓缩了整条过程的\"时间记忆结构\"——它是 Brownian 一切自相关计算的原点。 为什么 W(t) 连续却几乎处处不可微？ 这是本课最\"反直觉\"的定理，答案藏在 二次变差 里。把 [0,t] 切成 n 段，每段 Δ=t/n，算增量平方和： <div class=\"formula display\"",
+  "after": "> （每项期望 Δ，方差 2Δ²，总期望 t、总方差 ~2tΔ→0，所以平方和\"几乎确定\"地收敛到 t。）但如果 f 是可微函数，它的二次变差必为 0： <di",
+  "tex": "\\sum_{k=1}^{n}\\big(W(k\\Delta)-W((k-1)\\Delta)\\big)^2\\ \\xrightarrow{\\ L^2\\ }\\ t\\qquad(n\\to\\infty).",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/carnot-cycle.html",
+  "idx": 4,
+  "heading": "四、完整例题1——1 mol 理想气体，逐段算完 Carnot 循环",
+  "before": "ol 单原子理想气体（γ = 5/3）运行 Carnot 循环：T_h = 600 K、T_c = 300 K，等温膨胀段 V_A = 1 L → V_B = 2 L。逐段计算每一步的 Q 与 W。 步骤 1：等温膨胀 A→B（600 K，V: 1 → 2 L） <div class=\"formula display\"",
+  "after": "> 步骤 2：绝热膨胀 B→C（600 → 300 K） 。Q = 0，做功靠内能：W₂ = nC_v(T_h − T_c) = 12.47×300 ≈ 374",
+  "tex": "Q_h=nRT_h\\ln\\frac{V_B}{V_A}=8.314\\times 600\\times\\ln 2\\approx 3458\\ \\mathrm{J},\\qquad W_1=Q_h\\approx 3458\\ \\mathrm{J},\\quad \\Delta U_1=0",
+  "score": 5,
+  "why": [
+   "近似值",
+   "含数值等式"
+  ]
+ },
+ {
+  "file": "content/category-theory-adjoint.html",
+  "idx": 3,
+  "heading": "五、证明——左伴随保余极限，右伴随保极限",
+  "before": "重\"拼合\"（余极限）；右伴随是\"拆\"，拆的过程理应尊重\"限制\"（极限）。 定理。 若 F ⊣ G，则 F 保所有存在的余极限，G 保所有存在的极限。 证明（以 G 保乘积为例；其余极限照抄）。 设 (Y_i) 在 𝒟 中有乘积。对任意 X ∈ 𝒞 有自然同构链： <div class=\"formula display\"",
+  "after": "> 第 1 步 ：第一、三个 ≅ 来自伴随双射；第二个 ≅ 来自 Hom 函子把乘积送到乘积（每个态射由各分量唯一决定）；第四个 ≅ 是 Hom(−, ∏) 的",
+  "tex": "\\mathrm{Hom}_{\\mathcal{C}}(X,G(\\prod_i Y_i))\\cong\\mathrm{Hom}_{\\mathcal{D}}(FX,\\prod_i Y_i)\\cong\\prod_i\\mathrm{Hom}_{\\mathcal{D}}(FX,Y_i)\\cong\\prod_i\\mathrm{Hom}_{\\mathcal{C}}(X,GY_i)\\cong\\mathrm{Hom}_{\\mathcal{C}}(X,\\prod_i GY_i)",
+  "score": 3,
+  "why": [
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/classical-mechanics.html",
+  "idx": 3,
+  "heading": "二、运动方程——给定初始条件，预言未来",
+  "before": "物线。 从地面以 20 m/s、仰角 45° 抛出一个 0.60 kg 的篮球，忽略空气阻力。求运动轨迹、最高点高度、全程飞行时间与射程。 第 1 步，写受力与运动方程。重力竖直向下，水平方向无外力： 第 2 步，分解初速得到初始条件（45° 时两个分量相等）： <div class=\"formula display\"",
+  "after": "> 第 3 步，两次积分解方程。x 方向速度不变、匀速直线；y 方向匀加速： 第 4 步，最高点：",
+  "tex": "v_{0x}=v_0\\cos45^\\circ=20\\times\\tfrac{\\sqrt2}{2}\\approx14.1\\,\\mathrm{m/s},\\qquad v_{0y}=v_0\\sin45^\\circ\\approx14.1\\,\\mathrm{m/s}",
+  "score": 5,
+  "why": [
+   "近似值",
+   "含数值等式"
+  ]
+ },
+ {
+  "file": "content/clt.html",
+  "idx": 2,
+  "heading": "二、先直觉后严格——两条定理的证明骨架",
+  "before": "lim X̄_n = μ)=1（几乎处处），证明需要更多的测度论（三级数定理）。 CLT 的证明骨架（特征函数法）。 记 φ(t)=E[e^{itX}] 为 X 的特征函数（就是分布的傅里叶变换！）。和的标准化 Z_n=(S_n−nμ)/(σ√n) 的特征函数是 <div class=\"formula display\"",
+  "after": "> 指数上的原因是：把 φ 在 0 附近泰勒展开 φ(u)=1+iμu−σ²u²/2+o(u²)，代入 u=t/(σ√n) 并取 n 次幂，指数里第一项（均值项",
+  "tex": "\\varphi_{Z_n}(t)=\\Bigl[\\varphi\\Bigl(\\frac{t}{\\sigma\\sqrt n}\\Bigr)e^{-it\\mu/\\sigma\\sqrt n}\\Bigr]^{n}\\xrightarrow{n\\to\\infty} e^{-t^{2}/2}",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/cmb.html",
+  "idx": 6,
+  "heading": "一、教科书例题 1——从 3000 K 到 2.725 K：红移、温度与宇宙年龄",
+  "before": "代的解析结果是 代入 a = 9.08×10⁻⁴、Ω_m = 0.315、H₀ = 67.4 km/s/Mpc（H₀ = 2.18×10⁻¹⁸ s⁻¹）： <div class=\"formula display\"",
+  "after": "> 略去辐射成分让这个估计偏大；把 z_eq ≈ 3400 之前辐射主导的一小段也计入后，精确结果是 t_rec ≈ 3.7×10⁵ 年 ≈ 38 万年 ，与\"",
+  "tex": "t_{\\mathrm{rec}}=\\frac{2}{3}\\times25.9\\,\\mathrm{Gyr}\\times2.74\\times10^{-5}\\approx4.7\\times10^5\\,\\mathrm{yr}\\approx47\\ \\text{万年}\\ (\\text{物质主导近似})",
+  "score": 6,
+  "why": [
+   "近似值",
+   "含数值等式",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/combinatorics.html",
+  "idx": 6,
+  "heading": "四、容斥原理：多算了就补回来",
+  "before": "1 次），但这样三交的部分被减过头了，又加回来……每个属于 t 个集合的元素最终贡献恰为 1（这就是第十一节证明里用二项式定理抵消的核心）。 一般形式写出来，就是那行\"加加减减\"的公式。先看直观形式，把每个元素的净贡献写成\"它被多少个 k 元交计入、符号如何\"： <div class=\"formula display\"",
+  "after": "> 五、完整例题 2：1 到 100 中既不被 2 也不被 3 也不被 5 整除 这是容斥的标准应用题，一步步算完。 第 1 步：设集合。 A₂ = {1,…,",
+  "tex": "\\left|\\bigcup_{i=1}^n A_i\\right|=\\sum_{k=1}^n(-1)^{k+1}\\sum_{1\\le i_1<\\cdots<i_k\\le n}\\left|\\bigcap_{j=1}^k A_{i_j}\\right|",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/commutative-algebra.html",
+  "idx": 28,
+  "heading": "十三、证明——局部化与素理想对应",
+  "before": " ⟨S⟩。故 I=(S) 有限生成。∎ 推论：有限生成 R-代数（当 R Noether）是 Noether 的——代数簇的坐标环有限生成，从而由有限个方程定义。 十三、证明——局部化与素理想对应 定理（素理想对应）。 设 R 为环，S⊆R 为乘法闭子集。则映射 <div class=\"formula display\"",
+  "after": "> 是双射（一个是另一个的逆）。 证明。 第一步：S⁻¹p 是素理想。 对乘法闭集 S，S⁻¹p={p/s : p∈p, s∈S} 是 S⁻¹R 的理想；因 p",
+  "tex": "\\{\\mathfrak p\\lhd R : \\mathfrak p\\cap S=\\varnothing\\} \\longleftrightarrow \\{\\mathfrak q\\lhd S^{-1}R\\},\\qquad \\mathfrak p\\mapsto S^{-1}\\mathfrak p,\\ \\ \\mathfrak q\\mapsto \\mathfrak q\\cap R",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "长公式"
+  ]
+ },
+ {
+  "file": "content/complex-dynamics.html",
+  "idx": 6,
+  "heading": "六、关键公式",
+  "before": "限性、双曲稠密猜想——均未解决（Lyubich 1990s 证明双曲参数在 M 内部稠密、且 M 在双曲参数处局部连通）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> 七、延伸——平方迭代的亲戚们 牛顿法。 求多项式根的牛顿迭代 z↦z−p(",
+  "tex": "G(c)=\\lim_{n\\to\\infty}\\frac{1}{2^{n}}\\log^{+}|f_c^{n}(0)|;\\qquad |z_n|>2\\Rightarrow\\text{逃逸}",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/complex-plane.html",
+  "idx": 36,
+  "heading": "八、欧拉公式——为什么 e^{iθ} 就是旋转（完整推演）",
+  "before": "frac{(i\\theta)^4}{4!}+\\frac{(i\\theta)^5}{5!}+\\cdots\"> 逐项化简，用到 i²=−1、i³=−i、i⁴=1、i⁵=i（四个一轮回）： 第三步：把实部、虚部分开摆成两队。 含 i 的项归一边，不含 i 的归另一边： <div class=\"formula display\"",
+  "after": "> 第四步：认出两队级数。 第一队正是 cos θ 的泰勒展开，第二队正是 sin θ 的展开（i 是系数）： <div class=\"formula disp",
+  "tex": "e^{i\\theta}=\\left(1-\\frac{\\theta^2}{2!}+\\frac{\\theta^4}{4!}-\\cdots\\right)+i\\left(\\theta-\\frac{\\theta^3}{3!}+\\frac{\\theta^5}{5!}-\\cdots\\right)",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/contour-integral.html",
+  "idx": 18,
+  "heading": "六、留数——为什么\"绕一圈\"只在乎奇点处的一个系数？",
+  "before": " 例如 e 1/z = 1 + 1/z + 1/(2!z²) + 1/(3!z³) + ⋯，围绕 z = 0 有无穷多负幂项——这类奇点叫 本性奇点 。 绕一圈后逐项只剩 c₋₁。 用单条积分公式 ∮ (z−a)ⁿ dz = 2πi·δ n,−1 （例题 1）： <div class=\"formula display\"",
+  "after": "> 正幂项（n ≥ 0）有原函数、归零；负幂项 n ≤ −2 也有原函数、归零； 唯独 n = −1 的系数 c₋₁ 乘以 2πi 幸存 。 这个 c₋₁ 就叫",
+  "tex": "\\oint f(z)\\,dz=\\sum_{n=-\\infty}^{\\infty}c_n\\oint(z-a)^n\\,dz=c_{-1}\\cdot 2\\pi i",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "量词/无穷",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/convex-geometry.html",
+  "idx": 1,
+  "heading": "一、一个具体问题——两个凸体\"加起来\"，体积怎么变？",
+  "before": "：取正方形 A = [0,2]×[0,2]（面积 4）与圆盘 B = 半径 1 的闭圆（面积 π）。A+B 是\"边长为 2 的正方形被磨圆\"：四个角各被半径为 1 的四分之一圆替换，面积 = 4 + 8 + π = 12 + π ≈ 15.14。现在比较两个数： <div class=\"formula display\"",
+  "after": "> 第一个数更大——3.89 > 3.77。于是我们得到了一个惊人的普遍规律：",
+  "tex": "\\sqrt{\\mathrm{vol}(A+B)}=\\sqrt{12+\\pi}\\approx 3.89,\\qquad \\sqrt{4}+\\sqrt{\\pi}=2+1.77=3.77",
+  "score": 5,
+  "why": [
+   "近似值",
+   "含数值等式"
+  ]
+ },
+ {
+  "file": "content/convex-optimization.html",
+  "idx": 6,
+  "heading": "六、关键公式",
+  "before": "Yudin oracle 下界证明一阶方法无法更快。 对偶： 弱对偶恒成立；Slater 约束资格 ⟹ 强对偶；KKT（平稳、原始/对偶可行、互补松弛）刻画最优。 LP 复杂度： 单纯形实用但最坏指数；椭圆法（1979）/内点法（1984）多项式。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\text{Nes",
+  "tex": "x_{k+1}=x_k-\\eta\\nabla f(x_k);\\qquad \\text{光滑凸: }f(x_k)-f^{*}\\le\\frac{L\\|x_0-x^{*}\\|^2}{2k}",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/cryptography.html",
+  "idx": 6,
+  "heading": "六、关键公式",
+  "before": "oldwasser–Micali 1984 语义安全；随机预言机模型）。 实现注意（教科书 RSA 不安全）： 需 OAEP 填充（防低指数/广播攻击、Coppersmith）、签名需哈希+PSS；随机数质量差会导致共享素数（批量 GCD 攻击）。 六、关键公式 <div class=\"formula display\"",
+  "after": "> <div class=\"formula display\" data-tex=\"\\text{DH: } A=g^{a},\\ B=g^",
+  "tex": "n=pq,\\quad \\varphi(n)=(p-1)(q-1),\\quad ed\\equiv1\\pmod{\\varphi(n)}",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/curvature.html",
+  "idx": 5,
+  "heading": "三、完整例题一——平面、球面、圆柱、马鞍面：一步步算 K 与 H",
+  "before": "在空间里），K 是\"内在的弯\"（只看面内部量得出来的）。第五节会把这条分界线钉死。 三、完整例题一——平面、球面、圆柱、马鞍面：一步步算 K 与 H 把第二节的公式对四个具体曲面逐个跑一遍。 例 1：平面。 每个方向的法曲率都是 0，故 κ₁ = κ₂ = 0。 <div class=\"formula display\"",
+  "after": "> 例 2：球面 S²(R)。 取经线方向：法截线是半径 R 的大圆，法曲率 1/R。取纬线方向：法截线也是半径 R 的大圆（切平面过球心！），法曲率 1/R。",
+  "tex": "K = 0\\cdot 0 = 0,\\qquad H = 0",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/derivative.html",
+  "idx": 5,
+  "heading": "六、关键公式",
+  "before": "则 ∃c：(f(b)−f(a))/(b−a)=f′(c)——差商被某点的导数\"精确实现\"。推论：f′≡0 ⟹ f 常数；f′>0 ⟹ f 增。 高阶导数与泰勒： f″ 是曲率信息；泰勒多项式 f(a)+f′(a)(x−a)+… 用导数逐阶逼近函数。 六、关键公式 <div class=\"formula display\"",
+  "after": ">",
+  "tex": "f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h};\\qquad (x^{n})'=nx^{n-1};\\qquad (uv)'=u'v+uv'",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/determinant.html",
+  "idx": 2,
+  "heading": "一、一个具体的问题：[[2,1],[1,3]] 把单位正方形变成了面积几的平行四边形？",
+  "before": "顶点逐个送进 A： 连起来是一块 平行四边形 ——对边仍然平行，但角不再是直角。现在的问题只有一个： 它的面积是多少？ 我们用手边就会的工具—— 鞋带公式 （shoelace formula，多边形面积 = 相邻点\"交叉相乘\"之和的一半）——一步步算，绝不跳步： <div class=\"formula display\"",
+  "after": "> 答案： 面积 5 。一块面积 1 的正方形，被 A 变成了面积 5 的平行四边形——放大 5 倍。这个\"5\"就是我们最终要讲的行列式 det(A)。 整个思",
+  "tex": "\\begin{aligned}\\text{面积}&=\\tfrac12\\left|(0\\cdot1-0\\cdot2)+(2\\cdot4-1\\cdot3)+(3\\cdot3-4\\cdot1)+(1\\cdot0-3\\cdot0)\\right|\\\\&=\\tfrac12\\left|\\,0+5+5+0\\,\\right|=5\\end{aligned}",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/differential-forms.html",
+  "idx": 4,
+  "heading": "三、例题 1——两个一维积分：恰当形式与面积公式（一步步算完）",
+  "before": "dx=−sin t dt、dy=cos t dt。 第二步：代入（拉回）。 γ*ω = x dy + y dx = cos t·cos t dt + sin t·(−sin t) dt = (cos²t−sin²t)dt = cos 2t dt。 第三步：积分。 <div class=\"formula display\"",
+  "after": "> 为什么答案这么\"整\"？ 因为 ω=d(xy) 是 恰当形式 ：∫=xy|_端点 = 1·0 − (−1)·0 = 0。恰当形式积分只依赖端点——这就是\"路径",
+  "tex": "\\int_0^\\pi \\cos 2t\\,dt=\\Bigl[\\tfrac12\\sin 2t\\Bigr]_0^\\pi=0\\qquad\\blacksquare",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/differential-topology-morse.html",
+  "idx": 2,
+  "heading": "四、关键公式",
+  "before": "·⟨v,·⟩（或对 f 做小的泛扰动），Sard 定理保证新函数在 ε 的开稠密集合里都是 Morse 的。非退化临界点构成开条件——你几乎无法避免碰到它们。于是\"找一个 Morse 函数\"从不是研究障碍，障碍只在\"找一个对称性好、临界点又少的\"。 四、关键公式 <div class=\"formula display\"",
+  "after": "> 五、例题 1——球面的高度函数：临界点与指标（一步步算完）",
+  "tex": "c_k\\ge b_k,\\qquad \\sum_i(-1)^i c_i=\\chi(M)",
+  "score": 5,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "数值不等式"
+  ]
+ },
+ {
+  "file": "content/diophantine-approximation.html",
+  "idx": 4,
+  "heading": "四、例题 2——π 的 292：为什么 355/113 误差那么小（一步步算完）",
+  "before": "敛子：3/1、22/7、333/106、 355/113 、103993/33102、… 第二步：误差上界公式。 对第 n 个收敛子，|π−p_n/q_n| < 1/(q_n·q_{n+1})。355/113 是第 3 个收敛子，q₃=113、q₄=33102： <div class=\"formula display\"",
+  "after": "> 上界几乎就是真值——因为下一项 a₄=292 巨大，q₄=292·113+106=33102 把误差压到几乎 1/(292·113²)。∎ 第三步：对比 2",
+  "tex": "\\Bigl|\\pi-\\frac{355}{113}\\Bigr|<\\frac{1}{113\\cdot33102}=2.67\\times10^{-7}\\qquad(\\text{实际 }2.6676\\times10^{-7})",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/eigenvectors.html",
+  "idx": 7,
+  "heading": "四、定义：特征向量与特征值",
+  "before": "\"被矩阵一推、方向不变、只是变长或变短\"的箭头，就叫 特征向量 ；拉长或缩短的倍数（这里恰好是 3）叫 特征值 。 四、定义：特征向量与特征值 把第三节的观察写成公式，就是定义： 非零向量 v 满足 A·v = λ·v ，则 v 是特征向量，λ 是对应的特征值。 <div class=\"formula display\"",
+  "after": "> 为什么要求 v ≠ 0？因为 v=0 时 Av=0=λ·0 对任何 λ 都恒成立，给不出任何信息——特征向量研究的是 方向 ，而零向量没有方向。 λ 的大小",
+  "tex": "A\\mathbf{v}=\\lambda \\mathbf{v},\\qquad \\mathbf{v}\\neq \\mathbf{0}",
+  "score": 4,
+  "why": [
+   "含数值等式",
+   "冠名陈述"
+  ]
+ },
+ {
+  "file": "content/electromagnetism.html",
+  "idx": 8,
+  "heading": "五、位移电流——从自洽性到物理预测",
+  "before": "\"。但充电的电容器里，电荷分明在源源不断流向极板、在极板上堆积：∇·J ≠ 0。等式两边一个是恒等式、一个是物理事实，只能由方程让步。 麦克斯韦修正：加入 位移电流 项，使安培定律与电荷守恒自动相容。 验证：取散度，利用 Gauss 定律 ∇·E = ρ/ε₀： <div class=\"formula display\"",
+  "after": "> 这正是电荷守恒——数学自洽性要求迫使方程取该形式。其物理后果在放电电容器中直接可验：板间\"真空位移电流\"产生的磁场由 ∫B·dl = μ₀ε₀ dΦ_E/d",
+  "tex": "0=\\nabla\\cdot(\\nabla\\times\\mathbf{B})=\\mu_0\\nabla\\cdot\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial}{\\partial t}(\\nabla\\cdot\\mathbf{E})=\\mu_0\\left(\\nabla\\cdot\\mathbf{J}+\\frac{\\partial\\rho}{\\partial t}\\right)",
+  "score": 6,
+  "why": [
+   "含数值等式",
+   "冠名陈述",
+   "长公式",
+   "数值不等式"
+  ]
+ }
+]

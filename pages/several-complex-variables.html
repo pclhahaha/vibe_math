@@ -26,7 +26,7 @@
     <h2>🪞 多复变 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★★</span></h2>
     <p class="subtitle">Hartogs延拓——多维全纯函数的刚性</p>
     <span class="cat-tag">Part 3: 前沿与问题</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='several-complex-variables',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='several-complex-variables',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -40,7 +40,7 @@
 <h3>〇、动机：在 ℂ¹ 的洞里能藏奇点，在 ℂ² 的洞里为什么藏不住？</h3>
 <p>先看一个一维的常识：函数 1/z 在去掉原点 0 的复平面上是全纯的，但在 0 处有一个<strong>真正的奇点</strong>——不管你怎么努力，都无法把它光滑地延拓到 0。更一般地，在环带 {z ∈ ℂ : 1 &lt; |z| &lt; 2} 上的全纯函数，用洛朗级数展开，会出现 z⁻¹、z⁻²、… 这些负幂项——正是这些项"记录"着洞里的奇点。</p>
 <p>现在把问题搬到 ℂ²。想象一个"实心球壳"：</p>
-<div class="formula display" data-tex="\Omega=\{z\in\mathbb C^2:\ 1<|z_1|^2+|z_2|^2<4\}"></div>
+<div class="formula display" data-tex="\Omega=\{z\in\mathbb C^2:\ 1<|z_1|^2+|z_2|^2&lt;4\}"></div>
 <p>这是"大球套小球"之间的区域（球壳）。在一维，环形洞能装下奇点；在二维，这个洞里能装下奇点吗？直觉上应该可以——毕竟洞是立体的。但答案是：<strong>不能</strong>。Hartogs 延拓定理（1906）说：球壳上的任何全纯函数都自动延拓到整个大球内部。洞是空的，什么都没有。</p>
 <p>更惊人的是这个小例子：设 f ∈ 𝒪(ℂ²∖{0})（在全空间挖掉原点后全纯）。直觉上"原点附近 f 该有个奇点吧"，但实际上 f <strong>一定</strong>延拓到整个 ℂ²。哪怕你试图构造 f = 1/z₁，它也只在整条平面 {z₁ = 0} 上奇——这奇点集是非紧的，绕不过去的问题变成了"二维平面把空间切成两块"的问题，而不是"一个点孤立地奇"。真正"孤立地奇"在 ℂⁿ (n≥2) 里根本造不出来。</p>
 <div class="key-insight">一句话：在 ℂⁿ (n ≥ 2) 中，全纯函数不能有紧致奇点——奇点的"余维数 ≥ 2"让函数总能绕过去。这是多复变与单复变最本质的分水岭。只想懂核心思想，看到这里就够了。</div>
@@ -83,7 +83,7 @@
 <p>每个 F_k 是 k 次齐次的（F_k(tz) = tᵏF_k(z)，t ≠ 0），且在 ℂ²∖{0} 上全纯。</p>
 <p><strong>第 3 步：关键引理——负次齐次函数必为零。</strong> 设 F 为 ℂ²∖{0} 上 k &lt; 0 次齐次全纯函数，则 F ≡ 0。</p>
 <p><em>证明。</em> 固定 z₁ ≠ 0。对任意 w ∈ ℂ，点 (z₁, w) ≠ 0，故 w ↦ F(z₁, w) 是<strong>整函数</strong>。当 |w| → ∞ 时，取 w ≠ 0：</p>
-<div class="formula display" data-tex="|F(z_1,w)|=|w|^k\cdot\Big|F\!\big(\tfrac{z_1}{w},1\big)\Big|\ \longrightarrow\ 0\qquad(k<0)"></div>
+<div class="formula display" data-tex="|F(z_1,w)|=|w|^k\cdot\Big|F\!\big(\tfrac{z_1}{w},1\big)\Big|\ \longrightarrow\ 0\qquad(k&lt;0)"></div>
 <p>（因为 (z₁/w, 1) → (0, 1) ∈ ℂ²∖{0}，F 在 (0,1) 附近连续有界。）于是整函数 w ↦ F(z₁, w) 有界（在紧集上有界 + 在无穷远处 → 0），由 Liouville 定理它是常数；这个常数等于极限 0，故 F(z₁, w) = 0 对一切 w。对一切 z₁ ≠ 0 成立，故 F ≡ 0（在稠密集上为零）。∎</p>
 <p><strong>第 4 步：读出结论。</strong> 由第 3 步，展开式 (⋆) 中所有 k &lt; 0 的项 F_k ≡ 0，于是</p>
 <div class="formula display" data-tex="f(z)=\sum_{k\ge 0}F_k(z)\qquad(\text{只含非负次齐次项})"></div>

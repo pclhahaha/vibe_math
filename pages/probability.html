@@ -26,7 +26,7 @@
     <h2>🎲 概率论基础 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">从测度论到大数定律与中心极限定理</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='probability',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='probability',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -183,7 +183,7 @@
 <p><strong>第三步（方差）。</strong></p>
 <div class="formula display" data-tex="\mathrm{Var}(X)=\mathbb{E}[X^2]-(\mathbb{E}[X])^2=\frac{91}{6}-\frac{49}{4}=\frac{182-147}{12}=\frac{35}{12}\approx 2.92,\qquad \sigma=\sqrt{2.92}\approx 1.71."></div>
 <p>它量化了"点数有多散"：平均 3.5，典型偏差约 1.71 个点。</p>
-<p>对 p ≥ 1，Lᵖ 空间 = {E[|X|ᵖ] < ∞} 是 Banach 空间（p=2 时是 Hilbert 空间），配以 Young/Hölder 不等式 Minkowski 不等式构成完整结构。</p>
+<p>对 p ≥ 1，Lᵖ 空间 = {E[|X|ᵖ] &lt; ∞} 是 Banach 空间（p=2 时是 Hilbert 空间），配以 Young/Hölder 不等式 Minkowski 不等式构成完整结构。</p>
 <p>三大不等式是概率分析的引擎：<strong>Markov</strong> P(X≥a) ≤ E[X]/a；<strong>Chebyshev</strong> P(|X−μ|≥a) ≤ Var(X)/a²（= Markov 作用于 (X−μ)²）；<strong>Jensen</strong> 对凸函数 f：E[f(X)] ≥ f(E[X])——由"期望是积分的保序性 + 凸函数是切线的包络"给出。</p>
 <div class="formula display" data-tex="\mathrm{Var}(X)=\mathbb{E}[(X-\mu)^2],\qquad \|X\|_{L^p}=(\mathbb{E}|X|^p)^{1/p}"></div>
 <div class="formula display" data-tex="P(X\ge a)\le\frac{\mathbb{E}[X]}{a},\qquad P(|X-\mu|\ge a)\le\frac{\mathrm{Var}(X)}{a^2}"></div>
@@ -201,7 +201,7 @@
 <h3>五、大数定律：Borel-Cantelli</h3>
 <p>设 {X_i} i.i.d.，E[X₁]=μ，则<strong>弱 LLN</strong>（Chebyshev 证明）：对任意 ε>0，P(|S_n/n − μ| ≥ ε) → 0，即 S_n/n 依概率收敛到 μ。<strong>强 LLN</strong>（Kolmogorov 证明）：S_n/n → μ a.s.。强版本要求更多（E|X₁|<∞ 的有限性 + 鞅收敛或 Egorov），但给出更本质的结论。</p>
 <p>这就是 〇·五 直觉一 的严格化身：抛 n 次硬币，S_n/n = 正面比例，随着 n → ∞ 以概率 1 逼近 0.5。弱 LLN 说的是"比例偏离 0.5 的概率趋于 0"，强 LLN 说的是"比例本身几乎必然收敛到 0.5"——后者更强、更本质。</p>
-<p>证明强 LLN 的关键引理是 <strong>Borel-Cantelli</strong>：(i) 若 ΣP(A_n) < ∞，则 P(limsup A_n)=0——事件只出现有限次；(ii) 若 {A_n} 独立且 ΣP(A_n)=∞，则 P(limsup A_n)=1——出现无穷次。用 Borel-Cantelli + 截断 + Kronecker 引理即可完成强 LLN 证明。</p>
+<p>证明强 LLN 的关键引理是 <strong>Borel-Cantelli</strong>：(i) 若 ΣP(A_n) &lt; ∞，则 P(limsup A_n)=0——事件只出现有限次；(ii) 若 {A_n} 独立且 ΣP(A_n)=∞，则 P(limsup A_n)=1——出现无穷次。用 Borel-Cantelli + 截断 + Kronecker 引理即可完成强 LLN 证明。</p>
 <div class="formula display" data-tex="\frac{S_n}{n}\xrightarrow{P}\mu,\qquad \frac{S_n}{n}\xrightarrow{a.s.}\mu"></div>
 <div class="formula display" data-tex="\sum_n P(A_n)&lt;\infty\implies P(\limsup A_n)=0\quad(\text{BC1})"></div>
 </section>

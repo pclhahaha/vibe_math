@@ -26,7 +26,7 @@
     <h2>🎰 大数定律与中心极限定理 <span style="font-size:.55em;padding:2px 8px;border-radius:4px;background:#1a3a1a;color:#7ee787;vertical-align:middle">★★</span></h2>
     <p class="subtitle">蒙特卡洛掷样本：均值收敛、误差按 1/√n 缩小、直方图逼近钟形</p>
     <span class="cat-tag">Part 2: 核心</span>
-    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='clt',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/129 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
+    <div style="margin:6px 0"><button id="doneBtn" style="background:#1f1f25;border:1px solid #3a3a45;color:#8f8c84;border-radius:6px;padding:3px 12px;font-size:.8em;cursor:pointer">标记完成</button><span id="doneStat" style="color:#3fb950;font-size:.75em;margin-left:8px"></span></div><script>(function(){try{var k='vm_done_v1',s=JSON.parse(localStorage.getItem(k)||'{}'),id='clt',b=document.getElementById('doneBtn'),st=document.getElementById('doneStat');function paint(){b.textContent=s[id]?'\u2713 已完成':'标记完成';b.style.borderColor=s[id]?'#3fb950':'#3a3a45';b.style.color=s[id]?'#3fb950':'#8f8c84';st.textContent=Object.keys(s).filter(function(x){return s[x]}).length+'/130 已完成';}b.addEventListener('click',function(){s[id]=!s[id];localStorage.setItem(k,JSON.stringify(s));paint();});paint();}catch(e){}})();</script>
     <div id="p5canvas"></div>
     <p class="kb-hint">&larr; &rarr; 切换课程 &middot; B 展开目录 &middot; Esc 关闭</p>
     
@@ -92,7 +92,7 @@
 <p><strong>题目。</strong> (a) 掷一颗骰子 6000 次，点数总和 S 的"68-95 区间"是什么？(b) 民意调查要 ±3% 的误差（95% 置信），需要多大样本？</p>
 <p><strong>第一步：(a) 的参数。</strong> 单次点数 X：μ=3.5，σ²=(1/6)Σ_{k=1}^6(k−3.5)² = 35/12 ≈ 2.9167。</p>
 <p><strong>第二步：(a) 计算。</strong> E[S]=6000·3.5=21000；SD(S)=√(6000·35/12)=√17500≈132.3。由 CLT：</p>
-<div class="formula display" data-tex="P(21000-132< S < 21000+132)\approx 0.68;\qquad \pm 2\times 132\approx \pm 265\ \Rightarrow\ 95\%"></div>
+<div class="formula display" data-tex="P(21000-132&lt; S &lt; 21000+132)\approx 0.68;\qquad \pm 2\times 132\approx \pm 265\ \Rightarrow\ 95\%"></div>
 <p>——6000 次骰子的和几乎必在 21000±400 之内（±3σ≈397）。∎</p>
 <p><strong>第三步：(b) 民意调查。</strong> 支持率 p 未知，最坏 σ²=p(1−p)≤1/4。要 ±0.03（95% ⟹ 1.96σ/√n ≤ 0.03）：</p>
 <div class="formula display" data-tex="n\ge \Bigl(\frac{1.96\cdot 0.5}{0.03}\Bigr)^{2}\approx 1067\qquad(\text{所以民调样本 ~1000 人就够 ±3\%})"></div>
