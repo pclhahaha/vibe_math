@@ -18,6 +18,8 @@ __pycache__/
 /probe/
 /tools/
 /acl-recovery/
+/acl-recovery-*/
+/.preview/
 /README-环境说明.md
 
 # --- rust wasm build artifacts ---

@@ -25,7 +25,12 @@
     "gen:prereqs": "python scripts/add_prereqs.py",
     "gen": "python scripts/gen_lessons.py && python scripts/gen_crossrefs.py && python scripts/add_prereqs.py && python scripts/build_graph.py && python scripts/build_search.py && node scripts/gen_sitemap.mjs",
     "gen:sitemap": "node scripts/gen_sitemap.mjs",
-    "check": "node scripts/check_katex.mjs && python scripts/check_all.py"
+    "check": "node scripts/check_katex.mjs && python scripts/check_all.py",
+    "audit:formulas": "python scripts/audit_formulas.py",
+    "audit:formulas:fix": "python scripts/audit_formulas.py --fix-html",
+    "audit:semantics": "python scripts/audit_semantics.py --queue 80",
+    "lean:play": "python scripts/lean_server.py 8000",
+    "gen:levels": "python scripts/gen_levels.py"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",

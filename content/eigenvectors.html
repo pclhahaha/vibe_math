@@ -192,7 +192,7 @@
 <section>
 <h3>反例：旋转矩阵与亏损矩阵</h3>
 <p><strong>旋转矩阵无实特征向量。</strong> R = [[cosθ, −sinθ],[sinθ, cosθ]]（θ ∉ {0, π}）。特征多项式：</p>
-<div class="formula display" data-tex="p(\lambda)=\lambda^2 - 2\cos\theta\,\lambda + 1,\qquad \Delta = 4\cos^2\theta - 4 = -4\sin^2\theta < 0"></div>
+<div class="formula display" data-tex="p(\lambda)=\lambda^2 - 2\cos\theta\,\lambda + 1,\qquad \Delta = 4\cos^2\theta - 4 = -4\sin^2\theta &lt; 0"></div>
 <p>判别式小于零，无实根——ℝ² 中不存在方向不变的向量。但 λ = e<sup>±iθ</sup> 是复根，在 ℂ² 中有复特征向量。几何直觉：非平凡的旋转改变每个方向。</p>
 <p><strong>亏损矩阵（不可对角化）。</strong> A = [[1,1],[0,1]]（剪切）。p(λ) = (λ−1)²，唯一特征值 λ = 1（代数重数 2）。但特征空间 ker(A−I) = ker([[0,1],[0,0]]) = span{(1,0)} 只有一维——几何重数 1 &lt; 代数重数 2。特征向量不足两个线性无关者，故 A <strong>不可对角化</strong>；任何声称的 P⁻¹AP = D 都会因 P 不可逆而失败。</p>
 <p><strong>两个重数之别。</strong> 代数重数 = λ 作为特征多项式根的重数；几何重数 = dim ker(A−λI)。A 可对角化 ⟺ 每个特征值的几何重数 = 代数重数。亏损矩阵恰是二者不等的情形。几何解释：剪切 [[1,1],[0,1]] 把每个水平向量平移固定量，只有 x 轴方向被"固定"——缺少独立的特征方向。</p>

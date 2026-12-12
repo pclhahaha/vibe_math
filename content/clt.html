@@ -54,7 +54,7 @@
 <p><strong>题目。</strong> (a) 掷一颗骰子 6000 次，点数总和 S 的"68-95 区间"是什么？(b) 民意调查要 ±3% 的误差（95% 置信），需要多大样本？</p>
 <p><strong>第一步：(a) 的参数。</strong> 单次点数 X：μ=3.5，σ²=(1/6)Σ_{k=1}^6(k−3.5)² = 35/12 ≈ 2.9167。</p>
 <p><strong>第二步：(a) 计算。</strong> E[S]=6000·3.5=21000；SD(S)=√(6000·35/12)=√17500≈132.3。由 CLT：</p>
-<div class="formula display" data-tex="P(21000-132< S < 21000+132)\approx 0.68;\qquad \pm 2\times 132\approx \pm 265\ \Rightarrow\ 95\%"></div>
+<div class="formula display" data-tex="P(21000-132&lt; S &lt; 21000+132)\approx 0.68;\qquad \pm 2\times 132\approx \pm 265\ \Rightarrow\ 95\%"></div>
 <p>——6000 次骰子的和几乎必在 21000±400 之内（±3σ≈397）。∎</p>
 <p><strong>第三步：(b) 民意调查。</strong> 支持率 p 未知，最坏 σ²=p(1−p)≤1/4。要 ±0.03（95% ⟹ 1.96σ/√n ≤ 0.03）：</p>
 <div class="formula display" data-tex="n\ge \Bigl(\frac{1.96\cdot 0.5}{0.03}\Bigr)^{2}\approx 1067\qquad(\text{所以民调样本 ~1000 人就够 ±3\%})"></div>

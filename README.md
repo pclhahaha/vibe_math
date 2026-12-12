@@ -1,10 +1,10 @@
 # 🌀 Vibe Math
 
-> **交互式数学物理可视化实验室** — 129 门互动课程，从**高中数学**一路走到千禧年难题。  
+> **交互式数学物理可视化实验室** — 130 门互动课程，从**高中数学**一路走到千禧年难题。  
 > *Drag matrices. Flip spheres. Trace particles. Feel the math.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Lessons](https://img.shields.io/badge/Lessons-129-brightgreen)]()
+[![Lessons](https://img.shields.io/badge/Lessons-130-brightgreen)]()
 [![p5.js](https://img.shields.io/badge/p5.js-v2.3-ED225D)]()
 [![KaTeX](https://img.shields.io/badge/KaTeX-formulas-00C853)]()
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
@@ -24,7 +24,7 @@ Vibe Math 把"抽象数学"变成你手里可以**拖拽、翻转、实时响应
 | 📘 核心工具 | 31 | 大二 ～ 大三 | 实分析、测度论、群表示论、伽罗瓦理论 |
 | 📙 数学主体 | 47 | 大三 ～ 研究生 | 量子力学、微分几何、统计力学、随机过程 |
 | 📕 专业方向 | 28 | 研究生 | 代数几何、p-adic、随机矩阵、概形 |
-| 🎓 前沿研究 | 9 | 博士 | 千禧年问题、标准模型、Yang–Mills、核物理 |
+| 🎓 前沿研究 | 10 | 博士 | 千禧年问题、机器证明、标准模型、Yang–Mills、核物理 |
 
 每一级只依赖上一级——不会出现"看不懂是因为跳过了一步"。每门课顶部还有**「开始前先会」**标签，直接列出并链接到需要先学的课程。
 
@@ -75,7 +75,7 @@ npm run build        # 生产构建 → dist/
 ├── 矩阵是什么 · 证明是什么 · 极限是什么
 └── 数学符号怎么读 · 概率是什么 · 函数是什么
 
-📐 数学 (90 门)
+📐 数学 (91 门)
 ├── 线性代数: 线性变换 · 特征向量 · SVD · 行列式 · 谱定理
 ├── 微积分: 导数 · 梯度 · 黎曼积分 · ε-δ
 ├── 复分析: 复平面 · 围道积分 · 黎曼面 · 多复变
@@ -105,6 +105,8 @@ npm run build        # 生产构建 → dist/
 
 > **2026 更新：** 新增「预备」阶段 6 门零基础短课（矩阵 / 证明 / 极限 / 数学符号 / 概率 / 函数），补上"高中生 → 大学数学"的断层；全站按前置依赖排成 **11 级学习阶梯**；每门课顶部新增「开始前先会」标签。另有 82 门课程把画布内的读数（实时数值）提取到画布上方独立的**信息条**，画布只保留图形本身。
 
+> **2026-12 更新：** 新增《黎曼猜想的机器证明》（129→130 门）。课程带一个可本地运行的 Lean 最小实验（`lean/Demo.lean`）与一个交互画布：左边看临界带里的零点，右边点开"机器验证的四道关"。另有本地 **Lean 闯关**（`public/lean/`，18 关，`npm run lean:play` 后打开 `/lean/index.html`）：核心库关卡 0.7 秒、Mathlib 关卡走常驻 LSP 约 0.3 秒，每关可跳回对应课程。
+
 > **2025 更新：** 依据《普林斯顿数学指南》Part III–V 分五轮新增 32 门课（90→122）。前四轮共 27 门（图论、PDE、群表示论、P vs NP、椭圆曲线、微分形式、傅里叶、CLT、双曲、遍历、模型论、高维几何、密码、加性组合、拉普拉斯鼓、复动力、渗流、连分数、分岔、凸优化、Yang–Mills、代数数论、格密码、随机矩阵、鞅、曲面拓扑、紧李群表示）。第五轮收官：力迫与 CH、p-adic 数、谱序列、概形语言、几何测度论。
 
 ## 🔧 技术架构
@@ -125,10 +127,10 @@ npm run build        # 生产构建 → dist/
 ```
 vibe_math/
 ├── index.html / learn.html / quals.html / graph.html   # 主页 · 学习路径 · 资格考试 · 知识图谱
-├── curriculum.json          # 课程元数据（129 门，含 depth/level/prereqs）
+├── curriculum.json          # 课程元数据（130 门，含 depth/level/prereqs）
 ├── content/                 # 课程内容（博士级：证明+反例+工作题+阅读指引）
 ├── src/
-│   ├── sketches/            # 129 个 p5.js 交互画布
+│   ├── sketches/            # 130 个 p5.js 交互画布
 │   └── shared/              # 共享 CSS/JS（侧边栏、KaTeX、快捷键）
 ├── pages/                   # 生成的课程页（勿手改）
 ├── public/                  # 静态资源 + graph.json + search-index.json
