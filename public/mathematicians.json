@@ -24,7 +24,17 @@
    "《无穷分析引论》"
   ],
   "awards": [],
-  "note": "史上最多产的数学家，全集 80 余卷；失明后仍口述完成大量论文。"
+  "note": "史上最多产的数学家，全集 80 余卷；失明后仍口述完成大量论文。",
+  "courses": [
+   "graph-theory",
+   "numerical-methods",
+   "zeta",
+   "classical-mechanics",
+   "complex-plane",
+   "riemann-surface",
+   "cryptography",
+   "differential-topology-morse"
+  ]
  },
  {
   "id": "newton",
@@ -49,7 +59,17 @@
    "《自然哲学的数学原理》"
   ],
   "awards": [],
-  "note": "与莱布尼茨独立创立微积分，用数学统一天体与地面运动，科学史上影响最大的人之一。"
+  "note": "与莱布尼茨独立创立微积分，用数学统一天体与地面运动，科学史上影响最大的人之一。",
+  "courses": [
+   "classical-mechanics",
+   "gravitational-lens",
+   "derivative",
+   "numerical-methods",
+   "complex-dynamics",
+   "convex-optimization",
+   "gradient",
+   "boltzmann"
+  ]
  },
  {
   "id": "gauss",
@@ -78,7 +98,17 @@
   "awards": [
    "Copley 1838"
   ],
-  "note": "'数学王子'，几乎在所有分支留下名字；非欧几何的发现者之一但未发表。"
+  "note": "'数学王子'，几乎在所有分支留下名字；非欧几何的发现者之一但未发表。",
+  "courses": [
+   "curvature",
+   "kalman-filter",
+   "uncertainty",
+   "fourier-transform",
+   "high-dim-geometry",
+   "electromagnetism",
+   "random-matrix",
+   "hyperbolic-geometry"
+  ]
  },
  {
   "id": "archimedes",
@@ -102,7 +132,12 @@
    "穷竭法（积分雏形）"
   ],
   "awards": [],
-  "note": "古代最伟大的数学家，用穷竭法算出球体积与抛物线面积，方法领先微积分两千年。"
+  "note": "古代最伟大的数学家，用穷竭法算出球体积与抛物线面积，方法领先微积分两千年。",
+  "courses": [
+   "real-analysis",
+   "p-adic-numbers",
+   "modular-forms"
+  ]
  },
  {
   "id": "riemann",
@@ -127,7 +162,17 @@
    "黎曼 ζ 函数"
   ],
   "awards": [],
-  "note": "39 岁去世，用一篇就职演讲重建了几何学，其猜想至今是数学中心谜题。"
+  "note": "39 岁去世，用一篇就职演讲重建了几何学，其猜想至今是数学中心谜题。",
+  "courses": [
+   "riemann-integral",
+   "riemann-surface",
+   "riemann-lean",
+   "hilbert-problems",
+   "zeta",
+   "hyperbolic-geometry",
+   "symplectic-geometry",
+   "complex-plane"
+  ]
  },
  {
   "id": "euclid",
@@ -149,7 +194,17 @@
    "素数无穷多"
   ],
   "awards": [],
-  "note": "公理化方法的奠基者，《几何原本》是仅次于《圣经》的流传最广的书。"
+  "note": "公理化方法的奠基者，《几何原本》是仅次于《圣经》的流传最广的书。",
+  "courses": [
+   "hyperbolic-geometry",
+   "smooth-manifolds",
+   "algebraic-number-theory",
+   "cryptography",
+   "gravitational-lens",
+   "hilbert-problems",
+   "real-analysis",
+   "zeta"
+  ]
  },
  {
   "id": "godel",
@@ -173,7 +228,17 @@
   "awards": [
    "Einstein Award 1951"
   ],
-  "note": "不完备定理彻底改变了数学基础的图景，也摧毁了希尔伯特纲领。"
+  "note": "不完备定理彻底改变了数学基础的图景，也摧毁了希尔伯特纲领。",
+  "courses": [
+   "godel",
+   "proof-theory",
+   "forcing-ch",
+   "model-theory",
+   "p-vs-np",
+   "set-theory",
+   "hilbert-problems",
+   "turing-machine"
+  ]
  },
  {
   "id": "leibniz",
@@ -197,7 +262,17 @@
    "《单子论》"
   ],
   "awards": [],
-  "note": "微积分记号体系至今通用，同时是哲学家、逻辑学家、外交家。"
+  "note": "微积分记号体系至今通用，同时是哲学家、逻辑学家、外交家。",
+  "courses": [
+   "fourier-series",
+   "differential-forms",
+   "derivative",
+   "uncertainty",
+   "determinant",
+   "model-theory",
+   "smooth-manifolds",
+   "symplectic-geometry"
+  ]
  },
  {
   "id": "poincare",
@@ -222,7 +297,17 @@
    "混沌的发现"
   ],
   "awards": [],
-  "note": "最后一位'全才'数学家，拓扑学与混沌理论的奠基者。"
+  "note": "最后一位'全才'数学家，拓扑学与混沌理论的奠基者。",
+  "courses": [
+   "poincare-conjecture",
+   "hyperbolic-geometry",
+   "ergodic-theory",
+   "differential-forms",
+   "smooth-manifolds",
+   "algebraic-topology-homology",
+   "surface-topology",
+   "differential-topology-morse"
+  ]
  },
  {
   "id": "hilbert",
@@ -247,7 +332,17 @@
    "不变量理论"
   ],
   "awards": [],
-  "note": "1900 年提出 23 个问题，规划了整个 20 世纪数学的方向。"
+  "note": "1900 年提出 23 个问题，规划了整个 20 世纪数学的方向。",
+  "courses": [
+   "hilbert-problems",
+   "proof-theory",
+   "algebraic-geometry",
+   "commutative-algebra",
+   "functional-analysis",
+   "operator-algebras",
+   "millennium-problems",
+   "zeta"
+  ]
  },
  {
   "id": "vonneumann",
@@ -272,7 +367,17 @@
    "量子力学公理化"
   ],
   "awards": [],
-  "note": "20 世纪最全能的人之一，同时奠基了泛函分析、博弈论与计算机科学。"
+  "note": "20 世纪最全能的人之一，同时奠基了泛函分析、博弈论与计算机科学。",
+  "courses": [
+   "operator-algebras",
+   "entanglement",
+   "ergodic-theory",
+   "band-structure",
+   "set-theory",
+   "spectral-theorem",
+   "eigenvectors",
+   "functional-analysis"
+  ]
  },
  {
   "id": "lagrange",
@@ -296,7 +401,17 @@
    "群论的雏形"
   ],
   "awards": [],
-  "note": "把力学完全解析化，《分析力学》中几乎不出现几何图形。"
+  "note": "把力学完全解析化，《分析力学》中几乎不出现几何图形。",
+  "courses": [
+   "classical-mechanics",
+   "abstract-algebra",
+   "feynman-diagram",
+   "variational-calculus",
+   "boltzmann",
+   "diophantine-approximation",
+   "eigenvectors",
+   "electromagnetism"
+  ]
  },
  {
   "id": "cantor",
@@ -319,7 +434,17 @@
    "连续统假设"
   ],
   "awards": [],
-  "note": "用对角线法证明实数不可数，创立集合论，也揭开了数学基础的危机。"
+  "note": "用对角线法证明实数不可数，创立集合论，也揭开了数学基础的危机。",
+  "courses": [
+   "set-theory",
+   "geometric-measure-theory",
+   "riemann-integral",
+   "measure-theory",
+   "complex-dynamics",
+   "fractal",
+   "geometric-group-theory",
+   "real-analysis"
+  ]
  },
  {
   "id": "noether",
@@ -341,7 +466,17 @@
    "诺特环"
   ],
   "awards": [],
-  "note": "爱因斯坦称她为'数学史上最重要的女性'，诺特定理连接了对称性与守恒律。"
+  "note": "爱因斯坦称她为'数学史上最重要的女性'，诺特定理连接了对称性与守恒律。",
+  "courses": [
+   "commutative-algebra",
+   "classical-mechanics",
+   "schemes",
+   "variational-calculus",
+   "group-action",
+   "abstract-algebra",
+   "algebraic-geometry",
+   "modular-forms"
+  ]
  },
  {
   "id": "laplace",
@@ -365,7 +500,17 @@
    "天体力学"
   ],
   "awards": [],
-  "note": "概率论的集大成者，'陛下，我不需要这个假设'的著名回答者。"
+  "note": "概率论的集大成者，'陛下，我不需要这个假设'的著名回答者。",
+  "courses": [
+   "determinant",
+   "clt",
+   "geometric-measure-theory",
+   "graph-theory",
+   "pde",
+   "gradient",
+   "hydrogen-atom",
+   "martingales"
+  ]
  },
  {
   "id": "ramanujan",
@@ -389,7 +534,11 @@
    "大量公式与恒等式"
   ],
   "awards": [],
-  "note": "自学成才，32 岁去世，留下数千个惊人公式，很多至今仍在被证明。"
+  "note": "自学成才，32 岁去世，留下数千个惊人公式，很多至今仍在被证明。",
+  "courses": [
+   "modular-forms",
+   "group-action"
+  ]
  },
  {
   "id": "turing",
@@ -413,7 +562,17 @@
    "破解 Enigma"
   ],
   "awards": [],
-  "note": "用图灵机定义'计算'，二战的密码破译拯救了无数生命。"
+  "note": "用图灵机定义'计算'，二战的密码破译拯救了无数生命。",
+  "courses": [
+   "turing-machine",
+   "y combinator",
+   "p-vs-np",
+   "godel",
+   "hilbert-problems",
+   "proof-theory",
+   "entropy",
+   "qubit-gates"
+  ]
  },
  {
   "id": "pythagoras",
@@ -436,7 +595,8 @@
    "和谐音程"
   ],
   "awards": [],
-  "note": "奠定'万物皆数'传统，学派首次发现不可公度量。"
+  "note": "奠定'万物皆数'传统，学派首次发现不可公度量。",
+  "courses": []
  },
  {
   "id": "fourier",
@@ -458,7 +618,17 @@
    "热传导方程"
   ],
   "awards": [],
-  "note": "用三角函数展开任意函数，深刻改变了分析、信号处理与物理。"
+  "note": "用三角函数展开任意函数，深刻改变了分析、信号处理与物理。",
+  "courses": [
+   "fourier-series",
+   "fourier-transform",
+   "lie-group-representations",
+   "pde",
+   "additive-combinatorics",
+   "band-structure",
+   "modular-forms",
+   "kakeya"
+  ]
  },
  {
   "id": "fermat",
@@ -482,7 +652,17 @@
    "与帕斯卡共创概率论"
   ],
   "awards": [],
-  "note": "业余数学家之王，'空白太小写不下'的费马大定理困扰三百年。"
+  "note": "业余数学家之王，'空白太小写不下'的费马大定理困扰三百年。",
+  "courses": [
+   "elliptic-curves",
+   "optics",
+   "modular-forms",
+   "algebraic-number-theory",
+   "galois-theory",
+   "schemes",
+   "classical-mechanics",
+   "ising-model"
+  ]
  },
  {
   "id": "cauchy",
@@ -506,7 +686,17 @@
    "群论奠基"
   ],
   "awards": [],
-  "note": "把微积分严格化的关键人物，复分析的奠基者。"
+  "note": "把微积分严格化的关键人物，复分析的奠基者。",
+  "courses": [
+   "real-analysis",
+   "contour-integral",
+   "complex-plane",
+   "clt",
+   "uncertainty",
+   "functional-analysis",
+   "additive-combinatorics",
+   "geodesic"
+  ]
  },
  {
   "id": "alkhwarizmi",
@@ -529,7 +719,8 @@
    "十进制传入欧洲"
   ],
   "awards": [],
-  "note": "'代数'与'算法'两个词的来源，把印度-阿拉伯数字体系传入欧洲。"
+  "note": "'代数'与'算法'两个词的来源，把印度-阿拉伯数字体系传入欧洲。",
+  "courses": []
  },
  {
   "id": "galois",
@@ -551,7 +742,17 @@
    "域论"
   ],
   "awards": [],
-  "note": "20 岁死于决斗，留下一夜写成的群论手稿，彻底改变代数。"
+  "note": "20 岁死于决斗，留下一夜写成的群论手稿，彻底改变代数。",
+  "courses": [
+   "galois-theory",
+   "modular-forms",
+   "elliptic-curves",
+   "algebraic-number-theory",
+   "p-adic-numbers",
+   "representation-theory",
+   "group-action",
+   "surface-topology"
+  ]
  },
  {
   "id": "descartes",
@@ -573,7 +774,10 @@
    "《方法论》"
   ],
   "awards": [],
-  "note": "用坐标系把几何与代数统一，开创解析几何。"
+  "note": "用坐标系把几何与代数统一，开创解析几何。",
+  "courses": [
+   "classical-mechanics"
+  ]
  },
  {
   "id": "abel",
@@ -595,7 +799,17 @@
    "椭圆函数"
   ],
   "awards": [],
-  "note": "27 岁去世，证明五次方程无根式解，开创椭圆函数理论。"
+  "note": "27 岁去世，证明五次方程无根式解，开创椭圆函数理论。",
+  "courses": [
+   "galois-theory",
+   "yang-mills-mass-gap",
+   "category-theory-adjoint",
+   "algebraic-K-theory",
+   "algebraic-topology-homology",
+   "representation-theory",
+   "electromagnetism",
+   "algebraic-geometry"
+  ]
  },
  {
   "id": "bernoulli",
@@ -619,7 +833,8 @@
    "变分法奠基"
   ],
   "awards": [],
-  "note": "三代出十余位数学家，雅各布、约翰、丹尼尔各有开创贡献。"
+  "note": "三代出十余位数学家，雅各布、约翰、丹尼尔各有开创贡献。",
+  "courses": []
  },
  {
   "id": "weyl",
@@ -644,7 +859,17 @@
    "《对称》"
   ],
   "awards": [],
-  "note": "规范场论的数学先驱，连接数学与物理的桥梁人物。"
+  "note": "规范场论的数学先驱，连接数学与物理的桥梁人物。",
+  "courses": [
+   "lie-group-representations",
+   "laplace-eigenvalue",
+   "lie-algebra",
+   "representation-theory",
+   "ergodic-theory",
+   "smooth-manifolds",
+   "noncommutative-geometry",
+   "band-structure"
+  ]
  },
  {
   "id": "hamilton",
@@ -667,7 +892,17 @@
    "哈密顿图"
   ],
   "awards": [],
-  "note": "四元数的发明者，哈密顿力学是量子力学的语言基础。"
+  "note": "四元数的发明者，哈密顿力学是量子力学的语言基础。",
+  "courses": [
+   "classical-mechanics",
+   "symplectic-geometry",
+   "harmonic-oscillator",
+   "poincare-conjecture",
+   "millennium-problems",
+   "variational-calculus",
+   "differential-forms",
+   "feynman-diagram"
+  ]
  },
  {
   "id": "cartan",
@@ -690,7 +925,17 @@
    "对称空间"
   ],
   "awards": [],
-  "note": "微分几何的奠基者，外微分形式是规范场论与广义相对论的语言。"
+  "note": "微分几何的奠基者，外微分形式是规范场论与广义相对论的语言。",
+  "courses": [
+   "lie-algebra",
+   "fiber-bundle",
+   "differential-forms",
+   "geometric-group-theory",
+   "lie-group-representations",
+   "parallel-transport",
+   "several-complex-variables",
+   "symplectic-geometry"
+  ]
  },
  {
   "id": "apollonius",
@@ -710,7 +955,8 @@
    "阿波罗尼奥斯圆"
   ],
   "awards": [],
-  "note": "圆锥曲线理论的集大成者，为开普勒行星轨道埋下伏笔。"
+  "note": "圆锥曲线理论的集大成者，为开普勒行星轨道埋下伏笔。",
+  "courses": []
  },
  {
   "id": "weierstrass",
@@ -733,7 +979,17 @@
   "awards": [
    "Copley 1895"
   ],
-  "note": "'现代分析之父'，把极限与连续的定义严格化。"
+  "note": "'现代分析之父'，把极限与连续的定义严格化。",
+  "courses": [
+   "real-analysis",
+   "derivative",
+   "epsilon-delta",
+   "complex-plane",
+   "elliptic-curves",
+   "fourier-series",
+   "functional-analysis",
+   "lie-group-representations"
+  ]
  },
  {
   "id": "diophantus",
@@ -753,7 +1009,17 @@
    "丢番图方程"
   ],
   "awards": [],
-  "note": "代数符号的先驱，'丢番图方程'以他命名。"
+  "note": "代数符号的先驱，'丢番图方程'以他命名。",
+  "courses": [
+   "diophantine-approximation",
+   "hilbert-problems",
+   "elliptic-curves",
+   "p-adic-numbers",
+   "complex-dynamics",
+   "algebraic-number-theory",
+   "ergodic-theory",
+   "geometric-measure-theory"
+  ]
  },
  {
   "id": "cayley",
@@ -778,7 +1044,17 @@
   "awards": [
    "Copley 1882"
   ],
-  "note": "矩阵代数的奠基者，群论表论的先驱。"
+  "note": "矩阵代数的奠基者，群论表论的先驱。",
+  "courses": [
+   "geometric-group-theory",
+   "abstract-algebra",
+   "group-action",
+   "representation-theory",
+   "combinatorics",
+   "linear-transform",
+   "determinant",
+   "graph-theory"
+  ]
  },
  {
   "id": "pascal",
@@ -802,7 +1078,10 @@
    "Pascal 计算机"
   ],
   "awards": [],
-  "note": "与费马共同奠基概率论，20 岁前造出机械计算器。"
+  "note": "与费马共同奠基概率论，20 岁前造出机械计算器。",
+  "courses": [
+   "combinatorics"
+  ]
  },
  {
   "id": "jacobi",
@@ -825,7 +1104,17 @@
    "Jacobi 恒等式"
   ],
   "awards": [],
-  "note": "椭圆函数与行列式理论的奠基者，'雅可比行列式'无处不在。"
+  "note": "椭圆函数与行列式理论的奠基者，'雅可比行列式'无处不在。",
+  "courses": [
+   "numerical-methods",
+   "lie-algebra",
+   "symplectic-geometry",
+   "geodesic",
+   "geometric-measure-theory",
+   "classical-mechanics",
+   "derivative",
+   "determinant"
+  ]
  },
  {
   "id": "dedekind",
@@ -848,7 +1137,16 @@
    "代数数论"
   ],
   "awards": [],
-  "note": "用'分割'严格定义实数，理想理论的创立者。"
+  "note": "用'分割'严格定义实数，理想理论的创立者。",
+  "courses": [
+   "algebraic-number-theory",
+   "algebraic-K-theory",
+   "real-analysis",
+   "set-theory",
+   "commutative-algebra",
+   "galois-theory",
+   "schemes"
+  ]
  },
  {
   "id": "zu-chongzhi",
@@ -871,7 +1169,8 @@
    "祖暅原理"
   ],
   "awards": [],
-  "note": "π 精确到小数点后 7 位，纪录保持近千年。"
+  "note": "π 精确到小数点后 7 位，纪录保持近千年。",
+  "courses": []
  },
  {
   "id": "dirichlet",
@@ -894,7 +1193,17 @@
    "解析数论奠基"
   ],
   "awards": [],
-  "note": "解析数论的开创者，现代函数概念的推手。"
+  "note": "解析数论的开创者，现代函数概念的推手。",
+  "courses": [
+   "riemann-integral",
+   "diophantine-approximation",
+   "fourier-series",
+   "algebraic-number-theory",
+   "pde",
+   "complex-plane",
+   "contour-integral",
+   "laplace-eigenvalue"
+  ]
  },
  {
   "id": "liu-hui",
@@ -916,7 +1225,8 @@
    "出入相补原理"
   ],
   "awards": [],
-  "note": "用'割圆术'把 π 算到 3.1416，思想与极限一致。"
+  "note": "用'割圆术'把 π 算到 3.1416，思想与极限一致。",
+  "courses": []
  },
  {
   "id": "kolmogorov",
@@ -943,7 +1253,17 @@
   "awards": [
    "Wolf 1980"
   ],
-  "note": "把概率论建立在测度论上，现代概率论的奠基者。"
+  "note": "把概率论建立在测度论上，现代概率论的奠基者。",
+  "courses": [
+   "probability",
+   "ergodic-theory",
+   "clt",
+   "fourier-series",
+   "hilbert-problems",
+   "measure-theory",
+   "pde",
+   "brownian-motion"
+  ]
  },
  {
   "id": "brahmagupta",
@@ -966,7 +1286,8 @@
    "二次方程通解"
   ],
   "awards": [],
-  "note": "首次把零当作一个数来运算，系统使用负数。"
+  "note": "首次把零当作一个数来运算，系统使用负数。",
+  "courses": []
  },
  {
   "id": "klein",
@@ -987,7 +1308,17 @@
    "克莱因瓶"
   ],
   "awards": [],
-  "note": "用群论统一所有几何学，'埃尔朗根纲领'是现代几何的起点。"
+  "note": "用群论统一所有几何学，'埃尔朗根纲领'是现代几何的起点。",
+  "courses": [
+   "surface-topology",
+   "hyperbolic-geometry",
+   "algebraic-topology-homology",
+   "fundamental-group",
+   "galois-theory",
+   "abstract-algebra",
+   "feynman-diagram",
+   "poincare-conjecture"
+  ]
  },
  {
   "id": "grothendieck",
@@ -1013,7 +1344,17 @@
   "awards": [
    "Fields 1966"
   ],
-  "note": "以一人之力重建代数几何，但后半生隐退，否认现代数学的价值。"
+  "note": "以一人之力重建代数几何，但后半生隐退，否认现代数学的价值。",
+  "courses": [
+   "algebraic-geometry",
+   "algebraic-K-theory",
+   "schemes",
+   "category-theory-adjoint",
+   "spectral-sequences",
+   "fundamental-group",
+   "galois-theory",
+   "higher-category-theory"
+  ]
  },
  {
   "id": "fibonacci",
@@ -1035,7 +1376,10 @@
    "印度-阿拉伯数字引入欧洲"
   ],
   "awards": [],
-  "note": "把印度-阿拉伯数字体系引入欧洲，终结了算盘时代。"
+  "note": "把印度-阿拉伯数字体系引入欧洲，终结了算盘时代。",
+  "courses": [
+   "combinatorics"
+  ]
  },
  {
   "id": "omar-khayyam",
@@ -1057,7 +1401,8 @@
    "《鲁拜集》"
   ],
   "awards": [],
-  "note": "用圆锥曲线交点解三次方程，同时是伟大诗人。"
+  "note": "用圆锥曲线交点解三次方程，同时是伟大诗人。",
+  "courses": []
  },
  {
   "id": "viete",
@@ -1078,7 +1423,8 @@
    "韦达定理"
   ],
   "awards": [],
-  "note": "现代代数符号的奠基者，首次用字母表示已知量与未知量。"
+  "note": "现代代数符号的奠基者，首次用字母表示已知量与未知量。",
+  "courses": []
  },
  {
   "id": "wiles",
@@ -1102,7 +1448,17 @@
    "Wolf 1996",
    "Shaw 2005"
   ],
-  "note": "1994 年证明费马大定理，用到了 20 世纪最深的数论工具。"
+  "note": "1994 年证明费马大定理，用到了 20 世纪最深的数论工具。",
+  "courses": [
+   "elliptic-curves",
+   "modular-forms",
+   "algebraic-number-theory",
+   "schemes",
+   "cryptography",
+   "galois-theory",
+   "p-adic-numbers",
+   "representation-theory"
+  ]
  },
  {
   "id": "qin-jiushao",
@@ -1124,7 +1480,8 @@
    "高次方程数值解"
   ],
   "awards": [],
-  "note": "秦九韶算法（Horner 法）与高次方程数值解，领先欧洲数百年。"
+  "note": "秦九韶算法（Horner 法）与高次方程数值解，领先欧洲数百年。",
+  "courses": []
  },
  {
   "id": "atiyah",
@@ -1150,7 +1507,17 @@
    "Fields 1966",
    "Abel 2004"
   ],
-  "note": "指标定理连接了分析、拓扑与几何，是 20 世纪最重要的定理之一。"
+  "note": "指标定理连接了分析、拓扑与几何，是 20 世纪最重要的定理之一。",
+  "courses": [
+   "algebraic-K-theory",
+   "differential-topology-morse",
+   "fiber-bundle",
+   "spectral-sequences",
+   "commutative-algebra",
+   "differential-forms",
+   "functional-analysis",
+   "operator-algebras"
+  ]
  },
  {
   "id": "cardano",
@@ -1172,7 +1539,10 @@
    "《大术》"
   ],
   "awards": [],
-  "note": "首次发表三次、四次方程解法，开启代数公式化时代。"
+  "note": "首次发表三次、四次方程解法，开启代数公式化时代。",
+  "courses": [
+   "galois-theory"
+  ]
  },
  {
   "id": "serre",
@@ -1198,7 +1568,17 @@
    "Fields 1954",
    "Abel 2003"
   ],
-  "note": "20 世纪代数与数论的核心人物，唯一同时获 Fields 与 Abel 的数学家之一。"
+  "note": "20 世纪代数与数论的核心人物，唯一同时获 Fields 与 Abel 的数学家之一。",
+  "courses": [
+   "spectral-sequences",
+   "elliptic-curves",
+   "modular-forms",
+   "algebraic-geometry",
+   "commutative-algebra",
+   "higher-category-theory",
+   "lie-algebra",
+   "algebraic-K-theory"
+  ]
  },
  {
   "id": "deligne",
@@ -1223,7 +1603,16 @@
    "Fields 1978",
    "Abel 2013"
   ],
-  "note": "证明 Weil 猜想，是 Grothendieck 之后代数几何的核心人物。"
+  "note": "证明 Weil 猜想，是 Grothendieck 之后代数几何的核心人物。",
+  "courses": [
+   "algebraic-geometry",
+   "representation-theory",
+   "schemes",
+   "modular-forms",
+   "riemann-surface",
+   "hilbert-problems",
+   "zeta"
+  ]
  },
  {
   "id": "selberg",
@@ -1248,7 +1637,16 @@
    "Fields 1950",
    "Wolf 1986"
   ],
-  "note": "素数定理的初等证明震惊数学界，迹公式是自守形式的核心工具。"
+  "note": "素数定理的初等证明震惊数学界，迹公式是自守形式的核心工具。",
+  "courses": [
+   "sieve",
+   "goldbach",
+   "zeta",
+   "combinatorics",
+   "millennium-problems",
+   "modular-forms",
+   "twin-prime"
+  ]
  },
  {
   "id": "tao",
@@ -1276,7 +1674,17 @@
    "Breakthrough 2015",
    "Abel 2026?"
   ],
-  "note": "当代最全能的数学家之一，也是最早公开拥抱 AI 的菲尔兹奖得主。"
+  "note": "当代最全能的数学家之一，也是最早公开拥抱 AI 的菲尔兹奖得主。",
+  "courses": [
+   "additive-combinatorics",
+   "kakeya",
+   "millennium-problems",
+   "random-matrix",
+   "twin-prime",
+   "fourier-transform",
+   "combinatorics",
+   "ergodic-theory"
+  ]
  },
  {
   "id": "perelman",
@@ -1299,7 +1707,17 @@
   "awards": [
    "Fields 2006（拒领）"
   ],
-  "note": "用 Ricci 流证明 Poincaré 猜想，拒绝 Fields 奖与千禧年奖金，隐居至今。"
+  "note": "用 Ricci 流证明 Poincaré 猜想，拒绝 Fields 奖与千禧年奖金，隐居至今。",
+  "courses": [
+   "soul-conjecture",
+   "millennium-problems",
+   "poincare-conjecture",
+   "hyperbolic-geometry",
+   "smooth-manifolds",
+   "surface-topology",
+   "pde",
+   "curvature"
+  ]
  },
  {
   "id": "scholze",
@@ -1323,7 +1741,13 @@
    "Fields 2018",
    "Breakthrough 2014"
   ],
-  "note": "30 岁前用 perfectoid 空间重建 p-adic 几何，也直言批评 IUT 理论。"
+  "note": "30 岁前用 perfectoid 空间重建 p-adic 几何，也直言批评 IUT 理论。",
+  "courses": [
+   "algebraic-geometry",
+   "p-adic-numbers",
+   "schemes",
+   "commutative-algebra"
+  ]
  },
  {
   "id": "whitney",
@@ -1347,7 +1771,15 @@
   "awards": [
    "Wolf 1982"
   ],
-  "note": "把微分拓扑严格化，Whitney 嵌入定理是现代拓扑的基石。"
+  "note": "把微分拓扑严格化，Whitney 嵌入定理是现代拓扑的基石。",
+  "courses": [
+   "fiber-bundle",
+   "smooth-manifolds",
+   "algebraic-K-theory",
+   "differential-topology-morse",
+   "poincare-conjecture",
+   "symplectic-geometry"
+  ]
  },
  {
   "id": "zariski",
@@ -1369,7 +1801,11 @@
   "awards": [
    "Wolf 1981"
   ],
-  "note": "代数几何从经典走向抽象的关键过渡人物。"
+  "note": "代数几何从经典走向抽象的关键过渡人物。",
+  "courses": [
+   "algebraic-geometry",
+   "schemes"
+  ]
  },
  {
   "id": "milnor",
@@ -1395,7 +1831,17 @@
    "Abel 2011",
    "Wolf 1989"
   ],
-  "note": "发现 7 维球面有 28 种微分结构，微分拓扑的奠基者之一。"
+  "note": "发现 7 维球面有 28 种微分结构，微分拓扑的奠基者之一。",
+  "courses": [
+   "algebraic-K-theory",
+   "geometric-group-theory",
+   "bifurcation",
+   "differential-topology-morse",
+   "laplace-eigenvalue",
+   "smooth-manifolds",
+   "algebraic-geometry",
+   "complex-dynamics"
+  ]
  },
  {
   "id": "yau",
@@ -1421,7 +1867,15 @@
    "Wolf 2010",
    "Shaw 2023"
   ],
-  "note": "证明卡拉比猜想，卡拉比-丘流形是弦论的核心几何对象。"
+  "note": "证明卡拉比猜想，卡拉比-丘流形是弦论的核心几何对象。",
+  "courses": [
+   "random-matrix",
+   "symplectic-geometry",
+   "parallel-transport",
+   "algebraic-geometry",
+   "riemann-lean",
+   "several-complex-variables"
+  ]
  },
  {
   "id": "smale",
@@ -1446,7 +1900,15 @@
    "Fields 1966",
    "Wolf 2006/07"
   ],
-  "note": "证明五维以上 Poincaré 猜想，也是动力系统混沌理论的奠基者。"
+  "note": "证明五维以上 Poincaré 猜想，也是动力系统混沌理论的奠基者。",
+  "courses": [
+   "poincare-conjecture",
+   "differential-topology-morse",
+   "smooth-manifolds",
+   "algebraic-K-theory",
+   "bifurcation",
+   "classical-mechanics"
+  ]
  },
  {
   "id": "ngo",
@@ -1468,7 +1930,8 @@
   "awards": [
    "Fields 2010"
   ],
-  "note": "2008 年证明朗兰兹纲领中的基本引理，被视为该纲领的关键突破。"
+  "note": "2008 年证明朗兰兹纲领中的基本引理，被视为该纲领的关键突破。",
+  "courses": []
  },
  {
   "id": "faltings",
@@ -1492,7 +1955,12 @@
    "Fields 1986",
    "Abel 2026"
   ],
-  "note": "证明 Mordell 猜想（Faltings 定理），2026 年获 Abel 奖。"
+  "note": "证明 Mordell 猜想（Faltings 定理），2026 年获 Abel 奖。",
+  "courses": [
+   "algebraic-geometry",
+   "diophantine-approximation",
+   "p-adic-numbers"
+  ]
  },
  {
   "id": "mirzakhani",
@@ -1515,7 +1983,10 @@
   "awards": [
    "Fields 2014"
   ],
-  "note": "首位获 Fields 奖的女性，2017 年因乳腺癌去世。"
+  "note": "首位获 Fields 奖的女性，2017 年因乳腺癌去世。",
+  "courses": [
+   "riemann-surface"
+  ]
  },
  {
   "id": "langlands",
@@ -1538,7 +2009,17 @@
    "Abel 2018",
    "Wolf 1996"
   ],
-  "note": "提出连接数论与表示论的宏大纲领，被称为'数学的大统一理论'。"
+  "note": "提出连接数论与表示论的宏大纲领，被称为'数学的大统一理论'。",
+  "courses": [
+   "modular-forms",
+   "p-adic-numbers",
+   "lie-algebra",
+   "representation-theory",
+   "algebraic-number-theory",
+   "hilbert-problems",
+   "lie-group-representations",
+   "elliptic-curves"
+  ]
  },
  {
   "id": "zhang-yitang",
@@ -1560,7 +2041,14 @@
    "MacArthur 2014",
    "Cole Prize 2014"
   ],
-  "note": "58 岁在默默无闻中解决孪生素数的关键一步，数学史上最励志的故事之一。"
+  "note": "58 岁在默默无闻中解决孪生素数的关键一步，数学史上最励志的故事之一。",
+  "courses": [
+   "twin-prime",
+   "sieve",
+   "combinatorics",
+   "goldbach",
+   "convex-optimization"
+  ]
  },
  {
   "id": "kontsevich",
@@ -1586,7 +2074,10 @@
    "Fields 1998",
    "Breakthrough 2015"
   ],
-  "note": "镜像对称与形变量子化的核心人物，数学物理的桥梁。"
+  "note": "镜像对称与形变量子化的核心人物，数学物理的桥梁。",
+  "courses": [
+   "symplectic-geometry"
+  ]
  },
  {
   "id": "witt",
@@ -1608,7 +2099,13 @@
    "二次型分类"
   ],
   "awards": [],
-  "note": "二次型理论的完善者，Witt 环在代数几何中无处不在。"
+  "note": "二次型理论的完善者，Witt 环在代数几何中无处不在。",
+  "courses": [
+   "algebraic-K-theory",
+   "curvature",
+   "lie-algebra",
+   "representation-theory"
+  ]
  },
  {
   "id": "chern",
@@ -1631,7 +2128,17 @@
   "awards": [
    "Wolf 1984"
   ],
-  "note": "20 世纪微分几何大师，Chern 类是拓扑与几何的核心不变量。"
+  "note": "20 世纪微分几何大师，Chern 类是拓扑与几何的核心不变量。",
+  "courses": [
+   "fiber-bundle",
+   "algebraic-K-theory",
+   "differential-topology-morse",
+   "noncommutative-geometry",
+   "parallel-transport",
+   "band-structure",
+   "curvature",
+   "higher-category-theory"
+  ]
  },
  {
   "id": "thurston",
@@ -1654,7 +2161,16 @@
   "awards": [
    "Fields 1982"
   ],
-  "note": "提出几何化猜想，是 Perelman 证明 Poincaré 猜想的路线图。"
+  "note": "提出几何化猜想，是 Perelman 证明 Poincaré 猜想的路线图。",
+  "courses": [
+   "hyperbolic-geometry",
+   "bifurcation",
+   "millennium-problems",
+   "surface-topology",
+   "poincare-conjecture",
+   "smooth-manifolds",
+   "soul-conjecture"
+  ]
  },
  {
   "id": "hua-luogeng",
@@ -1677,7 +2193,8 @@
    "华-王方法"
   ],
   "awards": [],
-  "note": "中国现代数学的奠基人，在解析数论与矩阵几何上都有世界级成果。"
+  "note": "中国现代数学的奠基人，在解析数论与矩阵几何上都有世界级成果。",
+  "courses": []
  },
  {
   "id": "wang-hong",
@@ -1701,7 +2218,10 @@
    "Clay Research Award 2026",
    "Maryam Mirzakhani New Frontiers Prize 2020"
   ],
-  "note": "2025 年证明三维 Kakeya 猜想，2026 年 Fields 奖得主。"
+  "note": "2025 年证明三维 Kakeya 猜想，2026 年 Fields 奖得主。",
+  "courses": [
+   "kakeya"
+  ]
  },
  {
   "id": "wu-wenchun",
@@ -1725,7 +2245,8 @@
    "Shaw 2006",
    "国家最高科学技术奖 2000"
   ],
-  "note": "从拓扑学到数学机械化，吴方法是几何定理自动证明的里程碑。"
+  "note": "从拓扑学到数学机械化，吴方法是几何定理自动证明的里程碑。",
+  "courses": []
  },
  {
   "id": "deng-yu",
@@ -1750,7 +2271,8 @@
    "Fields 2026",
    "Clay Research Award 2026"
   ],
-  "note": "2026 年 Fields 奖得主，在动力学方程严格化方面做出里程碑工作。"
+  "note": "2026 年 Fields 奖得主，在动力学方程严格化方面做出里程碑工作。",
+  "courses": []
  },
  {
   "id": "mochizuki",
@@ -1770,7 +2292,11 @@
    "IUT 理论（声称证明 abc 猜想）"
   ],
   "awards": [],
-  "note": "2012 年声称用 500 页 IUT 理论证明 abc 猜想，争议持续 14 年至今未获公认。"
+  "note": "2012 年声称用 500 页 IUT 理论证明 abc 猜想，争议持续 14 年至今未获公认。",
+  "courses": [
+   "elliptic-curves",
+   "fundamental-group"
+  ]
  },
  {
   "id": "zhang-wei",
@@ -1794,7 +2320,14 @@
    "Clay Research Award 2019",
    "SASTRA Ramanujan Prize 2010"
   ],
-  "note": "算术几何新一代领军人物，在 BSD 猜想上有重要突破。"
+  "note": "算术几何新一代领军人物，在 BSD 猜想上有重要突破。",
+  "courses": [
+   "sieve",
+   "combinatorics",
+   "goldbach",
+   "twin-prime",
+   "convex-optimization"
+  ]
  },
  {
   "id": "yun-zhiwei",
@@ -1818,7 +2351,8 @@
    "SASTRA Ramanujan Prize 2012",
    "Breakthrough New Horizons 2024"
   ],
-  "note": "几何表示论与算术几何的交叉研究，IMO 满分金牌得主。"
+  "note": "几何表示论与算术几何的交叉研究，IMO 满分金牌得主。",
+  "courses": []
  },
  {
   "id": "xu-chenyang",
@@ -1841,7 +2375,8 @@
    "Cole Prize 2021",
    "Breakthrough New Horizons 2016"
   ],
-  "note": "极小模型纲领的核心推动者，代数几何新生代代表人物。"
+  "note": "极小模型纲领的核心推动者，代数几何新生代代表人物。",
+  "courses": []
  },
  {
   "id": "tsimerman",
@@ -1864,7 +2399,8 @@
   "awards": [
    "Fields 2026"
   ],
-  "note": "2026 年 Fields 奖得主，用模型论方法解决算术几何问题。"
+  "note": "2026 年 Fields 奖得主，用模型论方法解决算术几何问题。",
+  "courses": []
  },
  {
   "id": "su-buqing",
@@ -1884,7 +2420,8 @@
    "射影微分几何"
   ],
   "awards": [],
-  "note": "中国微分几何学派创始人，在仿射与射影几何上成就卓著。"
+  "note": "中国微分几何学派创始人，在仿射与射影几何上成就卓著。",
+  "courses": []
  },
  {
   "id": "tian-ye",
@@ -1907,7 +2444,11 @@
    "国家自然科学奖 2020",
    "晨兴数学金奖 2013"
   ],
-  "note": "在 BSD 猜想与同余数问题上取得世界级成果。"
+  "note": "在 BSD 猜想与同余数问题上取得世界级成果。",
+  "courses": [
+   "millennium-problems",
+   "poincare-conjecture"
+  ]
  },
  {
   "id": "pardon",
@@ -1930,7 +2471,8 @@
   "awards": [
    "Fields 2026"
   ],
-  "note": "2026 年 Fields 奖得主，辛几何的年轻领袖。"
+  "note": "2026 年 Fields 奖得主，辛几何的年轻领袖。",
+  "courses": []
  },
  {
   "id": "feng-kang",
@@ -1953,7 +2495,8 @@
   "awards": [
    "国家自然科学奖 1982"
   ],
-  "note": "有限元法的独立发明者，辛算法为长期数值模拟奠基。"
+  "note": "有限元法的独立发明者，辛算法为长期数值模拟奠基。",
+  "courses": []
  },
  {
   "id": "viazovska",
@@ -1976,7 +2519,8 @@
    "Fields 2022",
    "Clay Research Award 2016"
   ],
-  "note": "用模形式解决 8 维与 24 维球堆积，2022 年 Fields 奖得主。"
+  "note": "用模形式解决 8 维与 24 维球堆积，2022 年 Fields 奖得主。",
+  "courses": []
  },
  {
   "id": "huh",
@@ -2000,7 +2544,8 @@
    "Fields 2022",
    "Breakthrough New Horizons 2019"
   ],
-  "note": "把 Hodge 理论引入组合学，曾是诗人、记者，30 岁后才转数学。"
+  "note": "把 Hodge 理论引入组合学，曾是诗人、记者，30 岁后才转数学。",
+  "courses": []
  },
  {
   "id": "maynard",
@@ -2023,7 +2568,15 @@
    "Fields 2022",
    "SASTRA Ramanujan Prize 2014"
   ],
-  "note": "把孪生素数间隙压到 600，也对黎曼猜想有重要进展。"
+  "note": "把孪生素数间隙压到 600，也对黎曼猜想有重要进展。",
+  "courses": [
+   "twin-prime",
+   "sieve",
+   "goldbach",
+   "hilbert-problems",
+   "millennium-problems",
+   "riemann-lean"
+  ]
  },
  {
   "id": "birkar",
@@ -2044,7 +2597,8 @@
   "awards": [
    "Fields 2018"
   ],
-  "note": "证明 BAB 猜想，极小模型纲领的完成者之一，现在清华大学任教。"
+  "note": "证明 BAB 猜想，极小模型纲领的完成者之一，现在清华大学任教。",
+  "courses": []
  },
  {
   "id": "duminil-copin",
@@ -2067,7 +2621,8 @@
   "awards": [
    "Fields 2022"
   ],
-  "note": "严格证明三维 Ising 模型存在相变，概率与统计物理的桥梁。"
+  "note": "严格证明三维 Ising 模型存在相变，概率与统计物理的桥梁。",
+  "courses": []
  },
  {
   "id": "siu-man-keung",
@@ -2090,7 +2645,8 @@
   "awards": [
    "Wolf 2024?"
   ],
-  "note": "多复变与复几何的领军人物。"
+  "note": "多复变与复几何的领军人物。",
+  "courses": []
  },
  {
   "id": "caffarelli",
@@ -2115,7 +2671,11 @@
    "Abel 2023",
    "Wolf 2012"
   ],
-  "note": "自由边界问题的奠基者，2023 年 Abel 奖得主。"
+  "note": "自由边界问题的奠基者，2023 年 Abel 奖得主。",
+  "courses": [
+   "geometric-measure-theory",
+   "optimal-transport"
+  ]
  },
  {
   "id": "fefferman",
@@ -2139,7 +2699,12 @@
   "awards": [
    "Fields 1978"
   ],
-  "note": "22 岁获 Fields 奖的分析天才。"
+  "note": "22 岁获 Fields 奖的分析天才。",
+  "courses": [
+   "kakeya",
+   "navier-stokes",
+   "several-complex-variables"
+  ]
  },
  {
   "id": "villani",
@@ -2162,7 +2727,12 @@
   "awards": [
    "Fields 2010"
   ],
-  "note": "证明 Landau 阻尼与收敛到平衡，也是法国政坛的数学明星。"
+  "note": "证明 Landau 阻尼与收敛到平衡，也是法国政坛的数学明星。",
+  "courses": [
+   "optimal-transport",
+   "geometric-measure-theory",
+   "boltzmann"
+  ]
  },
  {
   "id": "hairer",
@@ -2186,7 +2756,10 @@
    "Fields 2014",
    "Breakthrough 2021"
   ],
-  "note": "为随机偏微分方程建立了严格理论框架。"
+  "note": "为随机偏微分方程建立了严格理论框架。",
+  "courses": [
+   "numerical-methods"
+  ]
  },
  {
   "id": "bourgain",
@@ -2213,7 +2786,11 @@
    "Wolf 2010",
    "Breakthrough 2017"
   ],
-  "note": "分析、数论、组合的通才，2018 年去世。"
+  "note": "分析、数论、组合的通才，2018 年去世。",
+  "courses": [
+   "kakeya",
+   "geometric-measure-theory"
+  ]
  },
  {
   "id": "figalli",
@@ -2235,7 +2812,8 @@
   "awards": [
    "Fields 2018"
   ],
-  "note": "最优传输理论的年轻领袖。"
+  "note": "最优传输理论的年轻领袖。",
+  "courses": []
  },
  {
   "id": "mirzakhani2",
@@ -2258,7 +2836,8 @@
   "awards": [
    "Fields 2014"
   ],
-  "note": "动力系统理论的核心人物，巴西数学的骄傲。"
+  "note": "动力系统理论的核心人物，巴西数学的骄傲。",
+  "courses": []
  },
  {
   "id": "venkatesh",
@@ -2281,7 +2860,8 @@
   "awards": [
    "Fields 2018"
   ],
-  "note": "用拓扑与动力系统方法研究数论。"
+  "note": "用拓扑与动力系统方法研究数论。",
+  "courses": []
  },
  {
   "id": "sullivan",
@@ -2306,7 +2886,11 @@
    "Abel 2022",
    "Wolf 2010"
   ],
-  "note": "拓扑与动力系统的双重领袖。"
+  "note": "拓扑与动力系统的双重领袖。",
+  "courses": [
+   "complex-dynamics",
+   "bifurcation"
+  ]
  },
  {
   "id": "gromov",
@@ -2332,6 +2916,12 @@
    "Abel 2009",
    "Wolf 1993"
   ],
-  "note": "几何群论的奠基者，把度量几何变成一套完整语言。"
+  "note": "几何群论的奠基者，把度量几何变成一套完整语言。",
+  "courses": [
+   "geometric-group-theory",
+   "symplectic-geometry",
+   "hyperbolic-geometry",
+   "algebraic-K-theory"
+  ]
  }
 ]

@@ -66,6 +66,10 @@ tbody td{padding:9px 12px;vertical-align:top}
 .detail-row td{background:#0f0f12;padding:0;border-bottom:1px solid #2e2e37}
 .detail{padding:12px 18px;font-size:.88em;color:#8f8c84;line-height:1.8}
 .detail b{color:#d8d5cf}
+.course-links{margin-top:9px;padding-top:9px;border-top:1px solid #24242c}
+.course-links .lbl{font-size:.86em;color:#6e7681;margin-right:6px}
+.course-link{display:inline-block;background:#2a2438;border:1px solid #3a3a45;color:#c4b5fd;padding:3px 10px;border-radius:6px;margin:3px 5px 3px 0;font-size:.92em;text-decoration:none;transition:all .15s}
+.course-link:hover{border-color:#a78bfa;background:#332a45;color:#e0d5ff;text-decoration:none}
 .loading{text-align:center;padding:60px;color:#6e7681}
 @media(max-width:768px){
   .container{padding:18px 12px 40px}
@@ -126,6 +130,7 @@ const BASE = import.meta.env.BASE_URL || '/';
 const AWARD_NAMES = { N: 'Nobel', F: 'Fields', A: 'Abel', W: 'Wolf', C: 'Copley', B: 'Breakthrough' };
 
 let DATA = { math: [], phys: [] };
+let COURSE_META = {};
 let tab = 'math';
 let search = '', era = '', field = '', sortBy = 'rank';
 
@@ -167,6 +172,19 @@ function currentList() {
   return out;
 }
 
+function renderCourseLinks(d) {
+  const ids = d.courses || [];
+  if (!ids.length) {
+    return '<div class="course-links"><span class="lbl">本站相关课程</span><span style="color:#484f58">暂无直接关联</span></div>';
+  }
+  const links = ids.map(id => {
+    const m = COURSE_META[id];
+    if (!m) return '';
+    return `<a class="course-link" href="${BASE}pages/${id}.html">${m.emoji || ''} ${m.title}</a>`;
+  }).join('');
+  return `<div class="course-links"><span class="lbl">本站相关课程</span>${links}</div>`;
+}
+
 function render() {
   const list = currentList();
   const tbody = document.getElementById('tbody');
@@ -193,7 +211,7 @@ function render() {
       </td>
     </tr>
     <tr class="detail-row" data-detail="${d.id}" style="display:none">
-      <td colspan="8"><div class="detail"><b>${d.zh}（${d.en}）</b>：${d.note}</div></td>
+      <td colspan="8"><div class="detail"><b>${d.zh}（${d.en}）</b>：${d.note}${renderCourseLinks(d)}</div></td>
     </tr>
   `).join('');
 
@@ -223,12 +241,14 @@ function buildFilters() {
 }
 
 async function loadAll() {
-  const [m, p] = await Promise.all([
+  const [m, p, cur] = await Promise.all([
     fetch(BASE + 'mathematicians.json').then(r => r.json()),
     fetch(BASE + 'physicists.json').then(r => r.json()),
+    fetch(BASE + 'curriculum.json').then(r => r.json()),
   ]);
   DATA.math = m;
   DATA.phys = p;
+  cur.forEach(c => { COURSE_META[c.id] = { title: c.title, emoji: c.emoji }; });
   buildFilters();
   render();
 }

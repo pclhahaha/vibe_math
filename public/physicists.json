@@ -22,7 +22,17 @@
    "微积分"
   ],
   "awards": [],
-  "note": "用三条定律和一个万有引力公式统一了天地运动，科学革命的核心人物。"
+  "note": "用三条定律和一个万有引力公式统一了天地运动，科学革命的核心人物。",
+  "courses": [
+   "classical-mechanics",
+   "gravitational-lens",
+   "derivative",
+   "numerical-methods",
+   "complex-dynamics",
+   "convex-optimization",
+   "gradient",
+   "boltzmann"
+  ]
  },
  {
   "id": "einstein",
@@ -49,7 +59,17 @@
   "awards": [
    "Nobel 1921"
   ],
-  "note": "20 世纪最伟大的物理学家，用相对论重建了时间、空间与引力。"
+  "note": "20 世纪最伟大的物理学家，用相对论重建了时间、空间与引力。",
+  "courses": [
+   "gravitational-lens",
+   "brownian-motion",
+   "curvature",
+   "entanglement",
+   "geodesic",
+   "lorentz-transform",
+   "soliton",
+   "electromagnetism"
+  ]
  },
  {
   "id": "maxwell",
@@ -73,7 +93,17 @@
    "麦克斯韦妖"
   ],
   "awards": [],
-  "note": "用四个方程统一了电、磁与光，被爱因斯坦称为'牛顿之后最深刻的物理变革'。"
+  "note": "用四个方程统一了电、磁与光，被爱因斯坦称为'牛顿之后最深刻的物理变革'。",
+  "courses": [
+   "electromagnetism",
+   "optics",
+   "differential-forms",
+   "thermodynamics",
+   "boltzmann",
+   "feynman-diagram",
+   "fiber-bundle",
+   "light-cone"
+  ]
  },
  {
   "id": "galileo",
@@ -97,7 +127,14 @@
    "《关于两大世界体系的对话》"
   ],
   "awards": [],
-  "note": "近代科学之父，把实验与数学结合，确立了科学方法。"
+  "note": "近代科学之父，把实验与数学结合，确立了科学方法。",
+  "courses": [
+   "lorentz-transform",
+   "classical-mechanics",
+   "derivative",
+   "electromagnetism",
+   "light-cone"
+  ]
  },
  {
   "id": "bohr",
@@ -121,7 +158,17 @@
   "awards": [
    "Nobel 1922"
   ],
-  "note": "量子力学的奠基者与哲学家，哥本哈根学派的核心。"
+  "note": "量子力学的奠基者与哲学家，哥本哈根学派的核心。",
+  "courses": [
+   "hydrogen-atom",
+   "boltzmann",
+   "band-structure",
+   "brownian-motion",
+   "cmb",
+   "nuclear-physics",
+   "standard-model",
+   "uncertainty"
+  ]
  },
  {
   "id": "planck",
@@ -145,7 +192,17 @@
   "awards": [
    "Nobel 1918"
   ],
-  "note": "提出能量是一份一份的，开启了量子革命，但他自己长期不接受这个结论。"
+  "note": "提出能量是一份一份的，开启了量子革命，但他自己长期不接受这个结论。",
+  "courses": [
+   "cmb",
+   "boltzmann",
+   "standard-model",
+   "carnot-cycle",
+   "harmonic-oscillator",
+   "higgs-mechanism",
+   "optimal-transport",
+   "thermodynamics"
+  ]
  },
  {
   "id": "schrodinger",
@@ -168,7 +225,17 @@
   "awards": [
    "Nobel 1933"
   ],
-  "note": "写下量子力学的核心方程，也因'薛定谔猫'成为量子诠释争论的象征。"
+  "note": "写下量子力学的核心方程，也因'薛定谔猫'成为量子诠释争论的象征。",
+  "courses": [
+   "uncertainty",
+   "hydrogen-atom",
+   "soliton",
+   "harmonic-oscillator",
+   "optimal-transport",
+   "pde",
+   "band-structure",
+   "bloch-sphere"
+  ]
  },
  {
   "id": "faraday",
@@ -193,7 +260,12 @@
   "awards": [
    "Copley 1832"
   ],
-  "note": "只受过小学教育，用直观的'场'思想发现了电磁感应，为发电机奠基。"
+  "note": "只受过小学教育，用直观的'场'思想发现了电磁感应，为发电机奠基。",
+  "courses": [
+   "electromagnetism",
+   "differential-forms",
+   "optics"
+  ]
  },
  {
   "id": "kepler",
@@ -215,7 +287,11 @@
    "光学研究"
   ],
   "awards": [],
-  "note": "用椭圆轨道取代圆轨道，为牛顿引力理论提供了关键数据。"
+  "note": "用椭圆轨道取代圆轨道，为牛顿引力理论提供了关键数据。",
+  "courses": [
+   "hilbert-problems",
+   "hydrogen-atom"
+  ]
  },
  {
   "id": "rutherford",
@@ -239,7 +315,10 @@
   "awards": [
    "Nobel 1908"
   ],
-  "note": "用金箔散射实验发现原子核，被称为'核物理之父'。"
+  "note": "用金箔散射实验发现原子核，被称为'核物理之父'。",
+  "courses": [
+   "nuclear-physics"
+  ]
  },
  {
   "id": "heisenberg",
@@ -263,7 +342,14 @@
   "awards": [
    "Nobel 1932"
   ],
-  "note": "用矩阵力学首次写出量子力学，提出不确定性原理。"
+  "note": "用矩阵力学首次写出量子力学，提出不确定性原理。",
+  "courses": [
+   "uncertainty",
+   "symplectic-geometry",
+   "eigenvectors",
+   "harmonic-oscillator",
+   "hydrogen-atom"
+  ]
  },
  {
   "id": "dirac",
@@ -287,7 +373,17 @@
   "awards": [
    "Nobel 1933"
   ],
-  "note": "把相对论与量子力学结合，预言了反物质，被称为'物理学家中的物理学家'。"
+  "note": "把相对论与量子力学结合，预言了反物质，被称为'物理学家中的物理学家'。",
+  "courses": [
+   "noncommutative-geometry",
+   "band-structure",
+   "fiber-bundle",
+   "hydrogen-atom",
+   "optimal-transport",
+   "harmonic-oscillator",
+   "lie-algebra",
+   "operator-algebras"
+  ]
  },
  {
   "id": "boltzmann",
@@ -309,7 +405,17 @@
    "H 定理"
   ],
   "awards": [],
-  "note": "把熵与概率联系起来，为统计力学奠基，但生前长期被质疑而抑郁。"
+  "note": "把熵与概率联系起来，为统计力学奠基，但生前长期被质疑而抑郁。",
+  "courses": [
+   "boltzmann",
+   "entropy",
+   "ising-model",
+   "brownian-motion",
+   "ergodic-theory",
+   "thermodynamics",
+   "carnot-cycle",
+   "cmb"
+  ]
  },
  {
   "id": "curie",
@@ -333,7 +439,10 @@
    "Nobel 1903（物理）",
    "Nobel 1911（化学）"
   ],
-  "note": "唯一在两个不同科学领域获诺贝尔奖的女性，也是放射性研究的奠基者。"
+  "note": "唯一在两个不同科学领域获诺贝尔奖的女性，也是放射性研究的奠基者。",
+  "courses": [
+   "ising-model"
+  ]
  },
  {
   "id": "yang",
@@ -357,7 +466,17 @@
   "awards": [
    "Nobel 1957"
   ],
-  "note": "杨-米尔斯理论是标准模型的数学基础，20 世纪最重要的理论物理成果之一。"
+  "note": "杨-米尔斯理论是标准模型的数学基础，20 世纪最重要的理论物理成果之一。",
+  "courses": [
+   "yang-mills-mass-gap",
+   "fiber-bundle",
+   "millennium-problems",
+   "electromagnetism",
+   "hilbert-problems",
+   "surface-topology",
+   "differential-forms",
+   "feynman-diagram"
+  ]
  },
  {
   "id": "feynman",
@@ -382,7 +501,17 @@
   "awards": [
    "Nobel 1965"
   ],
-  "note": "用费曼图让量子场论可计算，也是最伟大的物理教师之一。"
+  "note": "用费曼图让量子场论可计算，也是最伟大的物理教师之一。",
+  "courses": [
+   "feynman-diagram",
+   "standard-model",
+   "yang-mills-mass-gap",
+   "contour-integral",
+   "electromagnetism",
+   "higgs-mechanism",
+   "riemann-integral",
+   "bloch-sphere"
+  ]
  },
  {
   "id": "fermi",
@@ -408,7 +537,17 @@
   "awards": [
    "Nobel 1938"
   ],
-  "note": "理论与实验兼长的天才，领导建成人类第一个核反应堆。"
+  "note": "理论与实验兼长的天才，领导建成人类第一个核反应堆。",
+  "courses": [
+   "standard-model",
+   "band-structure",
+   "higgs-mechanism",
+   "ising-model",
+   "nuclear-physics",
+   "feynman-diagram",
+   "noncommutative-geometry",
+   "carnot-cycle"
+  ]
  },
  {
   "id": "hawking",
@@ -433,7 +572,13 @@
    "Wolf 1988",
    "Copley 2006"
   ],
-  "note": "证明黑洞会辐射，是现代宇宙学最著名的象征人物。"
+  "note": "证明黑洞会辐射，是现代宇宙学最著名的象征人物。",
+  "courses": [
+   "entropy",
+   "geodesic",
+   "light-cone",
+   "thermodynamics"
+  ]
  },
  {
   "id": "landau",
@@ -458,7 +603,12 @@
   "awards": [
    "Nobel 1962"
   ],
-  "note": "理论物理的百科全书式人物，'朗道十卷'是理论物理的圣经。"
+  "note": "理论物理的百科全书式人物，'朗道十卷'是理论物理的圣经。",
+  "courses": [
+   "feynman-diagram",
+   "combinatorics",
+   "ising-model"
+  ]
  },
  {
   "id": "witten",
@@ -484,7 +634,17 @@
    "Fields 1990",
    "Breakthrough 2012"
   ],
-  "note": "唯一获菲尔兹奖的物理学家，弦理论与数学物理的领袖。"
+  "note": "唯一获菲尔兹奖的物理学家，弦理论与数学物理的领袖。",
+  "courses": [
+   "fiber-bundle",
+   "yang-mills-mass-gap",
+   "differential-topology-morse",
+   "symplectic-geometry",
+   "higher-category-theory",
+   "riemann-surface",
+   "surface-topology",
+   "algebraic-K-theory"
+  ]
  },
  {
   "id": "huygens",
@@ -507,7 +667,10 @@
    "惠更斯原理"
   ],
   "awards": [],
-  "note": "光的波动理论的奠基者，也是精确计时（摆钟）的发明者。"
+  "note": "光的波动理论的奠基者，也是精确计时（摆钟）的发明者。",
+  "courses": [
+   "optics"
+  ]
  },
  {
   "id": "de-broglie",
@@ -528,7 +691,8 @@
   "awards": [
    "Nobel 1929"
   ],
-  "note": "提出电子也有波动性，为薛定谔方程提供了物理动机。"
+  "note": "提出电子也有波动性，为薛定谔方程提供了物理动机。",
+  "courses": []
  },
  {
   "id": "gell-mann",
@@ -551,7 +715,10 @@
   "awards": [
    "Nobel 1969"
   ],
-  "note": "提出夸克模型与八重法，粒子物理标准模型的关键奠基者。"
+  "note": "提出夸克模型与八重法，粒子物理标准模型的关键奠基者。",
+  "courses": [
+   "lie-algebra"
+  ]
  },
  {
   "id": "ampere",
@@ -572,7 +739,14 @@
    "电动力学"
   ],
   "awards": [],
-  "note": "电流与磁场关系的发现者，电动力学的奠基人。"
+  "note": "电流与磁场关系的发现者，电动力学的奠基人。",
+  "courses": [
+   "electromagnetism",
+   "optimal-transport",
+   "convex-geometry",
+   "differential-forms",
+   "optics"
+  ]
  },
  {
   "id": "pauli",
@@ -596,7 +770,17 @@
   "awards": [
    "Nobel 1945"
   ],
-  "note": "不相容原理解释了元素周期表，也以'泡利效应'（仪器一靠近就坏）闻名。"
+  "note": "不相容原理解释了元素周期表，也以'泡利效应'（仪器一靠近就坏）闻名。",
+  "courses": [
+   "lie-algebra",
+   "nuclear-physics",
+   "operator-algebras",
+   "bloch-sphere",
+   "qubit-gates",
+   "representation-theory",
+   "hydrogen-atom",
+   "lie-group-representations"
+  ]
  },
  {
   "id": "weinberg",
@@ -619,7 +803,15 @@
   "awards": [
    "Nobel 1979"
   ],
-  "note": "电弱统一理论的奠基者，也是杰出的科普作家。"
+  "note": "电弱统一理论的奠基者，也是杰出的科普作家。",
+  "courses": [
+   "higgs-mechanism",
+   "cmb",
+   "standard-model",
+   "electromagnetism",
+   "feynman-diagram",
+   "lorentz-transform"
+  ]
  },
  {
   "id": "kelvin",
@@ -641,7 +833,11 @@
    "海底电缆工程"
   ],
   "awards": [],
-  "note": "定义了绝对温度，也是热力学第二定律的奠基者之一。"
+  "note": "定义了绝对温度，也是热力学第二定律的奠基者之一。",
+  "courses": [
+   "cmb",
+   "entropy"
+  ]
  },
  {
   "id": "cavendish",
@@ -663,7 +859,8 @@
    "卡文迪许实验"
   ],
   "awards": [],
-  "note": "用扭秤测出万有引力常数，'称量了地球的重量'。"
+  "note": "用扭秤测出万有引力常数，'称量了地球的重量'。",
+  "courses": []
  },
  {
   "id": "born",
@@ -685,7 +882,13 @@
   "awards": [
    "Nobel 1954"
   ],
-  "note": "提出波函数的概率解释，是量子力学诠释的关键一步。"
+  "note": "提出波函数的概率解释，是量子力学诠释的关键一步。",
+  "courses": [
+   "bloch-sphere",
+   "optics",
+   "spectral-theorem",
+   "entanglement"
+  ]
  },
  {
   "id": "wigner",
@@ -710,7 +913,17 @@
   "awards": [
    "Nobel 1963"
   ],
-  "note": "把群论引入量子力学，'维格纳朋友'也是量子诠释的经典佯谬。"
+  "note": "把群论引入量子力学，'维格纳朋友'也是量子诠释的经典佯谬。",
+  "courses": [
+   "random-matrix",
+   "band-structure",
+   "eigenvectors",
+   "abstract-algebra",
+   "clt",
+   "high-dim-geometry",
+   "ising-model",
+   "probability"
+  ]
  },
  {
   "id": "roentgen",
@@ -732,7 +945,8 @@
   "awards": [
    "Nobel 1901"
   ],
-  "note": "发现 X 射线，首届诺贝尔物理学奖得主。"
+  "note": "发现 X 射线，首届诺贝尔物理学奖得主。",
+  "courses": []
  },
  {
   "id": "penrose",
@@ -758,7 +972,12 @@
    "Nobel 2020",
    "Wolf 1988"
   ],
-  "note": "与霍金共同证明奇点定理，2020 年获诺贝尔奖。"
+  "note": "与霍金共同证明奇点定理，2020 年获诺贝尔奖。",
+  "courses": [
+   "light-cone",
+   "svd",
+   "geodesic"
+  ]
  },
  {
   "id": "coulomb",
@@ -779,7 +998,14 @@
    "摩擦定律"
   ],
   "awards": [],
-  "note": "静电力的平方反比定律的发现者。"
+  "note": "静电力的平方反比定律的发现者。",
+  "courses": [
+   "nuclear-physics",
+   "electromagnetism",
+   "hydrogen-atom",
+   "yang-mills-mass-gap",
+   "band-structure"
+  ]
  },
  {
   "id": "bell",
@@ -798,7 +1024,17 @@
    "贝尔不等式"
   ],
   "awards": [],
-  "note": "用贝尔不等式把量子诠释问题变成了可实验检验的物理问题。"
+  "note": "用贝尔不等式把量子诠释问题变成了可实验检验的物理问题。",
+  "courses": [
+   "entanglement",
+   "galois-theory",
+   "yang-mills-mass-gap",
+   "standard-model",
+   "algebraic-topology-homology",
+   "representation-theory",
+   "optics",
+   "optimal-transport"
+  ]
  },
  {
   "id": "chandrasekhar",
@@ -821,7 +1057,8 @@
   "awards": [
    "Nobel 1983"
   ],
-  "note": "19 岁算出白矮星的质量上限，为黑洞的存在铺路。"
+  "note": "19 岁算出白矮星的质量上限，为黑洞的存在铺路。",
+  "courses": []
  },
  {
   "id": "volta",
@@ -843,7 +1080,8 @@
   "awards": [
    "Copley 1794"
   ],
-  "note": "发明了第一个化学电池，让持续电流成为可能。"
+  "note": "发明了第一个化学电池，让持续电流成为可能。",
+  "courses": []
  },
  {
   "id": "wu",
@@ -864,7 +1102,8 @@
   "awards": [
    "Wolf 1978"
   ],
-  "note": "用实验验证了宇称不守恒，被称为'物理学第一夫人'，但未获诺贝尔奖。"
+  "note": "用实验验证了宇称不守恒，被称为'物理学第一夫人'，但未获诺贝尔奖。",
+  "courses": []
  },
  {
   "id": "schwinger",
@@ -886,7 +1125,12 @@
   "awards": [
    "Nobel 1965"
   ],
-  "note": "量子电动力学的奠基者之一，与费曼方法不同但等价。"
+  "note": "量子电动力学的奠基者之一，与费曼方法不同但等价。",
+  "courses": [
+   "feynman-diagram",
+   "electromagnetism",
+   "hydrogen-atom"
+  ]
  },
  {
   "id": "bardeen",
@@ -909,7 +1153,8 @@
    "Nobel 1956",
    "Nobel 1972"
   ],
-  "note": "唯一两次获诺贝尔物理学奖的人：晶体管与超导理论。"
+  "note": "唯一两次获诺贝尔物理学奖的人：晶体管与超导理论。",
+  "courses": []
  },
  {
   "id": "lee",
@@ -931,7 +1176,15 @@
   "awards": [
    "Nobel 1957"
   ],
-  "note": "与杨振宁共同提出宇称不守恒，31 岁获诺贝尔奖。"
+  "note": "与杨振宁共同提出宇称不守恒，31 岁获诺贝尔奖。",
+  "courses": [
+   "algebraic-K-theory",
+   "curvature",
+   "fiber-bundle",
+   "geodesic",
+   "parallel-transport",
+   "smooth-manifolds"
+  ]
  },
  {
   "id": "oersted",
@@ -952,7 +1205,8 @@
   "awards": [
    "Copley 1820"
   ],
-  "note": "1820 年发现电流能让磁针偏转，开创了电磁学。"
+  "note": "1820 年发现电流能让磁针偏转，开创了电磁学。",
+  "courses": []
  },
  {
   "id": "joule",
@@ -975,7 +1229,11 @@
   "awards": [
    "Copley 1870"
   ],
-  "note": "用精确实验证明热是能量的一种形式，确立能量守恒。"
+  "note": "用精确实验证明热是能量的一种形式，确立能量守恒。",
+  "courses": [
+   "entropy",
+   "thermodynamics"
+  ]
  },
  {
   "id": "tomonaga",
@@ -996,7 +1254,11 @@
   "awards": [
    "Nobel 1965"
   ],
-  "note": "日本理论物理的奠基者，独立发展了重整化理论。"
+  "note": "日本理论物理的奠基者，独立发展了重整化理论。",
+  "courses": [
+   "electromagnetism",
+   "hydrogen-atom"
+  ]
  },
  {
   "id": "salam",
@@ -1017,7 +1279,12 @@
   "awards": [
    "Nobel 1979"
   ],
-  "note": "电弱统一理论的独立提出者，首位获诺贝尔科学奖的穆斯林。"
+  "note": "电弱统一理论的独立提出者，首位获诺贝尔科学奖的穆斯林。",
+  "courses": [
+   "higgs-mechanism",
+   "standard-model",
+   "electromagnetism"
+  ]
  },
  {
   "id": "yukawa",
@@ -1038,7 +1305,12 @@
   "awards": [
    "Nobel 1949"
   ],
-  "note": "预言了介子的存在，是第一位获诺贝尔奖的日本人。"
+  "note": "预言了介子的存在，是第一位获诺贝尔奖的日本人。",
+  "courses": [
+   "standard-model",
+   "higgs-mechanism",
+   "nuclear-physics"
+  ]
  },
  {
   "id": "nambu",
@@ -1060,7 +1332,10 @@
   "awards": [
    "Nobel 2008"
   ],
-  "note": "自发对称破缺机制的提出者，标准模型的基石。"
+  "note": "自发对称破缺机制的提出者，标准模型的基石。",
+  "courses": [
+   "higgs-mechanism"
+  ]
  },
  {
   "id": "becquerel",
@@ -1081,7 +1356,8 @@
   "awards": [
    "Nobel 1903"
   ],
-  "note": "发现天然放射性，开启了核物理时代。"
+  "note": "发现天然放射性，开启了核物理时代。",
+  "courses": []
  },
  {
   "id": "higgs",
@@ -1104,7 +1380,17 @@
    "Nobel 2013",
    "Wolf 2004"
   ],
-  "note": "预言希格斯粒子，2012 年 LHC 发现，2013 年获诺贝尔奖。"
+  "note": "预言希格斯粒子，2012 年 LHC 发现，2013 年获诺贝尔奖。",
+  "courses": [
+   "higgs-mechanism",
+   "standard-model",
+   "noncommutative-geometry",
+   "yang-mills-mass-gap",
+   "feynman-diagram",
+   "electromagnetism",
+   "nuclear-physics",
+   "operator-algebras"
+  ]
  },
  {
   "id": "anderson",
@@ -1127,7 +1413,13 @@
   "awards": [
    "Nobel 1977"
   ],
-  "note": "凝聚态物理的奠基者，'More is different'的提出者。"
+  "note": "凝聚态物理的奠基者，'More is different'的提出者。",
+  "courses": [
+   "kalman-filter",
+   "eigenvectors",
+   "hyperbolic-geometry",
+   "random-matrix"
+  ]
  },
  {
   "id": "bethe",
@@ -1150,7 +1442,10 @@
   "awards": [
    "Nobel 1967"
   ],
-  "note": "解释了恒星如何燃烧，'原子弹之父'之一。"
+  "note": "解释了恒星如何燃烧，'原子弹之父'之一。",
+  "courses": [
+   "nuclear-physics"
+  ]
  },
  {
   "id": "ting",
@@ -1172,7 +1467,8 @@
   "awards": [
    "Nobel 1976"
   ],
-  "note": "发现 J/ψ 粒子，验证了夸克模型，领导国际空间站的 AMS 实验。"
+  "note": "发现 J/ψ 粒子，验证了夸克模型，领导国际空间站的 AMS 实验。",
+  "courses": []
  },
  {
   "id": "thooft",
@@ -1195,7 +1491,13 @@
    "Nobel 1999",
    "Wolf 1981"
   ],
-  "note": "证明规范场论可重整化，也让杨-米尔斯理论成为可计算的理论。"
+  "note": "证明规范场论可重整化，也让杨-米尔斯理论成为可计算的理论。",
+  "courses": [
+   "standard-model",
+   "yang-mills-mass-gap",
+   "feynman-diagram",
+   "higgs-mechanism"
+  ]
  },
  {
   "id": "eddington",
@@ -1216,7 +1518,11 @@
    "广义相对论的实验验证"
   ],
   "awards": [],
-  "note": "1919 年日食观测验证了广义相对论，把爱因斯坦介绍给世界。"
+  "note": "1919 年日食观测验证了广义相对论，把爱因斯坦介绍给世界。",
+  "courses": [
+   "gravitational-lens",
+   "geodesic"
+  ]
  },
  {
   "id": "glashow",
@@ -1238,7 +1544,11 @@
   "awards": [
    "Nobel 1979"
   ],
-  "note": "电弱统一理论的提出者之一。"
+  "note": "电弱统一理论的提出者之一。",
+  "courses": [
+   "higgs-mechanism",
+   "standard-model"
+  ]
  },
  {
   "id": "lorentz",
@@ -1262,7 +1572,17 @@
   "awards": [
    "Nobel 1902"
   ],
-  "note": "洛伦兹变换是狭义相对论的数学核心，他差一点就发现了相对论。"
+  "note": "洛伦兹变换是狭义相对论的数学核心，他差一点就发现了相对论。",
+  "courses": [
+   "lorentz-transform",
+   "electromagnetism",
+   "light-cone",
+   "hyperbolic-geometry",
+   "yang-mills-mass-gap",
+   "classical-mechanics",
+   "geodesic",
+   "lie-algebra"
+  ]
  },
  {
   "id": "oppenheimer",
@@ -1283,7 +1603,8 @@
    "黑洞坍缩理论"
   ],
   "awards": [],
-  "note": "曼哈顿计划科学总负责人，战后因政治迫害失去安全许可。"
+  "note": "曼哈顿计划科学总负责人，战后因政治迫害失去安全许可。",
+  "courses": []
  },
  {
   "id": "wilczek",
@@ -1305,7 +1626,13 @@
   "awards": [
    "Nobel 2004"
   ],
-  "note": "发现强相互作用的渐近自由，也是优秀科普作家。"
+  "note": "发现强相互作用的渐近自由，也是优秀科普作家。",
+  "courses": [
+   "yang-mills-mass-gap",
+   "electromagnetism",
+   "fiber-bundle",
+   "standard-model"
+  ]
  },
  {
   "id": "kapitza",
@@ -1326,7 +1653,8 @@
   "awards": [
    "Nobel 1978"
   ],
-  "note": "低温物理的奠基者，发现了液氦的超流性。"
+  "note": "低温物理的奠基者，发现了液氦的超流性。",
+  "courses": []
  },
  {
   "id": "shockley",
@@ -1348,7 +1676,8 @@
   "awards": [
    "Nobel 1956"
   ],
-  "note": "晶体管的共同发明者，开启了半导体时代。"
+  "note": "晶体管的共同发明者，开启了半导体时代。",
+  "courses": []
  },
  {
   "id": "pan",
@@ -1372,7 +1701,8 @@
    "未来科学大奖 2017",
    "Sophie Kailin Award"
   ],
-  "note": "中国量子信息科学的领军人物，实现了星地量子通信。"
+  "note": "中国量子信息科学的领军人物，实现了星地量子通信。",
+  "courses": []
  },
  {
   "id": "aspect",
@@ -1393,7 +1723,10 @@
   "awards": [
    "Nobel 2022"
   ],
-  "note": "1982 年首次严格检验贝尔不等式，2022 年诺贝尔奖得主。"
+  "note": "1982 年首次严格检验贝尔不等式，2022 年诺贝尔奖得主。",
+  "courses": [
+   "entanglement"
+  ]
  },
  {
   "id": "bohm",
@@ -1414,7 +1747,11 @@
    "全息理论"
   ],
   "awards": [],
-  "note": "提出了量子力学的隐变量诠释，与哥本哈根诠释长期对立。"
+  "note": "提出了量子力学的隐变量诠释，与哥本哈根诠释长期对立。",
+  "courses": [
+   "fiber-bundle",
+   "parallel-transport"
+  ]
  },
  {
   "id": "zeilinger",
@@ -1436,7 +1773,10 @@
   "awards": [
    "Nobel 2022"
   ],
-  "note": "量子信息科学的奠基者之一，2022 年诺贝尔奖得主。"
+  "note": "量子信息科学的奠基者之一，2022 年诺贝尔奖得主。",
+  "courses": [
+   "entanglement"
+  ]
  },
  {
   "id": "thorne",
@@ -1460,7 +1800,8 @@
   "awards": [
    "Nobel 2017"
   ],
-  "note": "LIGO 的奠基者之一，也是《星际穿越》的科学顾问。"
+  "note": "LIGO 的奠基者之一，也是《星际穿越》的科学顾问。",
+  "courses": []
  },
  {
   "id": "hoyle",
@@ -1481,7 +1822,8 @@
    "'大爆炸'一词的发明者"
   ],
   "awards": [],
-  "note": "提出恒星核合成，却因坚持稳恒态宇宙论而错过诺贝尔奖。"
+  "note": "提出恒星核合成，却因坚持稳恒态宇宙论而错过诺贝尔奖。",
+  "courses": []
  },
  {
   "id": "poincare-phys",
@@ -1502,7 +1844,17 @@
    "三体问题"
   ],
   "awards": [],
-  "note": "在爱因斯坦之前就提出了相对性原理的雏形。"
+  "note": "在爱因斯坦之前就提出了相对性原理的雏形。",
+  "courses": [
+   "ergodic-theory",
+   "poincare-conjecture",
+   "algebraic-topology-homology",
+   "differential-topology-morse",
+   "millennium-problems",
+   "smooth-manifolds",
+   "classical-mechanics",
+   "hyperbolic-geometry"
+  ]
  },
  {
   "id": "clauser",
@@ -1523,7 +1875,10 @@
   "awards": [
    "Nobel 2022"
   ],
-  "note": "1972 年完成第一个贝尔不等式实验。"
+  "note": "1972 年完成第一个贝尔不等式实验。",
+  "courses": [
+   "entanglement"
+  ]
  },
  {
   "id": "chu",
@@ -1545,7 +1900,8 @@
   "awards": [
    "Nobel 1997"
   ],
-  "note": "激光冷却技术的奠基者，曾任美国能源部长。"
+  "note": "激光冷却技术的奠基者，曾任美国能源部长。",
+  "courses": []
  },
  {
   "id": "nakamura",
@@ -1566,7 +1922,8 @@
   "awards": [
    "Nobel 2014"
   ],
-  "note": "发明蓝色 LED，让白光 LED 成为可能。"
+  "note": "发明蓝色 LED，让白光 LED 成为可能。",
+  "courses": []
  },
  {
   "id": "tsui",
@@ -1587,7 +1944,8 @@
   "awards": [
    "Nobel 1998"
   ],
-  "note": "发现分数量子霍尔效应，开创了拓扑物态研究。"
+  "note": "发现分数量子霍尔效应，开创了拓扑物态研究。",
+  "courses": []
  },
  {
   "id": "geim",
@@ -1610,7 +1968,10 @@
    "Nobel 2010",
    "Ig Nobel 2000"
   ],
-  "note": "用胶带撕出石墨烯，唯一同时获诺贝尔奖与搞笑诺贝尔奖的人。"
+  "note": "用胶带撕出石墨烯，唯一同时获诺贝尔奖与搞笑诺贝尔奖的人。",
+  "courses": [
+   "band-structure"
+  ]
  },
  {
   "id": "perlmutter",
@@ -1631,7 +1992,8 @@
   "awards": [
    "Nobel 2011"
   ],
-  "note": "发现宇宙在加速膨胀，引出暗能量的概念。"
+  "note": "发现宇宙在加速膨胀，引出暗能量的概念。",
+  "courses": []
  },
  {
   "id": "kobayashi",
@@ -1652,7 +2014,11 @@
   "awards": [
    "Nobel 2008"
   ],
-  "note": "解释了宇宙中物质多于反物质的原因。"
+  "note": "解释了宇宙中物质多于反物质的原因。",
+  "courses": [
+   "standard-model",
+   "parallel-transport"
+  ]
  },
  {
   "id": "maskawa",
@@ -1673,7 +2039,10 @@
   "awards": [
    "Nobel 2008"
   ],
-  "note": "与小林诚共同提出 CP 破坏机制。"
+  "note": "与小林诚共同提出 CP 破坏机制。",
+  "courses": [
+   "standard-model"
+  ]
  },
  {
   "id": "koshiba",
@@ -1695,7 +2064,8 @@
   "awards": [
    "Nobel 2002"
   ],
-  "note": "首次探测到太阳中微子。"
+  "note": "首次探测到太阳中微子。",
+  "courses": []
  },
  {
   "id": "englert",
@@ -1716,7 +2086,11 @@
   "awards": [
    "Nobel 2013"
   ],
-  "note": "与希格斯独立提出对称破缺机制。"
+  "note": "与希格斯独立提出对称破缺机制。",
+  "courses": [
+   "higgs-mechanism",
+   "standard-model"
+  ]
  },
  {
   "id": "akasaki",
@@ -1738,7 +2112,8 @@
   "awards": [
    "Nobel 2014"
   ],
-  "note": "蓝色 LED 的开拓者。"
+  "note": "蓝色 LED 的开拓者。",
+  "courses": []
  },
  {
   "id": "amano",
@@ -1759,7 +2134,8 @@
   "awards": [
    "Nobel 2014"
   ],
-  "note": "与赤崎勇、中村修二共同获诺贝尔奖。"
+  "note": "与赤崎勇、中村修二共同获诺贝尔奖。",
+  "courses": []
  },
  {
   "id": "klitzing",
@@ -1780,7 +2156,8 @@
   "awards": [
    "Nobel 1985"
   ],
-  "note": "发现量子霍尔效应，建立了电阻标准。"
+  "note": "发现量子霍尔效应，建立了电阻标准。",
+  "courses": []
  },
  {
   "id": "laughlin",
@@ -1801,7 +2178,8 @@
   "awards": [
    "Nobel 1998"
   ],
-  "note": "解释了分数量子霍尔效应。"
+  "note": "解释了分数量子霍尔效应。",
+  "courses": []
  },
  {
   "id": "stormer",
@@ -1822,7 +2200,8 @@
   "awards": [
    "Nobel 1998"
   ],
-  "note": "实验发现分数量子霍尔效应。"
+  "note": "实验发现分数量子霍尔效应。",
+  "courses": []
  },
  {
   "id": "novoselov",
@@ -1843,7 +2222,10 @@
   "awards": [
    "Nobel 2010"
   ],
-  "note": "与海姆共同发现石墨烯。"
+  "note": "与海姆共同发现石墨烯。",
+  "courses": [
+   "band-structure"
+  ]
  },
  {
   "id": "barish",
@@ -1864,7 +2246,8 @@
   "awards": [
    "Nobel 2017"
   ],
-  "note": "领导 LIGO 从实验概念变成现实。"
+  "note": "领导 LIGO 从实验概念变成现实。",
+  "courses": []
  },
  {
   "id": "weiss",
@@ -1885,7 +2268,10 @@
   "awards": [
    "Nobel 2017"
   ],
-  "note": "LIGO 激光干涉方案的设计者。"
+  "note": "LIGO 激光干涉方案的设计者。",
+  "courses": [
+   "ising-model"
+  ]
  },
  {
   "id": "riess",
@@ -1906,7 +2292,8 @@
   "awards": [
    "Nobel 2011"
   ],
-  "note": "独立发现宇宙加速膨胀。"
+  "note": "独立发现宇宙加速膨胀。",
+  "courses": []
  },
  {
   "id": "schmidt",
@@ -1927,7 +2314,13 @@
   "awards": [
    "Nobel 2011"
   ],
-  "note": "高红移超新星观测的领导者。"
+  "note": "高红移超新星观测的领导者。",
+  "courses": [
+   "spectral-theorem",
+   "diophantine-approximation",
+   "svd",
+   "entanglement"
+  ]
  },
  {
   "id": "feigenbaum",
@@ -1949,7 +2342,12 @@
   "awards": [
    "Wolf 1986"
   ],
-  "note": "发现混沌的普适常数，把混沌从现象变成理论。"
+  "note": "发现混沌的普适常数，把混沌从现象变成理论。",
+  "courses": [
+   "bifurcation",
+   "complex-dynamics",
+   "zeta"
+  ]
  },
  {
   "id": "kadanoff",
@@ -1971,7 +2369,8 @@
   "awards": [
    "Wolf 1980"
   ],
-  "note": "重整化群方法的先驱，为 Wilson 的工作铺路。"
+  "note": "重整化群方法的先驱，为 Wilson 的工作铺路。",
+  "courses": []
  },
  {
   "id": "wilson",
@@ -1994,7 +2393,17 @@
   "awards": [
    "Nobel 1982"
   ],
-  "note": "用重整化群解决了相变的普适性问题。"
+  "note": "用重整化群解决了相变的普适性问题。",
+  "courses": [
+   "yang-mills-mass-gap",
+   "ising-model",
+   "feynman-diagram",
+   "millennium-problems",
+   "parallel-transport",
+   "soliton",
+   "band-structure",
+   "cmb"
+  ]
  },
  {
   "id": "gell-mann2",
@@ -2015,7 +2424,11 @@
   "awards": [
    "Wolf 2004"
   ],
-  "note": "证明连续对称性自发破缺必产生无质量粒子。"
+  "note": "证明连续对称性自发破缺必产生无质量粒子。",
+  "courses": [
+   "higgs-mechanism",
+   "standard-model"
+  ]
  },
  {
   "id": "vafa",
@@ -2038,7 +2451,8 @@
    "Breakthrough 2017",
    "Dirac Medal 2008"
   ],
-  "note": "弦理论与数学物理的领袖人物。"
+  "note": "弦理论与数学物理的领袖人物。",
+  "courses": []
  },
  {
   "id": "maldacena",
@@ -2061,7 +2475,11 @@
    "Breakthrough 2012",
    "Dirac Medal 2012"
   ],
-  "note": "提出 AdS/CFT 对偶，是引力量子化与全息原理的核心。"
+  "note": "提出 AdS/CFT 对偶，是引力量子化与全息原理的核心。",
+  "courses": [
+   "entropy",
+   "yang-mills-mass-gap"
+  ]
  },
  {
   "id": "page",
@@ -2082,7 +2500,10 @@
    "Page 曲线"
   ],
   "awards": [],
-  "note": "黑洞信息问题与 Page 曲线的提出者。"
+  "note": "黑洞信息问题与 Page 曲线的提出者。",
+  "courses": [
+   "entropy"
+  ]
  },
  {
   "id": "susskind",
@@ -2105,6 +2526,7 @@
   "awards": [
    "Breakthrough 2015"
   ],
-  "note": "全息原理的提出者，弦理论的奠基者之一。"
+  "note": "全息原理的提出者，弦理论的奠基者之一。",
+  "courses": []
  }
 ]
